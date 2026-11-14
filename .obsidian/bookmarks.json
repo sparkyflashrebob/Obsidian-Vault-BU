@@ -206,6 +206,11 @@
           "type": "file",
           "ctime": 1794526604460,
           "path": "_A_My Research/_A_Master Mind Maps to Teachings-Research/Buddhist Teachings & Canonical Architecture.canvas"
+        },
+        {
+          "type": "file",
+          "ctime": 1794644529657,
+          "path": "_A_My Research/_My Teachers/Alan Watts/00 - Master Index - Alan Watts Audio Archives.md"
         }
       ],
       "title": "Core Org Notes"
@@ -226,6 +231,11 @@
       "type": "folder",
       "ctime": 1794584185765,
       "path": "_A_My Journal and Notes"
+    },
+    {
+      "type": "folder",
+      "ctime": 1794674042852,
+      "path": "_A_My Journal and Notes/Daily Reports"
     }
   ]
 }

@@ -15,7 +15,7 @@ traditions:
 type: "dharma-talk-report"
 status: "complete"
 transcription_engine: "faster-whisper (base.en)"
-transcription_date: "2026-11-11"
+transcription_date: "2026-11-13"
 transcription_quality: "verbatim-complete"
 duration: "00:37"
 tags:

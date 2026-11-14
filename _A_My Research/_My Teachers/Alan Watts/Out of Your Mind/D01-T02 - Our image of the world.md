@@ -73,7 +73,7 @@ To expose how deeply the ceramic model shapes our intuition, Watts contrasts wha
 | Ceramic Model (Genesis) | The universe is literally crafted by a heavenly Artisan | God as external potter/carpenter shaping inert clay or dust | Exposes why we feel like manufactured objects needing external meaning |
 | Child's Question (West vs. East) | Every human naturally asks 'Who made me?' | Western child asks *'How was I made?'*; Chinese child asks *'How did I grow?'* | Shifts self-perception from assembled artifact to living organism |
 | Making vs. Growing | Order requires external imposition | Making works outside-in; growing blossoms inside-out simultaneously | Honors self-organizing complexity without requiring an outside boss |
-
+[[How Did I Grow]]
 ## Stories, Analogies & Anecdotes Offered
 
 - **American Child vs. Chinese Child**: Watts contrasts a Western child asking its mother *'How was I made?'* or *'Who made me?'* with a Chinese child asking *'How did I grow?'*, illuminating the cultural gulf between craft-making and organic unfolding.

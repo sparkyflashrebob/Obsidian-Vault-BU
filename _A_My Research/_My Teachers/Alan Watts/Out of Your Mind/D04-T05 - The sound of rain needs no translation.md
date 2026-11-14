@@ -15,7 +15,7 @@ traditions:
 type: "dharma-talk-report"
 status: "complete"
 transcription_engine: "faster-whisper (base.en)"
-transcription_date: "2026-11-11"
+transcription_date: "2026-11-13"
 transcription_quality: "verbatim-complete"
 duration: "07:10"
 tags:
@@ -109,7 +109,7 @@ Illustrating how Zen rejects solemn moralizing, Watts shares two memorable excha
 
 [01:49] That kind of interdependence of the inside going together with the outside, what is in you going together with what is outside you, is absolutely fundamental to existence. It is existence. Existence is relativity. Then we explored the web as a trap. The spider's web, won't you come into my parlours of the spider to the fly? We saw what happens if you look at all of life from the point of view that it is original selfishness and original hunger.
 
-[02:26] We found that if you take that point of view to its ultimate extreme, it dissolves, and it isn't so bad after all. There's a famous comment that R. H. Blyth made on the passage in Macbeth, where Shakespeare says, it is a tale told by an idiot, full of sound and fury, signifying nothing. And Blythe says, when it's put that way, it doesn't seem so bad after all.
+[02:26] We found that if you take that point of view to its ultimate extreme, it dissolves, and it isn't so bad after all. There's a famous comment that R. H. Blyth made on the passage in Macbeth, where Shakespeare says, it is a tale told by an idiot, full of sound and fury, signifying nothing. And Blyth says, when it's put that way, it doesn't seem so bad after all.
 
 [03:01] I remember that I had a Zen master friend who wrote a letter to a friend of mine, which was passed on to me, saying that the greatest writers, this friend of mine was aspiring to be a writer, and he was trying to write novels that would put across Buddhism to people. You know, sugar the pill. And my Zen master friend didn't approve of this at all.
 

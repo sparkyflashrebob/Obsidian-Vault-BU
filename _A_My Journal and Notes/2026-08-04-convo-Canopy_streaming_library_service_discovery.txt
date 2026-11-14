@@ -1,0 +1,28 @@
+Canopy streaming library service discovery
+==========================================
+Date: August 4, 2026
+Time: 9:13 PM – 9:25 PM PT
+
+
+OVERVIEW
+--------
+Andy shared information about a free digital TV service called "Canopy" that libraries provide access to for streaming movies. He discovered this through YouTube and was impressed by its offerings of first-run movies. When checking his library's online services, he found access to news sources including the New York Times, Washington Journal, and Marin Independent Journal. He recommended these resources to someone who enjoys current events, though noted the access appears to be time-limited (monthly). The conversation concluded with Andy asking for help with Google Docs syncing errors.
+
+
+ATMOSPHERE
+----------
+The tone was informational and sharing, with Andy enthusiastically discussing digital resources and library services he thought would benefit someone else. The conversation had a casual, friendly quality as Andy made connections between available resources and the other person's interests.
+
+
+KEY TAKEAWAYS
+-------------
+    • Andy discovered Canopy TV, a library-based streaming service offering first-run movies
+    • Library cards can provide access to multiple news sources (NYT, Washington Journal, Marin IJ)
+    • These library news access benefits may be time-restricted to monthly periods
+    • Andy encountered Google Docs syncing issues requiring troubleshooting
+
+
+ACTION ITEMS
+------------
+  → • Andy needs to resolve his electronic library card issues to access Canopy TV
+  → • Address Google Docs syncing errors to restore proper document synchronization

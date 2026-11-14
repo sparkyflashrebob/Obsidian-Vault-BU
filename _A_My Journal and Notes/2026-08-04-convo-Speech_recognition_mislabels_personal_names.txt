@@ -1,0 +1,33 @@
+Speech recognition mislabels personal names
+===========================================
+Date: August 4, 2026
+Time: 10:01 AM – 10:08 AM PT
+Location: 326 Larkspur Plaza Drive, Larkspur, California 94939
+
+
+OVERVIEW
+--------
+Andy expressed significant frustration with a transcription application's poor accuracy, particularly noting that his wife's name is being incorrectly labeled, causing the program to store an incorrect name as her identity. He indicated this is an ongoing issue that affects multiple aspects of the transcription output.
+
+
+ATMOSPHERE
+----------
+Tone of frustration and concern about technology reliability and accuracy issues.
+
+
+KEY TAKEAWAYS
+-------------
+  - Andy is experiencing problems with voice-to-text transcription accuracy
+  - The errors are specifically affecting personal/family information (his wife's name)
+  - He views these transcription mistakes as important because they result in incorrect data being stored
+  - This appears to be an ongoing, systemic issue rather than isolated incidents
+  - The incorrect name labeling is causing the transcription program to permanently store wrong information
+
+
+TRANSCRIPT
+----------
+Andy: It really concerns me about how bad this app can hear words.
+
+Andy: There's so many errors that come on and those are important because, for instance, he's labeled my wife's name incorrectly, and now the the program thinks that that's her name.
+
+Andy: And this goes on with other things continuously.

@@ -15,7 +15,7 @@ traditions:
 type: "dharma-talk-report"
 status: "complete"
 transcription_engine: "faster-whisper (base.en)"
-transcription_date: "2026-11-11"
+transcription_date: "2026-11-13"
 transcription_quality: "verbatim-complete"
 duration: "08:19"
 tags:
@@ -85,7 +85,7 @@ Instead, questioning uncovers every student's hidden emotional anchor—dogmas, 
 > [00:34] "Nāgārjuna is saying that always your concepts will prove to be attempts to catch water in a sieve or wrap it up in a parcel."
 > *— Capturing the futility of philosophical system-building over living reality.*
 
-> [00:00] "But Nāgārjuna went on to say, you mustn't cling to the void. You have to void the void,"
+> [05:16] "went on to say, you mustn't cling to the void. You have to void the void,"
 > *— Delivering Mādhyamaka's crucial self-correcting safeguard against attachment to emptiness.*
 
 > [05:53] "In Zen Buddhist texts, they say, you cannot nail a peg into the sky."

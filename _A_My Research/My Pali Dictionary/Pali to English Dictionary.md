@@ -42,6 +42,21 @@ file:"Pali to English Dictionary"
 
 ## A
 
+### Abhibhāyatana
+*(Skt: Abhibhvāyatana)*
+Tags: #abhibhayatana #bases-of-mastery #samadhi #jhana #mn-77 #pali-dictionary
+
+* **Primary Translation:** **Base of Mastery / Sphere of Transcendence / Sense-Mastery Dimension**
+* **Literal Root Meaning:** *Domain or sphere (`āyatana`) of overcoming, surpassing, or mastering (`abhibhū`)*
+* **Category / Domain:** `Meditative Concentration / Higher Samādhi Mastery`
+* **Doctrinal Definition:** A classic eightfold set of advanced meditative attainments (taught in detail in *MN 77*, *Mahāsakuludāyi Sutta*, alongside the ten *kasiṇas* and eight *vimokkhas*) in which the practitioner exercises mastery over form-based perception—perceiving forms internally or externally as limited or immeasurable, pure in color (*nīla*, *pīta*, *lohita*, *odāta*), and mastering them without infatuation or reactive bias.
+* **Canonical Sutta References:** *MN 77* (Mahāsakuludāyi Sutta, §24); *DN 15* (Mahānidāna Sutta); *DN 16* (Mahāparinibbāna Sutta); *AN 8.65* / *AN 10.29*.
+* **Vault Study Notes & Reports:** [[M0069 - MN 77 - Mahasakuludayi Sutta (part 4)]] • [[M0070 - MN 77 - Mahasakuludayi Sutta (part 5)]]
+* **Context from the Teachers:** Bhikkhu Bodhi highlights in *MN 77* Part 4 how the eight *abhibhāyatanas* bridge *rūpa-jhāna* absorption and *kasiṇa* practice—moving progressively from internal body contemplation (`ajjhattaṃ rūpasaññī`) to boundless visual mastery (`appamāṇāni`) over purified colors, while carefully balancing mastery (`abhibhū`) with direct meditative clarity.
+* **Related Pāli Terms:** `Kasiṇa`, `Vimokkha`, `Jhāna`, `Samādhi`, `Rūpasaññī`
+
+---
+
 ### Abhidhamma
 *(Skt: Abhidharma)*
 Tags: #abhidhamma #canon---philosophy #pali-dictionary
@@ -72,6 +87,21 @@ Tags: #abhijappa #upakkilesa #samadhi #tanha #pali-dictionary
 
 ---
 
+### Abhiññā
+*(Skt: Abhijñā)*
+Tags: #abhinna #higher-knowledges #samadhi #mn-108 #pali-dictionary
+
+* **Primary Translation:** **Higher Knowledge / Direct Supernormal Knowledge**
+* **Literal Root Meaning:** *Superior, transcendent, or direct knowing (*ñā* from √jñā + intensifier *abhi-*)*
+* **Category / Domain:** `Meditation Fruition / Jhāna / Liberation`
+* **Doctrinal Definition:** The **six higher knowledges (*chaḷabhiññā*)** accessible upon mastering the four *jhānas*: (1) psychic powers (*iddhividhā*), (2) divine ear (*dibbasota*), (3) knowledge of others' minds (*cetopariyañāṇa*), (4) recollection of past lives (*pubbenivāsānussati*), (5) divine eye discerning beings' rebirth according to kamma (*cutūpapātañāṇa*), and (6) **the supramundane destruction of the taints (*āsavakkhayañāṇa*)**, which constitutes Arahantship. While the first five are mundane (*lokiya*) and non-essential for liberation, the sixth is transcendent (*lokuttara*) and decisive.
+* **Canonical Sutta References:** *MN 108* (*Gopakamoggallāna Sutta*, §§18–23); *MN 12* (*Mahāsīhanāda Sutta*); *Thag 17.2* (*Sāriputta Theragāthā*).
+* **Vault Study Notes & Reports:** [[M0123 - MN 108 - Gopakamoggallana Sutta - With Gopaka Moggallana]]
+* **Context from the Teachers:** In *MN 108* (`M0123`), Bhikkhu Bodhi notes that among the ten confidence-inspiring elder qualities, the sixth *abhiññā* (ending defilements) far eclipses the five mundane powers—pointing out that Ven. Sāriputta openly declared in the *Theragāthā* that his mind never inclined toward the five *abhiññās*, despite Commentarial efforts using the prince-inheriting-royal-treasures simile.
+* **Related Pāli Terms:** `Jhāna`, `Āsava`, `Tathāgata`, `Arahant`, `Vimutti`
+
+---
+
 ### Accāraddha-vīriya
 *(Skt: Atyārabdhavīrya)*
 Tags: #accaraddha-viriya #upakkilesa #samadhi #viriya #pali-dictionary
@@ -84,6 +114,51 @@ Tags: #accaraddha-viriya #upakkilesa #samadhi #viriya #pali-dictionary
 * **Vault Study Notes & Reports:** [[Upakkilesa_Sutta_MN_128_Imperfections_and_Mental_Thorns_to_Samadhi|Upakkilesa Sutta MN 128 Study Report]]
 * **Context from the Teachers:** Classically compared in canonical similes to gripping a delicate quail so tightly that it is crushed in the hand, or tuning a lute string so taut that it snaps (*Soṇa Sutta*, AN 6.55). Forest masters urge releasing the aggressive willpower of the ego and resting in continuous, gentle awareness.
 * **Related Pāli Terms:** `Upakkilesa`, `Atilīna-vīriya`, `Vīriya`, `Uddhacca`, `Samatha`
+
+---
+
+### Adhicitta
+*(Skt: Adhicitta)*
+Tags: #adhicitta #higher-mind #samadhi #jhana #three-trainings #pali-dictionary
+
+* **Primary Translation:** **The Higher Mind / Higher Consciousness (Trained in Deep Samādhi)**
+* **Literal Root Meaning:** *Over, higher, superior (adhi-) + mind, consciousness (citta)*
+* **Category / Domain:** `Threefold Training (Tisikkhā) / Samādhi / Jhāna`
+* **Doctrinal Definition:** The second division of the Threefold Training (*adhisīla-sikkhā, adhicitta-sikkhā, adhipaññā-sikkhā*). In canonical discourse (e.g., *MN 6*, *MN 20*, *AN 3.88*), *adhicitta* specifically signifies the concentrated, tranquilized mind entering and mastering the four *jhānas* (*cattāri jhānāni ābhicetasikāni diṭṭhadhammasukhavihārāni*). Cultivating *adhicitta* lifts consciousness beyond obsessive defiled thought (*vitakka*) into unified stability.
+* **Canonical Sutta References:** *MN 6* (Ākaṅkheyya Sutta); *MN 20* (Vitakkasaṇṭhāna Sutta / *Madhyama Āgama* parallel *Adhicitta Sutta*); *AN 3.88* (Sikkhā Sutta).
+* **Vault Study Notes & Reports:** [[M0037 - MN 6 - Akankheyya Sutta - The benefits of moral discipline (continued)|M0037 (MN 6 Part 2)]], [[M0039 - MN 20 - Vitakkasanthana - The removal of distracting thoughts|M0039 (MN 20 Vitakkasaṇṭhāna Sutta)]]
+* **Context from the Teachers:** Bhikkhu Bodhi highlights Venerable Anālayo's observation that the Chinese *Madhyama Āgama* counterpart to MN 20 carries the title *Adhicitta Sutta*—fitting its broader scope across all five remedies for protecting meditative composure.
+* **Related Pāli Terms:** `Jhāna`, `Samādhi`, `Sīla`, `Paññā`, `Vitakkasaṇṭhāna`
+
+---
+
+### Adhimāna
+*(Skt: Adhimāna)*
+Tags: #adhimana #overestimation #mana #conceit #sallekha #pali-dictionary
+
+* **Primary Translation:** **Overestimation / Undue Self-Rating of Spiritual Attainment**
+* **Literal Root Meaning:** *Excessive / above (adhi-) measuring, conceit, estimation (māna)* — ranking oneself higher in insight or realization than actually achieved
+* **Category / Domain:** `Defilements (Kilesa), Conceit & Meditative Discernment`
+* **Doctrinal Definition:** A subtle form of conceit whereby a practitioner mistakes preliminary meditative calm, temporary insight flashes, or *jhāna* absorption for irreversible awakening (such as *sotāpatti* or *arahantship*). In *MN 8* (*Sallekha Sutta*), both Venerable Mahācunda's question about beginners abandoning views and the Buddha's warning against calling *jhānas* and formless attainments 'effacement' address this exact blind spot—where deep concentration masks unexamined character defilements.
+* **Canonical Sutta References:** *MN 8* (*Sallekha Sutta*); *AN 4.163* / *Vinaya* (*Mahāvagga* / overestimation in higher attainments).
+* **Vault Study Notes & Reports:** [[M0042 - MN 8 - Sallekha Sutta - Erasing defilements|M0042 — MN 8: Sallekha Sutta (Part 1)]]
+* **Context from the Teachers:** Bhikkhu Bodhi flags *adhimāna* as 'the key word to the *Sallekha Sutta*,' recounting how even longtime *vipassanā* practitioners and teachers in Sri Lanka sometimes became devotees of *ātman*-teaching gurus because early meditative experiences had not yet uprooted self-view at stream-entry.
+* **Related Pāli Terms:** `Māna`, `Asmimāna`, `Sallekha`, `Sotāpatti`, `Jhāna`
+
+---
+
+### Adhimutti
+*(Skt: Adhimukti)*
+Tags: #adhimutti #inclination #disposition #resolve #tathagata-powers #mn-12 #pali-dictionary
+
+* **Primary Translation:** **Disposition / Mental Inclination / Conviction / Resolve**
+* **Literal Root Meaning:** *Loosening or directing (`mutti` / `muñcati`) of the mind toward (`adhi`) an object, mode of practice, or spiritual aim*
+* **Category / Domain:** `Cognition & Temperament / Ten Tathāgata Powers`
+* **Doctrinal Definition:** The deep-seated bent, temperament, or habitual inclination of mind that shapes how a being responds to teachings, meditates, and gravitates toward spiritual ideals (from worldly sensuality or particular ethical/meditative temperaments up to higher emancipation). One of the Ten Powers of a Tathāgata (*Dasabalāni*) is direct knowledge of beings' diverse dispositions (*nānādhimuttika-ñāṇa*, *MN 12*), enabling a Buddha to discern each listener's latent inclination and teach accordingly.
+* **Canonical Sutta References:** *MN 12* (Mahāsīhanāda Sutta, §15 — Power #5, *Sattānaṃ nānādhimuttikatā*); *SN 14.1–10* (Dhātusaṃyutta — beings coming together according to *dhātu* and *adhimutti*); *AN 10.21*.
+* **Vault Study Notes & Reports:** [[M0116 - MN 12 - Mahasihanada Sutta (part 2)]]
+* **Context from the Teachers:** Bhikkhu Bodhi (*MN 12* Part 2) explains *adhimutti* (Fifth Tathāgata Power) as deep-seated temperament or spiritual inclination—observing why some practitioners immediately feel at home in *kasiṇa* or *mettā* meditation while others instinctively resonate with emptiness (*suññatā*), impermanence, or devotional service, and why knowing these varied dispositions allows a Buddha to guide each individual without forcing a single rigid mold.
+* **Related Pāli Terms:** `Dhātu`, `Cetanā`, `Saddhā`, `Adhiṭṭhāna`, `Dasabala`, `Tathāgata`
 
 ---
 
@@ -145,6 +220,21 @@ Tags: #akusala #ethics---psychology #pali-dictionary
 
 ---
 
+### Akuppā Cetovimutti
+*(Skt: Akopyā Cetovimukti)*
+Tags: #akuppa-cetovimutti #unshakeable-liberation #heartwood #mahasaropama-sutta #mn-29 #arahantship #pali-dictionary
+
+* **Primary Translation:** **Unshakeable Deliverance of Mind / Immovable Liberation of Heart**
+* **Literal Root Meaning:** *Unshakeable, immovable, irreversible (a-kuppa, from kuppati, 'to be agitated, shaken') + deliverance/release (vimutti) of mind/heart (ceto).*
+* **Category / Domain:** `Liberation / Nibbāna / Arahantship / Sutta Climaxes`
+* **Doctrinal Definition:** The supreme, irreversible attainment of an *arahant*, contrasted directly against temporary release experienced through meditative absorption (*sāmayika-vimokkha*). While deep *samādhi* temporarily suppresses the hindrances, defilement roots remain latent and one can relapse when bodily pain, illness, or conditions shift (as seen in Ven. Godhika's struggle in *SN 4.23*). In *MN 29* (*Mahāsāropama Sutta*), the Buddha declares that neither gain and honor, nor virtue, concentration, nor psychic knowledge and vision constitute the goal of the holy life—*akuppā cetovimutti* alone is its Heartwood (*sāra*) and final culmination. Rendered in East Asian translation as *bùdòng xīn jiětuō* (不動心解脫).
+* **Canonical Sutta References:** *MN 29* (*Mahāsāropama Sutta*); *MN 30* (*Cūḷasāropama Sutta*); *SN 4.23* (*Godhika Sutta*); *AN 3.89* / *AN 6.55*.
+* **Vault Study Notes & Reports:** [[M0027 - MN-029 MN-027 - Culahatthipadopama Sutta - The gradual training]]
+* **Context from the Teachers:** In Lecture 28 (*M0027*), Bhikkhu Bodhi unpacks *akuppā cetovimutti* etymologically (*never again shaken by any defilement or sensory impression*), connects it to Chinese *bùdòng xīn jiětuō* during seminar Q&A, and contrasts it with Ven. Godhika's repeated loss of temporary concentration liberation prior to his final Arahantship at death.
+* **Related Pāli Terms:** `Cetovimutti`, `Nibbāna`, `Arahant`, `Vimutti`, `Sāra`, `Samādhi`
+
+---
+
 ### Amata-dhātu
 *(Skt: Amṛta-dhātu)*
 Tags: #amata-dhatu #deathless-element #unconditioned #nibbana #the-island #pali-dictionary
@@ -157,6 +247,36 @@ Tags: #amata-dhatu #deathless-element #unconditioned #nibbana #the-island #pali-
 * **Vault Study Notes & Reports:** [[The Island - Chapter 07 - Attending to the Deathless]], [[The Island - Chapter 01 - What is it]]
 * **Context from the Teachers:** Emphasized in the Thai Forest Tradition (Ajahn Chah, Ajahn Mun, Ajahn Pasanno) as the immediate antidote to mortal fear and biological distress. When physical pain or emotional contraction arises, we can notice that the knowing of the pain does not share the pain's mortality.
 * **Related Pāli Terms:** `Asaṅkhata-dhātu`, `Nibbāna-dhātu`, `Amatogadhā`, `Accuta`, `Appamāda`
+
+---
+
+### Anamatagga
+*(Skt: Anavarāgra)*
+Tags: #anamatagga #samsara #conditioned-existence #pali-dictionary
+
+* **Primary Translation:** **Without Conceivable Beginning / Inconceivable Beginning**
+* **Literal Root Meaning:** *Not (an-) followed/grasped by thought (amata) + beginning/tip (agga)* — a temporal continuum whose earliest starting point cannot be traced
+* **Category / Domain:** `Cosmology, Conditioned Existence & Saṁsāra`
+* **Doctrinal Definition:** The canonical Pāli term describing the beginningless round of rebirths (*saṁsāra*). Rather than positing a cosmological First Cause or finite creation date, the Buddha teaches that mutual ignorance (*avijjā-nīvaraṇā*) and craving (*taṇhā-saṁyojanā*) keep beings wandering so long that no first term can be discerned—an insight meant to evoke sober disillusionment (*nibbidā*, ending illusion) and urgency (*saṁvega*) toward liberation.
+* **Canonical Sutta References:** *SN 15.1–20* (*Anamataggasaṁyutta* — *Tiṇakaṭṭha Sutta*, *Assu Sutta*, *Khīra Sutta*, *Pabbata Sutta*, *Sāsapa Sutta*, *Mātu Sutta*, *Vepulla Sutta*).
+* **Vault Study Notes & Reports:** [[M0023 - SN 15 - Anatamaggasamyutta Sutta - Beginningless samsara|M0023 — SN 15: Beginningless Saṁsāra (Anamataggasaṁyutta)]]
+* **Context from the Teachers:** Bhikkhu Bodhi unpacks the compound via *saṁ + √sar* (*saṁsāra*, continuous running) and *anamatagga* (*anavarāgra*), using the similes of a seven-mile solid rock dusted once a century with fine *Kāsi* cloth and an iron-walled city of mustard seeds to awaken existential urgency rather than literalist chronology.
+* **Related Pāli Terms:** `Saṁsāra`, `Kappa`, `Avijjā`, `Taṇhā`, `Nibbidā`, `Saṁvega`
+
+---
+
+### Aṅgaṇa
+*(Skt: Aṅgana)*
+Tags: #angana #mental-defilements-kilesa #vinaya #pali-dictionary
+
+* **Primary Translation:** **Blemish / Defect / Stain of Character**
+* **Literal Root Meaning:** *Courtyard, open clearing; metaphorically a speck, blot, or moral blemish obstructing clarity*
+* **Category / Domain:** `Mental Defilements (Kilesa) / Ethics`
+* **Doctrinal Definition:** A mental defect or moral stain. In *MN 5* (Anaṅgaṇa Sutta), Ven. Sāriputta analyzes mental blemishes at two levels: superficially as greed, hatred, and delusion, and structurally as **"spheres of evil, unwholesome wishes"** (*pāpakā icchāvacarā*)—such as wanting hidden faults concealed, craving praise and seniority precedence, or clinging to status—whose frustration erupts into anger and bitterness.
+* **Canonical Sutta References:** *MN 5* (Anaṅgaṇa Sutta) — Fourfold typology of persons with/without blemishes and self-recognition, illustrated via four bronze-dish similes; *MN 15* (Anumāna Sutta).
+* **Vault Study Notes & Reports:** [[M0125 - MN 5 - Anangana Sutta - Without Blemishes|MN 5: Anaṅgaṇa Sutta]]
+* **Context from the Teachers:** Bhikkhu Bodhi highlights that honest self-recognition of an *aṅgaṇa* paired with Right Effort outranks temporary calm without vigilance, since unacknowledged entitlement fuels *dosa*, *kodha*, and *kopa*.
+* **Related Pāli Terms:** `Upakkilesa`, `Kilesa`, `Dosa`, `Hiri & Ottappa`, `Yathābhūta`
 
 ---
 
@@ -219,6 +339,20 @@ Tags: #viññana-anidassana #unsupported-consciousness #non-manifestive #uncondi
 
 ---
 
+### Antarābhava
+*(Also: Gandhabba / Antarāparinibbāyī context; Skt: Antarābhava)*
+Tags: #antarabhava #rebirth #paticcasamuppada #gandhabba #pali-dictionary
+
+* **Primary Translation:** **Intermediate Existence / Between-Lives State**
+* **Literal Root Meaning:** *Existence or becoming (bhava) in between (antarā) two embodied lives—between death (cuti) and rebirth-linking (paṭisandhi).*
+* **Category / Domain:** `Dependent Origination / Rebirth & Cosmology / Early Buddhist Schools`
+* **Doctrinal Definition:** A transitional, subtle mode of karmic-conscious continuity occurring after death and prior to conception into a new womb or realm. While orthodox Theravāda Abhidhamma and Buddhaghosa's commentaries reject *antarābhava* in favor of immediate death-to-rebirth transition (cf. *Kathāvatthu* 8.2), the early *Pāli* suttas contain notable suggestive passages—most prominently the *Mahātaṇhāsaṅkhaya Sutta* (`MN 38`) requiring the presence of the *gandhabba* for fetal conception, and the non-returner type *antarāparinibbāyī* ('one who attains Nibbāna in the interval'). The Northern Sarvāstivāda school and Theravāda-friendly empirical analyses (cited by Bhikkhu Bodhi via Ian Stevenson and Francis Story) view the *gandhabba* as describing this transitional state.
+* **Canonical Sutta References:** *MN 38* (Mahātaṇhāsaṅkhaya Sutta — third condition for conception); *SN 44.9* (Kutūhalasālā Sutta — craving as fuel when a being lays down this body); *AN 4.123*, *SN 46.3* (*antarāparinibbāyī*).
+* **Context from the Teachers:** In his *Majjhima Nikāya* lectures on `MN 38`, Bhikkhu Bodhi openly notes the commentarial tension: although Theravāda orthodoxy tries to explain *gandhabba* away as instantaneous consciousness ready to take rebirth, empirical rebirth memories involving an unrecognized disembodied interim align more naturally with *antarābhava*.
+* **Related Pāli Terms:** `Gandhabba`, `Paṭisandhi`, `Paṭiccasamuppāda`, `Bhava`, `Appatiṭṭhita Viññāṇa`
+
+---
+
 ### Anupubbikathā
 *(Skt: Anupūrvīkathā)*
 Tags: #anupubbikatha #buddha-pedagogy #gradual-training #pali-dictionary
@@ -259,6 +393,21 @@ Tags: #apadana #canon---khuddaka #biographies #saints #pali-dictionary
 * **Vault Study Notes & Reports:** [[_Master Mind Map - Stories and Parables|Master Mind Map: Stories & Apadānas]]
 * **Context from the Teachers:** Jonathan Walters' definitive translation (*Legends of the Buddhist Saints*) highlights how the Apadāna provided early Buddhist communities with a deep devotional and karmic backdrop, linking present relationships to ancient vows.
 * **Related Pāli Terms:** `Theragāthā`, `Therīgāthā`, `Jātaka`, `Pāramī`, `Abhinīhāra`
+
+---
+
+### Apaṇṇaka
+*(Literally: Uncontradicted / Unquestionable / Sure Bet)*
+Tags: #apannaka #epistemology #right-view #mn-60 #pali-dictionary
+
+* **Primary Translation:** **Incontrovertible / Safe & Sound / Unfailing Teaching**
+* **Literal Root Meaning:** *Beyond sophistry or doubt (a-paṇṇaka — cannot be argued away; in logic, an uncontradictable position; in travel, a clear, unobstructed path)*
+* **Category / Domain:** `Epistemology / Right View / Discernment`
+* **Doctrinal Definition:** A mode of teaching or reasoning that cannot fail to bring spiritual welfare regardless of which cosmological premise one initially doubts. In the *Apaṇṇaka Sutta* (MN 60), the Buddha offers skeptics a decisive pragmatic "safe wager": even before one possesses direct supernormal knowledge of rebirth and kamma, adopting wholesome conduct (*kammavāda* / moral causation) secures blameless safety both in the present life (free from remorse, praised by the wise) and in any future existence—whereas nihilism (*natthikavāda*), non-action (*akiriyavāda*), and fatalism (*ahetukavāda*) risk ruin in both worlds.
+* **Canonical Sutta References:** *MN 60* (*Apaṇṇaka Sutta* — The Incontrovertible Teaching, addressed to the householders of Sālā); *AN 3.16* (*Apaṇṇakaṭṭhāna* — three unfailing practices: sense-restraint, moderation in eating, wakefulness).
+* **Vault Study Notes & Reports:** [[M0007 - MN 60 - Apannaka Sutta - Rejecting wrong views|M0007 — MN 60: Apaṇṇaka Sutta]] • [[M0008 - MN 60 - Apannaka Sutta (continued)|M0008 — MN 60 (Continued)]]
+* **Context from the Teachers:** Bhikkhu Bodhi highlights how *apaṇṇaka* functions like a rigorous, empirically honest Pascalian-style ethical wager grounded in *saṁsāric* responsibility without demanding blind credulity—while stressing that for a serious Buddhist practitioner, morality and rebirth are ultimately validated firsthand through the destruction of the *āsavas* rather than resting merely at probability.
+* **Related Pāli Terms:** `Sammādiṭṭhi`, `Kammavāda`, `Saccānurakkhaṇā`, `Vīmaṁsaka`, `Saddhā`
 
 ---
 
@@ -307,6 +456,21 @@ Tags: #appativibhattabhogi #dana #monastic-ethics #saraniya-dhamma #pali-diction
 
 ---
 
+### Arañña
+*(Skt: Araṇya)*
+Tags: #aranna #forest #seclusion #viveka #mn-27 #pali-dictionary
+
+* **Primary Translation:** **Wilderness / Forest / Remote Seclusion**
+* **Literal Root Meaning:** *Distant forest or uninhabited wilds beyond village bustle (Chinese transliteration: ālanruò 阿蘭若).*
+* **Category / Domain:** `Monastic Seclusion / Meditation Setting / Vinaya`
+* **Doctrinal Definition:** The primary outer container of deep contemplative training, defined in Theravāda commentary as solitude beyond five hundred bow-lengths from village edges. In the Gradual Training (*MN 27 §17*, *MN 10 §4*), a bhikkhu seeks an *arañña*, the foot of a tree (*rukkhamūla*), mountain, ravine, hillside cave, charnel ground, forest thicket, open air, or heap of straw—typically after completing five years of *nissaya* apprenticeship under a senior preceptor.
+* **Canonical Sutta References:** *MN 27* (*Cūḷahatthipadopama Sutta* §17); *MN 10* (*Satipaṭṭhāna Sutta* §4); *MN 4* (*Bhayabherava Sutta*); *AN 5.98*.
+* **Vault Study Notes & Reports:** [[M0031 - MN 27 - Culahatthipadopama Sutta - The gradual training (part 5)]], [[M0052 - MN 10 - Satipatthana Sutta]]
+* **Context from the Teachers:** Bhikkhu Bodhi links *arañña* to East Asian *ālanruò*, emphasizes Vinaya *nissaya* maturity before entering solitude, and adds earthly Indian field color regarding triangular *rukkhamūla* tree-buttress shelters (*cozy enough, aside from local ants and snakes*).
+* **Related Pāli Terms:** `Viveka`, `Nissaya`, `Tudong`, `Rukkhamūla`, `Bhāvanā`
+
+---
+
 ### Arahant
 *(Skt: Arhat)*
 Tags: #arahant #stages-of-awakening #pali-dictionary
@@ -347,6 +511,21 @@ Tags: #ariya #doctrinal-term #pali-dictionary
 * **Canonical Sutta References:** *SN 56.11* (Dhammacakkappavattana Sutta); *MN 2* (Sabbāsava Sutta) — The Noble Ones who see the Dhamma.
 * **Context from the Teachers:** In Buddhism, nobility is defined not by birth or social class, but by spiritual purity, ethical conduct (sīla), and wisdom (paññā).
 * **Related Pāli Terms:** `Ariyasacca`, `Aṭṭhaṅgikamagga`, `Ariya-puggala`, `Sotāpanna`
+
+---
+
+### Ariyapariyesanā
+*(Skt: Āryaparyeṣaṇā)*
+Tags: #ariyapariyesana #noble-search #mn-26 #awakening #nibbana #pali-dictionary
+
+* **Primary Translation:** **The Noble Search / Quest for the Unconditioned**
+* **Literal Root Meaning:** *Noble (ariya) + seeking, searching, quest (pariyesanā)*
+* **Category / Domain:** `Core Path / Motivation / Biographical Sutta`
+* **Doctrinal Definition:** Contrasted with *anariya-pariyesanā* (the ignoble search), in which beings subject to birth, aging, sickness, sorrow, and death chase after conditioned things themselves subject to the same decay (wealth, status, family, fragile pleasures). In the Noble Search, seeing that peril, one seeks instead the unborn, unaging, deathless, sorrowless, and undefiled supreme security from bondage—*Nibbāna*.
+* **Canonical Sutta References:** *MN 26* (*Ariyapariyesanā Sutta* / *Pāsarāsi Sutta* — autobiographical account of Siddhattha's renunciation, training under Āḷāra Kālāma and Uddaka Rāmaputta, awakening at Uruvelā, Brahmā Sahampati's entreaty, meeting Upaka the Ājīvaka, and the First Sermon at Isipatana).
+* **Vault Study Notes & Reports:** [[M0001 - MN 26 - Ariyapariyesana Sutta - The noble search|M0001 — MN 26: Ariyapariyesanā Sutta]] • [[M0005 - MN 36 & MN 26 - Mahasaccaka Sutta (continued) - Ariyapariyesana Sutta (concluded)|M0005 — MN 36 & MN 26]]
+* **Context from the Teachers:** Bhikkhu Bodhi emphasizes the sharp contrast between the later poetic "Four Sights" legend and the raw psychological honesty of MN 26: the future Buddha did not renounce life out of naïve ignorance of old age, but from piercing clarity into the existential futility of mortals pursuing mortal refuges (*"being myself subject to birth, why seek what is also subject to birth?"*).
+* **Related Pāli Terms:** `Nibbāna`, `Nekkhamma`, `Saṁvega`, `Vīmaṁsaka`, `Brahmacariya`
 
 ---
 
@@ -410,6 +589,21 @@ Tags: #asmimana #defilements---fetters #psychology #pali-dictionary
 
 ---
 
+### Assāda
+*(Skt: Āsvāda)*
+Tags: #assada #gratification #conditioned-phenomena #pali-dictionary
+
+* **Primary Translation:** **Gratification / Allure / Sweet Taste**
+* **Literal Root Meaning:** *Tasting, relishing, sweetness (ā-svāda)*
+* **Category / Domain:** `Insight Contemplation / Three Modes of Investigation`
+* **Doctrinal Definition:** The first member of the canonical diagnostic triad (*assāda, ādīnava, nissaraṇa*): the genuine pleasant feeling, satisfaction, or aesthetic sweetness experienced in dependence upon sensual objects, bodily form, or feelings. The Buddha insists insight must honestly recognize real gratification first—neither denying enjoyment nor confusing passing sweetness with lasting refuge—before discerning its danger (*ādīnava*) and release (*nissaraṇa*).
+* **Canonical Sutta References:** *MN 13* (Mahādukkhakkhandha Sutta); *MN 75* (Māgaṇḍiya Sutta); *SN 35.13–20*.
+* **Vault Study Notes & Reports:** [[M0019 - MN 13 - Mahadukkhakkhanda Sutta - The flaws of the worldly life|M0019 (MN 13 Mahādukkhakkhandha Sutta)]], [[M0021 - MN 75 - Magandiya Sutta - Sensual pleasures are burning|M0021 (MN 75 Māgaṇḍiya Sutta)]]
+* **Context from the Teachers:** Bhikkhu Bodhi likens the triad to enjoying music, food, and charming company inside a burning mansion (*assāda*) before looking out the window to see spreading flames (*ādīnava*) and finding the fire exit (*nissaraṇa*).
+* **Related Pāli Terms:** `Ādīnava`, `Nissaraṇa`, `Kāmaguṇa`, `Vedanā`, `Nibbidā`
+
+---
+
 ### Asubhasaññā
 *(Skt: Aśubhasaṁjñā)*
 Tags: #asubhasanna #meditation---insight #antidotes #pali-dictionary
@@ -421,6 +615,36 @@ Tags: #asubhasanna #meditation---insight #antidotes #pali-dictionary
 * **Canonical Sutta References:** *AN 10.60* (Girimānanda Sutta); *MN 10* (Satipaṭṭhāna Sutta) — Contemplation of the 31 anatomical parts of the body.
 * **Context from the Teachers:** In the Meghiya Sutta (Udāna 4.1 / AN 9.3), the Buddha prescribes: 'Asubhā bhāvetabbā rāgassa pahānāya' (The unattractive is to be cultivated for the abandoning of lust). Ajahn Chah frequently guided students in bone meditation to bring realistic somatic sobriety and cool the fires of craving.
 * **Related Pāli Terms:** Asubha, Subhanimitta, Rāga, Kāmacchanda, Kāyagatāsati
+
+---
+
+### Assutavā Puthujjana
+*(Skt: Aśrutavān Pṛthagjana)*
+Tags: #assutava-puthujjana #puthujjana #worldling #sabbasava-sutta #mn-2 #ariyasavaka #pali-dictionary
+
+* **Primary Translation:** **Uninstructed Worldling / Untaught Ordinary Person**
+* **Literal Root Meaning:** *Not having heard/learned (a-ssuta-vā) + one of the common multitude, separate ordinary person (puthu-jjana).*
+* **Category / Domain:** `Sutta Psychology / Canonical Typology / Spiritual Maturity`
+* **Doctrinal Definition:** The standard canonical designation for an unawakened person lacking both theoretical knowledge of the Dhamma (*pariyatti*) and practical discipline in the training of the Noble Ones (*ariya*) and Superior Persons (*sappurisa*). Contrasted directly with the **instructed noble disciple** (*sutavā ariyasāvaka*) in *MN 1*, *MN 2*, *SN 12*, and *SN 22*, the *assutavā puthujjana* fails to discern which phenomena are fit for careful reflection (*yoniso manasikāra*), regards the five aggregates through clinging (*upādāna*) as *"I, mine, and myself,"* and thereby perpetually fuels the *āsavas*, sixteenfold temporal doubts, and views of self.
+* **Canonical Sutta References:** *MN 2* (*Sabbāsava Sutta*, §5); *MN 1* (*Mūlapariyāya Sutta*); *SN 12.61* (*Assutavā Sutta*); *SN 22.1* (*Nakulapitu Sutta*).
+* **Vault Study Notes & Reports:** [[M0046 - MN 2 - Sabbasava Sutta (part 2)]]
+* **Context from the Teachers:** In Lecture 47 (*MN 2* Part 2), Bhikkhu Bodhi unpacks both phrases characterizing the *assutavā puthujjana*—*"unskilled in the Dhamma"* (lacking doctrinal understanding of the suttas) and *"undisciplined in the Dhamma"* (lacking practical cultivation)—showing how *assutavā* literally evokes one "blind/deaf" to liberating wisdom.
+* **Related Pāli Terms:** `Puthujjana`, `Sutavā Ariyasāvaka`, `Sappurisa`, `Sakkāya-diṭṭhi`, `Yoniso Manasikāra`, `Avijjā`
+
+---
+
+### Asura
+*(Skt: Asura)*
+Tags: #asura #titans #tavatimsa #cosmology #gati #apaya #mn-12 #pali-dictionary
+
+* **Primary Translation:** **Titans / Jealous Anti-Gods / Rival Celestial Beings**
+* **Literal Root Meaning:** *Non-suras (`a-sura`, opposed to divine `suras` / `devas` in later etymology; originally ancient Indo-Iranian term for mighty spirits or lords)*
+* **Category / Domain:** `Saṃsāric Cosmology / Karma & Rebirth`
+* **Doctrinal Definition:** Powerful, competitive, prideful beings dwelling in cosmic contention with the *Tāvatiṃsa devas* ruled by Sakka (Indra). Early Nikāya discourses (*MN 12*, *DN 33*) list **five destinations (*gati*)** without separating *asuras* as a standalone realm, depicting them in *Saṃyutta Nikāya* narratives as fierce rivals of Sakka who share a near-divine lifestyle yet harbor chronic jealousy, combativeness, and belligerence. Subsequent canonical/commentarial systematization divided *asuras* between heavenly rival clans and degraded spirits (*apāya*), yielding the classical **six realms** (*chagati*) and four planes of misery (*catu-apāya*).
+* **Canonical Sutta References:** *MN 12* (Mahāsīhanāda Sutta — discussion of 5 vs. 6 *gati*); *SN 11.1–25* (*Sakkasaṃyutta* — battles and ethical contrasts with *devas*); *Snp 2.1* (*Ratana Sutta* context in commentary).
+* **Vault Study Notes & Reports:** [[M0117 - MN 12 - Mahasihanada Sutta (part 3)]]
+* **Context from the Teachers:** Bhikkhu Bodhi (*MN 12* Part 3) describes early canonical *asuras* humorously as "almost like Tāvatiṃsa *devas*, just a little bit rougher—like rough cowboys" before commentators split off a lower branch to account for a sixth destination among the planes of misery.
+* **Related Pāli Terms:** `Gati`, `Deva`, `Tāvatiṃsa`, `Māna`, `Apāya`, `Saṃsāra`
 
 ---
 
@@ -439,6 +663,21 @@ Tags: #atammayata #non-identification #not-made-of-that #unconditioned #the-isla
 
 ---
 
+### Ātāpī
+*(Skt: Ātāpin)*
+Tags: #atapi #satipatthana #right-effort #viriya #ardency #pali-dictionary
+
+* **Primary Translation:** **Ardent / Zealous / Energetic / Burning Away Defilements**
+* **Literal Root Meaning:** *Possessing heat/ardor (ā-tāpa, from √tap "to shine, heat, burn cleanly"); one who exerts sustained meditative heat to burn up unwholesome states (*kilesas*).*
+* **Category / Domain:** `Satipaṭṭhāna / Right Effort (Sammā-Vāyāma) / Energy Factors`
+* **Doctrinal Definition:** The indispensable energetic triad's first quality opening every section of the *Satipaṭṭhāna Sutta* (*MN 10* / *DN 22*): *"ātāpī sampajāno satimā"* — *"ardent, clearly comprehending, and mindful."* Rather than grim willpower or tense over-striving (*accāraddha-vīriya*), *ātāpī* denotes steady, courageous application of Right Effort (*sammā-vāyāma*) that keeps attention cleanly engaged so latent defilements and covetousness/grief (*abhijjhā-domanassa*) cannot harden around sensory experience. Commentarial tradition glosses *ātāpa* as that quiet spiritual heat which scorches mental impurities.
+* **Canonical Sutta References:** *MN 10* (*Satipaṭṭhāna Sutta* — refrain formula across all four foundations); *DN 22* (*Mahāsatipaṭṭhāna Sutta*); *AN 4.14* (*Saṁvara Sutta* — fourfold right striving); *MN 118* (*Ānāpānasati Sutta*).
+* **Vault Study Notes & Reports:** [[M0052 - MN 10 - Satipatthana Sutta (part 1)]], [[Upakkilesa_Sutta_MN_128_Imperfections_and_Mental_Thorns_to_Samadhi|Upakkilesa Sutta MN 128 Study Report]]
+* **Context from the Teachers:** Bhikkhu Bodhi underscores how *ātāpī* prevents mindfulness (*sati*) from becoming passive spacing-out by supplying balanced diligence, while Thai Forest masters remind practitioners not to mistake anxious forcing for true ardency—steady persistence gradually dissolves dullness and agitation alike.
+* **Related Pāli Terms:** `Satipaṭṭhāna`, `Sampajañña`, `Sati`, `Sammā-Vāyāma`, `Vīriya`, `Accāraddha-vīriya`, `Atilīna-vīriya`
+
+---
+
 ### Atilīna-vīriya
 *(Skt: Atilīnavīrya)*
 Tags: #atilina-viriya #upakkilesa #samadhi #viriya #pali-dictionary
@@ -451,6 +690,21 @@ Tags: #atilina-viriya #upakkilesa #samadhi #viriya #pali-dictionary
 * **Vault Study Notes & Reports:** [[Upakkilesa_Sutta_MN_128_Imperfections_and_Mental_Thorns_to_Samadhi|Upakkilesa Sutta MN 128 Study Report]]
 * **Context from the Teachers:** The opposite extreme of *accāraddha*. Compared to holding a bird so loosely that it flies out of the hands, or tuning a lute string so slack that it cannot produce a clear tone. Forest masters emphasize finding the middle path of steady, awake continuity.
 * **Related Pāli Terms:** `Upakkilesa`, `Accāraddha-vīriya`, `Thīnamiddha`, `Kusīta`, `Vīriya-samādhi-samata`
+
+---
+
+### Atimāna
+*(Skt: Atimāna)*
+Tags: #atimana #mana #conceit #defilements #upakkilesa #pali-dictionary
+
+* **Primary Translation:** **Arrogance / Superiority Conceit / Overestimation of Self**
+* **Literal Root Meaning:** *Excessive (ati-) measuring, pride, or conceit (māna)*
+* **Category / Domain:** `Kilesa / Psychology / Defilements of Mind`
+* **Doctrinal Definition:** An intensified form of conceit (*māna*) in which one looks down on others with haughtiness, contempt, or a fixed conviction of superiority (*"I am better"*). Enumerated among the sixteen defilements of the mind (*cittassa upakkilesā*) in MN 7 (*Vatthūpama Sutta*) and analyzed within the canonical classifications of conceit (*māna-vidhā*). Unlike wholesome self-respect (*ottappa*) or legitimate confidence (*saddhā*), *atimāna* hardens the ego-boundary and obstructs receptivity to the Dhamma and spiritual friendship (*kalyāṇa-mittatā*).
+* **Canonical Sutta References:** *MN 7* (*Vatthūpama Sutta* — among the sixteen mental defilements); *Vibhaṅga* (*Mānaniddesa*).
+* **Vault Study Notes & Reports:** Bhikkhu Bodhi — *Majjhima Nikāya Course* (Sixteen Defilements & Conceit Analyses)
+* **Context from the Teachers:** Bhikkhu Bodhi highlights how *atimāna* goes beyond ordinary comparative measuring (*māna*) into active disdain or self-elevation over others, subtly distorting both ethical conduct and meditative humility until seen through with *anattā* insight.
+* **Related Pāli Terms:** `Māna`, `Asmimāna`, `Hīna-māna`, `Omāna`, `Makkhā`, `Upakkilesa`
 
 ---
 
@@ -540,6 +794,21 @@ Tags: #atthuppatti #sutta-hermeneutics #nidana #context #pali-dictionary
 
 ---
 
+### Aveccappasāda
+*(Skt: Avetyaprasāda)*
+Tags: #aveccappasada #saddha #stream-entry #sotapatti #mn7 #pali-dictionary
+
+* **Primary Translation:** **Confirmed Confidence / Unshakable Faith Grounded in Direct Insight**
+* **Literal Root Meaning:** *Syntactical compound of avecca ("having undergone / entered into / directly known", from ava + i) + pasāda ("calm confidence, clarity, bright trust")*
+* **Category / Domain:** `Stream-Entry (Sotāpatti) / Noble Qualities (Sotāpattiyanga)`
+* **Doctrinal Definition:** The unshakable, experiential conviction in the Buddha, the Dhamma, and the Noble Saṅgha that defines the first three limbs of a stream-enterer (*sotāpanna*, alongside unbroken noble virtue). Unlike ordinary pre-awakening trust (*saddhā* or initial *pasāda*), *aveccappasāda* is confidence born from having personally "undergone" (*avecca*) direct penetration of the Four Noble Truths (*dhammacakkhu*), rendering doubt (*vicikicchā*) permanently impossible.
+* **Canonical Sutta References:** *MN 7* (*Vatthūpama Sutta* — §§5–8); *SN 55* (*Sotāpattisaṁyutta* — Factors of Stream-Entry).
+* **Vault Study Notes & Reports:** Bhikkhu Bodhi — *Majjhima Nikāya Course* (MN 7 Part 2 Grammatical & Experiential Analysis)
+* **Context from the Teachers:** Bhikkhu Bodhi notes why he prefers "confirmed confidence" over earlier "perfect confidence": *avecca* comes from *ava + √i* ("to go down into, undergo, realize"), signifying trust verified firsthand—like knowing an experience after living through it oneself.
+* **Related Pāli Terms:** `Saddhā`, `Sotāpanna`, `Dhammacakkhu`, `Vicikicchā`, `Sotāpattiyanga`, `Pāmojja`
+
+---
+
 ### Avijjā
 *(Skt: Avidyā)*
 Tags: #avijj #core-defilement---dependent-origination #pali-dictionary
@@ -554,9 +823,51 @@ Tags: #avijj #core-defilement---dependent-origination #pali-dictionary
 
 ---
 
+### Avyākata
+*(Skt: Avyākṛta)*
+Tags: #avyakata #unanswered-questions #mn-63 #culamalunkya-sutta #poison-arrow #pali-dictionary
+
+* **Primary Translation:** **Undeclared / Unanswered / Indeterminate (Matters Left Unexplained by the Buddha)**
+* **Literal Root Meaning:** *Not (a-) declared, analyzed, or answered (vyākata, past participle of vi + ā + karoti).*
+* **Category / Domain:** `Sutta Hermeneutics / Epistemology / Pragmatic Liberation`
+* **Doctrinal Definition:** The ten metaphysical speculative questions deliberately left undeclared by the Buddha when pressed by wanderers and monks such as Māluṅkyaputta (*MN 63*), Vacchagotta (*MN 72*), and Poṭṭhapāda (*DN 9*): (1–2) whether the cosmos is eternal or not eternal; (3–4) finite or infinite; (5–6) whether the life-principle (*jīva*) is identical with or distinct from the body (*sarīra*); and (7–10) whether a Tathāgata exists, does not exist, both exists and does not exist, or neither exists nor does not exist after death. In the *Cūḷamāluṅkya Sutta*, the Buddha compares demanding answers to these questions before practicing the Dhamma to a man wounded by a poisoned arrow refusing treatment until he learns every biographical detail about the archer and the weapon. Because such speculation does not lead to disenchantment (*nibbidā*), dispassion (*virāga*), cessation (*nirodha*), peace (*upasama*), direct knowledge (*abhiññā*), awakening (*sambodhi*), and Nibbāna, it is declared as *"undeclared"* (`avyākata`). In *Abhidhamma* taxonomy, `avyākata` also denotes karmically indeterminate or neutral phenomena (neither wholesome *kusala* nor unwholesome *akusala*).
+* **Canonical Sutta References:** *MN 63* (*Cūḷamāluṅkya Sutta*); *MN 72* (*Aggivacchagotta Sutta*); *SN 44* (*Avyākata-saṃyutta*); *AN 10.95* (*Uttiya Sutta*); *DN 9* (*Poṭṭhapāda Sutta*).
+* **Vault Study Notes & Reports:** [[M0025 - MN 63 - Malunkyaputta Sutta - Avoid vain speculation]]
+* **Context from the Teachers:** In Lecture 25 (*MN 63*), Bhikkhu Bodhi highlights how the *avyākata* questions showcase the Buddha's pragmatic, therapeutic approach to Dhamma: speculative metaphysics cannot free the heart from suffering (*dukkha*), and answering "yes" or "no" to misframed ontological categories (such as the post-mortem status of an awakened one) would only deepen conceptual entanglement (*papañca*) and view-clinging (*diṭṭhi*).
+* **Related Pāli Terms:** `Diṭṭhi`, `Papañca`, `Nibbidā`, `Tathāgata`, `Dukkha`, `Nibbāna`, `Moha`
+
+---
+
+### Āyatana
+*(Skt: Āyatana)*
+Tags: #ayatana #salayatana #sense-bases #chachakka-sutta #mn-148 #mano #abhidhamma #pali-dictionary
+
+* **Primary Translation:** **Sense Base / Sphere of Cognition / Field of Contact**
+* **Literal Root Meaning:** *Stretch, extent, sphere, abode, meeting-place, or doorway where mental factors meet and exert effort (`ā` + `yat`, to extend or reach out).*
+* **Category / Domain:** `Sense Bases / Phenomenology of Experience / Vipassanā`
+* **Doctrinal Definition:** The twelve foundational coordinates through which all conscious experience operates: six internal sense bases (*ajjhattikāyatana*: eye *cakkhu*, ear *sota*, nose *ghāna*, tongue *jivhā*, body *kāya*, mind *mano*) paired with six external sense bases (*bāhirāyatana*: visible forms *rūpa*, sounds *sadda*, odors *gandha*, tastes *rasa*, tangibles *phoṭṭhabba*, and mind-objects *dhammā*). Together they form the fifth link (*saḷāyatana*) of Dependent Origination, serving as the indispensable meeting-ground (*āyatana*) upon which sense-consciousness (*viññāṇa*), contact (*phassa*), feeling (*vedanā*), and craving (*taṇhā*) conditionally arise. In later Abhidhamma analysis, the first five internal bases denote subtle translucent sensitive matter (*pasāda-rūpa*) embedded inside the gross anatomical organs, whereas the mind-base (*manāyatana*) functions as an immaterial cognitive faculty able to apprehend both abstract concepts and incoming physical sense data via the heart-base (*hadayavatthu* in commentarial biology).
+* **Canonical Sutta References:** *MN 148* (*Chachakka Sutta* — The Six Sets of Six); *SN 35* (*Saḷāyatana-saṃyutta*); *MN 137* (*Saḷāyatanavibhaṅga Sutta*); *MN 140* (*Dhātuvibhaṅga Sutta*); *MN 115* (*Bahudhātuka Sutta*).
+* **Vault Study Notes & Reports:** [[M0095 - MN 148 - Chachakka Sutta]]
+* **Context from the Teachers:** In Lecture 95 (*MN 148*), Bhikkhu Bodhi suggests the Buddha likely coined or repurposed *āyatana* in a technical psychological sense unfamiliar to earlier Indian literature, explaining why early oral discourses strip the term to a "bare-bones minimum" while oral teacher-to-disciple explanations later preserved in Abhidhamma and commentaries clarify the distinction between outer anatomical flaps (like the external ear) and inner sensitive faculties, as well as the unique dual reach of *mano* in synthesizing raw sense impressions into conceptualized wholes.
+* **Related Pāli Terms:** `Saḷāyatana`, `Mano`, `Viññāṇa`, `Phassa`, `Vedanā`, `Dhātu`, `Nāmarūpa`
+
 ---
 
 ## B
+
+### Bhagavā
+*(Skt: Bhagavat)*
+Tags: #bhagava #buddha-epithets #itipiso #buddhanussati #pali-dictionary
+
+* **Primary Translation:** **The Blessed One / The Fortunate One / The Exalted One / The Revered One**
+* **Literal Root Meaning:** *Endowed with good fortune, spiritual glories, and venerable qualities (bhaga + vant); traditional Pāli exegesis also connects it with bhagga (destroyed defilements) and bhajati (resorting to secluded abodes and sharing out the Dhamma)*
+* **Category / Domain:** `Buddha Epithets / Buddhānussati (Recollection of the Buddha)`
+* **Doctrinal Definition:** The primary honorific epithet for a Fully Awakened Buddha, opening both the standard homage (*Namo tassa Bhagavato...*) and the ninefold recollection (*Itipi so Bhagavā...*). Pāli commentarial exegesis (*Vism* VII.53–65; *Mahāniddesa*) unfolds six sublime glories (*issariya, dhamma, yasa, siri, kāma, payatta*) alongside four complementary senses: possessing boundless wholesome fortune (*bhāgyavā*), having shattered all unwholesome tendencies (*bhaggavā*), having analyzed and shared out the Dhamma (*vibhattavā*), and having completely relinquished worldly craving (*vantagamano*).
+* **Canonical Sutta References:** *MN 27* (*Cūḷahatthipadopama Sutta*), *MN 7* (*Vatthūpama Sutta*), *AN 6.10* (*Mahānāma Sutta*), *Vism* VII.53–65.
+* **Vault Study Notes & Reports:** [[Abhayagiri Chanting Book]]
+* **Related Pāli Terms:** `Sugata`, `Tathāgata`, `Lokavidū`, `Araham`, `Sammā-Sambuddho`, `Buddhānussati`
+
+---
 
 ### Bhavana
 *(Skt: Bhāvanā)*
@@ -655,7 +966,9 @@ Tags: #bodhisatta #spiritual-archetypes #awakening-beings #pali-dictionary
 
 ---
 
-meditation #pali-dictionary
+### Bojjhaṅga
+*(Skt: Bodhyanga)*
+Tags: #bojjhanga #core-doctrine #meditation #pali-dictionary
 
 * **Primary Translation:** **Seven Factors of Enlightenment**
 * **Literal Root Meaning:** *Factors (aṅga) of awakening / enlightenment (bodhi)*
@@ -665,12 +978,6 @@ meditation #pali-dictionary
 * **Vault Study Notes & Reports:** [[Concentration_In_Buddhist_Lists|Concentration In Buddhist Lists Report]]
 * **Context from the Teachers:** Ajahn Brahm and Ven. Analayo highlight the Bojjhaṅgas as the engine of awakening—the activating factors (Investigation, Energy, Joy) balancing the calming factors (Tranquility, Concentration, Equanimity), with Mindfulness overseeing all.
 * **Related Pāli Terms:** `Bodhi`, `Sati`, `Dhammavicaya`, `Viriya`, `Pīti`, `Passaddhi`, `Samādhi`, `Upekkhā`
-
----
-
-### Bojjhaṅga
-*(Skt: Bodhyanga)*
-Tags: #bojjha-ga #core-doctrine
 
 ---
 
@@ -706,6 +1013,21 @@ Tags: #buddho #meditation-mantra---thai-forest #pali-dictionary
 
 ## C
 
+### Cāga
+*(Skt: Tyāga)*
+Tags: #caga #relinquishment #generosity #non-clinging #pali-dictionary
+
+* **Primary Translation:** **Relinquishment / Generosity / Letting Go**
+* **Literal Root Meaning:** *Abandoning, giving up, letting go (from root caj, to forsake/relinquish)*
+* **Category / Domain:** `Noble Virtues / Spiritual Foundations & Liberating Practice`
+* **Doctrinal Definition:** Both selfless material generosity (*dāna*) and, at the deep liberative level of *MN 140* (*Dhātuvibhaṅga Sutta*), the third of the Four Foundations (*cattāri adhiṭṭhānāni*): relinquishing all defilements (*kilesa-cāga*) and mental clinging (*upadhi-paṭinissagga*) through the noble path, culminating in the unshakeable letting-go of arahantship.
+* **Canonical Sutta References:** *MN 140* (Dhātuvibhaṅga Sutta); *AN 7.6* (Dhana Sutta — Wealth of Generosity); *AN 11.12* (Mahānāma Sutta — Recollection of Cāga / *Cāgānussati*).
+* **Vault Study Notes & Reports:** [[M0107 - MN 140 - Dhatuvibhanga Sutta|M0107: Dhātuvibhaṅga Sutta (Part 1)]], [[M0108 - MN 140 - Dhatuvibhanga Sutta (part 2)|M0108: Dhātuvibhaṅga Sutta (Part 2)]]
+* **Context from the Teachers:** Explaining the commentary on *MN 140*, Bhikkhu Bodhi notes that *cāga* evolves along the path: one begins by deliberately cultivating relinquishment of defilements and attachments so that it matures into a spontaneous attribute of the accomplished sage (*muni santo*).
+* **Related Pāli Terms:** `Adhiṭṭhāna`, `Dāna`, `Nibbāna`, `Vossagga`, `Paṭinissagga`
+
+---
+
 ### Cankama
 *(Skt: Caṅkramaṇa)*
 Tags: #cankama #meditation---monastic-practice #pali-dictionary
@@ -729,6 +1051,35 @@ Tags: #carita #temperament #spiritual-psychology #visuddhimagga #pali-dictionary
 * **Doctrinal Definition:** The underlying constitutional personality or emotional tendency of an individual. In classical Buddhist psychology (detailed in the *Visuddhimagga* and *Nettippakaraṇa*), human temperaments are analyzed into six primary types: (1) *Rāgacarita* (greed/passion temperament), (2) *Dosacarita* (aversion/anger temperament), (3) *Mohacarita* (delusion/dullness temperament), (4) *Saddhācarita* (faith/devotional temperament), (5) *Buddhicarita* or *Ñāṇacarita* (intellectual/wisdom temperament), and (6) *Vitakkacarita* (speculative/restless temperament).
 * **Context from the Teachers:** The Buddha tailored meditation objects directly to temperament: prescribing body contemplation (*asubha*) for the greed temperament, loving-kindness (*mettā*) for the anger temperament, and mindfulness of breathing (*ānāpānasati*) for the restless/delusional temperament.
 * **Related Pāli Terms:** `Indriyaparopariyatta-ñāṇa`, `Kammaṭṭhāna`, `Upāyakosalla`, `Citta`
+
+---
+
+### Catudhātu-vavatthāna
+*(Pāli; lit. defining or analyzing the four elements)*
+Tags: #catudhatu-vavatthana #four-elements #kayagatasati #dhatu #earth-water-fire-air #pali-dictionary
+
+* **Primary Translation:** **Definition / Contemplation of the Four Great Elements (*Mahābhūtas*)**
+* **Literal Root Meaning:** *Four (`catu`) + elements (`dhātu`) + determining/defining (`vavatthāna`)*
+* **Category / Domain:** `Meditation Practice / Kāyānupassanā (Body Contemplation)`
+* **Doctrinal Definition:** Systematic contemplative discernment breaking down the apparent solid selfhood of the physical body into four primary tactile qualities: **Earth (*paṭhavī*, hardness/solidity/support)**, **Water (*āpo*, cohesion/fluidity/flow)**, **Fire (*tejo*, warmth/temperature/maturation)**, and **Air (*vāyo*, distension/motion/respiration)**. Expounded canonically in *MN 10* (*Satipaṭṭhāna Sutta*), *MN 28* (*Mahāhatthipadopama Sutta*), *MN 62* (*Mahārāhulovāda Sutta*), *MN 119* (*Kāyagatāsati Sutta*), and *MN 140* (*Dhātuvibhaṅga Sutta*), and elaborated in *Visuddhimagga* Chapter XI as both a calming *samādhi* object and a direct gateway to insight into *anattā* by revealing that inner and outer elements share one impersonal physical continuum.
+* **Vault Study Notes & Reports:** [[Bhikkhu Bodhi - The Four Elements - First Guided Meditation]], [[2010 - Ajahn Karunadhammo - The 32 Parts of the Body and Four Elements]], [[M0107 - MN 140 - Dhatuvibhanga Sutta]]
+* **Context from the Teachers:** Teachers such as Ajahn Karunadhammo pair visualization with tactile sensation to cut cosmetic clinging and dullness, while Bhikkhu Bodhi (*NYIMC* 2018) adapts *catudhātu-vavatthāna* to awaken ecological intimacy—tracing body matter back to the Big Bang and showing how internal earth, water, 98°F heat, and inhaled oxygen inter-exist continuously with planetary soils, rivers, climate, and vegetation.
+* **Related Pāli Terms:** `Dhātu`, `Kāyagatāsati`, `Anattā`, `Sati`, `Paṭhavī`, `Āpo`
+
+---
+
+### Cetanā
+*(Skt: Cetanā)*
+Tags: #cetana #volition #kamma #kammapatha #manosancetanahara #paticcasamuppada #pali-dictionary
+
+* **Primary Translation:** **Volition / Intention / Will / Purposeful Mental Impulse**
+* **Literal Root Meaning:** *Thinking-together, directing the mind toward an object, purposive intention (causative/denominative from `ceteti` / `citta`)*
+* **Category / Domain:** `Kamma & Ethics / Abhidhamma Universal Cetasika / Four Nutriments`
+* **Doctrinal Definition:** One of the seven universal mental factors (*sabbacittasādhāraṇa cetasika*) present in every moment of consciousness, responsible for coordinating, organizing, and directing associated mental factors toward an object or deed. Ethically and soteriologically, *cetanā* is the decisive engine of karma (*kamma*) across body, speech, and mind, as declared in the *Nibbedhika Sutta* (*AN 6.63*): *"Bhikkhus, it is volition that I call kamma; having willed, one acts through body, speech, and mind."* Even indirect commands—such as ordering someone else to kill, steal, or deceive—generate heavy karmic potency (*kammapatha*) specifically because of the underlying *cetanā*. In Dependent Origination, *cetanā* is the core referent of *saṅkhārā* (karmic formations) and serves as the third of the Four Nutriments (*manosañcetanāhāra*), both driving immediate physical/mental exertion in the present life and propelling rebirth into the sensual, fine-material, or immaterial spheres. Unlike habitual craving (*taṇhā*), an awakened arahant retains functional *kriyā* (inoperative/fruitless) volition without generating *saṃsāric* rebirth-fuel.
+* **Canonical Sutta References:** *AN 6.63* (*Nibbedhika Sutta* — *"Cetanāhaṃ bhikkhave kammaṃ vadāmi"*); *MN 9* (*Sammādiṭṭhi Sutta*, §§9–15 on *manosañcetanāhāra* and *kammapatha*); *SN 12.2* (*Vibhaṅga Sutta* on *nāma*); *MN 56* (*Upāli Sutta* — *manokamma* / *manodaṇḍa*).
+* **Vault Study Notes & Reports:** [[M0073 - MN 9 - Sammaditthi Sutta (part 2)]]; [[M0074 - MN 9 - Sammaditthi Sutta (part 3)]]
+* **Context from the Teachers:** In Lectures 73–74 (*MN 9*), Bhikkhu Bodhi unpacks *cetanā* across two vivid planes: morally, a crime boss or army general who delegates harm incurs direct karmic weight because *cetanā* defines action (*M0073*); existentially, present *cetanā* mobilizes immediate vitality (willing oneself to run laps around a monastery hall) while past and present karmic *cetanā* nourishes future rebirth across realms (*M0074*).
+* **Related Pāli Terms:** `Kamma`, `Kammapatha`, `Āhāra`, `Saṅkhāra`, `Cetasika`, `Taṇhā`, `Nāma`
 
 ---
 
@@ -759,6 +1110,21 @@ Tags: #chambhitatta #upakkilesa #samadhi #bhayatatta #pali-dictionary
 
 ---
 
+### Chanda
+*(Skt: Chanda)*
+Tags: #chanda #conation #wholesome-desire #iddhipada #cetasika #pali-dictionary
+
+* **Primary Translation:** **Intention / Zeal / Interest / Wholesome Desire-to-Act (Ethically Variable Conation)**
+* **Literal Root Meaning:** *Impulse, intention, wish, earnest desire to do (`chanda`, distinct from blind craving `taṇhā`)*
+* **Category / Domain:** `Abhidhamma Psychology (Cetasikas) / Path Factors (Iddhipāda)`
+* **Doctrinal Definition:** One of the six ethically variable ("occasional") mental factors (*pakiṇṇaka cetasikas*) meaning purposive interest or intention-to-act (*kattukamyatā-chanda*), whose ethical quality depends entirely on the mind-state it accompanies: (1) unwholesome when bound up with sensual craving (*kāmacchanda*, the First Hindrance), (2) ethically neutral in ordinary voluntary action (*kriyā* / physical movement), and (3) **wholesome (`kusaladhamma-chanda` / `dhammacchanda`)** when motivating Right Effort (`sammā-vāyāma`), renunciation, and awakening as the First Base of Spiritual Power (`chandiddhipāda`).
+* **Canonical Sutta References:** *MN 38* (Mahātaṇhāsaṅkhaya Sutta); *MN 77* (Mahāsakuludāyi Sutta); *SN 51.15* (Brāhmaṇa Sutta — Ven. Ānanda explaining how *chanda* ends craving); *AN 4.14*; *Dhammasaṅgaṇī*.
+* **Vault Study Notes & Reports:** [[M0070 - MN 77 - Mahasakuludayi Sutta (part 5)]] • [[M0091 - MN 38 - Maha Tanhasankhaya Sutta (part 2)]]
+* **Context from the Teachers:** Bhikkhu Bodhi underscores in *MN 38* Part 2 and *MN 77* Part 5 that translating both *chanda* and *taṇhā* merely as "desire" breeds huge confusion about Buddhism: while blind, ego-driven *taṇhā* must be abandoned, wholesome *chanda* is explicitly championed by the Buddha as indispensable energy for cultivating virtue, *jhāna*, and wisdom.
+* **Related Pāli Terms:** `Taṇhā`, `Kāmacchanda`, `Iddhipāda`, `Vīriya`, `Cetanā`, `Sammā-Vāyāma`
+
+---
+
 ### Citta
 *(Skt: Citta)*
 Tags: #citta #core-psychology---thai-forest #pali-dictionary
@@ -785,6 +1151,21 @@ Tags: #cittakkhana #abhidhamma #mind-moment #citta #pali-dictionary
 * **Vault Study Notes & Reports:** [[The Architecture of the Present Moment — Moment-to-Moment Consciousness Across Philosophy, Stoicism, and Buddhism]]
 * **Context from the Teachers:** Investigating the mind-moment breaks down the illusion of a solid, enduring self (*ghana-saññā*). Meditators realize that consciousness is not an unchanging soul, but an unowned, rapid succession of conscious events arising and ceasing according to conditions.
 * **Related Pāli Terms:** `Citta`, `Cetasika`, `Citta-vīthi`, `Bhaṅga`, `Uppāda`, `Ghana-saññā`, `Eka-citta`
+
+---
+
+### Cittuppāda
+*(Skt: Cittotpāda)*
+Tags: #cittuppada #intention #resolution #sallekha-sutta #mn-8 #bodhicitta #pali-dictionary
+
+* **Primary Translation:** **Arousing of Mind / Generating a Wholesome Intention or Resolution**
+* **Literal Root Meaning:** *Arising or generation (uppāda, causative uppādetabba) of mind, thought, or volitional consciousness (citta).*
+* **Category / Domain:** `Citta-Cetasika Psychology / Path Practice / Volitional Resolve`
+* **Doctrinal Definition:** The deliberate, active generation of a wholesome state of mind or spiritual resolve (*cittaṁ uppādetabbaṁ*, *"one should arouse or generate the mind toward..."*). Rather than passive wishing or vague inclination, `cittuppāda` denotes an explicit volitional act—setting the mind firmly upon wholesome qualities such as non-cruelty, honesty, patience, or letting go of views (*MN 8*, §13, Mode 2). In Northern Buddhist usage (Chinese: *fāxīn*, 發心), its cognate expresses arousing the aspiration for awakening.
+* **Canonical Sutta References:** *MN 8* (*Sallekha Sutta*, §13); *AN 4.115* (*Ṭhāna Sutta*); *AN 6.30* (*Anuttariya Sutta*); *Dhammasaṅgaṇī* (cittuppāda-kaṇḍa).
+* **Vault Study Notes & Reports:** [[M0044 - MN 8 - Sallekha Sutta - Erasing defilements (part 3)]]
+* **Context from the Teachers:** In Lecture 45 (*MN 8* Part 3), Bhikkhu Bodhi openly takes responsibility for swapping Ven. Ñāṇamoli's draft to the overly passive English rendering *"inclination of mind,"* emphasizing that causative *cittaṁ uppādetabbaṁ* calls for deliberate daily resolve—picking three or four personal weak spots morning and evening so persistent *cittuppāda* wears away defilements like stream water carving solid stone.
+* **Related Pāli Terms:** `Citta`, `Cetanā`, `Adhiṭṭhāna`, `Sallekha`, `Uppāda`, `Bodhicitta`
 
 ---
 
@@ -867,6 +1248,36 @@ Tags: #dhamma #triple-gem
 
 ---
 
+### Dhammacakkhu
+*(Skt: Dharmacakṣu)*
+Tags: #dhammacakkhu #dhammabhisamaya #stream-entry #sotapatti #mn2 #mn117 #pali-dictionary
+
+* **Primary Translation:** **The Eye of Dhamma / The Vision of Truth**
+* **Literal Root Meaning:** *Dhamma ("truth, liberating law") + cakkhu ("eye, organ of direct vision")*
+* **Category / Domain:** `Supramundane Path / Stream-Entry (Sotāpatti) / Insight Realization`
+* **Doctrinal Definition:** The stainless, dustless faculty of direct penetrative vision that opens at the breakthrough to the Dhamma (*dhammābhisamaya*), marking the attainment of **Stream-Entry (*sotāpatti*)**. Rather than inferential confidence (*pasāda / saddhā*) held on trust, *dhammacakkhu* is the direct, unshakeable experiential seeing of the Four Noble Truths—classically encapsulated in the formula *"Whatever is subject to origination is all subject to cessation"* (*yaṁ kiñci samudayadhammaṁ sabbaṁ taṁ nirodhadhammaṁ*)—which simultaneously severs the first three fetters (*sakkāya-diṭṭhi*, *vicikicchā*, *sīlabbata-parāmāsa*).
+* **Canonical Sutta References:** *MN 2* (*Sabbāsava Sutta*, "taints abandoned by seeing / *dassana*"); *MN 117* (*Mahācattārīsaka Sutta*); *SN 56.11* (*Dhammacakkappavattana Sutta*).
+* **Vault Study Notes & Reports:** [[M0047 - MN 2 - Sabbasava Sutta (part 3)]]; [[M0048 - MN 2 - Sabbasava Sutta (part 4)]]; [[M0049 - MN 117 - Mahacattarisaka Sutta]]
+* **Context from the Teachers:** Bhikkhu Bodhi highlights in *MN 2* and *MN 117* how *dhammacakkhu-paṭilābha* ("gaining the eye of Dhamma") and *dhammābhisamaya* function as archaic sutta equivalents for what the Abhidhamma later systematized as the supramundane path moment (*lokuttara-magga*).
+* **Related Pāli Terms:** `Dassana`, `Dhammābhisamaya`, `Sotāpanna`, `Lokuttara`, `Sakkāya-diṭṭhi`, `Yoniso Manasikāra`
+
+---
+
+### Dhammasamādāna
+*(Skt: Dharmasamādāna)*
+Tags: #dhammasamadana #kamma #mn-46 #noble-path #moral-agency #pali-dictionary
+
+* **Primary Translation:** **Ways of Undertaking Things / Patterns of Practice & Conduct**
+* **Literal Root Meaning:** *Things/phenomena or modes of conduct (dhamma) + taking upon oneself, undertaking, committing to (samādāna)*
+* **Category / Domain:** `Ethics / Kamma / Paths of Conduct`
+* **Doctrinal Definition:** A deliberate mode of life or behavioral pattern adopted by a person, analyzed systematically across two axes: present experiential quality (*sukha* vs. *dukkha*) and future kammic maturation (*vipāka*). In the *Mahādhammasamādāna Sutta* (MN 46), the Buddha classifies all undertakings into four modes: (1) painful now and painful in the future (harsh self-mortification or reluctant wrongdoing); (2) pleasant now but painful in the future (indulging sensual misconduct/craving); (3) painful now yet pleasant in the future (striving against strong defilements with tears and discipline toward liberation); and (4) pleasant now and pleasant in the future (practicing effortlessly when defilements are light, culminating in peaceful *jhāna* and wisdom).
+* **Canonical Sutta References:** *MN 46* (*Mahādhammasamādāna Sutta* — The Greater Discourse on Ways of Undertaking Things); *MN 45* (*Cūḷadhammasamādāna Sutta* — the shorter discourse featuring five poignant similes such as the pleasant/poisoned *māluva* creeper and refreshing *pūtimutta* medicine).
+* **Vault Study Notes & Reports:** [[M0012 - MN 46 - Mahadhammasamadana Sutta - Four ways of life|M0012 — MN 46: Mahādhammasamādāna Sutta]] • [[M0013 - MN 46 - Mahadhammasamadana Sutta (continued)|M0013 — MN 46 (Continued)]]
+* **Context from the Teachers:** Bhikkhu Bodhi illustrates why MN 46 avoids simple ascetic rigorism as well as hedonism: even when noble restraint causes momentary distress ("tears streaming down one's face while keeping the holy life"), its future ripening yields happiness (*samparāyikattha* and *paramattha*), whereas poisoned delicacies (*māluva*/spiced drinks) bring transient euphoria ending in ruin.
+* **Related Pāli Terms:** `Kamma`, `Vipāka`, `Sīla`, `Pūtimutta`, `Brahmacariya`
+
+---
+
 ### Dhammavicaya
 *(Skt: Dharmapravicaya)*
 Tags: #dhammavicaya #seven-factors-of-enlightenment--bojjha-ga #pali-dictionary
@@ -877,6 +1288,21 @@ Tags: #dhammavicaya #seven-factors-of-enlightenment--bojjha-ga #pali-dictionary
 * **Doctrinal Definition:** The second factor of enlightenment. The active, intelligent scrutiny of experience—investigating whether mental states are wholesome or unwholesome, examining how phenomena arise and cease, and discerning the three characteristics (anicca, dukkha, anattā).
 * **Context from the Teachers:** Ajahn Sumedho refers to this as 'inner investigation'—the curious question 'What is this?' that looks into emotion and physical sensations without bias.
 * **Related Pāli Terms:** `Bojjhaṅga`, `Sati`, `Paññā`, `Yoniso Manasikāra`, `Vipassanā`
+
+---
+
+### Dhātu
+*(Skt: Dhātu)*
+Tags: #dhatu #four-great-elements #mn-28 #body-contemplation #pali-dictionary
+
+* **Primary Translation:** **Element / Primary Physical Property / Fundamental Constituent**
+* **Literal Root Meaning:** *That which bears, holds, or supports its own intrinsic characteristic (*dhāreti*)*
+* **Category / Domain:** `Materiality (Rūpa) / Sense Bases / Contemplation`
+* **Doctrinal Definition:** A fundamental physical or experiential constituent that bears its own distinct characteristic without being an enduring "self." In Pāli sutta usage *dhātu* appears in four principal contexts: (1) the **Four Great Elements (*mahābhūta*)**—earth (*paṭhavī*, solidity/resistance), water (*āpo*, cohesion/fluidity), fire (*tejo*, heat/energy), and air (*vāyo*, pressure/motion); (2) the six elements (*chadhātu*), adding space (*ākāsa*) and consciousness (*viññāṇa*); (3) the **Eighteen Elements (*aṭṭhārasa dhātuyo*)** of cognition (six sense organs, six objects, six classes of consciousness); and (4) diverse mental dispositions or realms (*dhātu-nānatta*).
+* **Canonical Sutta References:** *MN 28* (*Mahāhatthipadopama Sutta*); *MN 115* (*Bahudhātuka Sutta*); *MN 140* (*Dhātuvibhaṅga Sutta*).
+* **Vault Study Notes & Reports:** [[M0101 - MN 28 - Maha Hatthipadopama Sutta]], [[M0102 - MN 28 - Maha Hatthipadopama Sutta (part 2)]], [[M0103 - MN 28 - Maha Hatthipadopama Sutta (part 3)]]
+* **Context from the Teachers:** In *MN 28* (`M0101`–`M0103`), Bhikkhu Bodhi stresses that *dhātu* meditation (*dhātu-manasikāra*) views the solid and liquid body parts calmly as neutral manifestations of solidity, cohesion, heat, and oscillation continuous with the outer universe—and reconsiders *dhātu-ārammaṇa* mid-class (`M0102`) as making the four primary elements themselves the support of stillness.
+* **Related Pāli Terms:** `Mahābhūta`, `Upādinna`, `Āyatana`, `Rūpa`, `Anattā`
 
 ---
 
@@ -975,6 +1401,34 @@ Tags: #dutthulla #upakkilesa #samadhi #kayagatasati #pali-dictionary
 
 ---
 
+### Dvāra
+*(Skt: Dvāra)*
+Tags: #dvara #sense-doors #salayatana #phassa #chachakka-sutta #indriya-samvara #pali-dictionary
+
+* **Primary Translation:** **Door / Sense Door / Threshold of Action (*Kammadvāra*)**
+* **Literal Root Meaning:** *Door, gate, opening, entrance (etymologically cognate with English `door`, Greek `thyra`, and Sanskrit `dvār`)*
+* **Category / Domain:** `Six Sense Bases / Abhidhamma Cognitive Process / Ethics (Triad of Action)`
+* **Doctrinal Definition:** A metaphorical term central to both Sutta and Abhidhamma psychology denoting two interrelated frameworks: (1) the **Six Sense Doors (*cha dvārā*)**—eye-door (*cakkhudvāra*), ear-door (*sotadvāra*), nose-door (*ghānadvāra*), tongue-door (*jivhādvāra*), body-door (*kāyadvāra*), and mind-door (*manodvāra*)—conceptualized as portals through which consciousness encounters sense-objects and sensory impressions enter awareness; and (2) the **Three Doors of Action (*tiṇi kammadvārāni*)**—body (*kāyadvāra*), speech (*vacīdvāra*), and mind (*manodvāra*)—through which intentional volitions (*cetanā*) express themselves morally in the world. Guarding the sense doors (*indriya-saṃvara*) means applying mindfulness right at the threshold of contact (*phassa*) before pleasant or unpleasant feelings spill into greed and aversion.
+* **Canonical Sutta References:** *MN 148* (*Chachakka Sutta* — *chadvārā* implied via *āyatana* and *phassa*); *MN 39* (*Mahā-Assapura Sutta* on sense restraint); *MN 18* (*Madhupiṇḍika Sutta*); *AN 3.65* / *Abhidhammattha Saṅgaha* Ch. III (*Dvārasaṅgaha*).
+* **Vault Study Notes & Reports:** [[M0096 - MN 148 - Chachakka Sutta (part 2)]]; [[M0095 - MN 148 - Chachakka Sutta]]
+* **Context from the Teachers:** In Lecture 96 (*MN 148*), Bhikkhu Bodhi highlights the Indo-European kinship between Pāli *dvāra* and English *door*: just as people walk in and out through a building entrance, consciousness steps out (metaphorically) or sensory objects enter through each *dvāra*, with contact (*phassa*) serving as the unseen doorman holding the buzzer.
+* **Related Pāli Terms:** `Āyatana`, `Phassa`, `Viññāṇa`, `Saḷāyatana`, `Indriya-saṃvara`, `Kamma`
+
+---
+
+### Dvedhāvitakka
+*(Skt: Dvaidhāvitarka)*
+Tags: #dvedhavitakka #vitakka #thought #mindfulness #mn19 #pali-dictionary
+
+* **Primary Translation:** **Twofold Division of Thought / Sorting Unwholesome and Wholesome Thoughts**
+* **Literal Root Meaning:** *Twofold (dvedhā) applied thought or reflection (vitakka)*
+* **Category / Domain:** `Meditation Practice / Mental Cultivation / Right Intention`
+* **Doctrinal Definition:** The pre-enlightenment contemplative method described by the Bodhisatta in MN 19 (*Dvedhāvitakka Sutta*). Rather than reacting blindly to passing thoughts, the practitioner deliberately classifies arising thoughts into two contrasting streams: (1) thoughts of sensual desire (*kāma-vitakka*), ill will (*vyāpāda-vitakka*), and cruelty (*vihiṁsā-vitakka*), versus (2) thoughts of renunciation (*nekkhamma-vitakka*), non-ill-will (*avyāpāda-vitakka*), and harmlessness (*avihiṁsā-vitakka*). By recognizing how the unwholesome class leads to affliction for self and others and obstructs wisdom, one abandons and stills them until the mind unifies and enters *jhāna*.
+* **Canonical Sutta References:** *MN 19* (*Dvedhāvitakka Sutta* — The Two Kinds of Thought); *MN 20* (*Vitakkasaṇṭhāna Sutta* — complementary methods for removing distracting thoughts).
+* **Vault Study Notes & Reports:** Bhikkhu Bodhi — *Majjhima Nikāya Course* (MN 19 Exposition)
+* **Context from the Teachers:** Bhikkhu Bodhi highlights MN 19 as an indispensable practical manual for working with discursive thinking, emphasizing the Bodhisatta's vivid simile of the cowherd firmly guarding straying cattle during the rainy-season harvest until the crop is safely brought in.
+* **Related Pāli Terms:** `Vitakka`, `Nekkhamma-vitakka`, `Kāma-vitakka`, `Vitakkasaṇṭhāna`, `Papañca`, `Sammā-saṅkappa`
+
 ---
 
 ## E
@@ -991,6 +1445,19 @@ Tags: #ekaggata #samadhi #jhana-factors #cittassa-ekaggata #pali-dictionary
 * **Related Pāli Terms:** `Samādhi`, `Jhāna`, `Vitakka`, `Vicāra`, `Sukha`, `Passaddhi`
 
 ---
+
+### Ekāyana-Magga
+*(Skt: Ekāyana-mārga)*
+Tags: #ekayana-magga #satipatthana #mn10 #direct-path #noble-eightfold-path #pali-dictionary
+
+* **Primary Translation:** **The Direct Path / The Unbranching, Single-Track Path Leading to One Goal**
+* **Literal Root Meaning:** *Eka (one / unified / unbranching) + ayana (going / path / course) + magga (road / path)*
+* **Category / Domain:** `Satipaṭṭhāna / Meditation Practice / Soteriology`
+* **Doctrinal Definition:** The canonical designation of the Four Foundations of Mindfulness (*cattāro satipaṭṭhānā*) in the opening declaration of the *Satipaṭṭhāna Sutta* (MN 10 / DN 22). Rather than implying an exclusivist "only way" in a sectarian sense, classical Pāli exegesis and careful translation render *ekāyana* as a **direct, straight, single-track road** leading straight to its destination without forking into dead-end bypaths—traversed alone in direct inward observation and culminating uniquely in Nibbāna through the seven-fold benefits: purification of beings, overcoming sorrow and lamentation, disappearance of pain and grief, attainment of the true method (*ñāya*), and realization of Nibbāna.
+* **Canonical Sutta References:** *MN 10* (*Satipaṭṭhāna Sutta*); *DN 22* (*Mahāsatipaṭṭhāna Sutta*); *MN 12* (*Mahāsīhanāda Sutta* — metaphor of a straight one-way road leading straight into a pit/realm).
+* **Vault Study Notes & Reports:** Bhikkhu Bodhi — *Majjhima Nikāya Course* (MN 10 Parts 1–2, `M0052`–`M0053`)
+* **Context from the Teachers:** Venerable Bhikkhu Bodhi carefully explains the linguistic shift from Soma Thera's older *"the only way"* rendering to *"the direct path"* (adopted alongside Ajahn Ñāṇamoli in *The Middle Length Discourses*), demonstrating via canonical parallels in *MN 12* that *ekāyana* means an unbranching straight road heading unmistakably to one destination, as opposed to a forked road that confuses the traveler.
+* **Related Pāli Terms:** `Satipaṭṭhāna`, `Sati`, `Sampajañña`, `Ñāya`, `Nibbāna`, `Ariyo Aṭṭhaṅgiko Maggo`
 
 ---
 
@@ -1024,6 +1491,51 @@ Tags: #five-hindrances #meditation-obstacles #pali-dictionary
 
 ## G
 
+### Gāha
+*(Skt: Grāha)*
+Tags: #gaha #grasping #obsessions #upadana #mana #ditthi #tanha #mn-148 #pali-dictionary
+
+* **Primary Translation:** **Obsession / Grasp / Cognitive Grip / Clinging-Hold**
+* **Literal Root Meaning:** *Taking hold, seizing, gripping (from the root `gah` = to seize, grasp; Sanskrit `grāha`, etymologically cognate with English **grip**)*
+* **Category / Domain:** `Psychological Defilements / Cognitive Clinging`
+* **Doctrinal Definition:** Firm mental seizure or clinging preoccupation that locks onto fleeting sensory factors and constructs a rigid sense of selfhood. Most famously systematized in *MN 148* (*Chachakka Sutta*, §§16–27) and the aggregates discourses as the **Three Obsessions / Three Grips**: viewing any aspect of experience as *'this is mine'* (*etaṃ mama* — driven by craving, *taṇhā*), *'this I am'* (*eso'ham asmi* — driven by conceit, *māna*), and *'this is my self'* (*eso me attā* — driven by wrong view, *diṭṭhi*). Uprooting personal identity (*sakkāya*) occurs by reversing all three grips into the liberating contemplation: *'this is not mine, this I am not, this is not my self.'*
+* **Canonical Sutta References:** *MN 148* (Chachakka Sutta, §§16–27); *MN 22* (Alagaddūpama Sutta); *MN 109* (Mahāpuṇṇama Sutta); *SN 22.59* (Anattalakkhaṇa Sutta).
+* **Vault Study Notes & Reports:** [[M0097 - MN 148 - Chachakka Sutta (part 3)]]
+* **Context from the Teachers:** Bhikkhu Bodhi (*MN 148* Part 3) highlights the vivid physicality of *gāha* by tracing it through Sanskrit *grāha* to its direct English cognate **grip**—helping practitioners sense craving, conceit, and self-view not as dry abstractions, but as three habitual clenches around experience that insight gradually relaxes.
+* **Related Pāli Terms:** `Upādāna`, `Taṇhā`, `Māna`, `Diṭṭhi`, `Sakkāya-diṭṭhi`, `Parāmāsa`, `Anattā`
+
+---
+
+### Garudhamma
+*(Skt: Gurudharma)*
+Tags: #garudhamma #heavy-rules #bhikkhuni-sangha #vinaya #mahapajapati-gotami #pali-dictionary
+
+* **Primary Translation:** **Heavy Rules / Principle of Respect / Weighty Observances**
+* **Literal Root Meaning:** *Heavy, weighty, venerable, grave (`garu`) + principles, rules, obligations (`dhamma`)*
+* **Category / Domain:** `Vinaya / Monastic Discipline / History of the Bhikkhunī Saṅgha`
+* **Doctrinal Definition:** Eight institutional observances laid down by the Buddha at Vesālī (through the mediation of Ven. Ānanda) as the condition for Mahāpajāpatī Gotamī's ordination, inaugurating the *Bhikkhunī Saṅgha*. They formalize seniority etiquette toward monks, fortnightly *uposatha* and *ovāda* (Dhamma exhortation) consultation, rains-retreat residency rules, *pavāraṇā* invitation before both orders, penance (*mānatta*) procedures, probationary training (*sikkhamānā*), and prohibition of verbal abuse or formal admonition against bhikkhus. In historical *Vinaya* (*AN 8.51* / *Cv X*), their acceptance marked Mahāpajāpatī's full ordination.
+* **Canonical Sutta References:** *AN 8.51* (Gotamī Sutta); *MN 146* (Nandakovāda Sutta — background narrative & fortnightly exhortation context); *Vinaya Piṭaka, Cullavagga X*.
+* **Vault Study Notes & Reports:** [[M0098 - MN 146 - Nandakovada Sutta]]
+* **Context from the Teachers:** Bhikkhu Bodhi (*MN 146* Part 1) recounts how Mahāpajāpatī Gotamī and 500 Sakyan women shaved their heads and walked barefoot along dusty roads to Vesālī after repeated refusals, accepted the eight *garudhammā* relayed by Ven. Ānanda, and thereby institutionalized fortnightly *poya*-day Dhamma instruction for bhikkhunīs as seen in Ven. Nandaka's visit to Rājakārāma.
+* **Related Pāli Terms:** `Bhikkhunī`, `Vinaya`, `Uposatha`, `Saṅgha`, `Pātimokkha`, `Ovāda`
+
+---
+
+### Gati
+*(Skt: Gati)*
+Tags: #gati #destinations #rebirth #cosmology #samsara #mn-12 #pali-dictionary
+
+* **Primary Translation:** **Destination / Course of Rebirth / Realm of Going / Passage**
+* **Literal Root Meaning:** *Going, gait, course, destination (from the root `gam` = to go, move toward)*
+* **Category / Domain:** `Saṃsāric Cosmology / Karma & Rebirth`
+* **Doctrinal Definition:** The existential destination or sphere of rebirth toward which a being's intentional actions (*kamma*) and mental conduct propel them upon the dissolution of the body. Classical early Pāli discourses (*MN 12*, *DN 33*) enumerate **five destinations** (*pañca gatiyo*): hell (*niraya*), the animal realm (*tiracchānayoni*), the realm of hungry shades/afflicted spirits (*pettivisaya*), human beings (*manussa*), and the heavenly gods (*devā*), with Nibbāna placed as the unconditioned transcendence beyond all *gati*. Later canonical and commentarial literature sometimes splits the jealous titans (*asuras*) into a sixth *gati*, yielding the six realms (*chagati*).
+* **Canonical Sutta References:** *MN 12* (Mahāsīhanāda Sutta, §§33–39 — five destinations paired with *ekāyano maggo* similes); *DN 33* (Saṅgīti Sutta); *AN 9.68*.
+* **Vault Study Notes & Reports:** [[M0117 - MN 12 - Mahasihanada Sutta (part 3)]]
+* **Context from the Teachers:** Bhikkhu Bodhi (*MN 12* Part 3) traces *gati* directly to the verb root *gam* ("to go"), clarifying that rebirth realms are neither arbitrary rewards nor external punishments, but impermanent destinations shaped naturally by volitional habits—with the human plane functioning like karma's "central processing agency" and Nibbāna pictured as a cool clear pond freeing travelers from all paths of becoming.
+* **Related Pāli Terms:** `Saṃsāra`, `Kamma`, `Sugati`, `Duggati`, `Peta`, `Nibbāna`
+
+---
+
 ### Ghana-saññā
 *(Skt: Ghana-saṃjñā)*
 Tags: #ghana-sanna #anatta #perception #vipassana #compactness #pali-dictionary
@@ -1046,6 +1558,20 @@ Tags: #ghana-sanna #anatta #perception #vipassana #compactness #pali-dictionary
 
 ## H
 
+### Hadayavatthu
+*(Skt: Hṛdayavastu)*
+Tags: #hadayavatthu #heart-base #abhidhamma #mind-matter #pali-dictionary
+
+* **Primary Translation:** **Heart-Base (Physical Organ Supporting Mind & Mind-Consciousness)**
+* **Literal Root Meaning:** *Heart (`hadaya`) as physical basis or support (`vatthu`)*
+* **Category / Domain:** `Abhidhamma / Psycho-Physical Conditionality (Nāma-Rūpa)`
+* **Doctrinal Definition:** In Theravāda Abhidhamma (*Paṭṭhāna* and commentaries), the subtle physical blood-supported site inside the heart chamber that serves as the material basis (*vatthu-rūpa*) for mind-element (*manodhātu*) and mind-consciousness element (*manoviññāṇadhātu*), complementing the five physical sense-organs (*eye, ear, nose, tongue, body*).
+* **Canonical Sutta References:** *Paṭṭhāna* (conditioned *vatthu-paccaya* for mind-consciousness; implicit in *MN 38* discussions of *viññāṇa* conditioned by *nāma-rūpa* and physical bases).
+* **Context from the Teachers:** Bhikkhu Bodhi carefully notes in his *Majjhima Nikāya* course that while the Pāli Nikāyas themselves specify *"depending on the eye and forms..."* down to *"depending on the mind (`mano`) and mind-objects (`dhammā`)"* without locating *mano* in a physiological organ, later Abhidhamma tradition identifies *hadayavatthu* as the physical support within *nāma-rūpa* rather than equating mind with brain cells alone.
+* **Related Pāli Terms:** `Nāma-Rūpa`, `Viññāṇa`, `Mano`, `Āyatana`, `Vatthu-Rūpa`
+
+---
+
 ### Hīna-māna
 *(Skt: Hīna-māna)*
 Tags: #hina-mana #mana #vidha-mana #imposter-syndrome #defilement #pali-dictionary
@@ -1058,6 +1584,19 @@ Tags: #hina-mana #mana #vidha-mana #imposter-syndrome #defilement #pali-dictiona
 * **Related Pāli Terms:** `Māna`, `Vidha-Māna`, `Sakkāyadiṭṭhi`, `Anattā`, `Hiri`
 
 ---
+
+### Hiri & Ottappa
+*(Skt: Hrī & Apatrāpya)*
+Tags: #hiri #ottappa #ethics #sila #guardians-of-the-world #pali-dictionary
+
+* **Primary Translation:** **Moral Shame & Fear of Wrongdoing (Inner Conscience & Moral Dread)**
+* **Literal Root Meaning:** *Conscience / inner modesty (hiri) & shrinking back from unwholesome consequences (ottappa)*
+* **Category / Domain:** `Sīla / Ethics / Beautiful Mental Factors (Sobhana Cetasikas)`
+* **Doctrinal Definition:** Twin wholesome mental factors called the "bright states that guard the world" (*dve sukkā dhammā lokaṁ pālenti*, AN 2.9 / Itivuttaka 42). *Hiri* is an inward sense of dignity and self-respect that recoils from unwholesome deeds out of respect for oneself, one's character, and noble heritage; *ottappa* is a keen moral sensitivity toward blame, harmful kammic consequences, and the suffering caused to others. Together they safeguard ethical integrity (*sīla*) and prevent relational breakdown.
+* **Canonical Sutta References:** *AN 2.9* (*Lokapāla Sutta* — Bright Guardians of the World); *MN 39* (*Mahā-Assapura Sutta* — foundational qualities of the true ascetic); *Itivuttaka 42*.
+* **Vault Study Notes & Reports:** Bhikkhu Bodhi — *Majjhima Nikāya Course* (Sīla, Ethical Foundations & Monastic Restraint)
+* **Context from the Teachers:** Bhikkhu Bodhi distinguishes wholesome *hiri* carefully from neurotic guilt or self-hatred: whereas guilt paralyzes and fixates on a "bad self," *hiri* and *ottappa* operate as clear, dignified ethical sensitivity—comparing them to a conscientious person who naturally avoids touching a filthy or scorching-hot iron ball.
+* **Related Pāli Terms:** `Sīla`, `Saṁvara`, `Kusala`, `Ahirika`, `Anottappa`, `Kalyāṇa-mittatā`
 
 ---
 
@@ -1089,6 +1628,25 @@ Tags: #idappaccayat #conditionality #biological-conditionality #dependent-origin
 
 ---
 
+### Iddhipāda
+*(Skt: Ṛddhipāda)*
+Tags: #iddhipada #bodhipakkhiyadhamma #chanda #viriya #citta #vimamsa #mn-77 #pali-dictionary
+
+* **Primary Translation:** **Four Bases of Spiritual Power / Roads to Power**
+* **Literal Root Meaning:** *Foot, step, basis, or pathway (`pāda`; Chinese shénzú 神足, "spirit-foot") leading to spiritual potency or success (`iddhi`, kindred to *siddhi*).*
+* **Category / Domain:** `Bodhipakkhiyādhammā (37 Aids to Enlightenment) / Mental Cultivation`
+* **Doctrinal Definition:** Four concentrated mind-training factors developed together with active volitional efforts (*padhānasaṅkhāra*):
+  1. **Chanda-iddhipāda:** Concentration founded on wholesome desire/aspiration (*distinct from selfish `taṇhā`*).
+  2. **Vīriya-iddhipāda:** Concentration founded on energetic vigor/effort.
+  3. **Citta-iddhipāda:** Concentration founded on pure, committed mind/mentality.
+  4. **Vīmaṁsā-iddhipāda:** Concentration founded on probing wisdom/investigation.
+* **Canonical Sutta References:** *MN 77* (*Mahāsakuludāyi Sutta*, §17); *SN 51.1–32* (*Iddhipādasaṁyutta*); *SN 51.15* (*Uṇṇābha Brāhmaṇa Sutta* — resolving whether *chanda* can abandon *chanda*).
+* **Vault Study Notes & Reports:** [[M0068 - MN 77 - Mahasakuludayi Sutta (part 3)]]
+* **Context from the Teachers:** In *MN 77* Lecture 68, Bhikkhu Bodhi unpacks how Buddhism absorbs yogic feats (*iddhi* / *siddhi*) into liberation by insisting Buddhism rejects *taṇhā* (craving) rather than wholesome aspiration (*chanda*)—using the four bases to shape a clear, gentle, relaxed, receptive, open, and responsive mind.
+* **Related Pāli Terms:** `Bodhipakkhiyādhammā`, `Chanda`, `Viriya`, `Citta`, `Vīmaṁsā`, `Indriya`, `Bala`
+
+---
+
 ### Indriyaparopariyatta-ñāṇa
 *(Skt: Indriyaparoparojñāna)*
 Tags: #indriyaparopariyatta-nana #buddha-powers #upaya-kosalla #pedagogy #pali-dictionary
@@ -1114,6 +1672,21 @@ Tags: #indriyasa-vara #guarding-the-senses #monastic-training #pali-dictionary
 * **Vault Study Notes & Reports:** [[Mindfulness in Daily Life - A Comprehensive Architecture|Mindfulness in Daily Life Architecture Report]] • [[The Groundedness of Being - Somatic Anchoring, Dual-Awareness, and the Myth of Pointed Mindfulness]]
 * **Context from the Teachers:** Highlighted throughout the Nikāyas (e.g. AN 10.72, MN 152) as the indispensable bridge between ethical conduct (sīla) and meditative absorption (samādhi). In AN 10.72, watching spectacles (visūkadassana) is named as an acute thorn to sense restraint.
 * **Related Pāli Terms:** `Indriya`, `Sati`, `Sīla`, `Visūkadassana`, `Samādhi`
+
+---
+
+### Iriyāpatha
+*(Skt: Īryāpatha)*
+Tags: #iriyapatha #postures #mindfulness-of-body #satipatthana #pali-dictionary
+
+* **Primary Translation:** **The Four Bodily Postures / Deportment / Way of Moving**
+* **Literal Root Meaning:** *Modes of movement or comportment (iriyā, moving/stirring + patha, path/way)*
+* **Category / Domain:** `Meditation Practice / Mindfulness of the Body (Kāyānupassanā)`
+* **Doctrinal Definition:** The second exercise in the Body Contemplation section of the *Satipaṭṭhāna Sutta* (*MN 10*), comprising the four primary physical postures—going/walking (*gacchanta*), standing (*ṭhita*), sitting (*nisinna*), and lying down (*sayāna*)—along with how the body is currently disposed. Practiced with clear comprehension (*sampajañña*), one observes the bodily posture without self-identification (*"there is a body"*), recognizing volitional intention (*cetanā*) as both origination and dissolution factor between postures.
+* **Canonical Sutta References:** *MN 10* (Satipaṭṭhāna Sutta); *MN 119* (Kāyagatāsati Sutta); *DN 22* (Mahāsatipaṭṭhāna Sutta).
+* **Vault Study Notes & Reports:** [[Satipatthana Sutta, Part 2|Bhikkhu Bodhi: Satipaṭṭhāna Sutta, Part 2]], [[M0019 - MN 010 - Satipatthana Sutta (part 2)|M0019: Satipaṭṭhāna Sutta (Part 2)]]
+* **Context from the Teachers:** Bhikkhu Bodhi emphasizes that *iriyāpatha* contemplation cuts off the illusion of an inner *"I"* directing the body, showing in slow motion—especially during walking meditation (*caṅkama*)—how intention (*cetanā*) triggers each transition so that a single mental command can act simultaneously as dissolution factor for the prior posture and origination factor for the next.
+* **Related Pāli Terms:** `Kāyagatāsati`, `Cankama`, `Cetanā`, `Sampajañña`, `Satipaṭṭhāna`
 
 ---
 
@@ -1209,7 +1782,46 @@ Tags: #k-macchanda #five-hindrances--n-vara-a #pali-dictionary
 
 ### Kamma
 *(Skt: Karma)*
-Tags: #kamma #ethics
+Tags: #kamma #ethics #universal-law #pali-dictionary
+
+* **Primary Translation:** **Action / Volition / Intentional Deed**
+* **Literal Root Meaning:** *Action, deed, work (kṛ)*
+* **Category / Domain:** `Ethics / Universal Law`
+* **Doctrinal Definition:** The law of moral cause and effect. In Buddhism, kamma is explicitly defined by the Buddha as volition/intention (cetanā): 'Intention, O monks, is what I call kamma.' Wholesome actions yield pleasant, liberating fruits (vipāka); unwholesome actions yield suffering.
+* **Canonical Sutta References:** *AN 6.63* (Nibbedhika Sutta); *MN 135* (Cūḷakammavibhaṅga Sutta); *AN 10.206* — Intention, action, and karmic fruit.
+* **Vault Study Notes & Reports:** [[Report - Karma, Skillfulness, Sakkayaditthi, and Sankharas, How to Treat Experience|Report: Karma, Skillfulness & Saṅkhāras]]
+* **Context from the Teachers:** Ajahn Sumedho: 'Kamma is not an external fate written in the stars; kamma is the momentum of our intentions right now, which we can change in any moment of mindful awareness.'
+* **Related Pāli Terms:** `Vipāka`, `Cetanā`, `Kusala`, `Akusala`, `Saṁsāra`
+
+---
+
+### Kammabhava
+*(Paired with: Upapattibhava; Skt: Karmabhava)*
+Tags: #kammabhava #bhava #paticcasamuppada #dependent-origination #pali-dictionary
+
+* **Primary Translation:** **Karmically Active Existence / Rebirthed-Producing Becoming**
+* **Literal Root Meaning:** *Existence or becoming (bhava) as intentional action (kamma)—distinct from passive rebirth-plane outcome (upapattibhava).*
+* **Category / Domain:** `Dependent Origination / Karma & Rebirth Analysis`
+* **Doctrinal Definition:** In the commentarial analysis of Dependent Origination (`Paṭiccasamuppāda`, e.g., `MN 38` *Mahātaṇhāsaṅkhaya Sutta*), the tenth link *bhava* ("existence" or "becoming") divides into two aspects: *kammabhava*—karmically active, wholesome or unwholesome volitional processes conditioned by clinging (*upādāna*) that generate the next birth—and *upapattibhava*, the resultant plane or mode of reborn existence (*kāma-bhava*, *rūpa-bhava*, *arūpa-bhava*). In the cessation sequence, it is specifically *kammabhava* (karmic momentum generating renewed birth) that ceases completely with the awakening of an arahant.
+* **Canonical Sutta References:** *MN 38* (Mahātaṇhāsaṅkhaya Sutta); *MN 9* (Sammādiṭṭhi Sutta); *AN 3.76* (Bhava Sutta — karma as the field, consciousness as the seed, craving as moisture).
+* **Vault Study Notes & Reports:** [[M0093 - MN 38 - Maha Tanhasankhaya Sutta (part 4)]] • [[M0094 - MN 38 - Maha Tanhasankhaya Sutta (part 5)]]
+* **Context from the Teachers:** Bhikkhu Bodhi notes that in his revised *MN 38* teaching he prefers rendering *bhava* as "existence" or "becoming" rather than "being," emphasizing that *kammabhava* (like the ten wholesome or unwholesome courses of action) explains how clinging translates into future rebirth.
+* **Related Pāli Terms:** `Bhava`, `Kamma`, `Upādāna`, `Paṭiccasamuppāda`, `Cetanā`
+
+---
+
+### Kammapatha
+*(Esp. Dasa Akusala-Kammapathā & Dasa Kusala-Kammapathā; Skt: Karmapatha)*
+Tags: #kammapatha #kamma #ethics #ten-courses-of-action #pali-dictionary
+
+* **Primary Translation:** **Course of Action / Path of Karma (Ten Wholesome and Unwholesome Paths of Action)**
+* **Literal Root Meaning:** *Path, track, or course (patha—etymologically cognate with English "path") of intentional action (kamma).*
+* **Category / Domain:** `Ethics & Moral Conduct (Sīla) / Karma & Rebirth`
+* **Doctrinal Definition:** Specific, fully consummated patterns of bodily, verbal, or mental action potent enough to surface at death as proximate/habitual karma and propel rebirth into fortunate or woeful destinations. Divided canonically (`MN 9`, `MN 41`) into ten unwholesome courses—killing, stealing, sexual misconduct; false, divisive, harsh, and idle speech; covetousness, ill will intending harm, and wrong view denying moral accountability—and ten wholesome courses rooted in non-greed, non-hatred, and non-delusion.
+* **Canonical Sutta References:** *MN 9* (Sammādiṭṭhi Sutta §§4–7); *MN 41* (Sāleyyaka Sutta); *MN 114* (Sevitabbāsevitabba Sutta); *AN 10.176* (Cunda Kammaraputta Sutta).
+* **Vault Study Notes & Reports:** [[M0073 - MN 9 - Sammaditthi Sutta (part 2)]]
+* **Context from the Teachers:** In *MN 9* Lecture 73, Bhikkhu Bodhi highlights the Indo-European cognate between Pāli *patha* and English "path" and contrasts *kammapatha* (a fully completed action, e.g., an ordered assassination resulting in death) with incomplete unwholesome acts or mild irritation that fall short of a full rebirth-governing path.
+* **Related Pāli Terms:** `Kamma`, `Cetanā`, `Kusala`, `Akusala`, `Kammabhava`, `Virati`
 
 ---
 
@@ -1228,16 +1840,18 @@ Tags: #kamma-h-na #meditation-bases #thai-forest-tradition #pali-dictionary
 
 ---
 
-universal-law #pali-dictionary
+### Kappa
+*(Skt: Kalpa)*
+Tags: #kappa #cosmology #samsara #pali-dictionary
 
-* **Primary Translation:** **Action / Volition / Intentional Deed**
-* **Literal Root Meaning:** *Action, deed, work (kṛ)*
-* **Category / Domain:** `Ethics / Universal Law`
-* **Doctrinal Definition:** The law of moral cause and effect. In Buddhism, kamma is explicitly defined by the Buddha as volition/intention (cetanā): 'Intention, O monks, is what I call kamma.' Wholesome actions yield pleasant, liberating fruits (vipāka); unwholesome actions yield suffering.
-* **Canonical Sutta References:** *AN 6.63* (Nibbedhika Sutta); *MN 135* (Cūḷakammavibhaṅga Sutta); *AN 10.206* — Intention, action, and karmic fruit.
-* **Vault Study Notes & Reports:** [[Report - Karma, Skillfulness, Sakkayaditthi, and Sankharas, How to Treat Experience|Report: Karma, Skillfulness & Saṅkhāras]]
-* **Context from the Teachers:** Ajahn Sumedho: 'Kamma is not an external fate written in the stars; kamma is the momentum of our intentions right now, which we can change in any moment of mindful awareness.'
-* **Related Pāli Terms:** `Vipāka`, `Cetanā`, `Kusala`, `Akusala`, `Saṁsāra`
+* **Primary Translation:** **Cosmic Aeon / World-Cycle**
+* **Literal Root Meaning:** *Time-span, cosmic formation-period (from √kap / √klp, to order or measure out)* — an inconceivably vast astronomical duration spanning the contraction, empty pause, expansion, and stable habitation of a world-system
+* **Category / Domain:** `Cosmology & Temporal Scale in Saṁsāra`
+* **Doctrinal Definition:** The fundamental unit of deep cosmic time in Theravāda Buddhist cosmology. In canonical similes (`SN 15.5–6`), even a single *kappa* cannot be measured in human years—it outlasts rubbing away a solid rock seven miles high and wide with fine Benares *Kāsi* silk once every hundred years, or emptying a seven-mile iron-walled city packed with mustard seeds one seed per century. A complete *mahākappa* unfolds in four immense phases: dissolution (*saṁvaṭṭa*), remaining dissolved (*saṁvaṭṭaṭṭhāyī*), evolution/expansion (*vivaṭṭa*), and remaining expanded (*vivaṭṭaṭṭhāyī*).
+* **Canonical Sutta References:** *SN 15.5* (*Pabbata Sutta*), *SN 15.6* (*Sāsapa Sutta*), *SN 15.7* (*Sāvaka Sutta* — 100,000 aeons exceeding grains of sand in the Ganges); *DN 27* (*Aggañña Sutta*).
+* **Vault Study Notes & Reports:** [[M0023 - SN 15 - Anatamaggasamyutta Sutta - Beginningless samsara|M0023 — SN 15: Beginningless Saṁsāra (Anamataggasaṁyutta)]]
+* **Context from the Teachers:** Bhikkhu Bodhi humorously cites modern cosmologists' 15–17 billion-year universe estimates to caution students against reading ancient Indian cosmic geometry as rigid scientific literalism—highlighting instead the psychological aim of arousing spiritual urgency (*saṁvega*).
+* **Related Pāli Terms:** `Anamatagga`, `Saṁsāra`, `Saṁvega`, `Nibbidā`, `Loka`
 
 ---
 
@@ -1266,6 +1880,21 @@ Tags: #karu #brahmavih-ra---core-virtue #pali-dictionary
 * **Vault Study Notes & Reports:** [[From_Me_to_We_Living_in_Concord_and_the_Mirror_of_Consideration|From Me to We: Living in Concord Report]]
 * **Context from the Teachers:** Contrasted with pity (its near enemy, which looks down on others) and grief/overwhelm (its far enemy). Wisdom balances compassion so the heart does not burn out.
 * **Related Pāli Terms:** `Brahmavihāra`, `Mettā`, `Muditā`, `Upekkhā`, `Dukkha`
+
+---
+
+### Kasiṇa
+*(Skt: Kṛtsna)*
+Tags: #kasina #concentration #samadhi #meditation-object #jhana #pali-dictionary
+
+* **Primary Translation:** **Totality / Entirety / Contemplative Element-Disk**
+* **Literal Root Meaning:** *Whole, entire, complete, all-pervading (Pāli kasiṇa; Skt. kṛtsna).*
+* **Category / Domain:** `Concentration Practice / Jhāna Attainment / Meditation Objects`
+* **Doctrinal Definition:** A meditative device and concentration object used to unify attention (*samādhi*) and cultivate absorption (*jhāna*). By gazing steadily at an unbroken, uniform medium (the ten classical *kasiṇas*: earth, water, fire, air; blue, yellow, red, white; light; and limited space), the practitioner internalizes a purified mental counterpart sign (*paṭibhāga-nimitta*) and expands it boundlessly across the field of awareness.
+* **Canonical Sutta References:** *MN 77* (*Mahāsakuludāyi Sutta*); *MN 121* (*Cūḷasuññata Sutta*); *AN 10.25* (*Kasiṇa Sutta*); *DN 33* (*Saṅgīti Sutta*); *Visuddhimagga* Chapters IV–V.
+* **Vault Study Notes & Reports:** [[M0033 - MN 39 - Maha Assapura Sutta - What makes one a monk]]
+* **Context from the Teachers:** In *MN 27*/*MN 39* seminar discussions, Bhikkhu Bodhi recounts a Burmese yogi proficient in *kasiṇa* practice who could mentally "juggle" four element disks and drop swiftly into *jhāna*, using the story to distinguish serene concentration mastery from dry-insight (*sukkha-vipassanā*) paths.
+* **Related Pāli Terms:** `Samādhi`, `Jhāna`, `Nimitta`, `Sukkha-Vipassanā`, `Samatha`
 
 ---
 
@@ -1352,6 +1981,36 @@ Tags: #kilesa #psychology---defilements #pali-dictionary
 
 ---
 
+### Kiriyā
+*(Skt: Kriyā)*
+Tags: #kiriya #abhidhamma #kamma #arahant #pali-dictionary
+
+* **Primary Translation:** **Functional / Inoperative Action (Non-Karmic Activity)**
+* **Literal Root Meaning:** *Doing, action, performance (merely functional without karmic potency)*
+* **Category / Domain:** `Abhidhamma / Kamma & Liberation`
+* **Doctrinal Definition:** Action or consciousness (*kiriya-citta*) that performs a functional task without generating new karmic seeds (*vipāka*) for future rebirth. Whereas wholesome and unwholesome volitions (*cetanā*) in ordinary beings and trainees acquire karmic potency through underlying ignorance (*avijjā*) and craving (*taṇhā*), an Arahant's compassionate deeds and speech—completely freed from those latent roots—function purely as *kiriyā*, comparable to birds flying through the sky leaving no tracks behind.
+* **Canonical Sutta References:** *MN 10* (Satipaṭṭhāna Sutta — Exposition of Aggregates); *AN 3.137*; *Dhp 92–93* (Arahants whose path is trackless like birds in space); *Abhidhammattha Saṅgaha*.
+* **Vault Study Notes & Reports:** [[Satipatthana Sutta, Part 10|Satipaṭṭhāna Sutta, Part 10]]
+* **Context from the Teachers:** Bhikkhu Bodhi notes in his 1985 *Satipaṭṭhāna* lecture series that ordinary good volition creates wholesome kamma only while ignorance and craving persist; an Arahant acts benignly yet generates not even wholesome karmic fruit.
+* **Related Pāli Terms:** `Kamma`, `Vipāka`, `Cetanā`, `Arahant`, `Saṅkhāra`, `Taṇhā`
+
+---
+
+### Kukkuravatika
+*(Skt: Kukkuravratika)*
+Tags: #kukkuravatika #kamma #cetana #mn-57 #asceticism #pali-dictionary
+
+* **Primary Translation:** **The Dog-Duty Ascetic / Practitioner of Canine Vows**
+* **Literal Root Meaning:** *Dog (kukkura) + observance, religious vow (vata) + -ika (one who practices)*
+* **Category / Domain:** `Ethics / Intentional Action (Kamma) / Critique of External Asceticism`
+* **Doctrinal Definition:** A member of an ancient Indian ascetic movement who imitated the physical habits of a dog (walking on all fours, barking, snatching food directly off the ground with the mouth, going naked) in the belief that extreme self-humiliation or animal mimicry purified past misdeeds and earned divine favor. In the *Kukkuravatika Sutta* (MN 57), the Buddha refutes this view before the dog-ascetic **Seniya** and ox-ascetic **Puṇṇa Koliyaputta**, explaining that external bodily imitation without purifying intention (*cetanā*) merely conditions a dog-like or ox-like mind—leading either to rebirth among dogs/oxen or, when bound up with dogmatic wrong view, to hell—and introduces the classic **fourfold typology of kamma**: dark leading to dark, bright leading to bright, mixed dark-and-bright, and **neither-dark-nor-bright** (the Noble Eightfold Path leading to the cessation of kamma).
+* **Canonical Sutta References:** *MN 57* (*Kukkuravatika Sutta* — delivered at the Koliyan market town of Haliddavasana, culminating in Puṇṇa taking refuge as an *upāsaka* and Seniya undergoing four months' *parivāsa* probation before attaining arahantship).
+* **Vault Study Notes & Reports:** [[M0014 - MN 57 - Kukkuravatika Sutta - The lawfulness of karma|M0014 — MN 57: Kukkuravatika Sutta]]
+* **Context from the Teachers:** Bhikkhu Bodhi recounts his own firsthand December 1975 sighting near Lumbinī of a living dog-ascetic crawling between shops and barking for scraps—illustrating that kammic law follows inner mental habituation (*bhāvanā* of character) rather than external penance.
+* **Related Pāli Terms:** `Kamma`, `Cetanā`, `Vipāka`, `Sīlabbata-parāmāsa`, `Dhammasamādāna`
+
+---
+
 ### Kusala
 *(Skt: Kuśala)*
 Tags: #kusala #ethics---psychology #pali-dictionary
@@ -1381,6 +2040,36 @@ Tags: #lobha #three-unwholesome-roots--akusala-m-la #pali-dictionary
 * **Vault Study Notes & Reports:** [[The Architecture of Stress and Suffering|The Architecture of Stress and Suffering Report]]
 * **Context from the Teachers:** Antidoted by generosity (dāna) and reflection on impermanence (anicca).
 * **Related Pāli Terms:** `Rāga`, `Taṇhā`, `Upādāna`, `Dosa`, `Moha`, `Dāna`
+
+---
+
+### Lokavidū
+*(Skt: Lokavid)*
+Tags: #lokavidu #buddha-epithets #sankharaloka #mn27 #cosmology #pali-dictionary
+
+* **Primary Translation:** **Knower of the World / Knower of the Worlds**
+* **Literal Root Meaning:** *Loka ("world, cosmos, realm") + vidū ("knower, wise discerner", from √vid)*
+* **Category / Domain:** `Buddha Epithets / Early Buddhist Cosmology / Three Worlds (*Loka-ttaya*)`
+* **Doctrinal Definition:** Sixth of the classical Ten Epithets of the Buddha (*Iti pi so Bhagavā...*), denoting direct, unobstructed knowledge across all three classical dimensions of *loka*: (1) *Satta-loka* (the world of living beings across sensuous, fine-material *Brahmā*, animal, spirit, and infernal realms); (2) *Okāsa-loka* (the vast astronomical/spatial cosmos spanning countless world-systems and immeasurable aeons of expansion and contraction); and (3) *Saṅkhāra-loka* (the analytical world of conditioned formations—specifically dissected through the five aggregates, twelve sense bases, and eighteen elements).
+* **Canonical Sutta References:** *MN 27* (*Cūḷahatthipadopama Sutta*, Ten Epithets formula); *AN 4.45* (*Rohitassa Sutta*); *Visuddhimagga* Ch. VII (*Buddhānussati*).
+* **Vault Study Notes & Reports:** [[M0028 - MN 27 - Culahatthipadopama Sutta - The gradual training (part 2)]]; [[M0029 - MN 27 - Culahatthipadopama Sutta - The gradual training (part 3)]]
+* **Context from the Teachers:** Bhikkhu Bodhi highlights in *MN 27* (Part 2) that the third dimension—*saṅkhāra-loka*—captures what is uniquely liberating in the Buddha's discernment, while even ancient Buddhist cosmology's vast temporal aeons and multiple world-systems resonate strikingly with modern astronomy compared to other ancient systems.
+* **Related Pāli Terms:** `Tathāgata`, `Sammāsambuddha`, `Saṅkhāra`, `Khandha`, `Āyatana`, `Dhātu`
+
+---
+
+### Lokuttara
+*(Skt: Lokottara)*
+Tags: #lokuttara #supramundane #noble-eightfold-path #nibbana #mn117 #abhidhamma #pali-dictionary
+
+* **Primary Translation:** **Supramundane / World-Transcending / Beyond the Mundane**
+* **Literal Root Meaning:** *Beyond or above (uttara) the mundane conditioned world of the five aggregates (loka)*
+* **Category / Domain:** `Path & Fruition / Early Buddhist Taxonomy (MN 117 & Abhidhamma)`
+* **Doctrinal Definition:** That which transcends the conditioned realm of five aggregates (*upadhi / loka*) by taking unconditioned *Nibbāna* as its direct object. Expounded uniquely in *MN 117* (*Mahācattārīsaka Sutta*)—which contrasts **mundane (*lokiya*)** right path factors (*sāsava*, partaking of merit and ripening in future existence) against **supramundane (*lokuttara*)** path factors (*anāsava*, taintless, noble)—and systematized across the Abhidhamma into the eight supramundane consciousnesses (four Noble Paths and four Fruitions from *Sotāpatti* to *Arahatta*), wherein all eight path factors arise simultaneously in the flash of liberating breakthrough (*dhammābhisamaya*).
+* **Canonical Sutta References:** *MN 117* (*Mahācattārīsaka Sutta*); *Dhs* (*Dhammasaṅgaṇī*); *Vibhaṅga* Ch. 11 (*Maggavibhaṅga*).
+* **Vault Study Notes & Reports:** [[M0049 - MN 117 - Mahacattarisaka Sutta]]
+* **Context from the Teachers:** Bhikkhu Bodhi highlights Ven. Anālayo's comparative finding that *MN 117*'s Chinese *Madhyama Āgama* parallel lacks the explicit *lokiya/lokuttara* division—marking Pāli *MN 117* as a historical bridge between early gradual Sutta training and classical Abhidhamma psychology.
+* **Related Pāli Terms:** `Nibbāna`, `Anāsava`, `Dhammacakkhu`, `Magga`, `Phala`, `Ariya-puggala`
 
 ---
 
@@ -1416,6 +2105,21 @@ Tags: #luang-por #thai-monastic-title #pali-dictionary
 
 ## M
 
+### Macchariya
+*(Skt: Mātsarya)*
+Tags: #macchariya #mental-defilements-kilesa---ethics #pali-dictionary
+
+* **Primary Translation:** **Stinginess / Miserliness / Possessive Avarice**
+* **Literal Root Meaning:** *Selfishness, unwillingness to share, envious clinging to gains, dwellings, or status*
+* **Category / Domain:** `Mental Defilements (Kilesa) / Ethics`
+* **Doctrinal Definition:** Possessive miserliness traditionally analyzed in five modes (*pañca macchariyāni*): stinginess regarding dwellings (*āvāsa-macchariya*), supporting families/patrons (*kula-macchariya*), material gains (*lābha-macchariya*), praise/renown (*vaṇṇa-macchariya*), and Dhamma (*dhamma-macchariya*). Paired with envy (*issā*), it binds the mind to narrow self-protection and fuels interpersonal conflict.
+* **Canonical Sutta References:** *MN 104* (Sāmagāma Sutta) — Analyzed among the unwholesome states and six roots of dispute (*vivādamūla*); *DN 21* (Sakkapañha Sutta); *AN 5.254–263*.
+* **Vault Study Notes & Reports:** [[M0122 - MN 104 - Samagama Sutta - At Samagama|MN 104: Sāmagāma Sutta]]
+* **Context from the Teachers:** Bhikkhu Bodhi highlights how subtle possessiveness over monastery spaces, supporters, praise, or even teachings quietly seeds division unless countered with contentment (*santuṭṭhi*) and generosity (*dāna*).
+* **Related Pāli Terms:** `Issā`, `Vivādamūla`, `Lobha`, `Makkha & Paḷāsa`, `Dāna`
+
+---
+
 ### Magga
 *(Skt: Mārga)*
 Tags: #magga #core-doctrine---awakening #pali-dictionary
@@ -1428,6 +2132,36 @@ Tags: #magga #core-doctrine---awakening #pali-dictionary
 * **Vault Study Notes & Reports:** [[_Master Mind Map - Core Buddhist Principles|Master Mind Map: Core Buddhist Principles]]
 * **Context from the Teachers:** Always paired with Phala (Fruition), representing the immediate transformation of consciousness upon seeing Nibbāna.
 * **Related Pāli Terms:** `Aṭṭhaṅgikamagga`, `Phala`, `Nibbāna`, `Ariyasacca`
+
+---
+
+### Majjhima Paṭipadā
+*(Skt: Madhyamā Pratipad)*
+Tags: #majjhima-patipada #core-doctrine #noble-eightfold-path #pali-dictionary
+
+* **Primary Translation:** **The Middle Way**
+* **Literal Root Meaning:** *The middle practice-path avoiding the two extremes*
+* **Category / Domain:** `Core Doctrine / Path of Practice`
+* **Doctrinal Definition:** The balanced spiritual path taught by the Buddha—explicitly defined in the Dhammacakkappavattana Sutta and expounded by Ven. Sāriputta in MN 3 as the **Noble Eightfold Path** (*Ariya-aṭṭhaṅgika-magga*)—steering clear of both sensual indulgence (*kāmasukhallikānuyoga*) and painful self-mortification (*attakilamathānuyoga*), as well as the metaphysical extremes of eternalism (*sassatavāda*) and annihilationism (*ucchedavāda*).
+* **Canonical Sutta References:** *SN 56.11* (Dhammacakkappavattana Sutta); *MN 3* (Dhammadāyāda Sutta — Ven. Sāriputta's exposition); *SN 12.15* (Kaccānagotta Sutta — Avoiding existence/non-existence extremes).
+* **Vault Study Notes & Reports:** [[M0124 - MN 3 - Dhammadayada Sutta - Heirs in Dhamma|MN 3: Dhammadāyāda Sutta]]
+* **Context from the Teachers:** Bhikkhu Bodhi highlights in *MN 3* how Ven. Sāriputta emphasizes the *Majjhima Paṭipadā* right after the leftover-food parable precisely so practitioners do not misread the hungry monk's restraint as an endorsement of extreme fasting.
+* **Related Pāli Terms:** `Magga`, `Aṭṭhaṅgikamagga`, `Sallekha`, `Kāmacchanda`, `Sīla`, `Samādhi`, `Paññā`
+
+---
+
+### Makkha & Paḷāsa
+*(Skt: Mrakṣa & Pradāśa)*
+Tags: #makkha #palasa #upakkilesa #ingratitude #presumption #mn7 #pali-dictionary
+
+* **Primary Translation:** **Detraction / Ingratitude toward Benefactors (*Makkha*) & Insolent Presumption (*Paḷāsa*)**
+* **Literal Root Meaning:** *Smearing over / wiping out favors (makkha) & overbearing self-assertion / domineering rivalry (paḷāsa)*
+* **Category / Domain:** `Kilesa / Sixteen Upakkilesas (MN 7) / Relational Defilements`
+* **Doctrinal Definition:** Fifth and sixth of the sixteen mental corruptions (*cittassa upakkilesā*) in *MN 7* (*Vatthūpama Sutta*). *Makkha* literally means "smearing over" or erasing memory of kindness received: when a person rises in wealth, status, or reputation—whether a protégé aided by a patron or a junior monk educated by his preceptor—and dismissively asks *"What did they ever do for me? I achieved this myself!"* *Paḷāsa* is insolent presumption (*nugaha-gāhī*): a person of meager learning or virtue putting himself on par with or above accomplished elders (*"What difference is there between you and me?"*).
+* **Canonical Sutta References:** *MN 7* (*Vatthūpama Sutta* — §3); *Vibhaṅga*; *Papañcasūdanī* commentary.
+* **Vault Study Notes & Reports:** Bhikkhu Bodhi — *Majjhima Nikāya Course* (MN 7 Part 1 Sixteen Defilements Exposition)
+* **Context from the Teachers:** Bhikkhu Bodhi nuances Ven. Ñāṇamoli's renderings ("detraction" / "domineering") via the *Papañcasūdanī* commentary, showing how *makkha* severs gratitude toward teachers while *paḷāsa* replaces humble apprenticeship with arrogant parity.
+* **Related Pāli Terms:** `Upakkilesa`, `Upanāha`, `Atimāna`, `Māna`, `Kataññutā`, `Hiri & Ottappa`
 
 ---
 
@@ -1459,6 +2193,36 @@ Tags: #manasikara #abhidhamma #attention #cetasika #yoniso-manasikara #pali-dict
 * **Vault Study Notes & Reports:** [[The Mechanics of Attention — William James, Buddhist Psychology, and Stoic Vigilance]], [[The Architecture of the Present Moment — Moment-to-Moment Consciousness Across Philosophy, Stoicism, and Buddhism]]
 * **Context from the Teachers:** Forest masters emphasize that meditation is not a battle to stop thoughts, but the training of *manasikāra*—learning how to steer attention away from obsessive narratives and anchor it wisely in the body and breath.
 * **Related Pāli Terms:** `Yoniso Manasikāra`, `Ayoniso Manasikāra`, `Citta`, `Cetasika`, `Vitakka`, `Vicāra`, `Sati`
+
+---
+
+### Maññanā
+*(Skt: Manyanā; verb: maññati)*
+Tags: #mannana #conceiving #ego-projection #mn-1 #mulapariyaya #pali-dictionary
+
+* **Primary Translation:** **Conceiving / Ego-Construing / Cognitive Distortion by Craving, Conceit & Views**
+* **Literal Root Meaning:** *Imagining, opining, or construing from verbal root `√man` ("to think/deem")*
+* **Category / Domain:** `Cognitive Psychology / Root of Suffering (MN 1 Mūlapariyāya Sutta)`
+* **Doctrinal Definition:** The subtle cognitive act by which an untaught worldling (*puthujjana*) overlays raw experience with illusory notions of an enduring self or personal possession—"identifying **with**, **in**, **from**, or **as 'mine'**"—driven by the three *papañca-dhammas* of **craving (`taṇhā`), conceit (`māna`), and wrong views (`diṭṭhi`)**. In *MN 1*, *maññanā* escalates upward across all twenty-four bases of experience, from earth and water to deities, Nibbāna, and unity.
+* **Canonical Sutta References:** *MN 1* (*Mūlapariyāya Sutta*); *MN 140* (*Dhātuvibhaṅga Sutta* — *maññussavā*, "tides of conceiving"); *SN 35.207* (*Yavakalāpī Sutta*).
+* **Vault Study Notes & Reports:** [[Mulapariyaya Sutta - The Root of All Things, Part 1]], [[M0110 - MN 1 - Mulapariyaya Sutta]], [[M0109 - MN 140 - Dhatuvibhanga Sutta (part 3)]]
+* **Context from the Teachers:** Bhikkhu Bodhi highlights that *maññanā* begins with bare perception (*saññā*) in the worldling before leaping past direct knowing (*abhiññā*) and full understanding (*pariññā*) to fabricate a subject-object rift around every phenomenon.
+* **Related Pāli Terms:** `Papañca`, `Māna`, `Taṇhā`, `Diṭṭhi`, `Puthujjana`, `Abhiññā`, `Pariññā`
+
+---
+
+### Manomayakāya
+*(Skt: Manomayakāya)*
+Tags: #manomayakaya #mind-made-body #abhinna #samadhi #mn-77 #pali-dictionary
+
+* **Primary Translation:** **The Mind-Made Body / Mental Double Projected from Concentration**
+* **Literal Root Meaning:** *Body (`kāya`) fashioned or made of mind (`mano` + `-maya`)*
+* **Category / Domain:** `Higher Knowledges (Aṭṭhavijjā) / Advanced Samādhi Capacities`
+* **Doctrinal Definition:** The second of the eight higher knowledges (*aṭṭhavijjā*, preceding the standard six *abhiññās* in *MN 77* and *DN 2*): from within deep meditative absorption, the yogi projects out of the coarse four-element physical body a complete, subtle, form-bearing replica possessing all limbs and apparent sense faculties—canonically likened to drawing a **reed from its sheath (`isīkā`)**, a **sword from its scabbard (`asi`)**, or a **snake from its slough (`ahi`)**.
+* **Canonical Sutta References:** *MN 77* (Mahāsakuludāyi Sutta, §30); *DN 2* (Sāmaññaphala Sutta); *DN 9* (Poṭṭhapāda Sutta — contrasting acquired selves).
+* **Vault Study Notes & Reports:** [[M0071 - MN 77 - Mahasakuludayi Sutta (part 6)]]
+* **Context from the Teachers:** Bhikkhu Bodhi carefully contrasts *MN 77*'s temporary mind-made double (controlled by the yogi's meditation mind while the physical body sits quietly, before returning) against *DN 9* (*Poṭṭhapāda Sutta*)'s three *attapaṭilābha* ("acquired selves"), where the "mind-made acquired self" refers rather to Brahmā-world rebirth resulting from the *jhānas*; he also notes exegetical overlap with *iddhividha*'s power of multiplying one body into many.
+* **Related Pāli Terms:** `Abhiññā`, `Iddhi`, `Samādhi`, `Jhāna`, `Citta`, `Kāya`
 
 ---
 
@@ -1550,6 +2314,19 @@ Tags: #mukhasatti #speech-ethics #defilement #kalaha #pali-dictionary
 
 ## N
 
+### Na Ca So, Na Ca Añño
+*(Pāli Post-Canonical Formula — Milindapañha)*
+Tags: #na-ca-so-na-ca-anno #anatta #punabbhava #santati #pali-dictionary
+
+* **Primary Translation:** **Neither the Same Nor Another**
+* **Literal Root Meaning:** *Not (na) and (ca) he/the same (so), not (na) and (ca) another (añño)*
+* **Category / Domain:** `Anattā / Continuity & Rebirth / Middle Way`
+* **Doctrinal Definition:** The classical Pāli formula from the *Milindapañha* (Questions of King Milinda) resolving how moral responsibility and rebirth (*punabbhava*) operate without an unchanging, transmigrating soul (*attā/ātman*). The being who arises in the next moment—or the next life—is neither identical (*na ca so*) to the predecessor (avoiding eternalism, *sassatavāda*) nor a completely unrelated stranger (*na ca añño*, avoiding annihilationism, *ucchedavāda*), but the causal continuation of a dynamic stream of conditions (*santati*), like milk turning into curds or one flame lighting another.
+* **Context from the Teachers:** Cited in Pāli by Alan Watts (*Out of Your Mind*, Session 11: *The Nature of Change*) alongside the metaphors of a whirlpool in a stream and a melody replayed on consecutive days to show how Buddhism affirms rhythmic continuity across moments and lifetimes without positing a fixed ego-entity.
+* **Related Pāli Terms:** `Anattā`, `Anicca`, `Punabbhava`, `Paṭiccasamuppāda`, `Santati`
+
+---
+
 ### Nāda
 *(Skt: Nāda)*
 Tags: #n-da #meditation-anchor---thai-forest #pali-dictionary
@@ -1573,6 +2350,21 @@ Tags: #nanattasanna #upakkilesa #samadhi #sanna #pali-dictionary
 * **Doctrinal Definition:** The tenth subtle mental corruption (upakkilesa) of samādhi in the *Upakkilesa Sutta* (MN 128). The fragmentation of the perceptual field into diverse, disparate objects—shifting among various thoughts, memories, bodily sensations, internal sounds, and varied visual forms. Because concentration requires mental unification (*ekaggatā*), multiplicity scatters attention and extinguishes meditative radiance.
 * **Context from the Teachers:** When the mind cannot rest in singular simplicity, it entertains itself with a stream of varied impressions. Ajahn Chah likened this to a monkey jumping through branches; liberation requires gathering awareness into a single focal point (*ekodibhāva*).
 * **Related Pāli Terms:** `Upakkilesa`, `Ekaggatā`, `Ekodibhāva`, `Papañca`, `Saññā`
+
+---
+
+### Nandīrāga
+*(Skt: Nandīrāga)*
+Tags: #nandiraga #tanha #samyojana #mn-146 #pali-dictionary
+
+* **Primary Translation:** **Delight and Lust / Passionate Relishing**
+* **Literal Root Meaning:** *Joyful delight or relishing (`nandī`) joined with lust, passion, or clinging desire (`rāga`)*
+* **Category / Domain:** `Craving & Fetters / Insight Liberation`
+* **Doctrinal Definition:** The subtle affective bond that binds consciousness to conditioned phenomena (*khandhas* and *āyatanas*), even in someone who avoids coarse immorality. In the *Nandakovāda Sutta* (*MN 146*), the Venerable Nandaka compares sensory contact between sense organ, sense object, and consciousness to the skin and flesh of an ox held fast to the inner frame by sinews and tendons: delight and lust (*nandīrāga*) are those inner binding tendons that must be severed with the sharp knife of noble wisdom (*ariyapaññā*), leaving the world experienced cleanly without inner attachment.
+* **Canonical Sutta References:** *MN 146* (Nandakovāda Sutta, §12); *SN 22.5* (Samādhi Sutta); *SN 35.232* (Koṭṭhika Sutta) — *"Whatever delight and lust there is regarding the six sense bases, that is the fetter (*saṃyojana*)."*
+* **Vault Study Notes & Reports:** [[M0099 - MN 146 - Nandakovada Sutta (part 2)]]
+* **Context from the Teachers:** Bhikkhu Bodhi (*Majjhima Nikāya Course*, `M0099`) stresses that *nandīrāga*—literally "delight and lust"—captures the sticky emotional fascination by which the mind fuses onto pleasant sense objects, and that liberating insight works not by suppressing sense faculties or hating objects, but by cutting this exact tendon of *nandīrāga* in the middle.
+* **Related Pāli Terms:** `Taṇhā`, `Saṃyojana`, `Upādāna`, `Chandarāga`, `Ariyapaññā`, `Virāga`
 
 ---
 
@@ -1603,6 +2395,19 @@ Tags: #nibbida #transcendent-dependent-origination #insight #wisdom #pali-dictio
 
 ---
 
+### Nigaṇṭha
+*(Skt: Nirgrantha)*
+Tags: #nigantha #jainism #nigantha-nataputta #pali-dictionary
+
+* **Primary Translation:** **Fetter-Free / Knotless Ascetic (Jain Renunciant)**
+* **Literal Root Meaning:** *Without (ni / nis) knots or shackles (gantha — Skt. grantha)*
+* **Category / Domain:** `Comparative Indian Traditions / Vinaya & Sutta Context`
+* **Doctrinal Definition:** The classical Pāli designation for followers of Jainism—especially its 24th *Tīrthaṅkara* ("ford-maker"), Vardhamāna Mahāvīra, known in the Nikāyas as **Nigaṇṭha Nātaputta** ("the knotless one of the Nāta clan"). Although the Jains claimed freedom from inner knots via severe bodily austerity (*tapas*), non-injury (*ahiṁsā*), and threefold restraint (*saṁvara*) intended to wear away past karma (*nijjarā*), the Buddha systematically contrasted their physical karma model with mental intention (*cetanā*).
+* **Context from the Teachers:** In *MN 104* (*Sāmagāma Sutta*), Bhikkhu Bodhi notes Mahāvīra's historic lineage after the 23rd *Tīrthaṅkara* Pārśva, explains "ford-maker" (*tīrthaṅkara*) across the stream of *saṁsāra*, and contrasts canonical accounts of strife after Mahāvīra's death at Pāvā against Jainism's actual 200-year unity before splitting into *Digambara* ("sky-clad") and *Śvetāmbara* sects.
+* **Related Pāli Terms:** `Gantha`, `Tīrthaṅkara`, `Samaṇa`, `Kamma`, `Ahiṁsā`
+
+---
+
 ### Nikkaṇṭaka
 *(Skt: Niṣkaṇṭaka)*
 Tags: #nikka-aka #liberation #arahant #pali-dictionary
@@ -1628,6 +2433,21 @@ Tags: #nirodha #third-noble-truth #pali-dictionary
 * **Vault Study Notes & Reports:** [[Universal_Truth_2_Dukkha_The_Architecture_of_Stress_and_Unsatisfactoriness|Universal Truth 2: Dukkha — Architecture of Stress]]
 * **Context from the Teachers:** Ajahn Sumedho: 'When craving ceases, right there in that cessation is peace, and that is Nirodha.'
 * **Related Pāli Terms:** `Ariyasacca`, `Nibbāna`, `Taṇhā`, `Vāgā`, `Cāga`
+
+---
+
+### Nissaraṇa
+*(Skt: Niḥsaraṇa)*
+Tags: #nissarana #escape #renunciation #nibbana #mn13 #pali-dictionary
+
+* **Primary Translation:** **Escape / Emancipation / Transcendence**
+* **Literal Root Meaning:** *Going forth out of (niḥ-sarati), deliverance, or release from bondage*
+* **Category / Domain:** `Liberation / Four Noble Truths / Insight Triad (Assāda–Ādīnava–Nissaraṇa)`
+* **Doctrinal Definition:** The third member of the canonical contemplative triad alongside gratification (*assāda*) and danger (*ādīnava*). In MN 13 (*Mahādukkhakkhandha Sutta*), MN 14 (*Cūḷadukkhakkhandha Sutta*), and the *Saṁyutta Nikāya*, *nissaraṇa* denotes the complete removal and abandonment of desire and lust (*chandarāga-vinaya, chandarāga-pahāna*) toward sense pleasures (*kāma*), materiality (*rūpa*), and feelings (*vedanā*). Rather than physical flight or mere suppression, true *nissaraṇa* is inner disenchantment and freedom culminating in *Nibbāna*.
+* **Canonical Sutta References:** *MN 13* (*Mahādukkhakkhandha Sutta*); *MN 14* (*Cūḷadukkhakkhandha Sutta*); *MN 75* (*Māgaṇḍiya Sutta*); *AN 3.103* (*Pubbeva Sambodhasutta*).
+* **Vault Study Notes & Reports:** Bhikkhu Bodhi — *Majjhima Nikāya Course* (MN 13 & MN 75 Expositions on Gratification, Danger & Escape)
+* **Context from the Teachers:** Bhikkhu Bodhi emphasizes the pedagogical sequence linking the three terms: until one clearly observes both the genuine allure (*assāda*) and the deep peril (*ādīnava*) of sense pleasures and aggregates, one neither seeks nor realizes their genuine escape (*nissaraṇa*).
+* **Related Pāli Terms:** `Assāda`, `Ādīnava`, `Virāga`, `Nirodha`, `Nekkhamma`, `Nibbāna`
 
 ---
 
@@ -1736,6 +2556,21 @@ Tags: #paccuppanna-dhamma #present-moment #immediacy #bhaddekaratta #sanditthiko
 
 ---
 
+### Pahāna
+*(Skt: Prahāṇa)*
+Tags: #pahana #abandoning #relinquishment #sabbasava-sutta #mn-2 #dassana #bhavana #pali-dictionary
+
+* **Primary Translation:** **Abandoning / Relinquishment / Putting Away / Letting Go**
+* **Literal Root Meaning:** *From pa + hā ('to leave behind, forsake, relinquish, give up, eradicate').*
+* **Category / Domain:** `Contemplative Path / Defilement Elimination / Sutta Taxonomy`
+* **Doctrinal Definition:** In canonical Buddhist psychology, *pahāna* denotes the systematic abandoning and removal of unwholesome states, mental taints (*āsava*), fetters (*saṃyojana*), and latent tendencies (*anusaya*). In *MN 2* (*Sabbāsava Sutta*), the Buddha outlines **seven methods of abandoning**: (1) by seeing (*dassana*, supramundane insight at Stream-Entry), (2) by restraining the sense faculties (*saṃvara*), (3) by using requisites wisely (*paṭisevana*), (4) by patiently enduring hardship (*adhivāsana*), (5) by avoiding dangers (*parivajjana*), (6) by removing unwholesome thoughts (*vinodana*), and (7) by developing the seven enlightenment factors (*bhāvanā*). The five middle methods contain and weaken taints, while *dassana* and *bhāvanā* permanently destroy them (*khaya*).
+* **Canonical Sutta References:** *MN 2* (*Sabbāsava Sutta*); *AN 4.28* (*Ariyavaṃsa Sutta*); *SN 45.158* (*Samyojana-pahāna*).
+* **Vault Study Notes & Reports:** [[M0045 - MN 2 - Sabbasava Sutta - Eliminating all taints]]
+* **Context from the Teachers:** In Lecture 46 (*MN 2* Part 1), Bhikkhu Bodhi highlights that *pahāna* spans a spectrum broader than simple elimination—encompassing both everyday restraint (*saṃvara*) that creates conditions for insight and irrevocable eradication (*khaya*) accomplished via the Eye of Dhamma (*dassana* / *sotāpatti*) and mature path development (*bhāvanā*).
+* **Related Pāli Terms:** `Pahānārāma`, `Āsava`, `Saṃvara`, `Dassana`, `Bhāvanā`, `Khaya`, `Cāga`
+
+---
+
 ### Pahānārāma
 *(Skt: Prahāṇārāma)*
 Tags: #pahanarama #pahanarato #letting-go #abandoning-defilements #pali-dictionary
@@ -1775,6 +2610,20 @@ Tags: #pa #three-trainings---core-virtue #pali-dictionary
 * **Canonical Sutta References:** *MN 43* (Mahāvedalla Sutta); *SN 48.10* (Indriya-vibhaṅga Sutta); *AN 4.163* — Liberating discernment and insight.
 * **Context from the Teachers:** Divided into: (1) Cintāmayā-paññā (wisdom from reflection), (2) Sutamayā-paññā (wisdom from hearing/study), (3) Bhāvanāmayā-paññā (wisdom born of direct meditative insight).
 * **Related Pāli Terms:** `Vipassanā`, `Sīla`, `Samādhi`, `Vijjā`, `Pāramī`
+
+---
+
+### Paññāvimutta
+*(Skt: Prajñāvimukta)*
+Tags: #pannavimutta #arahant #liberation-by-wisdom #soteriology #pali-dictionary
+
+* **Primary Translation:** **Liberated by Wisdom / Released Through Discernment**
+* **Literal Root Meaning:** *Released, emancipated, or liberated (vimutta) through penetrating wisdom (paññā).*
+* **Category / Domain:** `Types of Noble Persons / Awakening & Jhāna Typology`
+* **Doctrinal Definition:** One of the seven classical types of noble disciples (*ariya-puggalā*, e.g., `MN 70` *Kīṭāgiri Sutta*) and contrasted directly with *ubhatobhāgavimutta* ('liberated in both ways'). A *paññāvimutta* arahant has completely eradicated all mental taints (*āsavā*) through direct liberating insight into the Dhamma without having mastered all eight meditative attainments (specifically lacking the four formless attainments and the cessation of perception and feeling, *saññāvedayitanirodha*). Thus liberation rests squarely on destroying ignorance and craving through wisdom (*paññā*), whether attained after mastering only the first four *jhānas* or as a dry-insight (*sukkhavipassaka*) practitioner.
+* **Canonical Sutta References:** *MN 70* (Kīṭāgiri Sutta); *SN 12.70* (Susīma Sutta); *DN 15* (Mahānidāna Sutta).
+* **Context from the Teachers:** Highlighted by Bhikkhu Bodhi in his lectures on `MN 77` (*Mahāsakuludāyi Sutta*) and `MN 70`: while formless attainments (*arūpa-samāpatti*) and *nirodha-samāpatti* adorn an *ubhatobhāgavimutta*, they are not indispensable prerequisites for full arahantship, which belongs equally to the *paññāvimutta*.
+* **Related Pāli Terms:** `Ubhatobhāgavimutta`, `Paññā`, `Āsavakkhaye Ñāṇa`, `Saññāvedayitanirodha`, `Vimokkha`
 
 ---
 
@@ -1834,6 +2683,21 @@ Tags: #parinneyya #four-noble-truths #dukkha #sutta-study #pali-dictionary
 
 ---
 
+### Paritassanā
+*(Skt: Paritrāsa / Paritasyanā)*
+Tags: #paritassana #agitation #anguish #anatta #upadhi #mn-22 #pali-dictionary
+
+* **Primary Translation:** **Agitation / Anxiety / Anguish / Trepedation Over Non-Existence**
+* **Literal Root Meaning:** *Trembling, agitation, distress, longing anxiety (pari + √tas: to thirst/tremble in panic around loss).*
+* **Category / Domain:** `Contemplative Psychology / Non-Self (Anattā) / MN 22`
+* **Doctrinal Definition:** Emotional turmoil, trembling anxiety, or existential panic sparked when craving collides with the impermanence and unfindability (*anupalabbhamāna*) of phenomena. In *MN 22* (*Alagaddūpama Sutta*, §§18–21), the Buddha analyzes *paritassanā* along two axes: **external agitation** (*grieving over vanished wealth/possessions or burning in frustration over unattained desires*) and **internal agitation** (*an eternalist panicking upon hearing Nibbāna described as the relinquishment of all `upadhi` / "assets": "Then I shall be annihilated, I shall perish!"*). The liberated *ariyasāvaka* sees through self-view and becomes utterly unagitated (*aparitassanā*).
+* **Canonical Sutta References:** *MN 22* (*Alagaddūpama Sutta*, §§18–21); *SN 22.7* (*Upādāparitassanā Sutta* — *Agitation Through Clinging*).
+* **Vault Study Notes & Reports:** [[M0087 - MN 22 - Alagaddupama Sutta (part 3)]]
+* **Context from the Teachers:** In *MN 22* Lecture 87, Bhikkhu Bodhi notes that while "agitation" translates *paritassanā* canonically, **"anguish" or "distress"** even better conveys the heartbreak over vanishing external possessions and existential dread over releasing a reified self.
+* **Related Pāli Terms:** `Upadhi`, `Taṇhā`, `Anattā`, `Sakkāyadiṭṭhi`, `Ucchedadiṭṭhi`
+
+---
+
 ### Paritta (Psychological Capacity)
 *(Skt: Parītta)*
 Tags: #paritta #small-cup-mind #constriction #psychology #lonaphala-sutta #pali-dictionary
@@ -1890,6 +2754,21 @@ Tags: #pa-iccasamupp-da #core-doctrine---philosophy #pali-dictionary
 
 ---
 
+### Phassa
+*(Skt: Sparśa)*
+Tags: #phassa #contact #dependent-origination #sense-doors #chachakka-sutta #pali-dictionary
+
+* **Primary Translation:** **Contact / Sensory Impression / Convergence of Consciousness, Organ, and Object**
+* **Literal Root Meaning:** *Touch, tactile stroke (originally physical touch, metaphorically extended across all six sense doors as `tiṇṇaṃ saṅgati phasso` — the coming together of the three)*
+* **Category / Domain:** `Dependent Origination / Abhidhamma Universal Cetasika / Six Sense Doors`
+* **Doctrinal Definition:** One of the seven universal mental factors (*sabbacittasādhāraṇa cetasika*) present in every moment of consciousness, defined canonically (*MN 18*, *MN 148*) as **the convergence (*saṅgati*) of three conditions**: an intact internal sense base (*ajjhattikāyatana*), a corresponding external sense object (*bāhirāyatana*), and the specific class of sense consciousness (*viññāṇa*). Crucially, *phassa* is not like baking ingredients thrown simultaneously into a bowl; it is the swift experiential meeting of consciousness with its object *through* a sense door (*dvāra*), immediately igniting feeling (*vedanā*), perception (*saññā*), and volitional formations (*cetanā*). Because feeling and conceptualization flood into awareness right behind it, *phassa* itself easily passes unnoticed—yet it is the indispensable gatekeeper without which no feeling, craving (*taṇhā*), or *kamma* can arise. Within Dependent Origination (*paṭiccasamuppāda*), *saḷāyatana* conditions *phassa* (sixth link), which conditions *vedanā* (seventh link); likewise *phassāhāra* (contact-nutriment) serves as the second of the Four Nutriments feeding emotional experience.
+* **Canonical Sutta References:** *MN 148* (*Chachakka Sutta* §7); *MN 18* (*Madhupiṇḍika Sutta* — *"tiṇṇaṃ saṅgati phasso"*); *MN 9* (*Sammādiṭṭhi Sutta* on *phassāhāra*); *SN 12.2* (*Vibhaṅga Sutta*); *DN 15* (*Mahānidāna Sutta* — *adhivacana-samphassa* vs. *paṭigha-samphassa*).
+* **Vault Study Notes & Reports:** [[M0074 - MN 9 - Sammaditthi Sutta (part 3)]]; [[M0096 - MN 148 - Chachakka Sutta (part 2)]]
+* **Context from the Teachers:** In Lecture 96 (*MN 148*), Bhikkhu Bodhi compares *phassa* to the overlooked doorman at a luxury celebrity hotel—invisible alongside movie stars (*saññā*, *vedanā*, and *cetanā*), yet actually functioning like the high-security **American Embassy buzzer guard** without whose press nobody enters the building at all.
+* **Related Pāli Terms:** `Āyatana`, `Dvāra`, `Viññāṇa`, `Vedanā`, `Saññā`, `Āhāra`, `Paṭiccasamuppāda`
+
+---
+
 ### Phū Rū
 *(Pāli equivalent: Jānaka / Buddho; Thai: ผู้รู้)*
 Tags: #phu-ru #the-one-who-knows #knower #buddho #thai-forest-tradition #citta #pali-dictionary
@@ -1943,6 +2822,21 @@ Tags: #pu--a #ethics---practice #pali-dictionary
 * **Doctrinal Definition:** The positive spiritual power and beneficial karmic energy generated through acts of generosity (dāna), ethical conduct (sīla), and mental cultivation/meditation (bhāvanā). Puñña purifies the mind, protects the practitioner, and creates favorable conditions for awakening.
 * **Context from the Teachers:** Often shared with ancestors, departed relatives, and all living beings at the close of chanting and meditation (Pattidāna / Sharing Merit).
 * **Related Pāli Terms:** `Kusala`, `Dāna`, `Sīla`, `Bhāvanā`, `Kamma`
+
+---
+
+### Puthujjana
+*(Contrasted with: Ariyasāvaka, Sekha, Arahant; Skt: Pṛthagjana)*
+Tags: #puthujjana #worldling #conditioned-perception #vipallasa #pali-dictionary
+
+* **Primary Translation:** **Ordinary Uninstructed Worldling / One of the Manyfolk**
+* **Literal Root Meaning:** *Individual among the multitude (puthu, manifold/numerous + jana, person/born)*
+* **Category / Domain:** `Spiritual Psychology / Cognitive & Soteriological Classification`
+* **Doctrinal Definition:** An ordinary person who has not yet penetrated the Four Noble Truths or entered the noble path (*stream-entry* / *sotāpatti*). In the classic *Mūlapariyāya Sutta* (*MN 1*) formula (*assutavā puthujjano*), the uninstructed worldling lacks regard for the noble ones, perceives experience superficially through the Four Distortions (*vipallāsa*) driven by latent tendencies (*anusaya*), conceives ego-identifications (*maññanā*: *"I am"*, *"mine"*), and delights in conditioned phenomena. Distinction is sometimes made between an *andha-puthujjana* (blind worldling indifferent to Dhamma) and a *kalyāṇa-puthujjana* (virtuous worldling actively studying and cultivating the path).
+* **Canonical Sutta References:** *MN 1* (Mūlapariyāya Sutta); *MN 2* (Sabbāsava Sutta); *MN 44* (Cūḷavedalla Sutta).
+* **Vault Study Notes & Reports:** [[Mulapariyaya Sutta - The Root of All Things, Part 1|Bhikkhu Bodhi: Mūlapariyāya Sutta, Part 1]]
+* **Context from the Teachers:** In Lecture 1 on *MN 1* (`2000-03-03`), Bhikkhu Bodhi places *puthujjana* first among the four cognitive archetypes (*puthujjana, sekha, arahant, Tathāgata*), showing how latent lust, hatred, and delusion infiltrate even bare sensory registration before deliberate reflection occurs.
+* **Related Pāli Terms:** `Viparīta-saññā (Vipallāsa)`, `Anusaya`, `Sakkāya-diṭṭhi`, `Sekha`, `Arahant`
 
 ---
 
@@ -2009,6 +2903,21 @@ Tags: #sacca #core-virtue---p-ram #pali-dictionary
 
 ---
 
+### Saccānurakkhaṇā
+*(Skt: Satyānurakṣaṇā)*
+Tags: #saccanurakkhana #epistemology #mn-95 #canki-sutta #truth #pali-dictionary
+
+* **Primary Translation:** **Preservation of Truth / Safeguarding Truthfulness**
+* **Literal Root Meaning:** *Truth (sacca) + guarding, preserving, protecting without overclaiming (anurakkhaṇā)*
+* **Category / Domain:** `Epistemology / Intellectual Honesty / Stages Toward Awakening`
+* **Doctrinal Definition:** The first of three progressive stages in relating honestly to truth taught in the *Caṅkī Sutta* (MN 95): stating one's confidence in faith, personal preference, unbroken oral tradition, reasoned deduction, or reflective pondering accurately as *"This is my faith / tradition / reflection"*—without making the dogmatic leap *"Only this is true, anything else is wrong!"* Because any of those five sources can produce twofold results (matching either truth or error), preserving truth (*saccānurakkhaṇā*) serves as the essential ethical safeguard before direct **Discovery of Truth (*saccānubodha*)** as a noble trainee (*sekha*) and **Final Arrival at Truth (*saccānuppatti*)** as an *arahant*.
+* **Canonical Sutta References:** *MN 95* (*Caṅkī Sutta* — dialogue between the Buddha and sixteen-year-old Vedic prodigy Kāpaṭhika at Opasāda's *Devavana* grove, incorporating the Line of Blind Men [*andhaveṇī*] simile).
+* **Vault Study Notes & Reports:** [[M0010 - MN 95 - Canki Sutta - Faith, practice, and attainment|M0010 — MN 95: Caṅkī Sutta (Part 1)]] • [[M0011 - MN 95 - Canki Sutta (continued)|M0011 — MN 95 (Continued)]]
+* **Context from the Teachers:** Bhikkhu Bodhi underscores that Buddhism neither cynically dismisses sacred tradition nor sanctifies sectarian absolutism: *saccānurakkhaṇā* honors faith and scriptural lineage at their rightful epistemic boundary while keeping the door open to direct inner verification (*dhammanijjhānakkhanti* -> *saccānubodha*).
+* **Related Pāli Terms:** `Sacca`, `Apaṇṇaka`, `Vīmaṁsaka`, `Saddhā`, `Dhammanijjhānakkhanti`
+
+---
+
 ### Sacchikātabba
 *(Skt: Sākṣātkartavya)*
 Tags: #sacchikatabba #four-noble-truths #nirodha #nibbana #realization #pali-dictionary
@@ -2024,6 +2933,21 @@ Tags: #sacchikatabba #four-noble-truths #nirodha #nibbana #realization #pali-dic
 
 ---
 
+### Sacchikiriyā
+*(Skt: Sākṣātkriyā)*
+Tags: #sacchikiriya #nibbana #wisdom #mn-149 #pali-dictionary
+
+* **Primary Translation:** **Direct Personal Realization / Eyewitness Verification**
+* **Literal Root Meaning:** *Making visible before one's own eyes (`sacchi` / `sa-akkhi` + `kiriyā`, action of making evident)*
+* **Category / Domain:** `Nibbāna Realization / Four Noble Truths / Supramundane Wisdom`
+* **Doctrinal Definition:** The unmediated experiential realization of the Unconditioned (*Asaṅkhata-dhātu* / *Nibbāna*) and true knowledge and deliverance (*vijjā-vimutti*). Unlike *pariññā* (full understanding), which develops incrementally by investigating the specific nature and universal marks of the conditioned five aggregates, *sacchikiriyā* is not built up piecemeal: once full understanding reaches completion and the aggregates fall away, *Nibbāna*—the unborn, unchanging, deathless—directly presents itself before the awakened mind's eye.
+* **Canonical Sutta References:** *MN 149* (Mahāsaḷāyatanika Sutta, §11); *SN 56.11* (Dhammacakkappavattana Sutta).
+* **Vault Study Notes & Reports:** [[M0100 - MN 149 - Mahasalayatanika Sutta]]
+* **Context from the Teachers:** In *MN 149* (`M0100`), Bhikkhu Bodhi unpacks the etymology of *sacchikiriyā* ("making visible with one's own eyes") in direct contrast to *pariññā*, underscoring why *Nibbāna* is never an incremental object of insight knowledge, but an immediate breakthrough of liberation (*vijjā-vimutti*) when conditioned formations subside.
+* **Related Pāli Terms:** `Sacchikātabba`, `Pariññā`, `Vijjā`, `Vimutti`, `Nibbāna`, `Nirodha`
+
+---
+
 ### Saddhā
 *(Skt: Śraddhā)*
 Tags: #saddh #five-spiritual-faculties--indriya #pali-dictionary
@@ -2034,6 +2958,21 @@ Tags: #saddh #five-spiritual-faculties--indriya #pali-dictionary
 * **Doctrinal Definition:** Serene trust, heart-confidence, and reasoned faith in the Buddha, the Dhamma, the Saṅgha, and one's own capacity for awakening. Distinct from blind belief; saddhā is grounded in personal verification through practice.
 * **Context from the Teachers:** Paired with Paññā (wisdom) in the Five Spiritual Faculties to prevent faith from turning into superstition.
 * **Related Pāli Terms:** `Indriya`, `Bala`, `Paññā`, `Viriya`, `Bhakti`
+
+---
+
+### Saddhānusārī & Dhammānusārī
+*(Skt: Śraddhānusārin & Dharmānusārin)*
+Tags: #saddhanusari #dhammanusari #noble-ones #stream-entry #ariya-puggala #pali-dictionary
+
+* **Primary Translation:** **Faith-Follower & Dhamma-Follower (Practitioners Entering the Stream)**
+* **Literal Root Meaning:** *One following by confidence/faith (saddhā-anusārī) & one following by investigative wisdom/teachings (dhamma-anusārī)*
+* **Category / Domain:** `Ariya-puggala / Noble Path / Sotāpatti-magga`
+* **Doctrinal Definition:** The two foundational types of noble trainees (*sekha*) practicing on the path to stream-entry (*sotāpatti-magga*), distinguished in *MN 70* (*Kīṭāgiri Sutta*) and *SN 25* (*Okkantasaṁyutta*). Both possess the five spiritual faculties (*saddhā*, *viriya*, *sati*, *samādhi*, *paññā*), have stepped beyond the state of an ordinary worldling (*puthujjana*), and cannot pass away without realizing the fruit of stream-entry (*sotāpatti-phala*). The *saddhānusārī* leads predominantly through strong confidence and devotion toward the Tathāgata, while the *dhammānusārī* leads through penetrating analytical wisdom and reflective discernment into impermanence and *anattā*.
+* **Canonical Sutta References:** *MN 70* (*Kīṭāgiri Sutta* — seven noble persons); *MN 22* (*Alagaddūpama Sutta*); *SN 25.1–10* (*Okkantasaṁyutta*).
+* **Vault Study Notes & Reports:** Bhikkhu Bodhi — *Majjhima Nikāya Course* (Noble Persons & *Kīṭāgiri Sutta* Typology)
+* **Context from the Teachers:** Bhikkhu Bodhi clarifies how the *saddhānusārī* becomes a *saddhāvimutta* (liberated by faith) and *dhammānusārī* becomes a *diṭṭhippatta* (attained to right view) once they directly realize the four noble truths at stream-entry.
+* **Related Pāli Terms:** `Saddhā`, `Sotāpanna`, `Ariya-puggala`, `Diṭṭhippatta`, `Saddhāvimutta`, `Paññā`
 
 ---
 
@@ -2082,6 +3021,21 @@ Tags: #salla #sallatha-sutta #vedana #dukkha #first-arrow #second-arrow #two-arr
 
 ---
 
+### Sallekha
+*(Skt: Saṁlekha)*
+Tags: #sallekha #effacement #sila #character-purification #pali-dictionary
+
+* **Primary Translation:** **Effacement / Gradual Erasure & Erosion of Defilements**
+* **Literal Root Meaning:** *Scratching down / rubbing away / thinning out (saṁ + √likh, to scrape or plane smooth)* — wearing down unwholesome habits like sanding rough wood
+* **Category / Domain:** `Ethical Training, Character Transformation & Contemplative Discipline`
+* **Doctrinal Definition:** The active, deliberate erosion of ingrained unwholesome mental and behavioral tendencies—central theme of `MN 8` (*Sallekha Sutta*). Unlike *jhānas* (`sukhavihāra`, pleasant abidings) or formless attainments (`santavihāra`, peaceful abidings), which merely quiet defilements temporarily, true *sallekha* uproots subtle character blind spots across **44 specific qualities** spun through five modes: practice resolve (*'others will be cruel; we shall not be cruel here'*), mental inclination (*cittuppāda*), avoidance (*parikkamana*), upward vs. downward trajectory (*uparibhāva*), and final extinguishing (*parinibbāna*).
+* **Canonical Sutta References:** *MN 8* (*Sallekha Sutta* — Discourse on Effacement); Chinese *Madhyama Āgama* parallel rendered *xiānsǔn* ('gradual reducing/damaging').
+* **Vault Study Notes & Reports:** [[M0042 - MN 8 - Sallekha Sutta - Erasing defilements|M0042 — MN 8: Sallekha Sutta (Part 1)]] • [[M0043 - MN 8 - Sallekha Sutta - Erasing defilements (part 2)|M0043 — MN 8: Sallekha Sutta (Part 2)]]
+* **Context from the Teachers:** Bhikkhu Bodhi notes that Ven. Ñāṇamoli's English word *'effacement'* is archaic enough that even he had to look it up, preferring *gradual erasure, removal, or erosion*. Drawing on Ven. Nyanaponika Mahāthera, Bodhi emphasizes maintaining ethical determination *'without casting sideways glances at the behavior of others.'*
+* **Related Pāli Terms:** `Adhimāna`, `Upakkilesa`, `Hiri & Ottappa`, `Sīla`, `Kalyāṇa-mittatā`
+
+---
+
 ### Samādhi
 *(Skt: Samādhi)*
 Tags: #sam-dhi #three-trainings---core-practice #pali-dictionary
@@ -2123,6 +3077,21 @@ Tags: #sama-a #spiritual-life #pali-dictionary
 
 ---
 
+### Samannāhāra
+*(Verb: Samannāharati; Skt: Samanvāhāra)*
+Tags: #samannahara #consciousness #six-sense-bases #mn-28 #pali-dictionary
+
+* **Primary Translation:** **Conscious Engagement / Advertence / Active Attention**
+* **Literal Root Meaning:** *Bringing together completely, directing or turning the mind toward an object (*saṁ + anu + ā + √har*)*
+* **Category / Domain:** `Cognition & Perception / Six Sense Bases`
+* **Doctrinal Definition:** The decisive third prerequisite required for any class of sensory or mental consciousness (*viññāṇa*) to manifest, alongside (1) an unimpaired internal sense faculty (*ajjhattika āyatana*) and (2) external sense objects entering its receptive range (*āpātha*). Without this intentional advertence or turning of attention, sense-data physically impinge without producing conscious awareness—functioning at the mind-base like unregistered "subconscious" impressions until heightened mindfulness renders them accessible.
+* **Canonical Sutta References:** *MN 28* (*Mahāhatthipadopama Sutta*, §§27–38).
+* **Vault Study Notes & Reports:** [[M0103 - MN 28 - Maha Hatthipadopama Sutta (part 3)]]
+* **Context from the Teachers:** In *MN 28* (`M0103`), Bhikkhu Bodhi illustrates lacking *samannāhāra* by sitting deeply engrossed in a piece of music so that a close friend passes right across one's open visual field unseen, and highlights the mind-base middle clause (*mind intact + mind-objects in range, yet no samannāhāra*) as describing subliminal mental processing 2,500 years before Freud.
+* **Related Pāli Terms:** `Manasikāra`, `Viññāṇa`, `Āyatana`, `Phassa`, `Sati`
+
+---
+
 ### Samatha
 *(Skt: Śamatha)*
 Tags: #samatha #meditation #pali-dictionary
@@ -2135,6 +3104,21 @@ Tags: #samatha #meditation #pali-dictionary
 * **Vault Study Notes & Reports:** [[Concentration_In_Buddhist_Lists|Concentration In Buddhist Lists Report]]
 * **Context from the Teachers:** Paired with Vipassanā (insight). Ajahn Amaro compares samatha and vipassanā to the two wings of a bird: serenity stabilizes the mind, while insight cuts through delusion.
 * **Related Pāli Terms:** `Vipassanā`, `Samādhi`, `Jhāna`, `Passaddhi`, `Ānāpānasati`
+
+---
+
+### Sammā-Ñāṇa
+*(Skt: Samyag-jñāna)*
+Tags: #samma-nana #right-knowledge #tenfold-path #arahantship #pali-dictionary
+
+* **Primary Translation:** **Right Knowledge / Right Understanding of Liberation**
+* **Literal Root Meaning:** *Complete, harmonious, or right (sammā) + knowing, insight-knowledge (ñāṇa, from √ñā = to know)*
+* **Category / Domain:** `Noble Tenfold Path / Fruition Knowledge / Liberation`
+* **Doctrinal Definition:** The ninth factor of the **Tenfold Path of the Arahant** (*asekha-dasāṅga-samannāgata*, MN 117), arising directly out of *sammā-samādhi* (Right Concentration) and giving rise to *sammā-vimutti* (Right Liberation). While the Noble Eightfold Path defines the training of the *sekha* (learner/trainee), the consummation of the path adds *sammā-ñāṇa* and *sammā-vimutti*. Commentarial traditions (*MN-a* on MN 117) frequently identify *sammā-ñāṇa* specifically with **reviewing knowledge (*paccavekkhaṇa-ñāṇa*)**—knowing with direct certainty which defilements have been abandoned, which remain (none in Arahantship), and that liberation has been realized—as well as the liberating *yathābhūta-ñāṇadassana* ("knowledge and vision of things as they really are") that severs craving.
+* **Canonical Sutta References:** *Mahācattārīsaka Sutta* (MN 117 — distinguishing the eightfold path of the trainee from the tenfold path of the Arahant); *Samaṇamaṇḍikā Sutta* (MN 78); *Micchatta Sutta* (AN 10.103 — right concentration conditions right knowledge, which conditions right liberation); *Visuddhimagga* (reviewing knowledges).
+* **Vault Study Notes & Reports:** [[M0050 - MN 117 - Mahacattarisaka Sutta - The great forty (part 1)|M0050 — MN 117: Mahācattārīsaka Sutta (Part 1)]] • [[M0051 - MN 117 - Mahacattarisaka Sutta - The great forty (part 2)|M0051 — MN 117: Mahācattārīsaka Sutta (Part 2)]]
+* **Context from the Teachers:** Bhikkhu Bodhi highlights that *sammā-ñāṇa* should not be collapsed back into initial *sammā-diṭṭhi* (Right View): Right View launches the path as doctrinal and penetrative orientation, whereas *sammā-ñāṇa* is the mature, direct knowing born at the summit of unified concentration and insight that immediately ushers in unshakeable deliverance (*sammā-vimutti*).
+* **Related Pāli Terms:** `Sammā-Vimutti`, `Sammā-Diṭṭhi`, `Sammā-Samādhi`, `Sekha`, `Asekha`, `Yathābhūta-Ñāṇadassana`
 
 ---
 
@@ -2157,6 +3141,21 @@ Tags: #sammappadhana #four-right-efforts #samma-vayama #bodhipakkhiyadhamma #vir
 
 ---
 
+### Sammā-Vimutti
+*(Skt: Samyag-vimukti)*
+Tags: #samma-vimutti #right-liberation #tenfold-path #arahantship #nibbana #pali-dictionary
+
+* **Primary Translation:** **Right Liberation / Right Deliverance / Complete Release**
+* **Literal Root Meaning:** *Complete, authentic, or right (sammā) + complete unbinding, loosening, or release (vi + √muc = to free, untie)*
+* **Category / Domain:** `Noble Tenfold Path / Fruition / Nibbāna`
+* **Doctrinal Definition:** The tenth and crowning factor of the **Tenfold Path of the Arahant** (*asekha-dasāṅga-samannāgata*, MN 117), arising sequentially from *sammā-ñāṇa* (Right Knowledge) as the unshakeable deliverance of heart and mind from all *āsavas* (cankers/taints) and fetters (*saṁyojana*). Distinct from temporary meditative suppressions (*vikkhambhana*) or sectarian pseudo-liberations (*micchā-vimutti*), *sammā-vimutti* comprises both **liberation of mind (*cetovimutti*)**—total freedom from greed, hatred, and delusion—and **liberation by wisdom (*paññāvimutti*)**, consummated at the Arahant's path and fruition (*khīṇā jāti, vusitaṁ brahmacariyaṁ*).
+* **Canonical Sutta References:** *Mahācattārīsaka Sutta* (MN 117 — where right knowledge gives rise to right liberation); *Samaṇamaṇḍikā Sutta* (MN 78); *Mahāsāropama Sutta* (MN 29 — *akuppā cetovimutti*, unshakeable deliverance of mind as heartwood); *Micchatta Sutta* (AN 10.103); *Vibhaṅga Sutta* / *Magga Saṁyutta* (SN 45).
+* **Vault Study Notes & Reports:** [[M0050 - MN 117 - Mahacattarisaka Sutta - The great forty (part 1)|M0050 — MN 117: Mahācattārīsaka Sutta (Part 1)]] • [[M0051 - MN 117 - Mahacattarisaka Sutta - The great forty (part 2)|M0051 — MN 117: Mahācattārīsaka Sutta (Part 2)]]
+* **Context from the Teachers:** Bhikkhu Bodhi underscores that the Buddha contrasts *sammā-vimutti* with *micchā-vimutti* (wrong liberation—identifying conditioned *jhānas* or formless attainments as final freedom): genuine right liberation requires direct penetration (*sammā-ñāṇa*) that cuts clinging at its root so release is irreversible.
+* **Related Pāli Terms:** `Sammā-Ñāṇa`, `Nibbāna`, `Cetovimutti`, `Paññāvimutti`, `Asekha`, `Asava`
+
+---
+
 ### Sampajañña
 *(Skt: Samprajanya)*
 Tags: #sampaja--a #mindfulness---core-practice #pali-dictionary
@@ -2172,6 +3171,21 @@ Tags: #sampaja--a #mindfulness---core-practice #pali-dictionary
 
 ---
 
+### Samuccheda-Pahāna
+*(Skt: Samuccheda-Prahāṇa)*
+Tags: #samuccheda-pahana #pahana #supramundane #awakening #pali-dictionary
+
+* **Primary Translation:** **Abandoning by Uprooting / Eradication by the Noble Path**
+* **Literal Root Meaning:** *Cutting off completely, severing at the root + giving up/abandoning (sam-uc-chedana + pahāna)*
+* **Category / Domain:** `Awakening / Path Purification (Pahāna)`
+* **Doctrinal Definition:** The third of the five modes of abandoning defilements (*pahāna*). Unlike temporary overcoming through insight practice (*tadaṅga-pahāna*) or mental suppression through absorption (*vikkhambhana-pahāna*), *samuccheda-pahāna* occurs exclusively at the arising of the four supramundane Noble Paths (*ariya-magga*: stream-entry, once-returning, non-returning, and arahantship), where specific fetters (*saṃyojana*) and latent tendencies (*anusaya*) are permanently severed at the root and can never arise again in the mind-stream.
+* **Canonical Sutta References:** *MN 2* (Sabbāsava Sutta — abandoning taints through seeing the Noble Truths); *MN 10* (Satipaṭṭhāna Sutta); *Patisambhidāmagga* (*Ñāṇakathā*); *Visuddhimagga* XIII & XXII
+* **Vault Study Notes & Reports:** [[M0007 - MN 2 - Sabbasava Sutta (part 1)|Sabbasava Sutta (Part 1)]] • [[M0052 - MN 10 - Satipatthana Sutta|Satipatthana Sutta (Part 1)]]
+* **Context from the Teachers:** Bhikkhu Bodhi contrasts *samuccheda-pahāna* with *vikkhambhana-pahāna*: deep samādhi only holds the five hindrances at bay like a heavy stone resting on grass, whereas the supramundane path acts like a sharp mattock that digs out the roots so the weeds of defilement can never sprout again.
+* **Related Pāli Terms:** `Pahāna`, `Tadaṅga-Pahāna`, `Vikkhambhana-Pahāna`, `Paṭippassaddhi-Pahāna`, `Saṁyojana`, `Ariya-Magga`
+
+---
+
 ### Saṁsāra
 *(Skt: Saṃsāra)*
 Tags: #sa-s-ra #cosmology---core-doctrine #pali-dictionary
@@ -2182,6 +3196,19 @@ Tags: #sa-s-ra #cosmology---core-doctrine #pali-dictionary
 * **Doctrinal Definition:** The beginningless cycle of birth, death, and rebirth driven by karma, ignorance (avijjā), and craving (taṇhā). Characterized by inherent instability, suffering (dukkha), and lack of permanent refuge until Nibbāna is attained.
 * **Context from the Teachers:** Ajahn Chah: 'Saṁsāra is not somewhere out there in outer space; it is the wandering mind moving from thought to thought, mood to mood, birth to birth in this very moment.'
 * **Related Pāli Terms:** `Nibbāna`, `Kamma`, `Taṇhā`, `Avijjā`, `Paṭiccasamuppāda`
+
+---
+
+### Saṁvega
+*(Skt: Saṃvega)*
+Tags: #samvega #urgency #spiritual-awakening #pali-dictionary
+
+* **Primary Translation:** **Spiritual Urgency / Shock of Disillusionment / Religious Awakening**
+* **Literal Root Meaning:** *Intense stirring, agitation, trembling, or wave-like surge of impulse (saṁ + √vij / vega)*
+* **Category / Domain:** `Spiritual Practice / Motivation / Awakening`
+* **Doctrinal Definition:** A sober, energizing sense of existential dismay and urgency triggered by confronting aging, sickness, death, and the danger of unskillful states—paired with lucid confidence (*pasāda*) that liberation is possible through Dhamma practice. Far from despair or frantic panic, *saṁvega* shatters complacency with lower achievements and propels one persistently until "done is that which had to be done."
+* **Context from the Teachers:** In *MN 28* (*Mahāhatthipadopama Sutta*), Bhikkhu Bodhi unpacks the root *vega* ("wave-like movement") intensified by *saṁ-*, contrasting complacent worldly calm with Bodhisatta Gotama's encounter with the aged, sick, and dead—and notes that when a monk fails to establish *upekkhā kusala-nissitā* ("wholesome equanimity") under abuse, he arouses *saṁvega* to strive further.
+* **Related Pāli Terms:** `Pasāda`, `Upekkhā`, `Nibbidā`, `Vīriya`, `Appamāda`
 
 ---
 
@@ -2211,6 +3238,21 @@ Tags: #sanditthiko #dhammaguna #dharma-quality #pali-dictionary
 
 ---
 
+### Sandiṭṭhiparāmāsa
+*(Skt: Sandṛṣṭiparāmarśa)*
+Tags: #sanditthiparamasa #clinging-to-views #ditthupadana #dogmatism #pali-dictionary
+
+* **Primary Translation:** **Adherence to One's Own Views / Obstinate Grasping of Opinions**
+* **Literal Root Meaning:** *Stroking, seizing, holding fast (`parāmāsa`) to one's personal opinion or what one has seen (`sandiṭṭhi`)*
+* **Category / Domain:** `Hindrances & Clinging (Upādāna) / Right View (Sammā-Diṭṭhi)`
+* **Doctrinal Definition:** A recurring canonical compound describing rigid, ego-driven attachment to one's own speculative opinions, philosophical positions, or meditative interpretations (*sandiṭṭhiparāmāsī ādhānaggāhī duppaṭinissaggī*—"holding to their own views, obstinate in grasp, relinquishing with difficulty"). Contrasted in *MN 77* and *MN 38* with taking even Right View as a pragmatic raft (`kullūpama`) rather than a personal trophy.
+* **Canonical Sutta References:** *MN 22* (Alagaddūpama Sutta); *MN 38* (Mahātaṇhāsaṅkhaya Sutta); *MN 11* (Cūḷasīhanāda Sutta); *AN 1.132*.
+* **Vault Study Notes & Reports:** [[M0085 - MN 22 - Alagaddupama Sutta]] • [[M0091 - MN 38 - Maha Tanhasankhaya Sutta (part 2)]]
+* **Context from the Teachers:** Bhikkhu Bodhi emphasizes in *MN 22* and *MN 38* that spiritual maturity shows up in non-possessive relationship to view (`appatiṭṭhita`, raft simile): even a bright, purified intellectual understanding becomes a subtle fetter if held with *sandiṭṭhiparāmāsa*—grasped dogmatically as a badge of identity.
+* **Related Pāli Terms:** `Diṭṭhi`, `Diṭṭhupādāna`, `Sammā-Diṭṭhi`, `Idaṃsaccābhinivesa`, `Sīlabbata-parāmāsa`
+
+---
+
 ### Saṅgaṇikā
 *(Skt: Saṅgaṇikā)*
 Tags: #sa-ga-ik #monastic-training #seclusion #pali-dictionary
@@ -2236,6 +3278,21 @@ Tags: #sa-gha #triple-gem #pali-dictionary
 * **Vault Study Notes & Reports: [[Report - The Importance of Sangha - Community, Spiritual Friendship, and the Living Refuge|Report: The Importance of Sangha — Community, Friendship & Refuge]] •** [[Culagosinga_Sutta_MN_31_Living_in_Concord_Blending_Like_Milk_and_Water|Cūḷagosiṅga Sutta MN 31 Study Report]] • [[Kosambiya_Sutta_MN_48_Discourse_at_Kosambi|Kosambiya Sutta MN 48 Study Report]]
 * **Context from the Teachers:** The living continuity of the Buddha's dispensation across 2,600 years.
 * **Related Pāli Terms:** `Buddha`, `Dhamma`, `Bhikkhu`, `Bhikkhunī`, `Ariya-puggala`
+
+---
+
+### Saṅgharāja
+*(Lit: King / Supreme Head of the Saṅgha; Thai: Somdet Phra Sangharāt)*
+Tags: #sangharaja #sangha-governance #vinaya #mn-108 #pali-dictionary
+
+* **Primary Translation:** **Supreme Patriarch / Sovereign Head of the Monastic Order**
+* **Literal Root Meaning:** *Ruler, sovereign, or king (*rāja*) over the assembly (*saṅgha*)*
+* **Category / Domain:** `Monastic Governance / Post-Canonical Institutional History`
+* **Doctrinal Definition:** A post-canonical state-sanctioned administrative title created under Buddhist monarchies (notably in **Thailand** and **Laos**, and historically at periods in **Cambodia**) appointing a single senior elder to oversee national *Saṅgha* administration in structural parallel to royal governance. In early canonical Vinaya—exemplified by Ven. Ānanda's explicit statement in *MN 108* (*Gopakamoggallāna Sutta*)—neither the Buddha nor the *Saṅgha* ever appointed a single lifetime ruler or patriarch; unity rested instead in *Dhamma* and *Vinaya* (*dhamma-paṭisaraṇā*), fortnightly *Uposatha* *Pātimokkha* recitation, and shared reverence for elders embodying the ten confidence-inspiring qualities. By contrast, **Sri Lanka** preserves decentralized *Mahānāyaka Theras* heading separate *nikāyas*, **Burma (Myanmar)** utilizes a collective senior council (*Mahānāyaka*), and even Tibetan Buddhism leaves monastic ordination changes to collective *Saṅgha* consensus.
+* **Canonical Sutta References:** *MN 108* (*Gopakamoggallāna Sutta*); *DN 16* (*Mahāparinibbāna Sutta*).
+* **Vault Study Notes & Reports:** [[M0123 - MN 108 - Gopakamoggallana Sutta - With Gopaka Moggallana]]
+* **Context from the Teachers:** In *MN 108* (`M0123`), Bhikkhu Bodhi traces how decentralized *ācariya*-disciple monasteries slowly acquired centralized monarchy-era *Saṅgharāja* posts, clarifying Ven. Mahākassapa's strictly temporary role as First Council president and recounting the 14th Dalai Lama's **July 2007 Hamburg Conference** statement refusing unilateral authority over *Bhikkhunī* ordination.
+* **Related Pāli Terms:** `Saṅgha`, `Vinaya`, `Pāṭimokkha`, `Uposatha`, `Bhikkhunī`
 
 ---
 
@@ -2279,6 +3336,21 @@ Tags: #sa #five-aggregates--khandha #pali-dictionary
 * **Doctrinal Definition:** The third aggregate. The cognitive faculty that identifies, labels, categorizes, and remembers sensory data (e.g. recognizing 'blue', 'dog', 'danger', 'friend', 'pain').
 * **Context from the Teachers:** Perception is inherently conditioned by past memories and biases. Mindfulness observes how perceptions label experience and avoids getting trapped in distorted perceptions (vipallāsa).
 * **Related Pāli Terms:** `Khandha`, `Vedanā`, `Rūpa`, `Saṅkhāra`, `Viññāṇa`
+
+---
+
+### Saññāvedayitanirodha
+*(Skt: Saṃjñāvedayitanirodha / Also: Nirodha-Samāpatti)*
+Tags: #sannavedayitanirodha #nirodha-samapatti #eighth-liberation #anagami #arahant #mn-77 #pali-dictionary
+
+* **Primary Translation:** **Cessation of Perception and Feeling / Attainment of Cessation**
+* **Literal Root Meaning:** *Stopping or cessation (`nirodha`) of perception (`saññā`) and feeling (`vedayita` / `vedanā`)*
+* **Category / Domain:** `Highest Meditative Attainments / Liberation (Vimokkha) / MN 44 & MN 77`
+* **Doctrinal Definition:** The eighth and apex liberation (`vimokkha`), accessible exclusively to non-returners (*anāgāmis*) and *arahants* who have mastered both the eight meditative attainments (`jhānas` + formless bases) and penetrating insight (*vipassanā*). By alternating deep concentration with insight contemplation step by step up to the sphere of neither-perception-nor-non-perception (`nevasaññānāsaññāyatana`), all mental formations temporarily suspend for a pre-determined duration (up to seven days), after which consciousness gently emerges in reverse order.
+* **Canonical Sutta References:** *MN 44* (Cūḷavedalla Sutta); *MN 77* (Mahāsakuludāyi Sutta, §22); *AN 9.34* (Nibbāna Sutta); *Visuddhimagga* XXIII.
+* **Vault Study Notes & Reports:** [[M0070 - MN 77 - Mahasakuludayi Sutta (part 5)]]
+* **Context from the Teachers:** In *MN 77* Part 5, Bhikkhu Bodhi carefully highlights that pre-set resolves (*adhiṭṭhāna*) can terminate cessation early (*such as summons by the Sangha or impending death*), notes that Venerable Mahākassapa would enter *saññāvedayitanirodha* briefly right before almsround out of compassion so lay donors reaped extraordinary merit, and clarifies why *MN 44* rather than *MN 43* contains the classic gradual-cessation sequence of bodily, verbal, and mental formations.
+* **Related Pāli Terms:** `Nirodha`, `Vimokkha`, `Nevasaññānāsaññāyatana`, `Jhāna`, `Vipassanā`, `Anāgāmī`
 
 ---
 
@@ -2408,6 +3480,36 @@ Tags: #s-la #three-trainings---foundation #pali-dictionary
 
 ---
 
+### Sekha
+*(Skt: Śaikṣa)*
+Tags: #sekha #trainee #learner #noble-eightfold-path #stream-entry #pali-dictionary
+
+* **Primary Translation:** **Trainee / Noble Learner Still in Higher Training**
+* **Literal Root Meaning:** *One undergoing training/discipline (from √sikkh = to train, learn, discipline)*
+* **Category / Domain:** `Noble Persons (Ariya-Puggala) / Path & Fruition / Training`
+* **Doctrinal Definition:** A noble disciple (*ariya-sāvaka*) who has realized at least the path of stream-entry (*sotāpatti-magga*) through the path of non-return (*anāgāmi-magga/phala*), yet has not yet realized final Arahantship (*arahatta-phala*). Possessed of the **Noble Eightfold Path** (*aṭṭhaṅga-samannāgata*), the *sekha* possesses direct unshakeable confidence in the Triple Gem, steadfast *sīla*, and partial eradication of fetters, while still needing higher training (*tisso sikkhā*: higher virtue, higher mind, higher wisdom) until maturing into the **Asekha** (*one beyond training*, adept in the Tenfold Path including *sammā-ñāṇa* and *sammā-vimutti*). Distinct from ordinary worldlings (*puthujjana*).
+* **Canonical Sutta References:** *Sekha Sutta* (MN 53 — Ven. Ānanda expounding the *sekha*'s 15-factor training before the Śākyan hall); *Mahācattārīsaka Sutta* (MN 117 — eightfold trainee vs. tenfold adept); *Sekha Saṁyutta / Indriya Saṁyutta* (SN 48); *AN 7.6* / *Itivuttaka* (the seven qualities/treasures of a *sekha*).
+* **Vault Study Notes & Reports:** [[M0050 - MN 117 - Mahacattarisaka Sutta - The great forty (part 1)|M0050 — MN 117: Mahācattārīsaka Sutta (Part 1)]] • [[M0051 - MN 117 - Mahacattarisaka Sutta (Part 2)|M0051 — MN 117: Mahācattārīsaka Sutta (Part 2)]]
+* **Context from the Teachers:** Bhikkhu Bodhi highlights that even before full Arahantship, a *sekha* already stands securely on the supramundane current—never regressing back into worldling (*puthujjana*) status—and actively balances the Noble Eightfold Path toward its final flowering into *sammā-ñāṇa* and *sammā-vimutti*.
+* **Related Pāli Terms:** `Asekha`, `Puthujjana`, `Sotāpanna`, `Ariya-puggala`, `Sammā-Ñāṇa`, `Sammā-Vimutti`, `Sikkhā`
+
+---
+
+### Sīlabbata-parāmāsa
+*(Skt: Śīlavrata-parāmarśa)*
+Tags: #silabbata-paramasa #fetters #samyojana #sila #stream-entry #pali-dictionary
+
+* **Primary Translation:** **Clinging to Rules, Vows, and Ritual Observances**
+* **Literal Root Meaning:** *Misapprehending / grasping (parāmāsa) after moral conventions, ascetic vows, or rites (sīla-vata)*
+* **Category / Domain:** `Kilesa / Three Lower Fetters (Oram-bhāgiya Saṁyojana)`
+* **Doctrinal Definition:** The third of the ten fetters (*saṁyojana*)—together with personality view (*sakkāya-diṭṭhi*) and skeptical doubt (*vicikicchā*)—completely uprooted upon attaining stream-entry (*sotāpatti*). *Sīlabbata-parāmāsa* is not ethical discipline itself (*sīla*), which remains indispensable throughout the Noble Eightfold Path, but the superstitious or ego-driven belief that external rituals, austere self-mortifications, animal-like vows (such as the dog-duty or ox-duty in MN 57), or mechanical adherence to rules suffice for purification apart from cultivating the Noble Eightfold Path and liberating insight (*paññā*).
+* **Canonical Sutta References:** *MN 2* (*Sabbāsava Sutta*); *MN 6* (*Ākaṅkheyya Sutta*); *MN 57* (*Kukkuravatika Sutta* — Dog-Duty Ascetic).
+* **Vault Study Notes & Reports:** Bhikkhu Bodhi — *Majjhima Nikāya Course* (Stream-Entry, Fetters & MN 6 Ethical Clarity)
+* **Context from the Teachers:** Bhikkhu Bodhi repeatedly warns students not to mistranslate *sīlabbata-parāmāsa* as abandoning moral precepts: a *sotāpanna* observes the five precepts effortlessly; what falls away is the delusion that mere rites or rigid external observances purify the heart independently of wisdom.
+* **Related Pāli Terms:** `Sīla`, `Saṁyojana`, `Sakkāya-diṭṭhi`, `Vicikicchā`, `Sotāpanna`, `Upādāna`
+
+---
+
 ### Sotāpanna
 *(Skt: Srotāpanna)*
 Tags: #sot-panna #stages-of-awakening #pali-dictionary
@@ -2434,6 +3536,19 @@ Tags: #subhanimitta #meditation #hindrances #pali-dictionary
 
 ---
 
+### Sugata
+*(Skt: Sugata)*
+Tags: #sugata #buddha-epithets #itipiso #buddhanussati #pali-dictionary
+
+* **Primary Translation:** **The Well-Gone One / The Sublime One / One Who Fares Well**
+* **Literal Root Meaning:** *Su (well, rightly, auspiciously) + gata (gone, fared, spoken, attained)*
+* **Category / Domain:** `Buddha Epithets / Buddhānussati (Recollection of the Buddha)`
+* **Doctrinal Definition:** A classical epithet in the ninefold *Buddhānussati* formula (*Itipi so Bhagavā...*), analyzed in Pāli commentarial exegesis (*Vism* VII) under three principal senses: (1) having gone in a good/auspicious way (*sobhana-gamana*) to the Deathless (*Nibbāna*) via the Noble Eightfold Path; (2) having gone rightly without relapse (*sammā-gata*), since the defilements eradicated by the noble paths never return; and (3) speaking rightly and beneficially (*sammā-gada*), knowing the proper time for words that are truthful, harmonious, and conducive to liberation.
+* **Canonical Sutta References:** *MN 27* (*Cūḷahatthipadopama Sutta*), *MN 7* (*Vatthūpama Sutta*), *AN 6.10* (*Mahānāma Sutta*), *AN 11.12*, *Vism* VII.33–36.
+* **Related Pāli Terms:** `Tathāgata`, `Lokavidū`, `Bhagavā`, `Araham`, `Buddhānussati`, `Sammā-Sambuddho`
+
+---
+
 ### Sukha
 *(Skt: Sukha)*
 Tags: #sukha #core-experience---jh-na-factor #pali-dictionary
@@ -2448,9 +3563,22 @@ Tags: #sukha #core-experience---jh-na-factor #pali-dictionary
 
 ---
 
----
-
 ## T
+
+### Tadaṅga-Pahāna
+*(Skt: Tadaṅga-prahāṇa / Literally "abandoning by that respective factor")*
+Tags: #tadanga-pahana #pahana #vipassana #factor-substitution #bhikkhu-bodhi #pali-dictionary
+
+* **Primary Translation:** **Abandoning by Substitution of Opposites / Abandoning by the Particular Factor**
+* **Literal Root Meaning:** *From tad ("that") + aṅga ("factor, limb, constituent") + pahāna ("giving up, abandoning")*
+* **Category / Domain:** `Cleansing of Mind (MN 7) / Five Kinds of Abandoning (Pahāna) / Vipassanā & Practical Ethics`
+* **Doctrinal Definition:** The temporary displacement of a specific mental defilement by activating its wholesome opposite—either deliberately on the ethical and contemplative plane (replacing ill will with *mettā*, sensuality with *asubha*, or unwholesome *vitakka* with wholesome thought per *MN 20*) or momentarily on the insight plane (*vipassanā-tadaṅga*), where direct knowledge of impermanence (*anicca*), non-self (*anattā*), and conditionality prevents the latent tendencies from seizing the mind just as darkness yields wherever a lamp is lit. Though deeper than *vikkhambhana* in wisdom, *tadaṅga-pahāna* remains temporary until cut off irrevocably at the supramundane path (*samuccheda-pahāna*).
+* **Canonical Sutta References:** *Paṭisambhidāmagga* (`Pahāna-kathā`); *Visuddhimagga* Ch. XXII; *MN 2* (*Sabbāsava Sutta*); *MN 7* (*Vatthūpama Sutta*); *MN 20* (*Vitakkasaṇṭhāna Sutta*).
+* **Vault Study Notes & Reports:** [[M0007 - MN 2 - Sabbasava Sutta - How to remove the taints]]; [[M0041 - MN 7 - Vatthupama Sutta - The simile of the cloth (continued)]]
+* **Context from the Teachers:** Bhikkhu Bodhi classifies *tadaṅga-pahāna* on his *MN 7* chart as "abandoning by factor substitution": first in daily life by noticing a defilement and consciously substituting a wholesome factor, and again when turning from *samādhi* to *vipassanā*, where moment-by-moment activation of insight keeps defilements from entering the mind.
+* **Related Pāli Terms:** `Pahāna`, `Vikkhambhana-Pahāna`, `Samuccheda-Pahāna`, `Paṭippassaddhi`, `Nissaraṇa`, `Upakkilesa`, `Vipassanā`
+
+---
 
 ### Tādi
 *(Skt: Tādṛś / Tāyin)*
@@ -2482,6 +3610,36 @@ Tags: #ta-h #second-noble-truth---dependent-origination #pali-dictionary
 
 ---
 
+### Tapas
+*(Skt: Tapas)*
+Tags: #tapas #tapassi #asceticism #self-mortification #atapi #middle-way #mn-12 #pali-dictionary
+
+* **Primary Translation:** **Ascetic Heat / Austerity / Self-Mortification (Vedic) / Ardent Energy (Buddhist Transformation)**
+* **Literal Root Meaning:** *Heat, warmth, glow, burning (from the root `tap` = to burn, heat, shine; echoed in `ātāpī`, burning away defilements)*
+* **Category / Domain:** `Historical Indian Asceticism vs. Buddhist Middle Way / Right Effort`
+* **Doctrinal Definition:** In pre-Buddhist Śramaṇa and Brahmanical culture (*tapassī*), *tapas* meant generating inner spiritual heat through bodily self-mortification—fasting, naked exposure, fivefold summer fires (*pañcātapa*), winter frosts, posture vows, and thorn beds—believed to burn past karma or compel cosmic powers. In *MN 12* and *MN 36*, the Bodhisatta carried all four ascetic regimes (*tapassī*, *lūkha*, *jegucchī*, *paviveka*) to human limit and repudiated violent self-affliction (*attakilamathānuyoga*) because pain does not produce liberating wisdom (*paññā*). Buddhism reinterpreted true *tapas* ethically and contemplatively as *ātāpī*—the quiet, balanced ardency of burning away greed, hatred, and delusion through mindfulness and ethics (*Dhp 184*, *Dhp 194*).
+* **Canonical Sutta References:** *MN 12* (Mahāsīhanāda Sutta, §§40–57); *MN 36* (Mahāsaccaka Sutta); *SN 56.11* (Dhammacakkappavattana Sutta); *Dhp 184*.
+* **Vault Study Notes & Reports:** [[M0118 - MN 12 - Mahasihanada Sutta (part 4)]]
+* **Context from the Teachers:** Bhikkhu Bodhi (*MN 12* Part 4) explains how *tapassī* austerity sought psychic command over sun, rain, and seasons through torment, and clarifies why *SN 56.11* separates mortification ("painful, ignoble, unbeneficial"—misguided earnestness) from crude sensual indulgence ("common, worldly") while pointing toward the Middle Way rediscovered beneath the rose-apple tree.
+* **Related Pāli Terms:** `Ātāpī`, `Majjhimā Paṭipadā`, `Attakilamatha`, `Viriya`, `Upekkhā`, `Bodhisatta`
+
+---
+
+### Tathāgata
+*(Skt: Tathāgata / Ch: Rúlái 如來)*
+Tags: #tathagata #buddha-epithets #mn27 #stream-entry #pali-dictionary
+
+* **Primary Translation:** **The Thus-Come One / Thus-Gone One / The Accomplished Awakened One**
+* **Literal Root Meaning:** *From sandhi of tathā ("thus", "such") + āgata ("come") OR tathā + gata ("gone")*
+* **Category / Domain:** `Buddha Epithets / Canonical Lexicon / Commentarial Exegesis (MN 27)`
+* **Doctrinal Definition:** The primary title the Buddha uses when speaking of himself in his cosmic, awakened role rather than as the historical person Gotama. Originally current among diverse ancient Indian contemplative orders to denote a fully realized sage (*whose post-mortem destiny sparked the four unanswered avyākata speculations*), it was adopted into early Buddhism and analyzed by the commentaries across eight derivations (expanded further by Dhammapāla). The two foremost doctrinal meanings are: (1) *tathā-āgata* ("Thus-Come")—arriving at Buddhahood in the same unvarying manner as all past Buddhas by fulfilling the ten *pāramīs*, five great sacrifices, and threefold welfare; and (2) *tathā-gata* ("Thus-Gone")—going to Nibbāna along the same Noble Eightfold Path (*satipaṭṭhāna*, thirty-seven aids to enlightenment) trodden by all Awakened Ones.
+* **Canonical Sutta References:** *MN 27* (*Cūḷahatthipadopama Sutta*, Gradual Training opening formula); *MN 72*; *SN 44*; *Visuddhimagga* Ch. VII (*Buddhānussati*); *Papañcasūdanī*.
+* **Vault Study Notes & Reports:** [[M0028 - MN 27 - Culahatthipadopama Sutta - The gradual training (part 2)]]; [[00 - Master Index - Bhikkhu Bodhi Audio Archives]]
+* **Context from the Teachers:** Bhikkhu Bodhi notes in his *MN 27* lecture that while Mahāyāna tradition and Chinese *rúlái* later interpreted *Tathāgata* metaphysically as "one who comes from Suchness (*tathatā*)," early Pāli commentarial exegesis emphasizes fidelity to the invariant path and requisites shared by all Buddhas.
+* **Related Pāli Terms:** `Tathatā`, `Arahant`, `Sammāsambuddha`, `Sugata`, `Lokavidū`, `Bhagavā`, `Avyākata`
+
+---
+
 ### Tathatā
 *(Skt: Tathatā / Also: Tathā-bhāva)*
 Tags: #tathata #suchness #thusness #the-way-it-is #anatta #idappaccayata #pali-dictionary
@@ -2494,6 +3652,21 @@ Tags: #tathata #suchness #thusness #the-way-it-is #anatta #idappaccayata #pali-d
 * **Vault Study Notes & Reports:** [[00 - Master Index - 108 Talks by Luang Por Sumedho]], [[00 - Master Index - Spirit Rock Monastic Retreats]]
 * **Context from the Teachers:** The signature teaching of Venerable Ajahn Sumedho, encapsulated in his famous phrase: *"The Way It Is."* Suffering (*dukkha*) arises from resisting reality and demanding that conditions conform to our personal desires; peace (*santi*) arises from bowing to Tathatā—recognizing that given causes and conditions, this present moment cannot be other than it is.
 * **Related Pāli Terms:** `Idappaccayatā`, `Yathābhūta`, `Avitathatā`, `Anaññathatā`, `Asaṅkhata`, `Dhammatā`
+
+---
+
+### Thambha & Sārambha
+*(Skt: Stambha & Saṁrambha)*
+Tags: #thambha #sarambha #upakkilesa #obstinacy #rivalry #mn7 #pali-dictionary
+
+* **Primary Translation:** **Obstinacy / Rigid Stiffness (*Thambha*) & Presumptuous Rivalry (*Sārambha*)**
+* **Literal Root Meaning:** *Pillar-like stiffness/numb rigidity (thambha) & overbearing contention / vying to outdo others (sārambha)*
+* **Category / Domain:** `Kilesa / Sixteen Upakkilesas (MN 7) / Mental Rigidity`
+* **Doctrinal Definition:** Eleventh and twelfth of the sixteen mental corruptions (*cittassa upakkilesā*) in *MN 7* (*Vatthūpama Sutta*). *Thambha* is unyielding stubbornness and inner hardness—illustrated in the *Papañcasūdanī* commentary by a leather bellows or football blown tight with air, devoid of pliancy (*mudutā*) or softness. *Sārambha* is egoic rivalry and one-upmanship: seeing someone else give one gift, wear ornaments, or master one *Nikāya* and resolving *"I must give twice as much / outlearn them two-fold!"*—whereas aspiring to emulate virtue purely from wholesome love of generosity or learning is praised as unstained.
+* **Canonical Sutta References:** *MN 7* (*Vatthūpama Sutta* — §3); *Vibhaṅga*; *Papañcasūdanī* commentary.
+* **Vault Study Notes & Reports:** Bhikkhu Bodhi — *Majjhima Nikāya Course* (MN 7 Part 1 Sixteen Defilements Exposition)
+* **Context from the Teachers:** Bhikkhu Bodhi brings *Papañcasūdanī* to life by noting how even monastics can harbor *sārambha* around Dhamma study or possessions, contrasting puffed-up football stiffness (*thambha*) against humble receptivity (*mudutā*, *passaddhi*).
+* **Related Pāli Terms:** `Upakkilesa`, `Mudutā`, `Māna`, `Paḷāsa`, `Sāṭheyya`, `Issā`
 
 ---
 
@@ -2630,6 +3803,21 @@ Tags: #tudong #thai-forest-tradition #pali-dictionary
 
 ---
 
+### Tusita
+*(Skt: Tuṣita)*
+Tags: #tusita #cosmology #deva-loka #maitreya #bodhisatta #mn-41 #mn-120 #pali-dictionary
+
+* **Primary Translation:** **The Heaven of Contented Gods**
+* **Literal Root Meaning:** *Satisfied, joyful, contented (from tuṣ / tussati, to be pleased or content)*
+* **Category / Domain:** `Buddhist Cosmology / Sensual Heavenly Realms (Kāma-devaloka)`
+* **Doctrinal Definition:** The fourth of the six sensual heavenly worlds (*kāma-devaloka*), situated above the *Yāma* realm and below *Nimmānaratī*. Although still part of the conditioned sphere of sensual desire (*kāmāvacara*), Theravāda and Mahāyāna traditions alike venerate *Tusita* as a uniquely refined spiritual abode rich in Dhamma discourse and calm contentment—and specifically as the realm where a *Bodhisatta* (including *Gotama* before his final human birth, and now the future Buddha **Maitreya / Metteyya**) resides while awaiting the conditions for final human awakening.
+* **Canonical Sutta References:** *MN 41* (*Sāleyyaka Sutta*); *MN 120* (*Saṅkhārupapatti Sutta*); *MN 123* (*Acchariyabbhutadhamma Sutta* — dwelling in the Tusita assembly prior to descent).
+* **Vault Study Notes & Reports:** [[M0016 - MN 41 & MN 120 - Saleyyaka Sutta - The way to a higher rebirth|M0016 — MN 41 & MN 120: Sāleyyaka & Saṅkhārupapatti Suttas]]
+* **Context from the Teachers:** Bhikkhu Bodhi contrasts the intensely sensory *Tāvatiṁsa* heaven with *Tusita* as an oasis of serious Dhamma study under Bodhisattva Maitreya, recounting the famous near-death vision of 119-year-old Chan Master Xuyun ascending to *Tusita*'s inner court before being told his earthly work was not yet complete.
+* **Related Pāli Terms:** `Deva`, `Saṁsāra`, `Bodhisatta`, `Brahmaloka`, `Anicca`
+
+---
+
 ---
 
 ## U
@@ -2647,6 +3835,21 @@ Tags: #ubbilavita #upakkilesa #samadhi #piti #pali-dictionary
 
 ---
 
+### Ubhatobhāgavimutta
+*(Skt: Ubhayatobhāgavimukta)*
+Tags: #ubhatobhagavimutta #arahant #liberation-both-ways #jhana #samadhi #mn-70 #mn-77 #pali-dictionary
+
+* **Primary Translation:** **Liberated in Both Ways (Through Formless Attainments & Wisdom)**
+* **Literal Root Meaning:** *Released (`vimutta`) from both parts/aspects (`ubhato-bhāga`)*
+* **Category / Domain:** `Ariya-puggala Taxonomy / Liberation & Samādhi`
+* **Doctrinal Definition:** One of the classical classifications of perfected *arahants* (highlighted in *MN 70* and *MN 77* Part 6): a practitioner who has achieved complete mastery over both the **mental/formless absorptions** (experiencing the eight peaceful liberations, *aṭṭha vimokkhā*, with the body, culminating in *nevasaññānāsaññāyatana* or cessation) **and** total **wisdom-liberation** by seeing with discernment (*paññā*) so that all taints (*āsavā*) are permanently destroyed.
+* **Canonical Sutta References:** *MN 70* (Kīṭāgiri Sutta); *MN 77* (Mahāsakuludāyi Sutta, Part 6); *DN 15* (Mahānidāna Sutta).
+* **Vault Study Notes & Reports:** [[M0071 - MN 77 - Mahasakuludayi Sutta (part 6)]]
+* **Context from the Teachers:** Bhikkhu Bodhi carefully contrasts *ubhatobhāgavimutta* ("both-ways liberated") against *paññāvimutta* ("liberated by wisdom" alone without formless *āruppa* mastery) to clarify early Buddhism's three graded goals: while meditative mastery of *jhāna* and *arūpa* states enriches capacity, full liberation from rebirth (`saṃsāra`) rests squarely on *paññā* rather than psychic powers.
+* **Related Pāli Terms:** `Paññāvimutta`, `Vimokkha`, `Cetovimutti`, `Paññā`, `Arahant`, `Jhāna`
+
+---
+
 ### Ubhayahita
 Tags: #ubhayahita #ethics #wisdom #integration #sutta-study #pali-dictionary
 
@@ -2656,6 +3859,21 @@ Tags: #ubhayahita #ethics #wisdom #integration #sutta-study #pali-dictionary
 * **Doctrinal Definition:** The non-dual integration of self-care and communal care, recognized in early Buddhism as the highest ethical attainment. Taught in AN 4.95 (Chavālāta Sutta) and MN 61 (Ambalaṭṭhikārāhulovāda Sutta), where wise reflection ensures that one's bodily, verbal, and mental actions lead neither to affliction of self (attanobādhāya), affliction of others (paranobādhāya), nor affliction of both (ubhayobādhāya).
 * **Context from the Teachers:** Provides the definitive philosophical resolution to the false dilemma between self-sacrifice and selfishness. Exemplified by the acrobat principle of the Sedaka Sutta (SN 47.19): tending one's own mindfulness protects the whole, and practicing gentle patience protects oneself.
 * **Related Pāli Terms:** Attahita, Parahita, Hita, Ambalaṭṭhikārāhulovāda-sutta
+
+---
+
+### Upacāra-Samādhi
+*(Skt: Upacāra-Samādhi)*
+Tags: #upacara-samadhi #access-concentration #samadhi #visuddhimagga #mn-27 #pali-dictionary
+
+* **Primary Translation:** **Access Concentration / Neighborhood Concentration**
+* **Literal Root Meaning:** *Approach, threshold, neighborhood (upa-cāra) + unified stillness of mind (samādhi).*
+* **Category / Domain:** `Concentration Practice / Jhāna Path / Visuddhimagga Architecture`
+* **Doctrinal Definition:** A stable commentarial degree of meditative unification occurring at the immediate threshold of *jhāna* absorption, once the Five Hindrances (*nīvaraṇāni*) have been suppressed (*vikkhambhana*) and the bright mental counterpart sign (*paṭibhāga-nimitta*) has stabilized. Unlike full absorption (*appaṇā-samādhi*), *upacāra-samādhi* remains steady enough to serve either as a launching pad into the first *jhāna* or directly into dry-insight (*vipassanā*) contemplation of impermanence, unsatisfactoriness, and non-self.
+* **Canonical Sutta References:** Post-canonical *Visuddhimagga* (Chapters IV & XIV) & *Abhidhammattha Saṅgaha* synthesis; pedagogically mapped onto *MN 27* (*Cūḷahatthipadopama Sutta* §§18–19) between hindrance-abandonment and first *jhāna*.
+* **Vault Study Notes & Reports:** [[M0031 - MN 27 - Culahatthipadopama Sutta - The gradual training (part 5)]], [[M0032 - MN 27 - Culahatthipadopama Sutta - The gradual training (part 6)]]
+* **Context from the Teachers:** Bhikkhu Bodhi attaches a candid scholarly "warning label" when introducing *upacāra-samādhi* during *MN 27* Lectures 32–33: while the Pāli suttas jump directly from abandoning hindrances into the first *jhāna*, the *Visuddhimagga* fills in this threshold stage—and advises yogis like Janice to enter from access into absorption by **softening and loosening the grip** while keeping mindfulness clear, rather than forcing effort.
+* **Related Pāli Terms:** `Samādhi`, `Appaṇā`, `Jhāna`, `Nīvaraṇa`, `Kasiṇa`, `Vikkhambhana`
 
 ---
 
@@ -2674,6 +3892,50 @@ Tags: #up-d-na #dependent-origination---core-concept #pali-dictionary
 
 ---
 
+### Upādānakkhandha
+*(Pl: Pañc'upādānakkhandhā; Skt: Upādānaskandha)*
+Tags: #upadanakkhandha #five-aggregates #mn-28 #first-noble-truth #pali-dictionary
+
+* **Primary Translation:** **Aggregates Subject to Clinging / Clinging-Aggregates**
+* **Literal Root Meaning:** *Mass or heap (*khandha*) connected with clinging (*upādāna*), analyzed commentarially as *upādāniya* ("capable of being grasped or taken as a fuel-object by craving")*
+* **Category / Domain:** `Core Doctrine / First Noble Truth / Five Aggregates`
+* **Doctrinal Definition:** The five conditioned groups—material form (*rūpa*), feeling (*vedanā*), perception (*saññā*), volitional formations (*saṅkhārā*), and consciousness (*viññāṇa*)—when linked with existential craving and clinging, which together constitute the First Noble Truth of *dukkha* ("in brief, the five aggregates subject to clinging are suffering"). Rather than meaning every moment of sight or awareness is actively craving-ridden, the compound designates all five aggregates belonging to *saṁsāra* as *upādāniya*: potential targets and fuel for clinging until craving is abandoned.
+* **Canonical Sutta References:** *SN 56.11*; *MN 28* (*Mahāhatthipadopama Sutta*, §§28–38); *SN 22.48* (*Khandha Sutta*).
+* **Context from the Teachers:** In *MN 28* (`M0103`), Bhikkhu Bodhi unpacks Ven. Sāriputta's synthesis of the six sense bases and the five aggregates inside a single *viññāṇabhāga* ("slice of consciousness"), explaining why the bare arising of eye-consciousness is not itself active grasping, yet falls within the *upādānakkhandhā* because it stands available to clinging—and why one consciousness cannot cling to itself simultaneously, only to past or anticipated future states.
+* **Related Pāli Terms:** `Khandha`, `Upādāna`, `Upādinna`, `Viññāṇa`, `Dukkha`
+
+---
+
+### Upādinna
+*(Also: Upādinnaka; Skt: Upātta)*
+Tags: #upadinna #mahabhuta #kamma #mn-28 #body-contemplation #pali-dictionary
+
+* **Primary Translation:** **Clung-To / Karmically Appropriated / Living Organic Matter**
+* **Literal Root Meaning:** *Past passive participle of `upādiyati` ("grasped, taken up, appropriated as fuel or abode by craving and kamma")*
+* **Category / Domain:** `Materiality (Rūpa) / Four Great Elements / Abhidhamma & Sutta Analysis`
+* **Doctrinal Definition:** That which is internally appropriated as a living psycho-physical organism sustained by craving, nutriment, and past *kamma*, as distinguished from external or inorganic matter (*anupādinna*). In the *Mahāhatthipadopama Sutta* (*MN 28*), the internal earth, water, fire, and air elements—the 20 solid organs, bodily fluids, digestive heat, and vital winds—are repeatedly qualified as *ajjhattaṃ paccattaṃ... upādinna* ("internal, personal/belonging to oneself... clung-to/organic"). Contemplating how ingested external earth becomes organic body tissues and trimmed hair or fingernails instantly revert to non-organic refuse dissolves bodily self-clinging.
+* **Canonical Sutta References:** *MN 28* (Mahāhatthipadopama Sutta, §§6–24); *MN 140* (Dhātuvibhaṅga Sutta).
+* **Vault Study Notes & Reports:** [[M0101 - MN 28 - Maha Hatthipadopama Sutta]]
+* **Context from the Teachers:** Bhikkhu Bodhi (*MN 28*, `M0101`) renders the idiom *"clung to"* in strict Pāli translation while explaining in class that its functional sense is *"organic"*—living matter bound up with consciousness and bodily sense of "me"—pointing out that even liquid components like blood and sweat contain solid corpuscular or mineral *upādinna* elements.
+* **Related Pāli Terms:** `Upādāna`, `Mahābhūta`, `Khandha`, `Rūpa`, `Ajjhatta`, `Anattā`
+
+---
+
+### Upadhi
+*(Skt: Upadhi)*
+Tags: #upadhi #assets #attachment #clinging #mn-22 #nibbana #pali-dictionary
+
+* **Primary Translation:** **Assets / Acquisitions / Substratum of Clinging / Fuel of Becoming**
+* **Literal Root Meaning:** *That which is placed under as a foundation or worldly possession (`upa-dhā`: to place upon/under; acquisitions that anchor future suffering).*
+* **Category / Domain:** `Dependent Origination / Renunciation & Nibbāna`
+* **Doctrinal Definition:** Everything the uninstructed person clings to as personal support, security, or identity—ranging from external property and relationships (`kāmupadhi`) and defilements (`kilesupadhi`) down to the five aggregates themselves (`khandhupadhi`) and kammic formations (`abhisaṅkhārupadhi`). In liberation formulas, Nibbāna is routinely defined as *sabbūpadhipaṭinissagga* ("the relinquishment of all acquisitions/assets").
+* **Canonical Sutta References:** *MN 22* (*Alagaddūpama Sutta*, §§20–21); *MN 26* (*Ariyapariyesanā Sutta*); *Sn 33* (*Dhaniya Sutta*); *SN 12.66* (*Sammasana Sutta*).
+* **Vault Study Notes & Reports:** [[M0087 - MN 22 - Alagaddupama Sutta (part 3)]], [[M0085 - MN 22 - Alagaddupama Sutta]]
+* **Context from the Teachers:** In *MN 22* Lecture 87, Bhikkhu Bodhi suggests **"assets"** as the clearest contemporary English translation for *upadhi*—comparing how people audit their house, bank account, stocks, trust funds, spouse, and children before the Buddha surprises an eternalist by including the five aggregates themselves among the *"assets"* whose full relinquishment sparks terror in a clinging mind (`ucchijjissāmi`) yet relief in a renunciant mind.
+* **Related Pāli Terms:** `Upādāna`, `Taṇhā`, `Sabbūpadhipaṭinissagga`, `Paritassanā`, `Nibbāna`, `Khandha`
+
+---
+
 ### Upakkilesa
 *(Skt: Upakleśa)*
 Tags: #upakkilesa #samadhi #defilements #mn-128 #pali-dictionary
@@ -2689,6 +3951,66 @@ Tags: #upakkilesa #samadhi #defilements #mn-128 #pali-dictionary
 * **Vault Study Notes & Reports:** [[Upakkilesa_Sutta_MN_128_Imperfections_and_Mental_Thorns_to_Samadhi|Upakkilesa Sutta MN 128 Study Report]] • [[Kantaka_Sutta_AN_10.72_Thorns_to_Meditation|Kantaka Sutta AN 10.72 Study Report]]
 * **Context from the Teachers:** Understanding upakkilesa shifts practice from coarse suppression to micro-attunement. The Buddha's pre-awakening discovery in MN 128 reveals that meditation is an organic, conditioned art: when the imperfections are recognized and relinquished, samādhi naturally establishes itself without struggle.
 * **Related Pāli Terms:** `Kilesa`, `Nīvaraṇa`, `Obhāsa`, `Samādhi`, `Akuppā Cetovimutti`
+
+---
+
+### Upanāha
+*(Skt: Upanāha)*
+Tags: #upanaha #ill-will #anger #defilements #upakkilesa #mn7 #pali-dictionary
+
+* **Primary Translation:** **Hostility / Harbored Resentment / Holding a Grudge**
+* **Literal Root Meaning:** *Binding fast or tying tightly upon (upa-nāha, from √nah, to bind)*
+* **Category / Domain:** `Kilesa / Sixteen Upakkilesas (MN 7) / Defilements of Mind`
+* **Doctrinal Definition:** Fourth of the sixteen mental corruptions (*cittassa upakkilesā*) in *MN 7* (*Vatthūpama Sutta*). Whereas *kodha* (anger) or *vyāpāda* can flare up episodically, *upanāha* is anger bound tightly onto the mind and kept alive over time—nursing grievances, brooding over past hurts, and hardening into settled belligerence toward a specific person. The *Vibhaṅga* summarizes this progression: "Previously there was anger; later there is *upanāha*—the accumulation, persistence, and strengthening of anger."
+* **Canonical Sutta References:** *MN 7* (*Vatthūpama Sutta* — §3); *Vibhaṅga* (*Khuddakavatthu-vibhaṅga*); *Papañcasūdanī* commentary.
+* **Vault Study Notes & Reports:** Bhikkhu Bodhi — *Majjhima Nikāya Course* (MN 7 Part 1 Sixteen Defilements Exposition)
+* **Context from the Teachers:** Bhikkhu Bodhi notes why "hostility" or "harbored grudge" fits the *Vibhaṅga* and *Papañcasūdanī* definitions even better than bare "resentment": *upanāha* happens when episodic irritation wraps itself repeatedly around the heart until hostility solidifies.
+* **Related Pāli Terms:** `Kodha`, `Vyāpāda`, `Paṭigha`, `Upakkilesa`, `Makkha`, `Mettā`
+
+---
+
+### Upapattibhava
+*(Paired with: Kammabhava; Skt: Upapattibhava)*
+Tags: #upapattibhava #bhava #paticcasamuppada #rebirth #pali-dictionary
+
+* **Primary Translation:** **Resultant Existence / Reborn Mode of Becoming**
+* **Literal Root Meaning:** *Existence or becoming (bhava) consisting in rebirth/arising (upapatti) across one of the realms of existence.*
+* **Category / Domain:** `Dependent Origination / Karma & Rebirth Analysis`
+* **Doctrinal Definition:** The passive, resultant counterpart to *kammabhava* within the tenth link (*bhava*) of Dependent Origination (`Paṭiccasamuppāda`). *Upapattibhava* refers to the five aggregates (*khandhā*) generated into one of the three realms—the sense-sphere realm (*kāma-bhava*), fine-material form realm (*rūpa-bhava*), or immaterial formless realm (*arūpa-bhava*)—according to prior karmic activity (*kammabhava*). In an arahant, all *kammabhava* ceases immediately upon awakening, whereas the final *upapattibhava* body and faculties persist peacefully until *parinibbāna*.
+* **Canonical Sutta References:** *MN 38* (Mahātaṇhāsaṅkhaya Sutta §§20, 30, 40); *MN 9* (Sammādiṭṭhi Sutta); *AN 3.76* (Bhava Sutta).
+* **Vault Study Notes & Reports:** [[M0093 - MN 38 - Maha Tanhasankhaya Sutta (part 4)]] • [[M0094 - MN 38 - Maha Tanhasankhaya Sutta (part 5)]]
+* **Context from the Teachers:** Explained alongside *kammabhava* by Bhikkhu Bodhi in `MN 38` Lectures 93–94 to show how clinging (*upādāna*) reshapes both current identity ("being a car-owner") and rebirth-producing momentum, and why *rūpadhātu* realms represent distinct *jhānic* "vibrational frequencies" rather than physical locations across outer space.
+* **Related Pāli Terms:** `Kammabhava`, `Bhava`, `Upādāna`, `Paṭiccasamuppāda`, `Parinibbāna`
+
+---
+
+### Upasama
+*(Skt: Upaśama)*
+Tags: #upasama #peace #pacification #tranquility #nibbana #pali-dictionary
+
+* **Primary Translation:** **Peace / Pacification / Calm Subsiding of Defilements**
+* **Literal Root Meaning:** *Appeasement, quieting down, cooling off (upa + √sam, to grow calm or cease)*
+* **Category / Domain:** `Liberating Fruits / Mental Cultivation & Nibbāna`
+* **Doctrinal Definition:** Complete pacification and subsiding of greed, hatred, delusion, and conceptual proliferation. In *MN 140* (*Dhātuvibhaṅga Sutta*), *upasama* stands as the fourth of the Four Foundations (*cattāri adhiṭṭhānāni*): trained preliminarily through quieting the defilements via concentration and insight so that it culminates in unshakeable arahant peace (*parama-upasama*). It also forms one of the Ten Recollections (*Upasamānussati*), reflecting upon the stillness of Nibbāna.
+* **Canonical Sutta References:** *MN 140* (Dhātuvibhaṅga Sutta — *upasamaṃ sikkheyya*); *AN 10.60* (Girimananda Sutta); *Sn 1.1* (Uraga Sutta); *Dhp 381*.
+* **Vault Study Notes & Reports:** [[M0107 - MN 140 - Dhatuvibhanga Sutta|M0107: Dhātuvibhaṅga Sutta (Part 1)]], [[M0108 - MN 140 - Dhatuvibhanga Sutta (part 2)|M0108: Dhātuvibhaṅga Sutta (Part 2)]]
+* **Context from the Teachers:** Reading his translated commentarial note (`p. 1353`) in *MN 140* Lecture 2, Bhikkhu Bodhi highlights how one trains in quieting down defilements right from the beginning so *upasama* matures into final cessation upon the path of arahantship.
+* **Related Pāli Terms:** `Adhiṭṭhāna`, `Paññā`, `Sacca`, `Cāga`, `Passaddhi`, `Nibbāna`
+
+---
+
+### Upasampadā
+*(Skt: Upasaṃpadā)*
+Tags: #upasampada #ordination #vinaya #bhikkhu #sangha #mn-82 #ratthapala-sutta #pali-dictionary
+
+* **Primary Translation:** **Higher Ordination / Full Acceptance into the Bhikkhu or Bhikkhunī Saṅgha**
+* **Literal Root Meaning:** *Approaching closely (upa + saṃ + pad), attainment, undertaking; full entry into monastic life under the Vinaya.*
+* **Category / Domain:** `Monastic Discipline (Vinaya) / Saṅgha Institutions / Renunciation`
+* **Doctrinal Definition:** The formal ecclesiastic act (*saṅghakamma*) conferring full monastic status as a *bhikkhu* or *bhikkhunī*, distinguished from preliminary *"going forth"* (*pabbajjā*, novice or *sāmaṇera* ordination). Whereas *pabbajjā* marks the initial departure from household life into homelessness under the Ten Precepts, *upasampadā* binds the monastic to the complete Pātimokkha training rules (requiring a quorum of fully ordained elders, a preceptor *upajjhāya*, a unanimous formal motion with three announcements, and a minimum age of twenty). Once conferred, monastic seniority (*vassa* / rains retreats) is counted from the date of *upasampadā*.
+* **Canonical Sutta References:** *MN 82* (*Raṭṭhapāla Sutta*); *Vinaya Mahāvagga* I (Khandhaka on Ordination); *MN 140* (*Dhātuvibhaṅga Sutta*).
+* **Vault Study Notes & Reports:** [[M0024 - MN 82 - Ratthapala Sutta - The call to renunciation]]
+* **Context from the Teachers:** In Lecture 24 (*MN 82*), Bhikkhu Bodhi distinguishes Raṭṭhapāla's initial *pabbajjā* ("going forth" into homelessness) from *upasampadā* ("full acceptance" into the *bhikkhu* order), showing how canonical terminology marks both the personal existential break from householding and formal legal integration into the *Saṅgha* training community.
+* **Related Pāli Terms:** `Pabbajjā`, `Bhikkhu`, `Saṅgha`, `Vinaya`, `Pātimokkha`, `Sīla`
 
 ---
 
@@ -2720,9 +4042,52 @@ Tags: #upekkh #brahmavih-ra---seven-factors-of-enlightenment---p-ram #pali-dicti
 
 ---
 
+### Uposatha
+*(Skt: Upavasatha / Sinhala: Poya)*
+Tags: #uposatha #poya #patimokkha #eight-precepts #vinaya #lunar-calendar #mn-146 #pali-dictionary
+
+* **Primary Translation:** **Observance Day / Lunar Sabbath / Fortnightly Reconciliation Day**
+* **Literal Root Meaning:** *Entering into fasting/observance (`upa + vasati`, dwelling near — originally Vedic eve-of-sacrifice vigil, adopted as Buddhist contemplative observance)*
+* **Category / Domain:** `Vinaya / Monastic & Lay Practice / Buddhist Lunar Calendar`
+* **Doctrinal Definition:** The regular lunar days of intensified ethical restraint, Dhamma study, and communal purity held on the **full moon (*pūrṇamāsī*)**, **new/dark moon (*amāvāsī*)**, and often quarter moons. For lay followers (*upāsaka/upāsikā*), *uposatha* means undertaking the **Eight Precepts** (*aṭṭhaṅga-uposatha*, including celibacy, no afternoon meals, and renouncing adornments/entertainment). For bhikkhus and bhikkhunīs, fortnightly full and new moons serve as *Pātimokkha* recitation and purity days (*sīmā* assembly) as well as the traditional *ovāda* (exhortation) schedule described in *MN 146* (*garudhamma*). In traditional Theravāda lunar reckoning across three four-month seasons, most *uposatha* periods span 15 days while the **3rd and 7th fortnights** fall on the **14th dark-moon day** (*cātuddasī*).
+* **Canonical Sutta References:** *MN 146* (Nandakovāda Sutta, §§15–27 — 14th dark-moon vs. 15th full-moon similes); *AN 3.70* (Uposatha Sutta); *AN 8.41–45*; *Vinaya Piṭaka, Mahāvagga II* (*Uposathakkhandhaka*).
+* **Vault Study Notes & Reports:** [[M0098 - MN 146 - Nandakovada Sutta]] • [[M0099 - MN 146 - Nandakovada Sutta (part 2)]]
+* **Context from the Teachers:** Bhikkhu Bodhi (*MN 146* Parts 1–2) notes Sri Lankan *poya*-day customs alongside the Buddha's astronomical simile contrasting the visibly incomplete moon of a 14th-day dark-moon *uposatha* with the luminous fulfillment of the 15th full-moon day when Ven. Nandaka's instruction ripened the bhikkhunīs.
+* **Related Pāli Terms:** `Pātimokkha`, `Vinaya`, `Garudhamma`, `Sīla`, `Saṅgha`, `Ovāda`
+
+---
+
+### Uttarimanussadhamma
+*(Skt: Uttarimanuṣyadharma)*
+Tags: #uttarimanussadhamma #jhana #vinaya #superhuman-states #mn-31 #mn-65 #pali-dictionary
+
+* **Primary Translation:** **Superhuman State / attainment Beyond Ordinary Human Morality**
+* **Literal Root Meaning:** *Phenomenon, attainment, or quality (`dhamma`) higher than or beyond (`uttari`) the ordinary human level (`manussa`)*
+* **Category / Domain:** `Higher Meditation / Jhāna & Noble Paths / Vinaya`
+* **Doctrinal Definition:** Direct contemplative attainments—always paired in the suttas with *alamariya-ñāṇadassana-visesa* ("distinction of knowledge and vision worthy of the noble ones")—comprising the *jhānas*, formless attainments (*arūpa-samāpattis*), higher knowledges (*abhiññā*), cessation of perception and feeling (*saññāvedayitanirodha*), and the supramundane paths and fruits of stream-entry through arahantship. While wholesome ethical restraint (*sīla*) fulfills the healthy human standard (*manussa-dhamma*), *uttarimanussadhamma* denotes states transcending ordinary human consciousness. Under *Vinaya* (*Pārājika 4* / *Pācittiya 8*), monastics are strictly barred from falsely claiming any *uttarimanussadhamma* (entailing defeat) and from announcing even genuine attainments to unordained laypeople.
+* **Canonical Sutta References:** *MN 31* (Cūḷagosiṅga Sutta, §§11–19); *MN 65* (Bhaddāli Sutta, §§14–16); *Vinaya Piṭaka, Pārājika IV*.
+* **Vault Study Notes & Reports:** [[M0119 - MN 31 - Culagosinga Sutta - The Minor Discourse in the Gosinga Forest]] • [[M0121 - MN 65 - Bhaddali Sutta - To Bhaddali]]
+* **Context from the Teachers:** Bhikkhu Bodhi (*MN 31*, `M0119`, & *MN 65*, `M0121`) emphasizes that *manussa-dhamma* represents ethical integrity within human reach, whereas *uttarimanussadhamma* begins with deep meditative absorptions (*jhāna*) and matures into liberating insight, guarded by monastic modesty rules against boasting.
+* **Related Pāli Terms:** `Jhāna`, `Saññāvedayitanirodha`, `Abhiññā`, `Pārājika`, `Pasāda`, `Ariyapuggala`
+
 ---
 
 ## V
+
+### Vāritta & Cāritta
+*(Literally: Restraint-Morality & Active-Virtue-Morality; Vāritta-sīla & Cāritta-sīla)*
+Tags: #varitta #caritta #sila #ethics #mn-41 #saleyyaka-sutta #pali-dictionary
+
+* **Primary Translation:** **Ethics of Abstention (*Vāritta*) & Ethics of Active Virtue (*Cāritta*)**
+* **Literal Root Meaning:** *That which is to be warded off / restrained from (√vṛ / vāreti) and that which is to be actively practiced / performed (√car / carati)*
+* **Category / Domain:** `Ethics (Sīla) / Precept Architecture / Positive Virtue`
+* **Doctrinal Definition:** Classical Pāli commentarial distinction dividing every moral precept into a twofold discipline: ***vāritta-sīla*** (ethics of avoidance/restraint—abstaining from killing, stealing, sexual misconduct, false/divisive/harsh/frivolous speech) and ***cāritta-sīla*** (ethics of commission/performance—actively abiding compassionate toward all living beings, practicing honesty and contentment, speaking truth that reconciles and gladdens hearts). Neither wing is sufficient on its own: *vāritta* without *cāritta* becomes sterile legalism, while benevolent activity without *vāritta* restraint leaves loopholes for subtle harm.
+* **Canonical Sutta References:** *MN 41* (*Sāleyyaka Sutta* — pairing every abstention with active wholesome conduct across the ten courses of righteous action [*dhammacariyā-samacariyā*]).
+* **Vault Study Notes & Reports:** [[M0016 - MN 41 & MN 120 - Saleyyaka Sutta - The way to a higher rebirth|M0016 — MN 41 & MN 120: Sāleyyaka Sutta]]
+* **Context from the Teachers:** Bhikkhu Bodhi unpacks *vāritta* and *cāritta* in MN 41 to show that even where a sutta summarizes abstention briefly (e.g., refraining from stealing), its living positive counterpart (*cāritta*) is honesty, generosity, and contentment—and similarly for monastic celibacy vs. lay marital fidelity.
+* **Related Pāli Terms:** `Sīla`, `Kusala`, `Kamma`, `Dāna`, `Karunā`
+
+---
 
 ### Vedanā
 *(Skt: Vedanā)*
@@ -2736,6 +4101,21 @@ Tags: #vedan #five-aggregates---dependent-origination #pali-dictionary
 * **Vault Study Notes & Reports:** [[Universal_Truth_2_Dukkha_The_Architecture_of_Stress_and_Unsatisfactoriness|Universal Truth 2: Dukkha — Architecture of Stress]]
 * **Context from the Teachers:** Crucial pivot point in meditation: Pleasant feeling habitually triggers greed (lobha); unpleasant triggers anger (dosa); neutral triggers delusion (moha). Mindfulness at vedanā prevents craving (taṇhā) from arising.
 * **Related Pāli Terms:** `Khandha`, `Satipaṭṭhāna`, `Paṭiccasamuppāda`, `Taṇhā`, `Phassa`
+
+---
+
+### Vesārajja
+*(Skt: Vaiśāradya)*
+Tags: #vesarajja #self-confidence #intrepidity #lions-roar #mahasihanada-sutta #mn-12 #tathagata #pali-dictionary
+
+* **Primary Translation:** **Grounds of Self-Confidence / Intrepidity / Fearless Assurance of a Buddha**
+* **Literal Root Meaning:** *Fearlessness, lucid mastery, confident eloquence, unshakeable self-assurance (`vi` + `sārada` + abstract suffix `-ya`, freedom from shyness or dread in any assembly)*
+* **Category / Domain:** `Tathāgata Qualities / Buddhology / Mahāsīhanāda Sutta (MN 12)`
+* **Doctrinal Definition:** The **Four Grounds of Self-Confidence (*catūni vesārajjāni*)** possessed uniquely by a Perfectly Awakened Buddha, enabling him to claim the supreme seat as leader of the herd and "roar the lion's roar" (*sīhanāda*) in human, ascetic, Brahmin, deva, and Māra assemblies without fear of justified refutation: (1) full awakening regarding all spiritual principles (*sammāsambuddha-paṭijānāti* — knowing every obstruction and path factor, without claiming trivial factual omniscience); (2) complete eradication of all taints (*khīṇāsava-paṭijānāti*); (3) unerring truth in declaring sensual indulgence an obstruction (*antarāyikā dhammā*, vindicated against Ariṭṭha in *MN 22*); and (4) unfailing efficacy of his Dhamma to lead practitioners to the complete destruction of suffering (*niyyāti takkarassa sammā dukkhakkhayāya*).
+* **Canonical Sutta References:** *MN 12* (*Mahāsīhanāda Sutta*, §§22–28); *AN 4.8* (*Vesārajja Sutta*); *MN 22* (*Alagaddūpama Sutta* — Ariṭṭha's obstruction controversy).
+* **Vault Study Notes & Reports:** [[M0116 - MN 12 - Mahasihanada Sutta (part 2)]]
+* **Context from the Teachers:** In Lecture 116 (*MN 12*), Bhikkhu Bodhi prefers "self-confidence" over the more archaic "intrepidity," clarifying that the first ground means unassailable mastery of spiritual liberation principles—not a ridiculous claim to know how to debug computer software or count grass blades outside a monastery—while the roaring lion symbolizes doctrinal fearlessness grounded in lived realization.
+* **Related Pāli Terms:** `Tathāgata`, `Āsava`, `Sammā-Sambuddho`, `Nibbāna`, `Antarāya`, `Buddha`
 
 ---
 
@@ -2767,6 +4147,51 @@ Tags: #vicikiccha #five-hindrances #fetters #doubt #nivarana #pali-dictionary
 
 ---
 
+### Vikālabhojana
+*(Skt: Vikālabhojana / Pātimokkha Pācittiya 37)*
+Tags: #vikala #vikalabhojana #vinaya #eight-precepts #pacittiya #mn-65 #pali-dictionary
+
+* **Primary Translation:** **Eating Outside the Prescribed Time / Untimely Eating (Midday to Dawn)**
+* **Literal Root Meaning:** *Food or meal (`bhojana`) taken at the wrong or improper time (`vikāla`, `vi-` apart/wrong + `kāla` time)*
+* **Category / Domain:** `Vinaya (Pātimokkha) / Eight Precepts / Monastic Restraint`
+* **Doctrinal Definition:** Eating solid food or substantial meals between solar noon (midday) and the break of the following dawn. In early Buddhism, abstaining from untimely eating (*vikālabhojana-veramaṇī*) was first practiced personally by the Buddha (*ekāsanabhojana*, eating at one session) and subsequently codified into monastic *Vinaya* (*Pācittiya 37*), the 6th of the Eight/Ten Novice Precepts, and lay *uposatha* practice. As *MN 65* narrates, eating within the morning window supports bodily lightness, clarity in afternoon meditation, and contentment when paired with moderation rather than midday overstuffing.
+* **Canonical Sutta References:** *MN 65* (Bhaddāli Sutta); *MN 70* (Kīṭāgiri Sutta); *Vinaya Piṭaka, Pācittiya 37*.
+* **Vault Study Notes & Reports:** [[M0121 - MN 65 - Bhaddali Sutta - To Bhaddali]]
+* **Context from the Teachers:** Bhikkhu Bodhi (*MN 65*, `M0121`) underscores two practical insights on *vikālabhojana*: (1) compressing meals before noon only works for health when paired with *bhojane mattaññutā* (moderation—remembering a Sri Lankan monk nicknamed *Batbussa* who overate half a bucket of rice until heart failure), and (2) when Bhaddāli failed meditative realization, it was not the physical timing of evening eating itself—since diligent Mahāyāna and Tibetan meditators eat evenings—but a guilty, rebellious mind rejecting an accepted training vow.
+* **Related Pāli Terms:** `Uposatha`, `Vinaya`, `Ājīva`, `Sīla`, `Pātimokkha`, `Uttarimanussadhamma`
+
+---
+
+### Vikkhambhana-Pahāna
+*(Skt: Viṣkambhana-prahāṇa / Literally "pushing aside, holding at bay, suppressing")*
+Tags: #vikkhambhana-pahana #pahana #samadhi #jhana #five-hindrances #pali-dictionary
+
+* **Primary Translation:** **Abandoning by Suppression (*Samādhi* / *Jhāna* Inhibition)**
+* **Literal Root Meaning:** *From vi- + khambh ("to prop away, check, arrest, suppress") + pahāna ("giving up, abandoning")*
+* **Category / Domain:** `Samādhi & Concentration (MN 7 / MN 8) / Five Kinds of Abandoning (Pahāna)`
+* **Doctrinal Definition:** The sustained holding-at-bay of the five mental hindrances (*pañca nīvaraṇā*) and active *kilesa* outbursts through deep meditative concentration (*upacāra-samādhi* and *jhāna*). Analogous to flattening moss on a pond with an inverted pot or pinning grass under a flat stone—as soon as concentration lapses, un-uprooted latent tendencies (*anusaya*) can stir again, which is why the Buddha warns in *MN 8* and *MN 7* not to mistake serene suppression for permanent path eradication (*samuccheda-pahāna*), while honoring it as the powerful luminous foundation for liberating insight.
+* **Canonical Sutta References:** *Paṭisambhidāmagga* (`Pahāna-kathā`); *Visuddhimagga* Ch. XXII; *MN 7* (*Vatthūpama Sutta*); *MN 8* (*Sallekha Sutta* — *sukhavihāra* & *santavihāra*); *MN 20* (*Vitakkasaṇṭhāna Sutta*).
+* **Vault Study Notes & Reports:** [[M0041 - MN 7 - Vatthupama Sutta - The simile of the cloth (continued)]]; [[M0042 - MN 8 - Sallekha Sutta - Erasing defilements]]
+* **Context from the Teachers:** Bhikkhu Bodhi underscores on his *MN 7* fivefold *pahāna* chart that deep concentration checks defilements far more stably than everyday willpower—bringing the mind to temporary luminosity and calm so wisdom (*vipassanā*) can cut the roots permanently.
+* **Related Pāli Terms:** `Pahāna`, `Tadaṅga-Pahāna`, `Samuccheda-Pahāna`, `Nīvaraṇa`, `Samādhi`, `Jhāna`, `Anusaya`
+
+---
+
+### Vimokkha
+*(Skt: Vimokṣa)*
+Tags: #vimokkha #liberations #samadhi #arupa-jhana #nirodha-samapatti #mn-77 #pali-dictionary
+
+* **Primary Translation:** **Liberation / Deliverance / Emancipation (Especially Temporary Meditative Release)**
+* **Literal Root Meaning:** *Release, unfastening, setting free (`vi-` + `mokṣa` / `muñcati`, to release)*
+* **Category / Domain:** `Meditative Concentration / Paths & Attainments`
+* **Doctrinal Definition:** While derived from the same verbal root as `vimutti` (and occasionally overlapping in verse or compound usage such as *cetovimokkha*), Bhikkhu Bodhi highlights that in the Suttas **the eight *vimokkhas* (deliverances)** refer especially to progressive `samādhi`-based freeing of the mind from obstructive hindrances and limited states of perception—spanning three form-sphere meditative contemplations, the four formless spheres (*āruppa*), and culminating in cessation of perception and feeling (`saññāvedayitanirodha`).
+* **Canonical Sutta References:** *MN 77* (Mahāsakuludāyi Sutta, §22); *DN 15* (Mahānidāna Sutta); *DN 16* (Mahāparinibbāna Sutta); *AN 8.66*.
+* **Vault Study Notes & Reports:** [[M0069 - MN 77 - Mahasakuludayi Sutta (part 4)]] • [[M0070 - MN 77 - Mahasakuludayi Sutta (part 5)]]
+* **Context from the Teachers:** In *MN 77* (Parts 4–5), Bhikkhu Bodhi contrasts `vimokkha` (typically designating temporary meditative release through serene absorption) with `vimutti` (definitive uprooting of defilements through transcendental insight), while noting that *cetovimutti* bridges both temporary and irreversible ranges depending on context.
+* **Related Pāli Terms:** `Vimutti`, `Abhibhāyatana`, `Kasiṇa`, `Jhāna`, `Nirodha-Samāpatti`
+
+---
+
 ### Vinaya
 *(Skt: Vinaya)*
 Tags: #vinaya #monasticism---canon #pali-dictionary
@@ -2793,6 +4218,21 @@ Tags: #vi----a #five-aggregates---dependent-origination #pali-dictionary
 
 ---
 
+### Vīmaṁsaka
+*(Skt: Mīmāṁsaka / Vīmāṁsaka)*
+Tags: #vimamsaka #mn-47 #investigating-teachers #saddha #critical-inquiry #pali-dictionary
+
+* **Primary Translation:** **The Inquirer / Critical Investigator**
+* **Literal Root Meaning:** *Desiring to think through, examine, investigate carefully (desiderative of man, to think/reflect)*
+* **Category / Domain:** `Epistemology / Teacher-Disciple Investigation / Verified Faith`
+* **Doctrinal Definition:** An open-minded yet discerning practitioner who does not accept spiritual teachers on blind charisma or hearsay, but carefully examines their observable physical conduct (eye) and public/private speech (ear) over an extended period for freedom from states rooted in greed, hatred, and delusion. In the *Vīmaṁsaka Sutta* (MN 47), the Buddha invites anyone lacking telepathic mind-reading (*paracittapariyāyañāṇa*) to scrutinize even the Tathāgata himself, culminating in **reason-rooted confidence (*ākāravatī saddhā*)** after personally testing and realizing the teaching.
+* **Canonical Sutta References:** *MN 47* (*Vīmaṁsaka Sutta* — *The Inquirer*); echoed in *MN 95* (*Caṅkī Sutta* — testing whether a teacher's bodily and verbal conduct is purified before placing trust); supported behaviorally by *MN 91* (*Brahmāyu Sutta*).
+* **Vault Study Notes & Reports:** [[M0009 - MN 47 - Vimamsaka Sutta - Test the Buddha himself|M0009 — MN 47: Vīmaṁsaka Sutta]] • [[M0010 - MN 95 - Canki Sutta - Faith, practice, and attainment|M0010 — MN 95: Caṅkī Sutta]]
+* **Context from the Teachers:** Bhikkhu Bodhi contrasts MN 47's patient, smoke-and-fire empirical scrutiny (such as Brahmāyu's student Uttara shadowing the Buddha for seven months) with 1970s California posters promising instant awakening through a guru's touch or smile.
+* **Related Pāli Terms:** `Saddhā`, `Ākāravatī Saddhā`, `Saccānurakkhaṇā`, `Apaṇṇaka`, `Yoniso Manasikāra`
+
+---
+
 ### Vipāka
 *(Skt: Vipāka)*
 Tags: #vip-ka #ethics---kamma #pali-dictionary
@@ -2803,6 +4243,21 @@ Tags: #vip-ka #ethics---kamma #pali-dictionary
 * **Doctrinal Definition:** The natural, inevitable fruition and psychological result of intentional actions (kamma). Wholesome intentions mature as peace and pleasant experience; unwholesome intentions mature as suffering.
 * **Context from the Teachers:** Understanding vipāka brings profound acceptance of life's pleasant and unpleasant circumstances without blame or bitterness.
 * **Related Pāli Terms:** `Kamma`, `Cetanā`, `Kusala`, `Akusala`, `Saṁsāra`
+
+---
+
+### Viparīta-saññā (Vipallāsa)
+*(Skt: Viparyāsa / Viparīta-saṁjñā)*
+Tags: #viparita-sanna #vipallasa #perceptual-distortions #anatta #mn75 #pali-dictionary
+
+* **Primary Translation:** **Distorted Perception / Perversions of Mind & View**
+* **Literal Root Meaning:** *Inverted, turned-upside-down (viparīta / vipallāsa) recognition, perception (saññā), thought (citta), and view (diṭṭhi)*
+* **Category / Domain:** `Cognitive Psychology / Avijjā / Insight Framework`
+* **Doctrinal Definition:** The four foundational illusions (*cattāro vipallāsā*, AN 4.49 / MN 75) through which unawakened beings systematically misread experience upside down: (1) perceiving loveliness (*subha*) in what is intrinsically unlovely (*asubha*); (2) perceiving permanence (*nicca*) in what is constantly changing (*anicca*); (3) perceiving reliable pleasure/happiness (*sukha*) in what is unsatisfactory and burdensome (*dukkha*); and (4) perceiving a substantial self (*attā*) in what is empty and not-self (*anattā*). Exposed dramatically in *MN 75* (*Māgaṇḍiya Sutta*) via the leper with impaired sensory nerves who perceives scorching fire as soothing heat.
+* **Canonical Sutta References:** *MN 75* (*Māgaṇḍiya Sutta* — impaired faculties of the leper); *AN 4.49* (*Vipallāsa Sutta* — Perversions of Perception, Thought, and View).
+* **Vault Study Notes & Reports:** Bhikkhu Bodhi — *Majjhima Nikāya Course* (MN 75 Parts 1 & 2 Expositions)
+* **Context from the Teachers:** Bhikkhu Bodhi underscores how *viparīta-saññā* is not merely intellectual confusion but a visceral distortion ingrained into impaired sense faculties (*indriya-upahata*)—resolved permanently stage by stage as *dhammacakkhu* and *arahantship* restore healthy perception.
+* **Related Pāli Terms:** `Vipassanā`, `Tilakkhaṇa`, `Saññā`, `Avijjā`, `Anattā`, `Asubha`
 
 ---
 
@@ -2834,6 +4289,21 @@ Tags: #vir-ga #liberation---awakening #pali-dictionary
 
 ---
 
+### Virati
+*(Skt: Virati)*
+Tags: #virati #sila #restraint #eightfold-path #monastic-training #pali-dictionary
+
+* **Primary Translation:** **Abstinence / Restraint / Refraining (from Unwholesome Action)**
+* **Literal Root Meaning:** *Stopping, ceasing, abstaining, or turning away from (vi + √ram)*
+* **Category / Domain:** `Ethics (Sīla) / Precepts / Abhidhamma (Cetasikas)`
+* **Doctrinal Definition:** Deliberate, mindful abstention from unethical bodily or verbal conduct when an opportunity to transgress arises. In the Theravāda Abhidhamma, *virati* comprises three beautiful mental factors (*sobhaṇa-cetasikas*) corresponding to Right Speech (*sammā-vācā*), Right Action (*sammā-kammanta*), and Right Livelihood (*sammā-ājīva*), functioning at three distinct levels: *sampatta-virati* (natural situational abstention when confronted with an occasion to break a precept), *samādāna-virati* (abstention through having formally undertaken training precepts), and *samuccheda-virati* (permanent eradication-abstention upon attaining the supramundane Noble Path). In monastic training (*MN 27*), *virati* frames every specific Vinaya observance (*"he abstains from taking life... from false speech..."*).
+* **Canonical Sutta References:** *MN 27* (*Cūḷahatthipadopama Sutta*, moral training section); *MN 117* (*Mahācattārīsaka Sutta*, mundane vs. supramundane ethical factors); *Visuddhimagga* XIV.155.
+* **Vault Study Notes & Reports:** [[M0028 - MN 27 - Culahatthipadopama Sutta - The gradual training (part 2)]]; [[M0050 - MN 117 - Mahacattarisaka Sutta (part 2)]]
+* **Context from the Teachers:** Bhikkhu Bodhi highlights that *virati* in the suttas is not passive inertia or mere lack of temptation, but a conscious, intentional mental state of refraining (*veramaṇī cetanā*) that matures from deliberate precept-keeping into effortless supramundane integrity on the Noble Path.
+* **Related Pāli Terms:** `Veramaṇī`, `Sīla`, `Saṃvara`, `Vītikkama`, `Samuccheda-Pahāna`, `Sammā-Vācā`
+
+---
+
 ### Viriya
 *(Skt: Vīrya)*
 Tags: #viriya #five-faculties---seven-factors---eightfold-path #pali-dictionary
@@ -2857,6 +4327,66 @@ Tags: #vis-kadassana #sense-restraint #vinaya #pali-dictionary
 * **Doctrinal Definition:** Seeking out or attending theatrical plays, dances, street shows, sporting matches, or modern multimedia sensory entertainments. Prohibited in the Seventh and Eighth Precepts (nacca-gīta-vādita-visūkadassanā) and monastic Vinaya because high-stimulation visual displays agitate the sense doors and awaken latent cravings.
 * **Context from the Teachers:** In AN 10.72, visūkadassana is named as a thorn to the practice of guarding the sense doors (indriyasaṃvara). In modern practice, this applies directly to compulsive screen-time, binge-watching, and digital overstimulation.
 * **Related Pāli Terms:** `Indriyasaṃvara`, `Sīla`, `Uposatha`, `Indriya`, `Saddo`
+
+---
+
+### Vitakka
+*(Skt: Vitarka)*
+Tags: #vitakka #jhana-factors #eightfold-path #samma-sankappa #meditation #pali-dictionary
+
+* **Primary Translation:** **Initial Application of Mind / Applied Thought / Directed Conception**
+* **Literal Root Meaning:** *Applying or lifting the mind onto an object; discursive thinking or directed mental placement (vi + √tak)*
+* **Category / Domain:** `Jhāna Factors / Noble Eightfold Path (Sammā-saṅkappa) / Cognitive Psychology`
+* **Doctrinal Definition:** A versatile mental factor (*cetasika*) functioning differently across ordinary cognition, ethical cultivation, and deep *samādhi*. In *suttas* on overcoming hindrances (*MN 19 Dvedhāvitakka Sutta*, *MN 20*), *vitakka* denotes conceptual thinking divided into unwholesome (*kāma, byāpāda, vihiṁsā*) and wholesome (*nekkhamma, abyāpāda, avihiṁsā*) currents (*sammā-saṅkappa*). In *jhāna* practice (*MN 27*, *MN 117*, *Vibhaṅga*), Bhikkhu Bodhi underscores that *"applied thought"* in the first *jhāna* is not discursive chatter (*not thinking 'in-breath, out-breath'*), but the non-verbal mental function that repeatedly lifts and places attention onto the meditation object—compared in commentaries to holding a metal plate steady while *vicāra* scrubs it, or striking a gong while *vicāra* reverberates—until both settle away upon entering the second *jhāna* (*avitakka-avicāra*).
+* **Canonical Sutta References:** *MN 19* (*Dvedhāvitakka Sutta*); *MN 20* (*Vitakkasaṇṭhāna Sutta*); *MN 27* (*Cūḷahatthipadopama Sutta*); *MN 117* (*Mahācattārīsaka Sutta*, §14 synonyms: *takka, vitakka, saṅkappa, appaṇā, byappaṇā, cetaso abhiniropanā, vacīsaṅkhāra*).
+* **Vault Study Notes & Reports:** [[M0017 - MN 19 - Dvedhavitakka Sutta - Twofold thinking]]; [[M0032 - MN 27 - Culahatthipadopama Sutta - The gradual training (part 6)]]
+* **Context from the Teachers:** Bhikkhu Bodhi critiques rendering *vitakka* in *jhāna* merely as "thought," proposing **"mental application"** (or placing attention), and clarifies that in supramundane *MN 117*, *vitakka* is the subtle factor fixing awareness directly onto Nibbāna.
+* **Related Pāli Terms:** `Vicāra`, `Vitakkasaṇṭhāna`, `Dvedhāvitakka`, `Sammā-saṅkappa`, `Jhāna`, `Ekaggatā`
+
+---
+
+### Vitakkasaṇṭhāna
+*(Skt: Vitarkasaṁsthāna)*
+Tags: #vitakkasanthana #vitakka #meditation #hindrances #mn20 #pali-dictionary
+
+* **Primary Translation:** **The Removal / Stilling of Distracting Thoughts**
+* **Literal Root Meaning:** *Settling down, stopping, or removing (saṇṭhāna) of applied/discursive thoughts (vitakka)*
+* **Category / Domain:** `Meditation Practice / Samādhi / Five Strategies (MN 20)`
+* **Doctrinal Definition:** Title and central theme of *MN 20* (*Vitakkasaṇṭhāna Sutta*), outlining five progressive contemplative strategies when unwholesome thoughts rooted in desire, aversion, or delusion arise while cultivating the higher mind (*adhicitta*): (1) turning attention to an opposite wholesome sign (*aññanimitta*, like driving out a coarse peg with a fine peg); (2) examining the peril and wretchedness of the thoughts (*ādīnava-paccavekkhaṇā*, like an adorned youth disgusted by a rotting carcass around the neck); (3) purposefully turning away and paying no attention (*asati-amanasikāra*, like closing one's eyes to avoid seeing an unwelcome sight); (4) attending to the relaxation/stamping out of the thought-source formation (*vitakkasaṅkhārasaṇṭhāna*, walking slowly → standing → sitting → lying down); and (5) forcefully restraining and subduing the unwholesome mind with the wholesome mind (*cetasā cittaṁ abhiniggaṇhāti*, like a strong man pinning down a weaker man). Mastering all five renders one a "master of the courses of thought" (*vasī vitakkapathesu*).
+* **Canonical Sutta References:** *MN 20* (*Vitakkasaṇṭhāna Sutta*); *AN 3.100* (*Adhicitta Sutta* context).
+* **Vault Study Notes & Reports:** Bhikkhu Bodhi — *Majjhima Nikāya Course* (MN 20 Exposition & Cognitive Restraint Similes)
+* **Context from the Teachers:** Bhikkhu Bodhi underscores that the five methods are arranged in escalating order—using gentler cognitive redirection and non-attention first, and forceful willpower only as a last resort when gentler means do not loosen a persistent thought pattern.
+* **Related Pāli Terms:** `Adhicitta`, `Vitakka`, `Dvedhāvitakka`, `Yoniso Manasikāra`, `Papañca`, `Nīvaraṇa`
+
+---
+
+### Vītikkama
+*(Skt: Vyatikrama)*
+Tags: #vitikkama #sila #kilesa #defilements #abhidhamma #pali-dictionary
+
+* **Primary Translation:** **Transgression / Overt Bodily or Verbal Defilement**
+* **Literal Root Meaning:** *Stepping over, going beyond bounds, transgressing (vi + ati + √kam)*
+* **Category / Domain:** `Buddhist Psychology (Three Defilement Layers) / Ethics (Sīla)`
+* **Doctrinal Definition:** The coarsest, most manifest of the three classical commentarial levels of mental defilements (*kilesa-bhūmi*): **(1) *vītikkama*** — defilements boiling over into overt unwholesome bodily or verbal deeds (such as killing, stealing, harsh speech, or lying); **(2) *pariyuṭṭhāna*** — obsession or active surging in conscious thoughts and emotions without yet breaking into outward action; and **(3) *anusaya*** — dormant latent tendencies lying beneath conscious awareness across rebirths. Because *vītikkama* concerns overt physical and vocal conduct, its specific training remedy is moral discipline (*sīla* and *virati* abstinence), whereas *pariyuṭṭhāna* is subdued by *samādhi* and *anusaya* is uprooted only by supramundane *paññā*.
+* **Canonical Sutta References:** *Visuddhimagga* I.13; *Atthasālinī* / commentarial analysis on *MN 27* (*Cūḷahatthipadopama Sutta*) and *MN 6* (*Ākaṅkheyya Sutta*).
+* **Vault Study Notes & Reports:** [[M0032 - MN 27 - Culahatthipadopama Sutta - The gradual training (part 6)]]; [[M0036 - MN 6 - Akankheyya Sutta - The benefits of moral discipline]]
+* **Context from the Teachers:** Bhikkhu Bodhi frequently draws the three-tier diagram (*vītikkama -> pariyuṭṭhāna -> anusaya*) alongside *sīla -> samādhi -> paññā* so students see why outward moral precepts curb behavior yet deeper meditation is needed to touch mental obsession and latent roots.
+* **Related Pāli Terms:** `Pariyuṭṭhāna`, `Anusaya`, `Sīla`, `Virati`, `Tadaṅga-Pahāna`, `Vikkhambhana-Pahāna`
+
+---
+
+### Vohāra-samuccheda
+*(Skt: Vyavahāra-samuccheda)*
+Tags: #vohara-samuccheda #renunciation #sila #mn54 #potaliya-sutta #pali-dictionary
+
+* **Primary Translation:** **The Cutting Off of Worldly Affairs / Severing Unwholesome Transactions**
+* **Literal Root Meaning:** *Complete cutting off / severance (samuccheda) of affairs, speech, or worldly dealings (vohāra)*
+* **Category / Domain:** `Ethics / Monastic & Lay Renunciation / Ariyavinaya`
+* **Doctrinal Definition:** Central teaching of *MN 54* (*Potaliya Sutta*). The householder Potaliya assumed he had "cut off all affairs" (*sabba-vohāra-samuccheda*) merely by handing over wealth to his sons and wearing minimal clothing while remaining inwardly proud and resentful. The Buddha contrasts this superficial external withdrawal with the true cutting off of affairs in the *Discipline of the Noble One* (*ariyavinaya*): cultivating eight inward and ethical abstinences—abstaining from killing, stealing, false speech, divisive speech, covetousness, spite/ill-will, anger/despair, and arrogance—supported by seeing the inherent dangers of sense pleasures (*assāda/ādīnava* similes of the bare bone, lump of flesh, grass torch, etc.).
+* **Canonical Sutta References:** *MN 54* (*Potaliya Sutta* — The Discourse to Potaliya).
+* **Vault Study Notes & Reports:** Bhikkhu Bodhi — *Majjhima Nikāya Course* (MN 54 Exposition)
+* **Context from the Teachers:** Bhikkhu Bodhi uses Potaliya's confrontation to illustrate the recurring Pāli distinction between outward costume-renunciation and genuine inward non-clinging across one's ethical conduct, speech, and mental attitudes.
+* **Related Pāli Terms:** `Nekkhamma`, `Sīla`, `Pabbajjā`, `Kāma`, `Ādīnava`, `Ariyavinaya`
 
 ---
 
@@ -2903,6 +4433,21 @@ Tags: #yathabhutanadassana #insight #transcendent-dependent-origination #wisdom 
 
 ---
 
+### Yoni
+*(Skt: Yoni)*
+Tags: #yoni #modes-of-birth #catasso-yoniyo #opapatika #mn-12 #cosmology #pali-dictionary
+
+* **Primary Translation:** **Mode of Generation / Origin / Womb / Matrix of Birth**
+* **Literal Root Meaning:** *Womb, origin, birthplace, source, or matrix (`yoni`; as in `yoniso manasikāra`, attending back to the origin/root)*
+* **Category / Domain:** `Saṃsāric Cosmology / Classical Taxonomy`
+* **Doctrinal Definition:** The channel, biological matrix, or causal mode through which conscious beings take birth within *saṃsāra*. *MN 12* (*Mahāsīhanāda Sutta*, §§31–32) enumerates the **Four Modes of Generation** (*catasso yoniyo*): (1) *aṇḍaja-yoni* (egg-born, breaking out from a shell); (2) *jalābuja-yoni* (womb-born, emerging from a placenta); (3) *saṃsedaja-yoni* (moisture-born, hatching in decaying fish, corpses, stagnant food, or microscopic ova in damp environments); and (4) *opapātika-yoni* (spontaneous generation without parents, characteristic of *devas*, hell-beings, certain *petas*, and rare anomalous human cases). The same root underlies *yoniso* ("from the source / thoroughly").
+* **Canonical Sutta References:** *MN 12* (Mahāsīhanāda Sutta, §§31–32); *DN 33* (Saṅgīti Sutta).
+* **Vault Study Notes & Reports:** [[M0117 - MN 12 - Mahasihanada Sutta (part 3)]]
+* **Context from the Teachers:** Bhikkhu Bodhi (*MN 12* Part 3) observes that moisture-born insects actually hatch from tiny invisible eggs rather than literal non-egg abiogenesis, examines non-Buddhist Indian parallels for the four *yoni* schema, and discusses traditional accounts of spontaneous human birth such as Padmasambhava ("lotus-born").
+* **Related Pāli Terms:** `Gati`, `Saṃsāra`, `Opapātika`, `Bhava`, `Jāti`, `Yoniso Manasikāra`
+
+---
+
 ### Yoniso Manasikāra
 *(Skt: Yoniśo Manaskāra)*
 Tags: #yoniso-manasik-ra #core-practice---wisdom #pali-dictionary
@@ -2918,9 +4463,67 @@ Tags: #yoniso-manasik-ra #core-practice---wisdom #pali-dictionary
 
 ---
 
+### Yuganaddha
+*(Skt: Yuganaddha)*
+Tags: #yuganaddha #samatha #vipassana #concentration #wisdom #mn-149 #pali-dictionary
+
+* **Primary Translation:** **Yoked Evenly Together / Paired / Co-Joined**
+* **Literal Root Meaning:** *Bound together under the same yoke (`yuga`, yoke + `naddha`, tied/joined — like two oxen pulling evenly side by side)*
+* **Category / Domain:** `Samatha & Vipassanā / Path Integration / Meditation`
+* **Doctrinal Definition:** The balanced integration of serenity (*samatha*) and liberating insight (*vipassanā*) at the maturity of the Noble Eightfold Path. Rather than mutually exclusive meditation camps, *samatha*—supplied by Right Concentration's sustained mental stability—and *vipassanā*—supplied by penetrative wisdom seeing phenomena as they truly are—are **yoked evenly together** (*samatha-vipassanā yuganaddhā*) so direct knowledge (*abhiññā*) executes the Four Noble Truths and opens the supramundane path.
+* **Canonical Sutta References:** *MN 149* (Mahāsaḷāyatanika Sutta, §10); *AN 4.170* (Yuganaddha Sutta).
+* **Vault Study Notes & Reports:** [[M0100 - MN 149 - Mahasalayatanika Sutta]]
+* **Context from the Teachers:** Bhikkhu Bodhi (*MN 149*, `M0100`) emphasizes that separating *samatha* and *vipassanā* into rival systems is a modern misunderstanding: while beginners alternate emphasis, awakening demands tranquility and discernment yoked evenly together.
+* **Related Pāli Terms:** `Samatha`, `Vipassanā`, `Samādhi`, `Paññā`, `Bhāvanā`
+
 ---
 
 ## Ā
+
+### Ādīnava
+*(Skt: Ādīnava)*
+Tags: #adinava #danger #peril #disenchantment #sense-pleasures #pali-dictionary
+
+* **Primary Translation:** **Danger / Peril / Disadvantage / Wretchedness**
+* **Literal Root Meaning:** *Wretchedness, misery, fault, or inherent drawback (ādīnava)*
+* **Category / Domain:** `Insight Triad (Assāda–Ādīnava–Nissaraṇa) / Wisdom / Contemplation`
+* **Doctrinal Definition:** The second member of the foundational contemplative triad alongside gratification (*assāda*) and escape (*nissaraṇa*), and likewise central to the second strategy of *MN 20* (*Vitakkasaṇṭhāna Sutta*, *ādīnava-paccavekkhaṇā*). *Ādīnava* refers to the empirical sorrows, vulnerabilities, anxiety, conflict, impermanence, and bondage inseparably bound up with pursuing sense pleasures (*kāma*), clinging to materiality (*rūpa*), harboring unwholesome thoughts (*vitakka*), or identifying with the five aggregates (*khandhā*). Seeing *ādīnava* clearly matures naturally into disenchantment (*nibbidā*) without artificial self-denial.
+* **Canonical Sutta References:** *MN 13* (*Mahādukkhakkhandha Sutta*); *MN 20* (*Vitakkasaṇṭhāna Sutta*); *MN 54* (*Potaliya Sutta* — ten similes of sense pleasures); *MN 75* (*Māgaṇḍiya Sutta* — simile of the leper cauterizing wounds).
+* **Vault Study Notes & Reports:** Bhikkhu Bodhi — *Majjhima Nikāya Course* (MN 13, MN 20, MN 54 & MN 75 Expositions)
+* **Context from the Teachers:** Bhikkhu Bodhi points out that the Buddha never denies there is brief gratification (*assāda*) in worldly enjoyment—otherwise beings would not be infatuated; instead, wisdom carefully weighs that fleeting spark against the overwhelming *ādīnava* of anxiety, strife, aging, and dependency.
+* **Related Pāli Terms:** `Assāda`, `Nissaraṇa`, `Nibbidā`, `Kāma`, `Dukkha`, `Vitakkasaṇṭhāna`
+
+---
+
+### Āhāra
+*(Skt: Āhāra)*
+Tags: #ahara #four-nutriments #paticcasamuppada #tanha #mn-38 #pali-dictionary
+
+* **Primary Translation:** **Nutriment / Sustenance / Condition That Feeds and Maintains Existence**
+* **Literal Root Meaning:** *Bringing toward, taking in, food, sustenance (`ā-` + `harati`, to fetch or bring)*
+* **Category / Domain:** `Dependent Origination / Five Aggregates / Core Conditionality`
+* **Doctrinal Definition:** Four fundamental supports (`cattāro āhārā`) that sustain beings already born (*bhūtānaṃ*) and assist those seeking rebirth (*sambhavesīnaṃ*): (1) **edible food (`kabaḷīkāro āhāro`)**, coarse or subtle; (2) **sensory contact (`phassa`)**; (3) **mental volition (`manosañcetanā`)**; and (4) **consciousness (`viññāṇa`)**. In *MN 38*, all four nutriments reside within the five aggregates themselves and trace directly back to craving (`taṇhā`) as their source, forming a bridge into twelvefold Dependent Origination.
+* **Canonical Sutta References:** *MN 9* (Sammādiṭṭhi Sutta); *MN 38* (Mahātaṇhāsaṅkhaya Sutta, §§9–19); *SN 12.11* (Āhāra Sutta); *SN 12.63* (Puttaṃsa Sutta — "Flesh of One's Son").
+* **Vault Study Notes & Reports:** [[M0091 - MN 38 - Maha Tanhasankhaya Sutta (part 2)]]
+* **Context from the Teachers:** Bhikkhu Bodhi explains two complementary ways craving originates the four nutriments: (1) *psychologically* in daily life—even an *arahant* eats food and experiences consciousness, yet *taṇhā* turns food into flavor-obsession, contact into sensation-chasing, volition into restless ambition, and consciousness into a hoarding instrument; and (2) *rebirth-wise*—past craving propels conception so consciousness connects with the fertilized ovum and starts cellular and mental nourishment from instant one.
+* **Related Pāli Terms:** `Taṇhā`, `Phassa`, `Manosañcetanā`, `Viññāṇa`, `Paṭiccasamuppāda`, `Khandha`
+
+---
+
+### Ākaṅkheyya
+*(Skt: Ākāṅkṣeya)*
+Tags: #akankheyya #aspiration #sila #mn6 #samadhi #pali-dictionary
+
+* **Primary Translation:** **One Should Wish / Aspiration / Spiritual Desire-to-Cultivate**
+* **Literal Root Meaning:** *Potential/optative form of ākaṅkhati — "one should wish, desire, or aspire for"*
+* **Category / Domain:** `Sutta Framework / Progressive Path / MN 6`
+* **Doctrinal Definition:** Key framing verb (*ākaṅkheyya ce bhikkhave bhikkhu...* — "If, bhikkhus, a bhikkhu should wish...") giving *MN 6* (*Ākaṅkheyya Sutta*) its title. Rather than licensing selfish craving (*taṇhā*), *ākaṅkheyya* establishes an escalating hierarchy of legitimate spiritual aspirations—from harmony with companions, material support without stinginess, and becoming a field of merit for donors up through mastering thoughts, overcoming fear, developing the four jhānas, the eight liberations, psychic powers, and finally destroying the taints (*āsavakkhaya*)—all grounded in unbroken ethical restraint (*sīla*, *pāṭimokkha*), internal calm (*ajjhattaṁ cetosamatha*), unbroken *jhāna*, and penetrative insight (*vipassanā*).
+* **Canonical Sutta References:** *MN 6* (*Ākaṅkheyya Sutta* — If One Should Wish).
+* **Vault Study Notes & Reports:** Bhikkhu Bodhi — *Majjhima Nikāya Course* (MN 6 Parts 1 & 2)
+* **Context from the Teachers:** Bhikkhu Bodhi calls special attention to the refrain repeated across every aspiration in MN 6: *bhikkhu* aspiration only bears genuine fruit when anchored in moral discipline (*sīlesv ev' assa paripūrakārī*), quietude of heart, unbroken meditative absorption, and deep discernment.
+* **Related Pāli Terms:** `Chanda`, `Sīla`, `Pāṭimokkha`, `Cetosamatha`, `Vipassanā`, `Āsavakkhaya`
+
+---
 
 ### Ākāsa-dhātu
 *(Skt: Ākāśa-dhātu / Also: Ākāsa)*
@@ -2964,6 +4567,21 @@ Tags: #n-p-nasati #meditation---core-practice #pali-dictionary
 * **Vault Study Notes & Reports:** [[Concentration_In_Buddhist_Lists|Concentration In Buddhist Lists Report]]
 * **Context from the Teachers:** Ajahn Chah and Ajahn Amaro teach the breath as the natural, ever-present anchor that brings the mind into the unconditioned present, soothing physical agitation and revealing the stillness of the knowing heart.
 * **Related Pāli Terms:** `Sati`, `Satipaṭṭhāna`, `Samatha`, `Vipassanā`, `Passaddhi`
+
+---
+
+### Ārammaṇa
+*(Skt: Ālambana | Thai: Ārom / อารมณ์)*
+Tags: #arammana #thai-pali-bridge #mind-and-consciousness #pali-dictionary
+
+* **Primary Translation:** **Sense Object / Mental Impression / Mood or Emotion (Thai: *Ārom*)**
+* **Literal Root Meaning:** *That upon which the mind rests, takes hold, or depends (ā + √ram, to delight/rest in)*
+* **Category / Domain:** `Mind & Consciousness / Thai Forest Idiom`
+* **Doctrinal Definition:** In Pāli Abhidhamma and sutta usage, *ārammaṇa* denotes any object of consciousness—visual forms, sounds, odors, tastes, tactile sensations, or mental objects (*dhammārammaṇa*). When absorbed into the Thai language as *ārom* (อารมณ์), its everyday meaning broadened to denote a **mood, feeling, or emotional state** arising in the heart. In Thai Forest teachings—especially Ajahn Chah's *Bodhinyāna*—both the classical Pāli sense ("object of mind") and the colloquial Thai sense ("mood/emotion") operate together: moods are simply passing *ārammaṇas* (mental objects) rather than "who we are."
+* **Canonical Sutta References:** *MN 148* (Chachakka Sutta) & *Abhidhamma* (*Paṭṭhāna*, *ārammaṇa-paccaya* / object condition).
+* **Vault Study Notes & Reports:** [[Bodhinyana - A Collection of Dharma Talks (American Monk Readings)|Bodhinyāna — Ajahn Chah (American Monk Readings)]]
+* **Context from the Teachers:** Highlighted explicitly in the translators' *Note on Translation* for Ajahn Chah's *Bodhinyāna*: Ajahn Chah uses *ārom*/*ārammaṇa* in both senses—teaching meditators to recognize moods and emotions as mere sense objects arising and passing in awareness rather than clinging to them as self.
+* **Related Pāli Terms:** `Citta`, `Āyatana`, `Vedanā`, `Saññā`, `Dhammārammaṇa`
 
 ---
 

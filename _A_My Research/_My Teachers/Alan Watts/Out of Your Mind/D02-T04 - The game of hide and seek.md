@@ -15,7 +15,7 @@ traditions:
 type: "dharma-talk-report"
 status: "complete"
 transcription_engine: "faster-whisper (base.en)"
-transcription_date: "2026-11-11"
+transcription_date: "2026-11-13"
 transcription_quality: "verbatim-complete"
 duration: "10:01"
 tags:
@@ -89,7 +89,7 @@ Why then do spiritual traditions invent tortuous initiation hurdles and 'put you
 > [06:24] "They say in Zen, when you attain satori, nothing is left to you at that moment but to have a good laugh."
 > *— Highlighting humor as a hallmark of sudden awakening.*
 
-> [00:00] "So you can say with gusto, I am responsible for this life. Whether comedy or tragedy, I did it."
+> [08:54] "But actually, then you can say with gusto, I am responsible for this life."
 > *— Moving beyond victim psychology into wholehearted life-ownership.*
 
 ## Doctrinal Concordance & Vault Cross-References
