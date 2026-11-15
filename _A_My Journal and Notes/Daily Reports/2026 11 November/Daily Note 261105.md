@@ -1,23 +1,61 @@
 ---
 tags:
+- ajahn-chah
+- audio-synthesis
+- author-in-training
+- bee-nlm-report
 - bee-reports
+- book-compiling-projects
+- book-writing
 - college-of-marin
 - college-of-marin-escom
 - community-building
+- contemplative-practice
+- custom-flood-app
 - daily-notes
+- daily-operations
+- discussions
 - escom
+- escom-club
 - escom-living-mindfully
+- flood-monitoring-app
+- flood-watch
+- github
+- group-practice
+- home-engineering
+- howard-thurman
+- idappaccayata
+- impermanence
+- krisp-daily-summary
+- linearity-yescool-a2
+- living-mindfully
 - logging
+- media-analysis
+- media-viewing
 - meditation
 - meditation-group
+- mind-body-conditionality
+- mind-body-integration
+- mindfulness-facilitator
 - mindfulness-practice
+- monastic-retreats
 - obsidian
+- obsidian-master-vault
+- plaud-notepin
+- post-election-reflection
+- retired-tech-professional
 - retreat
+- sharing-quiet-moments
+- sobriety-lineage
 - spirit-rock
 - spiritual-retreat
+- tide-monitoring
+- two-arrows
+- wispr-flow-speech-to-text
 - workflow
-- bee-nlm-report
-- krisp-daily-summary
+- workflow-logging
+- writing
+- yogi
 ---
 # Linearity Recording (01:44:17 AM – 02:27:07 PM PDT), 2026-11-05 09:27:24 (5h00m), and 01:43 PM - Zoom meeting November 5
 📅 **Date**: Thursday, November 05, 2026 (2026-11-05)
@@ -282,6 +320,17 @@ tags:
 - **[01:44:17 AM] Andy**: *"The body is number one... If you have something going on an affliction of the body, then that is going to override all of the other functions... First things first. And then after that, you deal with whatever is next on the list, which has to do with obviously our view of the way we are looking at the world."*
 - **[05:48:31 AM] Andy**: *"Whenever I notice I'm suffering, that's an immediate trigger for me to, what the hell's going on here? And so I use that over and over and over as a way of resetting myself... caught again, you know? And try not to beat myself up over it."*
 - **[07:18:34 AM] Andy**: *"The less I know, the more I can do, I just don't try to know, I could just be, the more peaceful I am."*
+
+---
+
+## 📓 Personal Voice Journal Entries
+Today's contemplative voice reflections have been transcribed, curated, and indexed into the permanent **Personal Voice Journal Archive**:
+- **Monthly Compendium**: [[Personal Voice Journal 2026-11 November#📅 Thursday, November 05, 2026 (2026-11-05)|Personal Voice Journal 2026-11 November]]
+- **Master Subject Index**: [[Personal Voice Journal Master Subject Index|Personal Voice Journal Master Subject Index]]
+- **Preserved Spoken Reflections (3)**:
+  - **[[Personal Voice Journal 2026-11 November#REFL-01|REFL-01]]**: *The Body is Number One: Somatic Prioritization over Conceptual Views* (01:44 AM)
+  - **[[Personal Voice Journal 2026-11 November#REFL-02|REFL-02]]**: *Suffering as an Immediate Reset Trigger: Catching the Mind Without Self-Blame* (05:48 AM)
+  - **[[Personal Voice Journal 2026-11 November#REFL-03|REFL-03]]**: *Simplicity and Peace: 'The Less I Know, The More I Can Do'* (07:18 AM)
 
 ---
 

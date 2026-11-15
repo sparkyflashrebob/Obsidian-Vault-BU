@@ -38,12 +38,14 @@ When editing an existing image, ALWAYS explicitly instruct the image generation 
 4. **Formatting & Document Workflow**:
    - **Markdown Tables over ASCII Art**: Whenever presenting multi-step sequences, protocols, comparisons, or summaries—especially for Markdown (.md) files—always use clean, responsive standard Markdown tables instead of fixed-width ASCII box-drawing art, ensuring they paste cleanly into blog posts, Obsidian, and publishing platforms.
    - **Preserve User Direct Edits**: When updating or revising existing documents (blog posts, Dhamma talks, essays), always inspect the document first (in the Obsidian vault and workspace) to identify and preserve any direct edits, examples, and phrasing adjustments made by the author.
-   - **Transcript Paragraphing & Timestamping Standard (No Mid-Sentence Breaks, Natural Pauses Only)**:
+   - **Universal Audio Transcript Standard (Applies to ALL Transcripts: Linearity, Plaud, Elasound, Dharma Talks & Daily Reports)**:
      * **Natural Paragraphs over Fragmented Lines**: Do NOT stamp every single subtitle line or 3–5 second Whisper segment. Group speech into coherent, natural paragraphs representing complete thoughts and sentences (~60–120 words or 45–90 seconds of speech).
-     * **No Mid-Sentence Timestamps**: Never break mid-sentence with a timestamp or speaker label. Complete thoughts before any timestamp marker. Paragraph boundaries must occur ONLY after complete sentences or natural breath/clause pauses—never after prepositions, articles, conjunctions, linking verbs, or incomplete clauses.
-     * **Speaker Label Economy (Only Once or on Speaker Change)**: Indicate the speaker only ONCE at the start of a discourse or section (e.g. `**Ajahn Pasanno:**`), and only re-introduce the speaker when the speaker actually changes (e.g. Inquirer vs. Ajahn, or Luang Por Jumnien vs. Joseph Kappel). Do NOT repeat the speaker tag on every paragraph.
-     * **Timestamp Placement**: Place exactly one timestamp `[mm:ss]` (or `[hh:mm:ss]`) at the very beginning of each grouped paragraph (e.g., `[00:00] Paragraph text begins here...`).
-     * **Remove Duplicate & Unnecessary Data**: Clean up stuttered fragments, repetitive false starts, and fragmented line breaks to yield clean, publication-grade reading prose.
+     * **Strict Pause & Sentence Boundaries (No Mid-Sentence Breaks)**: Paragraph boundaries must occur ONLY after complete sentences (`.`, `?`, `!`) or natural breath/clause pauses (>= 2.5–3.5s)—never after prepositions, articles, conjunctions, linking verbs, or incomplete clauses. Never break mid-sentence with a timestamp or speaker label. Complete thoughts before any timestamp marker.
+     * **Timestamp Placement**: Place exactly one timestamp `[HH:MM:SS AM/PM]` (or `[mm:ss]` for talks) at the very beginning of each grouped paragraph (e.g., `- **[09:28:09 AM] Andy**: Paragraph text begins here...`).
+     * **Speaker Attribution Accuracy**: Distinguish authentic conversational speech from TV/media broadcasts. Never classify a speaker as `TV (Sports Broadcast)` simply due to isolated sports vocabulary when first-person pronouns (`"I"`, `"I'm"`, `"I've"`, `"I got to"`, `"we"`, `"so yep"`) or personal context are present. Broadcast labeling requires explicit play-by-play commentary phrases (`"touchdown"`, `"interception"`, `"first and ten"`, `"field goal is good"`).
+     * **Speaker Label Economy**: In Dharma discourses or single-speaker sections, indicate the speaker once at the start of the section and only re-introduce on a speaker change. In multi-participant daily conversational audio, use `- **[HH:MM:SS AM] Speaker**: ...` on each distinct dialogue paragraph.
+     * **Clean Publication Prose**: Clean up stuttered fragments, repetitive false starts, and fragmented line breaks to yield clean, publication-grade reading prose.
+     * **Voice Journaling & Solo Reflection Identification**: Distinguish solo contemplative monologues, driving reflections, and philosophical musings from multi-participant conversation or media. When Andy is speaking alone or reflecting on life, Dhamma, somatic presence, family, or writing, classify these explicitly as voice journaling reflections to be routed into the Personal Voice Journal Archive and Master Subject Index.
    - **Mandatory Authentic Faster-Whisper Pipeline for All Audio**:
      * **No Synthetic Stubs or Fabricated Transcripts**: Never synthesize, summarize, or place placeholder stubs under full transcript headers.
      * **100% Verbatim Audio Ingestion**: Every single audio talk incorporated into the vault MUST be transcribed directly from source audio using the Faster-Whisper transcription pipeline, ensuring authentic, faithful, publication-grade data.
@@ -137,12 +139,43 @@ oaming-elk, mark-shalloe, cloud-watcher, denise-anniversary.
        - *Environmental & Infrastructure*: lood-watch, 	ide-monitoring, custom-home-app.
      * **Preserve Baseline Tags**: Always merge dynamic tags with baseline system tags (ee-nlm-report, ee-reports, daily-notes, daily-operations, krisp-daily-summary, logging, obsidian, workflow, workflow-logging), deduplicated and sorted alphabetically.
 
+### F. Personal Voice Journals & Master Subject Indexing (`type: personal-voice-journal`)
+   *Applies to spoken solo audio reflections, contemplative monologues, driving voice notes, and memoir entries.*
+   - **Mandatory Ingestion in Daily LLM Pipeline**:
+     * Solo spoken commentary, philosophical reflections, and contemplative monologues captured in daily audio recordings (Linearity, Plaud, Elasound) must NEVER remain buried solely in daily reports.
+     * During the LLM synthesis pass (`llm_daily_synthesizer.py`), each day's personal reflections must be extracted, assigned sequential `[REFL-01]` topic codes, and curated into the monthly compendium (`Personal Voice Journal YYYY-MM Month.md`).
+   - **Monthly Compendium Standard (`Personal Voice Journal YYYY-MM Month.md`)**:
+     * Stored in `_A_My Journal and Notes\Personal Voice Journals and Reflections`.
+     * Structured under daily date headers (`## 📅 DayOfWeek, Month DD, YYYY (YYYY-MM-DD)`).
+     * Includes metadata line (`- **Date**: YYYY-MM-DD | - **Entries Recorded**: N | - **Primary Recorders**: ...`).
+     * Features a `### 📌 Subject Index & Summary` listing all `[REFL-01]` codes, titles, audio timestamps, and distilled summaries.
+     * Features a `### 🎙️ Verbatim Voice Journals & Reflections` section with clean, natural-paragraph blockquotes (`> **[HH:MM:SS AM] Andy**: ...`).
+   - **Standalone Journal Notes (`Personal Voice Journal YYYY-MM-DD - {Title}.md`)**:
+     * Created for substantive solo reflection days (e.g. coastal excursions, retreat inquiries, major personal milestones).
+     * Follows the Gold Standard metadata schema: YAML frontmatter, technical media table, structured contextual overview, contemplative pillars table, verbatim reflections, and cross-reference links.
+   - **Master Subject Indexing (`Personal Voice Journal Master Subject Index.md`)**:
+     * Automatically maintained and updated via `build_master_subject_index.py` during every daily note synthesis pass.
+     * Maintains monthly stats table (entries count, footprint, key highlights) and systematically categorizes all reflections across **The Seven Core Thematic Pillars**:
+       1. *Somatic Mindfulness & Nervous System Regulation*
+       2. *Canonical Dhamma & Forest Monastic Wisdom*
+       3. *Recovery, 12 Steps & Healing the Heart*
+       4. *Stoicism & Western Contemplative Philosophy*
+       5. *Animal Teachers, Nature & Ecological Presence*
+       6. *Retirement Sovereignty & Vocational Calling*
+       7. *Civic Ethics, Society & 'Radicalized by Basic Decency'*
+   - **Master Daily Note Cross-Referencing**:
+     * Every Daily Note MUST include a dedicated section `## 📓 Personal Voice Journal Entries` right after `## 🗣️ Personal Monologues & Direct Thoughts` (before `## 🧘 Spiritual and Societal Insights`).
+     * Must contain clickable Obsidian links to the dedicated standalone note (if created), the monthly compendium section anchor (`[[Personal Voice Journal YYYY-MM Month#📅 DayOfWeek, Month DD, YYYY (YYYY-MM-DD)|...]]`), the Master Subject Index (`[[Personal Voice Journal Master Subject Index]]`), and each individual preserved reflection code (`REFL-01`, `REFL-02`, etc.).
+
 6. **Dynamic Pāli-English Dictionary Integration**:
    - As we study and analyze suttas, discourses, and talks, newly surfaced key Pāli terms, doctrinal concepts, and technical monastic vocabulary should be systematically placed into the master dictionary at:
      `G:\Google Drive (260611)\Obsidian Master Vault\Flashrebob Obsidian\_A_My Research\My Pali Dictionary\Pali to English Dictionary.md`
    - Maintain the standard dictionary schema (Tags, Primary Translation, Literal Root Meaning, Category/Domain, Doctrinal Definition, Sutta Context & Citations, Related Pāli Terms) to ensure seamless cross-referencing across the entire research vault.
 
 7. **File Storage & Destination Routing**:
+   - **Destination for Personal Voice Journals and Reflections**: All monthly voice journal compendiums, standalone voice reflection notes, and the Master Subject Index must be saved directly to:
+     `G:\Google Drive (260611)\Obsidian Master Vault\Flashrebob Obsidian\_A_My Journal and Notes\Personal Voice Journals and Reflections\`
+     * Master Subject Index: `G:\Google Drive (260611)\Obsidian Master Vault\Flashrebob Obsidian\_A_My Journal and Notes\Personal Voice Journals and Reflections\Personal Voice Journal Master Subject Index.md`
    - **Default Destination for Spiritual Reports**: Unless explicitly specified otherwise, all general spiritual reports, master compendiums, sutta analyses, and contemplative research documents must be saved directly to:
      `G:\Google Drive (260611)\Obsidian Master Vault\Flashrebob Obsidian\_A_My Research\_Antigravity Spiritual Reports`
    - **Destination for Author/User Meditation Instructions (Andy / Living Mindfully)**: All meditation instructions, guided reflections, and scripts authored or adapted by Andy must be saved directly to:
@@ -163,6 +196,10 @@ oaming-elk, mark-shalloe, cloud-watcher, denise-anniversary.
      - Global Rules: `C:\Users\SparkyDesktop\.gemini\GEMINI.md`
      - Antigravity Workspace (Spiritual): `g:\Documents\_Antigravity Sandbox\Workflow Automations\Spiritual Explorations\GEMINI.md`
      - Antigravity Workspace (Audio Production): `g:\Documents\_Antigravity Sandbox\Audio Production Projects\GEMINI.md`
+   - **Master Directives & Guidelines Synchronization**: A synchronized master copy of these guidelines is maintained across:
+     - Global Rules: `C:\Users\SparkyDesktop\.gemini\GEMINI.md`
+     - Antigravity Workspace (Spiritual): `g:\Documents\_Antigravity Sandbox\Workflow Automations\Spiritual Explorations\GEMINI.md`
+     - Antigravity Workspace (Audio Production): `g:\Documents\_Antigravity Sandbox\Audio Production Projects\GEMINI.md`
      - Obsidian Master Vault: `G:\Google Drive (260611)\Obsidian Master Vault\Flashrebob Obsidian\__Web Dev information\Master_Antigravity_Directives_and_Guidelines.md`
 
 8. **E-Book Management & Strict Kindle Directory Protection**:
@@ -179,3 +216,13 @@ oaming-elk, mark-shalloe, cloud-watcher, denise-anniversary.
      * When organizing, cataloging, or managing EPUBs and PDFs, work only with files in user-designated staging or reference folders (such as `Epubor Conversions` or a designated `Reference Library`), keeping them completely isolated from the Kindle application directory.
 
 
+# Single-Agent Policy & Quota Protection
+- **No Autonomous Subagents or Swarms**: Never spawn subagents (`invoke_subagent`), swarms (`swarm`), or multi-agent orchestrations (`run_workflow`) unless the user explicitly requests them (e.g., via `/teamwork` or a direct instruction to use multiple agents). Always execute tasks directly in the primary conversation context.
+- **Quota Preservation**: Default to the active single-agent session (Gemini 3.8 Flash). If a task is exceptionally complex or requires deeper reasoning than Flash provides, advise the user that switching to Gemini 4 Hydrogen in the model picker would improve results, rather than attempting to orchestrate background agents.
+
+# Local LLM Delegation & Privacy Boundaries (Ollama MCP)
+- **When to use local models (`ollama-mcp`)**: Use local Ollama models (`qwen3:8b` default, `qwen2.5:3b` for fast lightweight batching) for file/folder organization, filename classification, bulk tagging, and short summaries—plus **optional** local-only processing of medical, tax, or financial notes when the user requests offline handling.
+- **When to stay on the cloud model**: Keep complex coding, multi-step orchestration, Daily Note reports (`type: daily-report`), personal journal entries/private reflections, Private Quest & Council shares, long-context Faster-Whisper transcripts, strict multi-rule Dhamma/Pāli formatting, and final verification on the primary cloud model.
+- **Quest & Council Redaction**: For Private Quest & Council shares that are not the user's personally, redact participant names (e.g., `Participant #001`) while keeping the shared details accurately transcribed.
+- **Strict Cloud Redaction**: Never send critical personal identifiers (SSN/SSI #, driver's license, full account numbers, passwords, etc.) to cloud LLM services.
+- **Safety for file organization**: Whenever a local LLM is used to organize, rename, or sort files, always produce a dry-run plan or reviewable script first—never move, rename, or delete files automatically without user approval.

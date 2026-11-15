@@ -1,0 +1,283 @@
+# Plaud Daily Transcript - Tuesday, November 10, 2026
+- **Date**: 2026-11-10
+- **Total Audio Sessions Processed**: 3
+- **Generated**: 2026-11-13 02:08:22
+
+---
+
+## 🎙️ Session 1: 2026-11-10 07:36:54 (5h00m)
+- **Source File**: `2026-11-10 07_36_54.mp3`
+- **Audio ID**: `of_04be97a74acdf13a9aa941a38d0750a0`
+
+- **[00:00 - End] (Speaker / Group)**: - **[7:37:10 AM] Andy**: Okay I've already started my day Leslie
+- **[7:37:38 AM] Andy**: November 2026 is now 737 AM and I've been talking with an anti-gravity agent about doing two versions of the software for the blood watch because I realized that the app I have for myself is specifically customized for my street and I don't think that's possible for the general public So we'll have to modify it and to work for them What do I do in my meds I hope as I imagine it's going to be it's the name of the app on cloud watch computing to CWC flood watch wet version of the app. I have a couple of inquiries.
+- **[8:24:13 AM] Andy**: for instance flood prone areas and then add one customized site that is geo-located impact on the app would this be in terms of data collection storage required The 66 that we have done for my area the crown sag and road and the front street gutters and the back parking lot. We would need to lose some of these I would imagine Okay let's make these changes to the cloud watch computing app I see that the street is says Larkspur Plaza Drive can we give the cross street or is this something we can adjust based on the location selected so we would either pick the the hotspots or the geolocated address without the specific number just the street Also I see that the lives that a sinking takes quite a while to do Is there any way to speed this up? Often does it sink?
+- **[8:49:57 AM] Andy**: I'm going to project and I'm constantly working on it.
+- **[8:50:07 AM] Andrea**: I wonder if I could do that internally too instead of externally. Then the new information provided from the day.
+- **[9:20:00 AM] Andy**: This needs to be fixed in our process.
+- **[9:35:09 AM] Andy**: Just confirm my order. Let me know if you are going to Google me or that you will credit me for
+- **[9:53:04 AM] Andy**: Is Samsung Gallery on my S24 syncing my photos to Google Drive?
+- **[9:56:45 AM] Andy**: So I don't need this setting on my gallery if it's already working in photos.
+- **[10:13:49 AM] Andy**: if there are flooding concerns.
+- **[10:20:26 AM] Andy**: I mean normally is that they cross the intersection there. What is the difference between quarter, Madera Creek Path at Larkspur Plaza and my address? Because they have a great number of change differences between the two apps.
+- **[10:24:08 AM] Andy**: Can you provide me with a link to a GLD located map so I can verify that location?
+- **[10:30:53 AM] Andy**: that we basically may be select either by city or county and add spots. I think it would be county first then city and then have some hotspots in each city.
+- **[10:31:40 AM] Andy**: plus the other ones on our list to select.
+- **[10:33:56 AM] Andy**: would seven feet be a good one to use as a starter point Of course this would be for tidal flooding areas Here is a current picture of the pedestrian crosswalk here and I'm concerned about the note there A GPS pin to that looks Looks like the exact details the ounce ag and so that's why I see you have that there. Does this application help us any with providing data we could use? Okay bring this into the site. I don't think we need the dashboard per se. inundation the badge works and maybe when you highlight it it shows what it means.
+- **[11:08:17 AM] Andrea**: Those categories shown above.
+- **[11:08:41 AM] Andy**: Maybe what we can do is change to a real-time localized map where flooding is so maybe we can experiment with this separately before incorporating.
+- **[11:11:39 AM] Andy**: I believe I'm already on this site and it does not look like it actually takes into account title flooding. It looks like the coastal inundation dashboard doesn't have real-time information. view the maps it's saying an API key is required. There are a way to put a border on the map on the areas that are actually flooded based on the ground height. A Madeira pathway needs to be changed because where you're showing it there is no path there. It's off the road. Hello.
+- **[11:55:57 AM] Andy**: Okay I'm making a lot of changes to the apps right now. So it's uh yeah I'm doing some stuff to it.
+- **[11:56:25 AM] Andy**: I mean how much they attended this kind of stuff. So we'll see. I'm not going to rush on it because I think I'm um um, I'll just get the data and have it already and then I'm going to tell her this is I have the data and yeah it doesn't really matter whether it's odd or not it's the way it is as far as I'm concerned. I mean yeah we could say it's odd but that doesn't make anything go away it's still odd. This is the new thing now going forward. This is what they talk about being in the system as I joke about. The system is a fraud.
+- **[11:57:25 AM] Andy**: And also is what people who are on welfare on the government have to deal with all the time. Reporting shed and being watched and whatever. And what people don't like. Later go. Bye.
+- **[12:01:27 PM] Andy**: glad that I got your account and I'm like okay you're already on my account. Yeah I figured it was something internal it was going on it's like I mean you guys all agents fight with each other whoever gets the account so I think that's what's going on.
+- **[12:02:19 PM] Andrea**: But there you go you see it I'm getting that I just stand what's going on. Yeah I could call I had a state farm agent in Napa I could have had to put my policy
+- **[12:02:39 PM] Andy**: on them you know what I'm saying. So I think that's because they were the ones I was with forever you know kind of thing.
+- **[12:02:48 PM] Andrea**: Anyway but this is fine.
+- **[12:03:02 PM] Andy**: I noticed that my policies on the two cars I have change at like different intervals. And I'm wondering is there a way to sync them up so that they expire and start at the same time?
+- **[12:03:32 PM] Andy**: Okay but I'm paying them all on one plan and under my name. So okay. Okay all okay it just means I have to my policy changes four times a year instead of you know every two times a year. Just two. But what I'm saying is that they go from they update like every six months I guess a new one gets it. So that's two times two is four. Okay I guess that's sort of that's the way it'll be. So all right take care.
+- **[12:04:37 PM] Andy**: Also I see the bounding boxes are square when the flooding is not square water elevation. Can we fix that? Look like it's following the physical contours. Can we create another dev map with this so that we can troubleshoot?
+- **[12:19:13 PM] Andy**: whole map. So showing what a seven foot flood area would be like what a seven foot and a quarter would be 7.5 7.758 for example. really actually going specifically to real time tide heights total tide heights We can leave the locations that we have set up for instance at my house and leave those as they are where we could click on them and get more detailed data about those areas.
+
+---
+
+## 🎙️ Session 2: 2026-11-10 12:36:56 - 11-10 🟠 ROAD CROWN SUBMERGED (SAG DIP) (7.15' NAVD) (5h00m)
+- **Source File**: `2026-11-10 12_36_56 - 11-10 🟠 ROAD CROWN SUBMERGED (SAG DIP) (7.15' NAVD).mp3`
+- **Audio ID**: `of_8e91637caa50045ac340b2aa3b6447d8`
+
+- **[00:00 - End] (Speaker / Group)**: - **[12:54:53 PM] Andy**: disappear based on zoomed in on them For cousins minnesota and starting minnesota next week he shall see let me know when this is complete I have to restart the computer every since it's probably in the frenzy right now. It was jalati but they were it looked weird how they were doing it they were just like throwing and laying it down and they weren't rebuilding so they're just covering up Yeah how that helps. I guess covering up the areas where I was sleeping. Well how does that work when it's underneath I don't get it Okay I didn't send you.
+- **[3:27:16 PM] Andrea**: What I was trying to do is figure out how would people use it in our area?
+- **[3:40:28 PM] Andy**: Like you know what I mean So what I did was I just put all these different things. Now what you can do is you go over here I have a whole bunch of areas that I'm adding, and then for instance a mirror and a tangent just say that. Then what I'll do is you'll start to think up and tell you what's happening there which is neat. I'm just giving a couple of clean up things. Otherwise I'll say hey this is going to be a good one for my area and I'll go and press the numbers. Well now well I think I put it in there for a minute. I suggested it for all of a minute. That's why it was in the June. You know say hey Andy's updating the marine flood.
+- **[3:41:40 PM] Andy**: What is a flood area in your area that I could put on my thing? They get coming. I think I know where he is. I think I was a tree behind in the school. I was gonna add those because there's a tear-like cold I was gonna get only one Oh I'm gonna get in up here This is where they're at. I added air. What do you see there? Quarter me there. Sea brain.
+- **[3:42:30 PM] Andy**: Oh I have to say I'm Joe. I have to say Joe's. That's why I got three Joe's in here already. So I'm gonna do is double that. So what I'll do is you want this one here then dream day boardwalk day and gray and then that's not your parent but that's okay. Yeah and then I would but nothing in the area. I was thinking there was something in here where the inlay is like right here. See right here? This is the area of mud.
+- **[3:43:31 PM] Andy**: See this is a tunnel. This is the inlet. It's just the corner of the narrow left. This is the area of mud. This is the inlet. This is the area of mud.
+- **[3:43:59 PM] Andy**: This is more helpful. Adding the corner of mudera town park. Yes. And then yeah.
+- **[3:45:35 PM] Andy**: Yeah I may or may not go to that. I mean just audit it. It's on one.
+- **[3:45:58 PM] Andy**: If you do I've got something to do. I mean I've got the boys. You're helping your coworkers. Double cash please. Double cash. You see learn flood water. That way. Well I have nothing to do with this part because if you're not done then I will use things I have. Up to date I have a really neat one which is um I know that's what I'm saying. Do you think I'll do this?
+- **[3:47:58 PM] Andy**: Yeah well do you like a dog? Hold on here's a second. Um I'm going to do this. But I added this note was to be there at sea so I'm going to be leaving around me. I was just going to touch that first time in the year. So I just went back to it. It's two hours so it could be too bad. Oh yeah well a lot of us are looking at this. Yeah we're not far from.
+- **[3:49:01 PM] Andy**: That's right on tomorrow weekend. Oh but look at this I was adding this scene here. It's kind of a great forgetting. It's a really neat one. We're asking we're going to go out of the line. It's like an individual in a world thing. And so now that we've got the whole world our fingertips, again making our world slower so it's more forgetting that we're connected to the world, there's all this virtual stuff that isn't connected to the city.
+- **[3:49:45 PM] Andy**: and the article that's done. Yeah we'll do it. Yeah yeah I'm coming out with you because I've been in here for a while and I'm here here I'm here for another year.
+- **[3:50:02 PM] Andrea**: I have Let me talk into construction!
+- **[3:50:11 PM] Andy**: Wow I hadn't thought about that. You want You're into it? We'll have to start with a new path. I'm just covering the top. Yeah all there's ants are called the termites and various other things. Super wild. And when this gets all filled up over there I can sign them to there.
+- **[3:51:15 PM] Andrea**: And then once that one filled up I can see the other one.
+- **[3:54:39 PM] Andy**: And then I can see the other one. Yeah they will. And then once that one filled up I can see the other one.
+- **[3:55:32 PM] Andrea**: and then once that one's pulled up there once that one's so far there then it comes out and it's so
+- **[3:55:42 PM] Andy**: second of these and all three of these are connected together And when all three of these get full, then it backs up all the way and then that's when it goes across the whole thing.
+- **[3:56:02 PM] Andy**: No they have to block it down there But then the problem is if it's also on the backside, I have to deal with what they have to do is build a build up back with a for the what it's doing man. I really know cool what it's doing. Look at this is all whack. Oh yeah there's a lot of fish in there now. All the fencing is in. It's a little bit It's pretty nice. You have to know it's happening.
+- **[4:02:55 PM] Andrea**: and people have no reference to it inside.
+- **[4:03:11 PM] Andy**: We don't need to get it outside but if you can hear it in the car the room then you would know. You can hear myself sorry. It's a nice little place.
+- **[4:03:47 PM] Andrea**: You can start with I just I'm going to make a big cat of that. I'm going to make a big bear.
+- **[4:04:09 PM] Andrea**: I'm going to make a big bear.
+- **[4:04:11 PM] Andy**: Okay get over. Come on guys.
+- **[4:04:24 PM] Andrea**: Stay here. You naturally want to go that way.
+- **[4:05:22 PM] Andy**: I'll be 50 miles there. 50. I know it's not that I know it's the opposite way.
+- **[4:05:28 PM] Andrea**: I know that's the opposite way. The boy who's exposed me on his feet right? I know but it's the way of my bed and blind. My bed is a little bit too near. Okay we got about as fast as you can.
+- **[4:05:47 PM] Andy**: Yes we can do it. You can get it.
+- **[4:05:51 PM] Andrea**: It's up here.
+- **[4:05:56 PM] Andy**: Got a little hit back.
+- **[4:06:01 PM] Andrea**: That's not the new thing. That's okay. That's good. That's right for a loosen up walking. I'm gonna have to get him. Okay this is the thing he's done. It's all wobbling. It's a little bit yes. So this is the crack he's doing.
+- **[4:06:49 PM] Andrea**: I'm not a moto. He thinks I should.
+- **[4:07:00 PM] Andy**: Come on.
+- **[4:07:02 PM] Andrea**: I'm making another problem. That's probably my husband. Alright. I'm not gonna slip. Be careful when I run it. But when the big spider wreck is here
+- **[4:07:22 PM] Andy**: Well that is your good direct mental experience.
+- **[4:07:26 PM] Andrea**: I like the good experience.
+- **[4:07:29 PM] Andy**: You want something out of the back? It happens once.
+- **[4:07:33 PM] Andrea**: You walk all the time.
+- **[4:07:36 PM] Andy**: So what?
+- **[4:07:37 PM] Andrea**: So what do you decide? You get my gift when I said that right.
+- **[4:07:45 PM] Andy**: You walk all the time.
+- **[4:07:46 PM] Andrea**: Create new memories. I think it will be a little bit more.
+- **[4:08:15 PM] Andrea**: So this part of the road might longer than straight up. So I think it's a thing.
+- **[4:08:37 PM] Andy**: Can I do this?
+- **[4:08:38 PM] Andrea**: Hello. Can I rip off? See if it comes up.
+- **[4:08:58 PM] Andy**: Now it's turned that way a little bit. See it's making a ripple? It is. It's turning left. Something there. And it's swinging in our fingers a bit.
+- **[4:09:28 PM] Andrea**: Yeah so I was doing some research and I was talking about how does it seem like this is that the tides are always going up and down.
+- **[4:09:48 PM] Andy**: How can it be like to see like a fluid and flat not going anywhere?
+- **[4:09:54 PM] Andrea**: It's because it decelerates for a while and before it ends sorry it's too nice. And it really needs to be good on every side. I'll tell you why. A little bit. Yeah see the gravel over there? That's the dirt. The dirt was always there. how you see the information. I think we should have a elevation where all the elevation is standing. Oh yeah I think we can respect here on the way the cairings are still wet.
+- **[4:14:21 PM] Andrea**: Another blue herring is not in.
+- **[4:14:51 PM] Andy**: It's walking nice here. Walking maybe.
+- **[4:14:55 PM] Andrea**: There's a wall there. It's walking. I'm sure they come.
+- **[4:15:09 PM] Andrea**: Looks like a dinosaur.
+- **[4:15:13 PM] Andy**: or where you said the Glock nest monster.
+- **[4:15:18 PM] Andrea**: You could tell it's a rock. Why? It's fairly quite scary to be the boss right there. So it's probably more moving overall. Just all pumped out anyway.
+- **[4:19:07 PM] Andy**: That's the thing. When this one happens is it comes out of that one, it comes over here fills up both of these. Once these get filled water comes out of here. is is that when this is filled then this starts back filling over to the dip comes
+- **[4:19:25 PM] Andrea**: across the road and then both sides just have another opposite of the full I think this is Jay and me. Are you going to be a business? I don't.
+- **[4:20:38 PM] Andy**: Well you might be in a motel or something when I come back. I'm stuck on a bus. I'm in the office. You have to cut on me.
+- **[4:20:48 PM] Andrea**: Well at least we moved here.
+- **[4:20:49 PM] Andy**: We moved here still.
+- **[4:20:50 PM] Andrea**: You're stuck here.
+- **[4:21:37 PM] Andy**: Not there in the city. turkey balls. They still have to make a meat burger and the sauce. They have any more meatballs for them. I'm sorry but I'm not going to get that meat for turkey burgers. One of these days I'm going to have to get all salmon because that seems to have a combination with salmon and sweet potato fries and green beans. But I don't ever get it because I have the salmon. Well I mean what I'd have to do is get that and then have to change the meat out so that I could have the salmon during the week and then you could have you know because you don't like salmon.
+- **[4:22:28 PM] Andy**: So I'm not going to do that to you.
+- **[4:22:37 PM] Andy**: It makes a little bit of it. I know. That's the other thing.
+- **[4:22:47 PM] Andy**: Okay I'm going to come out there in a second. Not today tomorrow. Yeah there's the hottest thing in the week. Selfishness they keep on saying that. Say what a love they want to be loved. Fuck you! I will probably disagree with that person as I disagree with you. But I know is that the fundamental way that you have been lied to, the way that you have been glared at and misled, You're going to have to make the decision.
+- **[4:36:09 PM] Andy**: Now the struggle is made to a lot of enemies. He's going to a lot of reasons to believe that he absolutely loves you. Most of those were a problem. Black women were a problem. Transchildren were the problem. The actual problem was that he never gave a fuck about you in the first place because that's not how he is. That's better. That is we're moving absolutely accurate.
+- **[4:36:32 PM] Andy**: Sure is. It perfectly matched off. What is it with the cold leader Why is the cold leader doing cold leader hit? Why did they create a cold Why do they have all these followers? Does that have anything to do with their deep love and devotion with their cold followers? It has absolutely nothing to do with that As you all know what's going to happen with the cold? Your cold leader guy and he ends up saying that often themselves. So did you see the 60 minutes interview? So there was he he trumped at a 60 minute interview and asked that people was going to, going to heaven or not.
+- **[4:37:10 PM] Andy**: That was the question from the 60 minutes guy. And he said he believed he was going to say heaven. And then when it came up well what about how you you know people you hate? What if you can't go to heaven if you if you hate people? He says well to be honest with you I'm going to still hate him. And so justified it So the evangelist, a bandit will now are like okay, he's not a true believer then. Duh he never was. The reason why he believes he's gonna go to heaven
+- **[4:37:56 PM] Andy**: is because of his ego. Yeah I'm a good person. I'm lovable.
+- **[4:38:27 PM] Andy**: Why is all the constitution rule of war who is a narcissist and who thinks that
+- **[4:38:38 PM] Andrea**: it's a little bit more powerful.
+- **[4:38:43 PM] Andy**: Of course the country in red states and blue states, where people were looking around them and saying, what is going on in America? When I am struggling with food on the table, pay for health care pay for housing, and I'm worried not only that my life economically is wrong, After the equal my kids in the richest country in the history of the world is going to have a lower standard of living than I do. And while all of this is going on the billionaire class has never ever had so good. We have more income and wealth in equality than we've ever had in the history of the country
+- **[4:39:30 PM] Andy**: that's the most important more well for the body 3% of the American health health. So if this campaign was about anything it was about change. These were the Democratic Party in my view to move in a new and bold direction. I personally have known Chuck Schumer for the 30-week. And I like Chuck. Nobody who worked hard on them then Chuck Schumer. But in my view the time is now for change and I will not be supporting Chuck. of the real estate democratic leader. And I think some of the questions are gonna get too little more we need a problem.
+- **[4:40:17 PM] Andy**: We need a vigorous debate about the direction of the democratic by my ideas but listen to you, maybe this. But we need to have that out in the open. To show the American people that a new day has come and that's the important. People like it so hard. He meant indeterminate. because of all the different. Hi everybody.
+- **[4:40:41 PM] Andy**: Great to share together. It's very fair that all at tonight the American people voted for change and they voted for their possible, and they were exhausted by cost and corruption. And I think we need to hear that. I think whoever wants to run this caucus should come forward with a plan on how they're going to govern differently. What they're going to do in the first 400 days to put money in people's topics and it is particular how they're going to communicate differently. I am not actively speaking this job. I am speaking change. I've been very consistent for a very long time that we need a new generation of leadership.
+- **[4:41:24 PM] Andy**: I've said it before when I served in the house. I've said it right before and I'm saying it here. I think we need to acknowledge that Senator Sanders and I disagree on some items but we agree on the need for change. Now we have a bunch of new members. We just had our first big meeting with the new caucus. They're from all kinds of new states. Extremely exciting. We need leadership that's going to govern for the entirety of the caucus. For folks from blue states purple states and red states.
+- **[4:42:01 PM] Andy**: But I think it's important to demonstrate that we've heard what people want from this last So I think it's important to have a full-time conversation on things like AI. I want this new generation of leadership to be doing a joint committee housed in Senate on AI. I think the country is desperate for us to actually put some left and right limits there. I think we should have the voices of freshmen and sophomore senators in leadership helping to guide what happens when we take the majority. But at the end of the day I don't think it's a radical idea to ask whoever wants to lead to come forward with a concrete plan, not just in words but in case how they're going to govern differently.
+- **[4:42:45 PM] Andy**: So that's why we're here today. And interested again across ideological lines is something different for the Democratic Party. I'm going to give you a Q&A. Fox. And then the role is on it.
+- **[4:43:15 PM] Andy**: Bring up with this. So I just came from a meeting. But it wasn't for this discussion about a general idea of coming forward.
+- **[4:43:28 PM] Andy**: It was not. And I think one of the names was out there. Chris was in the case of some interest, but you'll have to talk to him. They made a difference. As William and Andrea have a drop, I just wanted to ask you you know, how much time does somebody's statement love to pull over Pat Money, probably a career you'll have to stay
+- **[4:43:52 PM] Andy**: What flocking is an effect person too. or a moderate Republican in the coverage and his daughter is going to stop obvious. I saw a lot of those and I was going to generate some of the ideological things in the integrity of the party. Well I think what are the big messages out of this election was also that it's not just like progressive versus moderate, it is literally economic security at the forefront of people's minds How am I going to provide for my kids? My director.
+- **[4:44:34 PM] Andrea**: Good Yeah so that means corporate Democrats are on notice. They better be.
+- **[4:44:47 PM] Andy**: Well if they don't say in public they may not say in public it's everything. Why would you want to do a no reaction? Because you're stuck there in the end of the he's a dog stuck there. Well other people can make a right noise. I'm sorry. You guys there'd be no demons.
+- **[4:46:03 PM] Andy**: I'd be stuck there.
+- **[4:46:12 PM] Andy**: I'll say something that's from mine. Yes I'm sorry.
+- **[4:58:40 PM] Andy**: and you don't want to alternate to just have those two people and then set a little hole in the hole.
+- **[4:58:53 PM] Andy**: That's interesting. You can tell that they're superfood, but this is incomplete biologically. They drive to the door next, which is by chemical defense mechanism. Without proper activation, the metabolic acid is accepted by the door. Activation is the precise hydration to neutralize natural inhibitors on lots of seats of the hook, the natural jet flip response.
+- **[5:01:12 PM] Andy**: When properly activated with water and paired with cinnamon, CSC creates a synergistic elixir that mimics the physiological effects of lip-wine weight loss measures. Combination supports the body's own state hormones, slows gastric emptying the safe flow along there. helps melt distros to that fat without the nausea or muscle loss associated with pharmaceutical invisions. However if consumed dry or improperly third-GSCs can act as a nutrient blocker they can cause significant bloating gas and inhibit the absorption of the essential minerals. and that's during the hydration process is the key to turn on that device by the system
+- **[5:02:09 PM] Andy**: in the morning. I might. Let's see here. Okay so then it's got a thing in here. Former primary roles of the anatomy understanding its mucilage apparently the chia seeds resides in a outer layer which contains a complex soluble fiber called mucilage. is it not nearly a texture? It is a biological mechanism designed to interact with your gut file chemistry. The primary roles of the miscalaz gels that show just gastric emptying and test no protection that forms a smooth distance coating over the intestinal lining reducing inflammation,
+- **[5:03:06 PM] Andy**: and supporting the gut barrier integrity. Prebiotic fermentation. This fiber access of specialized fuel for beneficial gut bacteria is a ferment the gel the produced short chain fatty acids that trigger the release of clip one and CYY. Alpha-monolic acid ALA release. Proper gel formation allows the body to access ALA a plant based omega-3 that reduces systematic inflammation and supports fat metabolism. So what A blood sugar Why does this gel prevent glucose spikes By slowing down the digestive transits the mucilage ensures that glucose enters the bloodstream at a steady manageable
+- **[5:03:59 PM] Andy**: pace This prevents the insulin surge that signals the body of the store fat keeping you want to pay the fat oxidation instead. Ocean ratio so that's where it is. Beginner in whatever hydration you need to hydrate. Okay anyway so I got this whole primer on it. But then what I was doing with a potato, you took the unmodified potato starch right here. I did a graphic on it. Power-cleans the liver. What are the benefits of enriched potato starch?
+- **[5:05:55 PM] Andy**: Unmodified. Consumed raw and cool are room temperature liquids as one of the most concentrated dietary sources of resistant starch. Because it resists enzyme breakdown in the small intestine, it reaches the large intestine. The intact functioning is a powerful prey-biotic that supports the gut by myrombium, enhancing metabolic regulation and force of systematic systemic health.
+- **[5:06:26 PM] Andy**: So it's good for your colon sweetie pie. Improve insulin sensitivity and glycemic stability.
+- **[5:06:47 PM] Andy**: But it helps your biome and your stomach.
+- **[5:06:56 PM] Andy**: My gap is in way. I mean I still have it but I think it used to be.
+- **[5:07:09 PM] Andrea**: That's what I got it for. I like to cross all my dreams.
+- **[5:07:50 PM] Andy**: So yes I do.
+- **[5:07:52 PM] Andrea**: Go down those liquids. So I don't get the rules.
+- **[5:09:31 PM] Andy**: We have probably we're going to focus on the ending show or the movie. I think the ending show knowing you.
+- **[5:09:53 PM] Andy**: What are we methodists? Point where um we'll delegation if you combine our years when we're the first delegation we're here about to take in corporate past Monday. We still agree on everything. I've been open about that. But we can work together to come up with a serious way. Um so I think that is one of the strongest messages coming out of Tuesday. Is that the public is done with the schools who say a lot of words uh but aren't actually going to be putting their money in a little pocket. And I personally will work with anyone who wants to work on that mission instead of looking
+- **[5:11:20 PM] Andy**: like we're doing things. I don't mean to say I don't want to get into the policy system that he's been around coming But I think it looks exactly right to be telling the we need to expedite about serious issues and about the need to be in the direction of the government college place. policy is a very important part of that debate in my view. The war in Vietnam was being far alike. The war in Iraq was being far alike. The war in Iran was being far alike. In my view I think the US military is relatively a very sensitive subject among tens of millions of people.
+- **[5:11:58 PM] Andy**: People see the issues that are going to be debated and discussed now.
+- **[5:12:10 PM] Andy**: and if I can't do it I'm going to do the same thing. It's definitely not going to be a line that you want to do very well. Whoever wants my vote is going to have to show me a concrete form. It's going to be different I'm a no in the bill, and unless I see that from anyone and frankly you adjust my peers with whole quorum If there's only a new one candidate, with whole form until you get that plan and you feel like you have a voice in that plan. That's my personal view. I like her view. I love you.
+- **[5:12:43 PM] Andy**: I'll do that. So we had a really productive conversation yesterday. And again I really think this idea that is progressive versus moderate is just very 2019 right? It's team fun. Oh you're liking what you're saying huh? Oh what she said? Oh I know they're going to say the same thing. They're focused on bread and butter issues and they don't care about politics. I think we have a lot of points Listen wondering eight on the May 7, May 8 May 9 7 and it's a really big deal I mean a lot of work to get those people on the balance.
+- **[5:13:30 PM] Andy**: You know people are sharing their lives. One who were the saw the buffalo and the furloughing down there in the Pacific, raised a lot of money as well. I will also make this point. There's a lot of work that will carry black here. So present success does not always guarantee success. And there is a thing well-clohed, Democratic voters were saying, yeah great we're so happy for your service. But we do think it is time to change.
+- **[5:14:05 PM] Andy**: There needs to be a new generation.
+- **[5:14:12 PM] Andy**: I don't hear a lot of I'm not saying that she's still with his god. if he's clear here I'm not suggesting that he's god. I think leadership elections are about one thing. Power accumulating it and projecting confidence. That was a projection of confidence from three of two of us close allies. Diego Sheldon Whiteout and his delegation made certain jillibras. Okay so that's the link people. So now you have to be done. You have to do have a Gen and Angie over at the iPad podcast are now being targeted by TPUSA for daring to laugh
+- **[5:15:27 PM] Andy**: at a hilarious joke about Charlie Kirk. Whenever all of us were gleeful about the mid-times. Now TPUSA is scrambling right now. There's a New York Times article a few days ago about how power has been diminished they are embarrassed they've thrown a lot of money into the Arizona gubernatorial race and that was.
+- **[5:16:36 PM] Andy**: We are forcing you to call that could significantly affect the balance power from here. And that includes a handful of more CPD-wide difference which are the different points that are still on the right on the top. That's the point where we are going to go. We don't have to. We can talk about the new outstanding races in particular that are almost small, So you know right now what we've got is that we've got some 56 Republicans who won 65. But they are uncalled with this power are another butter in terms of how the So we'll first go to the Senate. Both can. The Senate you remember the Senate they were trying to get out on the Democrats but
+- **[5:17:26 PM] Andy**: Democrats had a little bit of a surprise.
+- **[5:18:05 PM] Andy**: That's what happens the way all the sudden in recent that you wouldn't think that you'd be competitive
+- **[5:18:14 PM] Andy**: And then finally we're going to zoom all the way out and we're going to Minnesota,
+- **[5:18:33 PM] Andy**: Right incredibly tight Okay now.
+- **[5:19:13 PM] Andy**: to the town.
+- **[5:19:38 PM] Andy**: because of how well he was in white voters look at this Mississippi white voters. Little chair of the bogey's get he's getting the wrong work.
+- **[5:20:54 PM] Andy**: But put it back in the cord and let it go where it wants to go Those two notes are how your ear nose where home is,
+- **[5:21:21 PM] Andy**: That pair of notes all the tritone there are 12 notes on piano. Start anywhere and you'll upstick which is halfway and you'll find a tritone. Three whole steps which is where the name comes from. Try tone I think that's almost poetic. Play two notes where one is exactly double the other and often and read blends so well you can barely tell them apart. Cut that distance in half and you get the opposite.
+- **[5:22:09 PM] Andy**: From C up to F sharp is six notes from F sharp up to the next C is six more, which means there are only six of them on the whole keyboard.
+- **[5:22:31 PM] Andy**: You've probably heard the story. In the middle ages the church is dumb as the death. How many of the devil? The evil singers did avoid it because it's hard to think in tune. Their early harmony moved in fourths and fifths. Then they steered around the trichomes. But composers used it. And theorists wrote about it. One in the 1300s called it rare in practice but subtle. The famous phrases,
+- **[5:23:06 PM] Andy**: I thought 5 we got both. Back then singers learned notes in overlapping sets of sticks, and the same notes could be called me in one set and 4 in another. B was a me and F was a 4 so me against 4 was B against F I tried to, and a few other clashes like it. And that phrase doesn't show up in writing until 17 on 2. It was a singer's rule of love. By 1725 a textbook was already calling. If you can't write a good sentence then you can't write a good book. I know most of you are like John I've been writing sentences my whole life off the horse I can write a sentence.
+- **[5:24:10 PM] Andy**: Well there are levels to this right? And I think if you watch this whole video you will definitely learn a few tips and techniques about how to write better sentences. You're gonna learn nine different sentence shapes and once you learn them you might be a little bit embarrassed about the sentence that you wrote beforehand. And the first one we're gonna look at is
+- **[5:24:31 PM] Andy**: So one form of a good sentence.
+- **[5:24:33 PM] Andrea**: It's a good sentence.
+- **[5:24:37 PM] Andy**: And it seems to mistake that a lot of writers make is that they don't build up enough. They just want to give the payoff right away. So let's look at my putting the haglkins to the sex pod.
+- **[5:25:48 PM] Andy**: for who that's the job is to do. The minotill is the
+- **[5:25:50 PM] Andrea**: job is to do.
+- **[5:25:52 PM] Andy**: The old way and
+- **[5:25:57 PM] Andy**: block star.
+- **[5:27:28 PM] Andy**: This is the whole thing that we're going to do.
+- **[5:27:52 PM] Andy**: What we think here is making sure that we can first record the volume set. We'll record the volume set in 10 9 and 11 with the last quarter by being set to 12.
+- **[5:28:49 PM] Andy**: And I do that with the use of the fan maps and they also want the Now that I'm out and out when I'm on the move if I'm finding the checkings down,
+- **[5:29:18 PM] Andy**: And that's the good thing we need to do with our whole thing, shop and track And then we have our entity track and train on it. But underneath that we're going to create a new run group.
+- **[5:29:43 PM] Andy**: and it's two hats to close out this group.
+- **[5:30:11 PM] Andy**: And then you can use the instrument rack kit and flare impulses and then so on.
+- **[5:32:20 PM] Andy**: According to what representative that have just been elected by the people they don't
+- **[5:32:36 PM] Andy**: who was the Democratic House who told me and know of certain terms and made a decision as to whether or not the government is regardless of his willingness to speak with me Number one a constitutional amendment an interest support for the war in Iran and the country. And the United States I'm doing a relatively mean goal, making my life a living hell for the next two years
+- **[5:33:20 PM] Andy**: and just discovered that so much. And we're going to do this with our fellow members of Congress and members of the left.
+- **[5:33:35 PM] Andy**: Damn it you haven't learned it damn thing sir. We do not want to be a disservice to you. We elect people to be a part of the world. Now I could care and grant if you were a devil crime or a reprocessing. And every time I'm cring-bag I get folks cring-bag with me and I'm cool with it. I'm cool with it Great. We gotta do this stuff with Cummins It's part of the ability to over the thing. We know it's in person.
+- **[5:34:42 PM] Andy**: over the point of lead since Congress over the last two years before the presidential election. And and has seen Jeffrey good enough the answer is no. But the R.C Democrats often don't have this penalty. But I guess it's true later on because the voting program has a little bit of a report just that I think it's the first thing to tell. The King Jeffery is going to be the harder leader. And now the other one has a massive majority. It has the vast majority of the people. We're still there under King Jeffery.
+- **[5:35:30 PM] Andy**: Today incoming representative Don Bledman
+- **[5:36:20 PM] Andy**: and letters here in there right?
+
+---
+
+## 🎙️ Session 3: 2026-11-10 17:36:56 (2h11m)
+- **Source File**: `2026-11-10 17_36_56.mp3`
+- **Audio ID**: `of_e5639571d77e22dc79ae4f907156d9d2`
+
+- **[00:00 - End] (Speaker / Group)**: - **[5:38:40 PM] Andy**: Are you going to allow us to?
+- **[5:38:51 PM] Andy**: I'm wondering what I'm dealing with.
+- **[5:39:12 PM] Andy**: Police say you're allowed with no one for the month. That he will prove more acts of problems than you. On her on her work,
+- **[5:40:04 PM] Andy**: all broken is committed to the hearing I have. I'm going to be with the public. This is the hearing I have no idea.
+- **[5:40:30 PM] Andy**: Your will be no process Senator.
+- **[5:40:54 PM] Andy**: We're on a level of a second round question.
+- **[5:41:08 PM] Andy**: There's no stand up.
+- **[5:41:28 PM] Andy**: As you have to sit here and follow these laws.
+- **[5:43:43 PM] Andy**: And when it comes to the advocacy, with a sinister foreign law reality and much simpler. They're criticizing you because you're a pro city as long as the public, because you are a catastrophic failure. After all if you have seriously tried to claim
+- **[5:44:07 PM] Andy**: Really This has been a since-47 years, counting debt to America motor and hair. It's a Japanese country taking American hostages and exporting terrorism. This 140,000 Iranian citizens just procured that day in January.
+- **[5:44:30 PM] Andy**: I don't really like J.D Ban and I don't want to be in a position of defending J.D Ban. J.D Band pretended for a short period of time to be that F.I intervention is individual and the Trump administration is going to be further from the truth issue.
+- **[5:59:25 PM] Andy**: And that's why he got rid of the ombudsman and all those folks right day almost day one. Remember that? Why we got involved in all this.
+- **[6:00:13 PM] Andrea**: Oh shit.
+- **[6:01:57 PM] Andy**: The day was not all. That's being known. We're saying off the American people to the end of millions dollars in 1920 dollars. and if anything looking for suggestions. So they're holding a special council to investigate it
+- **[6:02:19 PM] Andy**: which I think is a real like lightning war, or a lightning bolt from history,
+- **[6:02:30 PM] Andy**: Why didn't you do anything about why you left this corrupting house? Boom! Why didn't you investigate it? And I'm not even thinking about the Attorney General they proposed what he's been doing,
+- **[6:02:52 PM] Andy**: the rule is that you're also really adjusting the budget to live in crimes of non-inspirational. learning of the possibility that our world conducted in this sense. I think so I mean any rafting that's ahead of the introduction? Oh rafting is going to do it. Many people know we have to be elected on the inside so we said yeah.
+- **[6:03:21 PM] Andy**: recognizes he's got a great protector in top of life. that's a big way yeah. Yeah they can't but it just keep going. That's why Schumer and it's Jeffrey's have to go. I'm going to ask after being at college, is that way in the end? It's easy yes. I'm going to ask if I want to just let you find yourself. I'm going to get one down. Yeah but they have to yeah.
+- **[6:04:07 PM] Andy**: Well but they have to let the information out first. I can't even tell if I'm going to go to the present in the present. Yeah we'll get to see how correct this is how the society is. You already know it.
+- **[6:04:30 PM] Andy**: I think that's the same about the reason it's so that has to be identified as an identity. I think one of the important about what you're doing and the care about the institution for the sake of being an attention that are tied to the institution itself. Individual rights and institutions and they're kind of about the fact that this you know, they just they're or you know it's great, you're just like they are saying,
+- **[6:05:01 PM] Andy**: like no you need a hand family yes I I, I like you too too. Yeah because they're incompetent. and they're they'll be, they come they help with all the protesters that they are trying to persecute right? They oh who got out? I'm sure you know about what we do today why really are that not true? Who's that? Remember the maybe office where the airport top is good but sit on the capital stuff and write out a couple of things you've basically put up and you're seeking out against it over a minute?
+- **[6:05:44 PM] Andy**: I read that he doesn't solitary confinement for like 80 days I want to find out if that's even true though. Oh what's his name? Jason. Oh hold on here. That's all right.
+- **[6:06:16 PM] Andy**: Lieutenant Jason Watson.
+- **[6:06:53 PM] Andy**: Two months ago. I'm only charged under the F- So what is that? What is the status of servicemen Jason Watson is currently a military pre trial confinement at the Convent County District Center in Maryland awaiting a court martial scheduled for February. current custody he's held on pre-trial confinement since August 18th which is what you're saying because Washington is a commission's officer military room prevent him from being housed with General civilian team and developing and and spending 22 to 23 hours a day isolated in a single cell.
+- **[6:08:33 PM] Andrea**: Can you tell me the job?
+- **[6:08:35 PM] Andy**: Well that's the danger of you speaking out and that's the issue and concern about people who speak out. What can they do to come after you to go and do the DOJ after you they get to the IRS after They send you know they get send their thugs that they hired off the street after you. They go on your social media and go after you. I mean this is exactly what happens. They go up to your family. This is the problem with thugs and you mobsters. It's what the rule of law but the military has its own court of law in there so that it's It's been very lenient lately.
+- **[6:09:19 PM] Andy**: You know this is He didn't do anything necessarily. You know they just didn't like what he did. But he didn't do anything.
+- **[6:09:54 PM] Andrea**: Who you come to? You don't even get green apples.
+- **[6:10:03 PM] Andrea**: I'm just gonna let you go. It's a good day.
+- **[6:10:16 PM] Andy**: I'm gonna get a total of this. I know. I'm gonna get a total of this. You're leaving so I'll go ahead.
+- **[6:11:41 PM] Andrea**: I know.
+- **[6:11:55 PM] Andy**: Instead of asking for this life,
+- **[6:12:10 PM] Andrea**: I'm just gonna do it.
+- **[6:12:27 PM] Andy**: Down this is so cold. She reaches out and takes my hand. I'm gonna be my most sexy not loving and all I can.
+- **[6:13:08 PM] Andy**: It's the land of other dudes who's moving us through.
+- **[6:13:13 PM] Andrea**: I'll be green apple. I'm a little green apple.
+- **[6:13:41 PM] Andy**: This one is in the bus 15th.
+- **[6:13:43 PM] Andrea**: That's a good little view. Oh Steve.
+- **[6:13:48 PM] Andy**: O.C Wilson is that my character for you?
+- **[6:13:56 PM] Andy**: Yes O.C Smith 1968. Yes very innocent so long. Okay ready The intent I think. She died so I'm not sure she is. Yeah whenever you don't see her.
+- **[6:20:50 PM] Andrea**: Her mom.
+- **[6:29:21 PM] Andy**: if that's not what I was saying. I was in emergency. if that's what I was saying.
+- **[6:31:07 PM] Andy**: I'm your wife. I'm the mother of your children. I'm not
+- **[6:33:14 PM] Andy**: Oh but I'm It's all to get to get lost you know? there will be a military project home from down. It's a big decision to be able to get back online, and that's making me out long. Oh so I still have access to their work. And two minutes ago someone turned a headquarters and had a security system off, just before the explosion started, and what she made.
+- **[6:33:39 PM] Andy**: Oh this is the home of the Black Star. I've got one on on the punish. You say yeah? One one. One boy Peter made for a lot. The reason I was here is that he had And I had my name and no identity to the world quite. Holding to the world Mr President was crying for my noses. First I was raised from their wounds,
+- **[6:34:53 PM] Andy**: My father managed to fight. I need to be a member of the United States of America. I have to wait for the United States of America behind me. If you kill me that will be seen as a gross provocation on an international level. It will be regarded as an act of war from your country. I'm here to take a moment to come. Follow the trail of blood and care which will be planted. At the ordinary the end will. And the building registered to accompany the death of no disease. Will the file stop with the government full-time death?
+- **[6:36:15 PM] Andy**: Oh shit. Do we have the real media?
+- **[6:36:42 PM] Andy**: What's the difference with the weather? There's a gun under the seat. So the security service is asking who you are.
+- **[6:37:07 PM] Andy**: He didn't have to do it. Someone has to do it further. Someone has to hold the law for help. And who needs you against destroying me? You've got to use oneself with me have you? Did she promise you the law to have us?
+- **[6:37:41 PM] Andy**: Oh you're going to play that way.
+- **[6:37:44 PM] Andrea**: Oh it's okay. What's going on?
+- **[6:37:47 PM] Andy**: Go ahead help me. Go to bed.
+- **[6:38:47 PM] Andy**: And you must protect them now.
+- **[6:40:16 PM] Andy**: My friend is your head guy you don't know.
+- **[6:40:27 PM] Andy**: It's guns you're bad you're I'm a drill. I have come to get a gun to you. You don't know that you've been living in the gap between them, and why you have your adult life. So how proud I am of you. And how much I love you. I have not learned anything from you but I am. The floor is at the whole building that's empty except for the floor they're on.
+- **[6:48:02 PM] Andy**: I didn't go and I'm so sorry but actually today is not a good day to do. I'm going to do this to you and could you go with Sam? I need to sit for him please. Please don't argue. No I'm wrong I'm not going to say that. You're just a different walker. Bye bye.
+- **[6:48:45 PM] Andy**: All the time. So is my job. How could you put them in there? I never could have left anything happening to you. Don't you even try to defend Keep them here until by the instructions. Further instructions right? You know they tried to get into shoot water. They tried to use that. That you had my kid to get into shoot water.
+- **[6:49:22 PM] Andy**: Any what?
+- **[6:49:37 PM] Andy**: No I suppose it won't. Boom. That ends that. Well then you've been stuck to shoot water. of course deception deflection no you're okay. You have to be a holly it's okay nothing. Actually I know I don't.
+- **[6:50:43 PM] Andy**: You're right this time. Oh it's yours. If you'll be island you can go.
+- **[6:50:57 PM] Andy**: We may have a kid a couple of hammocks thinking cops are on. No not go holly cops that's the case. You could do that. Go like that. He got sir.
+- **[6:51:24 PM] Andy**: He's not.
+- **[6:51:43 PM] Andy**: I'm gonna do it then. I'm having to stay a while.
+- **[6:51:58 PM] Andy**: Oh my god that's not good. I mean if you've been let you've been related it. Okay they did it. Oh they're there. Oh those are the ones. First you are afraid but you need to rest again. Oh my heart's done fine. You see the last one. We got more to them.
+- **[6:52:35 PM] Andy**: Hand him? He's fine but keep it. So we have to clean up. We're going to do the number part of the story.
+- **[6:53:09 PM] Andy**: If I was there. Sorry.
+- **[6:53:25 PM] Andy**: Sir. Nothing in it. We're requested to CCC. No it's like a phlogist thing.
+- **[6:53:49 PM] Andy**: have ever anything after them or not. So perhaps you could go through with me. of your driver and your security officer but neither can
+- **[6:54:19 PM] Andy**: And the men they said your car is lying in the way. And then the back of the ride started. And they were able to find you but love your wife.
+- **[6:54:49 PM] Andy**: I'm going to check on my driver and CPU. Yeah I'm gonna try and make her that way.
+- **[6:55:11 PM] Andy**: Sort of arting your wife's heart around as he's at that situation yet. But I will need another meeting with her. I'm not that sure you can understand. I have a lot of questions. We're feeling so good uncle.
+- **[6:56:09 PM] Andy**: It's gonna like our uh sales horsepower.
+- **[6:56:32 PM] Andy**: Often we'll see if they do he's leaving
+- **[6:57:56 PM] Andy**: They're leaving aren't they? How long? I don't really have any reach in the space.
+- **[6:58:19 PM] Andy**: I'm sorry for everything. I'll miss you. You know if you ever need me it should have been cool. I need you now.
+- **[6:58:56 PM] Andy**: That end there. He's just talking the same thing.
+- **[6:59:20 PM] Andy**: Oh look it was completely my fault. Let me give you some money. Oh my God I think I've got that cover on the screen. Very much Senator Ocasio. I'm not wearing out as a card I'm just like yeah. Supergreen? Merry Christmas.
+- **[6:59:49 PM] Andy**: Castro. The second firm person with a head map has come in through here. They're just not. They want to just know that.
+- **[7:00:08 PM] Andy**: They have to move head cool. They have to be exactly connected. Go ahead stop me in the room. Well one of them is not being involved.
+- **[7:00:31 PM] Andy**: So you don't hear much about church here do you?
+- **[7:00:52 PM] Andy**: And then he talks what is there to say to say to say I am? Well I do want to hear that I know very briefly. What did my name used to tell you about me? I thought there'd be a few worlds there. Yes. And my sister Bonnie you told me she'd be looked after. That is not what I thought you learned.
+- **[7:01:36 PM] Andy**: It's really happy that I didn't think anything at all.
+- **[7:01:47 PM] Andy**: Last year in boarding the flight to Cynthia what should we do?
+- **[7:02:49 PM] Andy**: So why is that? What are they doing with it? I know but why are they it's prime show why are they showing it where you can't I'm looking right now. See if I can get there.
+- **[7:07:23 PM] Andy**: It's like next week. the guys the fishermen guys got it. That's right that's what we keep on saying.
+- **[7:14:10 PM] Andy**: Club simple professional thing and now we're pushing minds to life mindful work like Jesus Christ.
+
+---

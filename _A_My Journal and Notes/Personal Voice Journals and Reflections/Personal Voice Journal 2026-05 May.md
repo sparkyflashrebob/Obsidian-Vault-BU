@@ -129,12 +129,16 @@ tags:
 
 ## 📅 Wednesday, May 6, 2026 (2026-05-06)
 - **Date**: 2026-05-06
-- **Entries Recorded**: 2
+- **Entries Recorded**: 6
 - **Last Updated**: 2026-11-04 14:30:00 PDT
 
 ### 📌 Subject Index & Summary
 1. **[REFL-01] Ajahn Pasanno & Ajahn Chah: The Rock Is Only Heavy If You Pick It Up** (3:45 PM)
 2. **[REFL-02] Default Mode Network vs. Somatic Presence: Waking from the Past-Future Trance** (4:30 PM)
+3. **[REFL-03] Surrender at Rock Bottom: April 11, 2000, 5150, and Relinquishing Control** (12:15 PM)
+4. **[REFL-04] Buddhist Therapy & Somatic Awakening: The Tingling Body in Recovery** (12:20 PM)
+5. **[REFL-05] The Default Mode Network: Corporate Work as Escape vs. Mindful Presence** (12:25 PM)
+6. **[REFL-06] Quieting the Inner Judge: Living Amends, Somatic Pain & Allowing Sensations to Rise and Fall** (12:35 PM)
 
 ### 🎙️ Verbatim Voice Journals & Reflections
 
@@ -163,6 +167,58 @@ tags:
 > Turning inward to felt sensation in the body—the practice a Buddhist therapist taught me 26 years ago when I got clean—breaks that trance. Somatic awareness brings us right back to the only moment where life actually happens."
 
 ---
+
+---
+
+#### 3️⃣ [REFL-03] Surrender at Rock Bottom: April 11, 2000, 5150, and Relinquishing Control
+- **Time**: 12:15 PM | **Topic Code**: `REFL-03`
+- **Recording Source**: `Being Present - Krisp Reflection Recording 260506.mp3`
+- **Verbatim Voice Journal Entry**:
+
+> **[12:15 PM] Andy**: Thinking about surrender, which is a main theme not only in life, but also in terms of practice. When I hit bottom on April 11, 2000, nothing was working. I wasn't in control of things. I had totally given up on myself and on life. 
+>
+> I tried to commit suicide, and I was 5150'd for my own protection. Thank God for my youngest daughter calling 911. 
+>
+> When they came and took me from the front porch, I just let go. I had no preferences, no control over anything. That was my surrender point right there. That was where my recovery journey began.
+
+---
+
+#### 4️⃣ [REFL-04] Buddhist Therapy & Somatic Awakening: The Tingling Body in Recovery
+- **Time**: 12:20 PM | **Topic Code**: `REFL-04`
+- **Recording Source**: `Being Present - Krisp Reflection Recording 260506.mp3`
+- **Verbatim Voice Journal Entry**:
+
+> **[12:20 PM] Andy**: My ex-wife insisted that I see a therapist before I could see the kids. I resisted at first, but then relented. And boy, did I benefit from that. 
+>
+> He was a Buddhist therapist who taught me how to go inward and into the body. I felt that tingling waking up inside of me. A few months later, sitting grounded in a recovery meeting, I woke up—feeling everything. 
+>
+> Even to this day, 26 years later, that somatic sensitivity has not turned off. Turning into the body was the turning point of my life.
+
+---
+
+#### 5️⃣ [REFL-05] The Default Mode Network: Corporate Work as Escape vs. Mindful Presence
+- **Time**: 12:25 PM | **Topic Code**: `REFL-05`
+- **Recording Source**: `Being Present - Krisp Reflection Recording 260506.mp3`
+- **Verbatim Voice Journal Entry**:
+
+> **[12:25 PM] Andy**: Default mode is when you are not engaged in an active task—the mind chews on the past with regret, or leans into the future with anxiety and control. Learning to be present is the core of spiritual practice. 
+>
+> For years, corporate work was my ultimate distraction. When I was working, I wasn't thinking about my body; I was focused entirely on financial survival. That was fear-based. 
+>
+> That unconscious fear is what drives greed, aversion, and delusion. That's why I gravitated toward Buddhist practice: it speaks directly to the root of being human.
+
+---
+
+#### 6️⃣ [REFL-06] Quieting the Inner Judge: Living Amends, Somatic Pain & Allowing Sensations to Rise and Fall
+- **Time**: 12:35 PM | **Topic Code**: `REFL-06`
+- **Recording Source**: `Being Present - Krisp Reflection Recording 260506.mp3`
+- **Verbatim Voice Journal Entry**:
+
+> **[12:35 PM] Andy**: In my own mind, I can easily become judge and jury. That's an instinctual survival mechanism, but holding onto judgment creates tension and trauma. In 12-Step recovery, we practice living amends—taking responsibility for our actions and living with integrity. 
+>
+> When pain flares up in my leg, calf, or hip, the mind immediately wants to land on something—looking for a distraction or an escape. 
+>
+> In practice, just sitting for three to five minutes and allowing those sensations to rise, be present, and fade away without squirming—that is the practice of liberation.
 
 ## 📅 Saturday, May 9, 2026 (2026-05-09)
 - **Date**: 2026-05-09

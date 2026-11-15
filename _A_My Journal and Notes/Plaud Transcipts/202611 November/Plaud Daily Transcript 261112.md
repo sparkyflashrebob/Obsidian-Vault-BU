@@ -1,7 +1,7 @@
 # Plaud Daily Transcript - Thursday, November 12, 2026
 - **Date**: 2026-11-12
 - **Total Audio Sessions Processed**: 3
-- **Generated**: 2026-11-14 02:15:33
+- **Generated**: 2026-11-15 08:22:38
 
 ---
 
@@ -9,7 +9,7 @@
 - **Source File**: `2026-11-12 07_38_56.mp3`
 - **Audio ID**: `of_95793d88a90d8b5414487adf3d689d0b`
 
-- **[00:00 - End] (Speaker / Group)**: - **[7:39:12 AM] Andy**: So it is 11 12 at 7 39 a.m.
+- **[7:39:12 AM] Andy**: So it is 11 12 at 7 39 a.m.
 - **[7:39:34 AM] Andy**: So coffee is ready. You gotta get a new grinder because the old grinder broke.
 - **[8:01:02 AM] Andy**: It says it's gonna be safe but yeah walk away. It's saying the corner is gonna be affected.
 - **[8:02:01 AM] Andy**: looking at these different knockoffs of applications They're looking pretty good. Some of them let's see if we can we can actually use these hands for these programs that would be neat Sound one looks pretty. For Hillary Rotten Clinton you support Nancy Pelosi support don't you support? What does she hold do you know what she's holding on to? Ask her.
@@ -53,7 +53,7 @@
 - **Source File**: `2026-11-12 12_38_56 - 11-12 🟡 STREET GUTTERS & LOW STALLS FLOODING (6.93' NAVD).mp3`
 - **Audio ID**: `of_92c8bcfee2178ca5e848c451559e1143`
 
-- **[00:00 - End] (Speaker / Group)**: - **[12:49:00 PM] Andy**: Wine food my payment settings okay okay so we have to take your Boot you want me to okay It's that high
+- **[12:49:00 PM] Andy**: Wine food my payment settings okay okay so we have to take your Boot you want me to okay It's that high
 - **[12:55:25 PM] Andy**: High though you think water
 - **[12:55:28 PM] Andrea**: Windy out and the water's moving in past up front
 - **[12:55:39 PM] Andrea**: Oh you think it's that high coming in great on the outside That's what I was gonna do
@@ -335,7 +335,7 @@
 - **Source File**: `2026-11-12 17_38_57.mp3`
 - **Audio ID**: `of_9d2800b4101573da6135e98da9c33ab0`
 
-- **[00:00 - End] (Speaker / Group)**: - **[5:42:38 PM] Andy**: That's his father.
+- **[5:42:38 PM] Andy**: That's his father.
 - **[5:43:30 PM] Andy**: That's his master. For God's telling the truth. He'd be even greater ones. If we're under movement of the hills and so on finds out you're on the dark laws, the poddard's killing us. Bloody precious. Awesome right? These are absolutely disagree.
 - **[5:44:32 PM] Andy**: They can't be un-rung.
 - **[5:45:41 PM] Andy**: a damnitra which they believed is totally free, This wasn't really her. My dad is.

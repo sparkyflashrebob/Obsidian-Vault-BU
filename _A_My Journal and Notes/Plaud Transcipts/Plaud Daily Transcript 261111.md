@@ -1,0 +1,427 @@
+# Plaud Daily Transcript - Wednesday, November 11, 2026
+- **Date**: 2026-11-11
+- **Total Audio Sessions Processed**: 3
+- **Generated**: 2026-11-14 02:15:33
+
+---
+
+## 🎙️ Session 1: 2026-11-11 08:46:50 (5h00m)
+- **Source File**: `2026-11-11 08_46_50.mp3`
+- **Audio ID**: `of_250e05a8a97ef156a90636146f8631bb`
+
+- **[00:00 - End] (Speaker / Group)**: - **[9:17:32 AM] Andy**: Antigravity gave me a list I'm collecting them automatically and putting them in a folder. We'll be done soon with this Just got to get your pay stubs for the last three months, I think from on you. In the ways nature nurses are emotions Interests otherwise in spiritual terms and psychological terms are impacted by nature and the lack of nature in my life So I was just thinking about living sober and the recovery side of things because of this nature the post that came up the patient for nature and welcoming and happiness So this applies to almost all my books I'm interested in because life there was certain aspects of nature that I was involved in I have a relationship with it In our city child it was limited I wonder how much that affects me And then I know how that really plays into things here But
+- **[10:14:51 AM] Andy**: I am interested in all of that how it plays into our psychology, well-being and so living sober should be explored. And daily notes functionality is basic tasks right now. I'm doing an LLM pass daily reports and on these transcriptions, I am concerned that this will affect what I will be getting based on what I am used to or our standards which would be the best available model for me to switch if it is feasible to do that temporarily.
+- **[10:34:35 AM] Andrea**: I understand Jim and I for Argon uses up its data fairly quickly.
+- **[10:40:33 AM] Andy**: How would this allow me to proceed with that model?
+- **[10:40:43 AM] Andrea**: Waiting for office it's intent.
+- **[12:03:38 PM] Andy**: Now we'll recover recent automation gestures as well as maybe so I don't need to hit record in a minute. I can tweak several parameters on one track then press capture to turn those movements into other school automation, and the session do you pick all of your engines? If you already have a feature for that I can play like a bomb-ass melody on the keys, and has this feature which I rarely use when I'm playing stuff I know and I'm gonna play ballmaster and I'll hit record so now we have contextual browsing and so I'm gonna go look it up on the browser browsing let me ask if I can swap creep oh so let me just say this I just bought this fourteen dollar tool from Elko me a quick launcher I will hit key anywhere I'm at and it comes up and If I have a channel select that I can say you know I want to I'm the open house. We're going to clip it to help.
+- **[12:04:50 PM] Andy**: I click the orange clip and form and it stays up. So maybe I'm at 14 bucks. which one's going to be the better one. And results that show up already with Dr.
+- **[12:05:01 PM] Andrea**: I'm making a change.
+- **[12:05:03 PM] Andy**: Thank you for showing me to move through and without even touching the mask. Great. How? Just tell the option to and cycle through the three.
+- **[12:05:12 PM] Andrea**: Oh finally.
+- **[12:05:19 PM] Andy**: You know one of the most underrated rules inside of people? What are the effects of that pre-sets? Because pre-sets are meant to show you what an effect is capable of. And honestly many people don't. They don't It's lower than the knob. The problem for me though is that if I go like this right it works. I can go boom boom. Ableton I can't pick a goddamn preset that way so with that I'm assuming
+- **[12:05:54 PM] Andy**: That's cool because
+- **[12:06:12 PM] Andy**: I'm not excited about the 32 micro
+- **[12:06:25 PM] Andy**: I can reorder the controls and easily create a mapping by dragging from the macro to the lambda Ok cool cool that's it but I'm not excited about the 32 micro
+
+---
+
+## 🎙️ Session 2: 2026-11-11 13:46:51 (2h19m)
+- **Source File**: `2026-11-11 13_46_51.mp3`
+- **Audio ID**: `of_e2a5ea9dfaca6f66d79fb43c32bc063b`
+
+- **[00:00 - End] (Speaker / Group)**: - **[2:11:51 PM] Andy**: What is the difference between massive X and massive XL?
+- **[2:36:47 PM] Andy**: Do I download the latest software for native instruments control S61? My device is saying get the latest update. I'd be able to access massive XL in complete control XL, contact native instrument plugins. the newer versions excel. Thank you I smell it. Let me take a little bit here.
+- **[3:31:30 PM] Andrea**: You know how to scan them?
+- **[3:31:33 PM] Andy**: You just keep taking pictures. And so what I have to do or are you send a picture? I would send photos scan. Okay So photo scan saves everything as a photo. I want to show you how to do it as a select either as a PDF or a Let me just show you really. It's easy When you do photo scan it's a photo Photos are always jig-hags They're pictures right? And then a document is a PDF Let me just show you. I don't want to learn how to use this anymore. Uh let me just get your phone up tonight I got to see this.
+- **[3:32:25 PM] Andy**: So you have your Google apps in one place All your Google apps? Okay so I'm going to fold it around. Right there. Okay go ahead. It's on dry. Oh you see a plus button? Okay now. Scan.
+- **[3:33:01 PM] Andrea**: That's what I want you to do.
+- **[3:33:04 PM] Andy**: Now on. So you just-
+- **[3:33:06 PM] Andrea**: That's good.
+- **[3:33:07 PM] Andy**: Okay that's good. It doesn't really matter. You'll see here we're going to show it away if you don't need it. But I just want to show you how to do it. Okay so now go like this and hold it straight on top. Yeah don't worry about holding it steady. It will automatically scan it. Now and then what you do is once you have more pages you can do that but if you want to treat them separate so you want to treat them all as one I would treat them separate
+- **[3:33:44 PM] Andy**: for right now. Let's just do separate. Now I want you to hit before you do that hit the next button and before you do anything, wait. You have a PDF or a JPEG. So what I want you to do is type go in here and type pay stub and the end date. Yeah the end date. The one. 91826. Yeah so I go 260918.
+- **[3:34:23 PM] Andy**: And then what you want to do is you can go like that button and turn it off. on your drive so it's just going to go on to your drive and then what you do is you just go upload. You know what okay now watch this is the magic. Oh look at see there's all the stuff that's I've saved or shared with you. But now in here there's your pay stub. You just scan it here but I just want to show you something real quick because everything is in here. If you want to start you can start. You can go in here and you can hit right here and you can start.
+- **[3:35:01 PM] Andy**: That's like a favorite thing you want to remind yourself on. So you can always go to favorites or start later on. But if you go to files this is actually your drive. So this is where you could create folders. You could separate them into kind of, you want to organize them the way you want. But for right now what I want you to do is just go here and share.
+- **[3:35:33 PM] Andy**: This is how we're going to share. Do you want to do now to you? Uh you just shared it with me. I don't need an email. You just shared it. I'm going to get a notice saying you shared it with me. Then I'm going to download it. That way it's easy for you.
+- **[3:35:45 PM] Andrea**: So you got it?
+- **[3:35:47 PM] Andy**: Then if you want to do photos the same way you can but you know I'm saying so keep this separate. But I just want to show you some other things in here real quick. When you hit the plus button. when you hit the plus button notice you can create different kinds of documents. So you can use Google Doc that's going to be a document that you can write. So anyway you can just go back out of this. I'm not entitled. No big deal. But now you know how to do it.
+- **[3:36:28 PM] Andy**: Scan. Thank you.
+- **[3:38:03 PM] Andrea**: Thank you I saw that one too.
+- **[3:38:06 PM] Andy**: Seeing them just closing all this stuff so I can get to that.
+- **[3:38:17 PM] Andrea**: I've tied up my I don't remember which one you did.
+- **[3:38:52 PM] Andy**: Because it was a photo I didn't want to grab it because it's in order for me to do it. That actually matched well with the um how do you do the ones that I did earlier that were photoscans? Yeah so this is designed for text. The other things are designed for photos.
+- **[3:39:14 PM] Andrea**: why they're different Photo is flat and if you do a document you can actually
+- **[3:39:20 PM] Andy**: can OCR take the characters out and the wording and out and copy it out. So that's things This is great I just go to shared with me and then I just sorted it by your well I just sort of by date because you're sending them all today and yeah those are the two you sent. I got more I will send over. In fact because I know you don't get on there too much I might want to be able to log into your Google and organize it. But if you want me to or not. Yeah no problem. Oh I can. Well that's neat.
+- **[3:48:21 PM] Andy**: I can. I think I can log into your Google. as long as you're using a certain one. Oh that means that I should be able to go to your drive directly. My drive is being synced. Okay sync up at some point. Two three four five. That's seven 24 eight seven 10 30 10 six. Okay five six seven.
+- **[3:51:39 PM] Andy**: So yeah if you have them by date, then I can just tell you which ones. But they're right here. Even if I get a duplicate what would happen is, it'll give a number after it's done. Okay eight seven. Yes. Oh three oh 16 four 21 18. And I'm four. Right here.
+- **[3:52:08 PM] Andy**: 918. 918? 918. There's no one. I'm about zero to two. 918 here. 002. That was the first one I think. Really I think it was 1918. That 918 that you sent me first.
+- **[3:52:27 PM] Andy**: Okay I'm just going to sign this one.
+- **[3:52:41 PM] Andy**: Okay so what I'm going to do here is I'm going to rename this because what you did was you see how they're kind of those space. I'm just going to edit this one here. I'm going to rename it. And I'm going to take this place out and go okay. That was the one you showed me I'd put them all together.
+- **[3:53:02 PM] Andrea**: No problem I typed it in.
+- **[3:53:05 PM] Andy**: But so yeah it was just I'm more than criticizing you. I was just saying it's different than the other ones. So on this one here I can fix too because then that way. So it happens is the reason why I do all this, because then you could sort it and search for it easier. So the dates Yeah so other than the other one here I see. I'll put any spaces at all. That's fine. You don't have to. I'm just going to I can do it here real quick.
+- **[3:53:39 PM] Andy**: It's me being anal.
+- **[3:53:46 PM] Andy**: You're really taking a walker to you. I avoided everything today because I've just, I actually kind of been depressed a little bit. I was like OK what can I do to uplift my spirit? And so that's why I didn't go to class today either. So yeah. And then my AI I used it so much this week that I broke it. So I have to wait until Friday for it to start up again.
+- **[3:54:27 PM] Andrea**: So I got to figure out what to do for the next two
+- **[3:54:30 PM] Andy**: days now So you know how many you had five six seven eight Okay. And so the question was that we had them for three months So that would be good So that's six So you gave me four months Okay Alright So what I'm going to do here is I'm going to show you something here Then what I do is you saved them for me What I can do is then download them So what I'm going to do is now I'm just downloading them and what happens is you see it's zipping them and then it'll come up here and show me that it's zipping them here and then I'm going to put them into our folders here on the computer So I did a whole thing on nature today because I was so So there it is I have it already I was organizing it and then what I put you at What I'm saying my organization should be here It was very oh maybe I'll put it under bank statements.
+- **[3:56:26 PM] Andy**: No that's what I'm saying. I know that's what I'm saying. Maybe that's what I did. Oh my god. With the Andreas personal. There we go. Tax return.
+- **[4:01:16 PM] Andy**: I have some pictures. Remember the computer got broke down and your partition was lost? And then I was able to take some uh find the data? Because I wasn't on this quest and we have these photos in our system so I was just looking with us in here Yeah that's when we did all that stuff I think see I have it from your old computer Cation they have all this yeah so I have all this stuff that I put in the system So okay and then I'm just gonna show you your files here So this is your Google I think something's sinking right now So it's all your stuff that this is you don't have much on there so But anyway I'm gonna just let it sync up here
+- **[4:02:49 PM] Andy**: Yeah so you should see this on your phone exactly this You need a login to Google Drive on your computer
+- **[4:02:57 PM] Andrea**: So you when I'm saying you can scan them to yourself on the computer if you want to save stuff.
+- **[4:03:05 PM] Andy**: Really easy.
+- **[4:03:06 PM] Andrea**: why it's not thinking.
+- **[4:03:09 PM] Andy**: if you were logged in on Love's Ginshin or the other one.
+- **[4:03:13 PM] Andrea**: See that's the difference.
+- **[4:03:19 PM] Andy**: Oh so right here look at this. I'm going to log in the other ones now.
+- **[4:03:24 PM] Andrea**: And here they are! Oh so that's why you have two DVDs both of them.
+- **[4:03:30 PM] Andy**: Okay great. So anyway I was just going to say there's no rush on that. I have a I got all my stuff all ducks in a row done and we're getting your stuff now and can go and do the shrob whenever we want to do it It's not that hard I'm having my AI friend blank out our account numbers and stuff like that It's personal Even though they can't log in or do anything Yeah Nice Nice one I'm glad you I'll tell you twisted You did a peer your yet you cheered me up once you got home I like that one may all my falls be that graceful and soft in the ones where you
+- **[4:04:42 PM] Andy**: stub your toe oh I didn't put this in here I was oh I have some very serious news to tell you coffee grinder shorting out so I was making I was doing some stuff for my espresso and it was stopping and starting and I could figure the wire was doing it so we twisted that thing so much it's breaking. So I bought a new one and it will be here tomorrow morning and we have coffee. We have coffee's espresso drip so it's going to be thick. It's not going to be that thick. But the other one is supposed to come between 4 and 8 in the morning tomorrow so we'll see
+- **[4:05:35 PM] Andrea**: see if they're chill off on time or not.
+- **[4:05:37 PM] Andy**: They probably won't.
+- **[4:05:39 PM] Andrea**: But yeah threw it away. I didn't know what it was. Well I did it.
+- **[4:05:51 PM] Andy**: So what happened was is I used what I've been doing, is I've been making my espresso coffee, and I've been mixing this into it. So what I do is when I put this in this is already ground, and it's really already kind of powdery, and it makes a mess. And you do it that way. but I mix it because I'm trying to use it and at the same time I'm mixing it with the French Rose. They're both caffeinated.
+- **[4:06:18 PM] Andrea**: So I just want to try this.
+- **[4:06:26 PM] Andy**: We have this one right here.
+- **[4:06:28 PM] Andrea**: This one I'm one-quident.
+- **[4:06:30 PM] Andy**: We have a whole bunch.
+- **[4:06:31 PM] Andrea**: Yeah we'll find it.
+
+---
+
+## 🎙️ Session 3: 2026-11-11 16:51:03 (4h10m)
+- **Source File**: `2026-11-11 16_51_03.mp3`
+- **Audio ID**: `of_297a5954124fe540c55ccaa9823043a9`
+
+- **[00:00 - End] (Speaker / Group)**: - **[4:51:03 PM] Andy**: We might say we're the one the two the right side. We do have an air quality alert in place for air
+- **[4:51:27 PM] Andy**: This is what's happening.
+- **[4:51:38 PM] Andy**: That's gonna be cloudy sour and really Friday.
+- **[4:51:47 PM] Andy**: By the time you had a Monday, that was like it's gonna be when we'll see the next door. That's gonna be a combination of the other forms. I'm talking a bit of the night. I know I try to open the blinds and the window,
+- **[4:52:01 PM] Andrea**: because I like fresh air while I can. We're not gonna
+- **[4:52:05 PM] Andy**: Yeah but one Yeah Okay so they're not really they have a corporate agenda Oh this is the dude here breaking points Nobody expected a Democrat the Columbus area in Ohio. Flip is heavily Trump Does nobody accept on letter He said he always saw a path to victory He won on election day Now he's in Washington. orientation he posted on Instagram a rather damning allegation. Once you listen to what incoming representatives said about the pressure he's under when it comes to his leadership rates. Tonight I met with calm senior members of the Democratic House who told me and known certain terms that the decision as to whether or not I support cheperies regardless of his willingness to speak with me and meet the interests of my constituents on a couple of key issues Number one a constitutional amendment in
+- **[4:53:49 PM] Andy**: Citizens United Number two any US support the war in Iran and the country the district. Did you hear what he said? Number one is what? Citizens United.
+- **[4:54:03 PM] Andrea**: Perfect.
+- **[4:54:04 PM] Andy**: Number two the war he ran. Exactly what needs to happen. And he wants to talk to Jeffries about it and the dude won't talk to him and they just threaten him. They're threatening people because they're afraid they're really afraid. Who cares? the California voters I mean voters will go against them if they keep on going where they're going If they see the next big CEO get a billion dollar signing bonus or getting fired and then they meeting with the son-in-law of the president and sure they're from
+- **[4:54:58 PM] Andrea**: Yeah they're trying to protect their financial interests What's the quote basketball ball don't lie How come I get a little ball and some green things tonight?
+- **[4:56:47 PM] Andy**: Did you hear that? Good. Moved everything my God. Are we going back to Joshua Tree? I was just writing yeah. You did a little more help at work.
+- **[4:58:18 PM] Andy**: If you have a folder that I think is good.
+- **[4:59:02 PM] Andy**: I'm potty-tranting I didn't know it. You didn't know it. I did too. You and I don't like it at all. Hey! Ha ha. No that's okay. I was the one that come up with the crew. I was trying to make a joke too. Do you think you were doing the job?
+- **[5:00:07 PM] Andy**: Do you think you would switch up a thing too? I know It's okay. It's a movie right? Yeah I think the person is just I mean can come in especially the way person's quiet. There's something still for about it you can use it. I'm having a little drop from my AI buddy. I've been scrambled so we have like five or six different AI types that you can use. They have a what they call them models. So the popular one now that I'm using is is Jim and I 3.8 they call it flash.
+- **[5:01:40 PM] Andy**: to eliminate any of these. And then
+- **[5:01:46 PM] Andrea**: You have to say hey Posh.
+- **[5:01:49 PM] Andy**: I don't talk to it that way. I use two button press I don't have to say hey you just put um things in dad and I do. So I ran out of juice today. My allotment's full for the week. That's because I'm doing a lot of training systems in my talk. And I know why it ran out but I'm doing the website and doing all these different things. And then we have all these like I said we have like six models to some. They have a new one they have it's called GMA4. Very powerful but it eats up a lot of tokens.
+- **[5:02:48 PM] Andy**: So this is the way AI works because you get so many points based on the work.
+- **[5:02:56 PM] Andrea**: So work you want them to do.
+- **[5:03:00 PM] Andy**: So something simple like asking a question in German I you know easy one right? And it's not so bad. But you could do things like deep research do transcripts do all these kinds of things.
+- **[5:03:19 PM] Andrea**: So tokens. So I ran out of tokens and they have so the models though are still available.
+- **[5:03:29 PM] Andy**: So I'm like oh and it started investing. Well which one can I use? Where I get the similar results. I don't want to go and use another model. It doesn't know how I like to do things. So I have this thing that's like Gemini instructions.
+- **[5:03:52 PM] Andy**: So they offered to get clogged 5.5. It's got some name too. Anyway so it's going to use that. And I thought I'd found a way to get around it where I can use clod for these things that are unimportant for other little management things I'm doing. I'm organizing files and doing other things cleaning up on the folders and everything. It's looking really good. It's starting to look really good now.
+- **[5:04:25 PM] Andy**: Getting rid of stuff I had duplicate files of that kind of stuff. And I'm going to now clean that back up you think. But then since I come in with this note, and it didn't work it started failing. So he tells me I could do it. So I so what I was doing I was trying to do it
+- **[5:04:57 PM] Andrea**: was I was splitting up by what I was doing, and I was assigning these different.
+- **[5:05:01 PM] Andy**: I'll post it different lines because I can use them. I have more I haven't used them so I have 100%. Anyway isn't that fancy any? It's done. You did.
+- **[5:05:21 PM] Andrea**: I always read. You can all be fun.
+- **[5:05:23 PM] Andy**: Yeah I thought you would agree how fast and fan and aching is.
+- **[5:05:28 PM] Andrea**: I just think how much of a fantasy that is.
+- **[5:05:32 PM] Andy**: That's amazing.
+- **[5:05:33 PM] Andrea**: You're even kind of busy talking to every now and then.
+- **[5:05:51 PM] Andy**: I mean you do. But they're also working right? You're busy with their families and other stuff. So what did they say? So was the teacher that I had when I put the top of AB, I'm a Napa Valley College and he was famous for always saying my own nod. You're listening to my own nod. Oh that's a Carrie van. He tried to get me to be the teacher at Napa Valley College but I don't think I even
+- **[5:06:54 PM] Andy**: had a chance in the first place to make me very nervous.
+- **[5:07:08 PM] Andy**: I mean it was like now my memory thing is, even back then was not 100%, but it's only like five minutes so it's very unfair, because I get warmed up as I go. You know what I mean? I get to know people and get to you know, you know how I am with people. It was probably for the better. I was going to. We still lose a lot.
+- **[5:08:46 PM] Andy**: We've got a lot of emotional. But I'm bad thoughts about people and the sentiments. He says he can toss myself down. For what? I mean I toss myself out of it. I toss myself down the way for my that I toss myself in. It's quite natural. Everybody's doing it tweeting. My way for battery produces too much physical space where we are.
+- **[5:09:34 PM] Andy**: I'm not going to start by having more of these things.
+- **[5:09:50 PM] Andy**: Your customer facing company is. You know directly and you know.
+- **[5:10:10 PM] Andy**: What I was telling you about but the teaching thing is just going back to my history at Katie. Not to make it easier for me to try to do what I was trying to do. I had a four time job I was a four time school Four time dad Dad I was commuting. And then I had to scale back what I did I graduated but I had to scale back I was trying to go for a three three and ended up getting one The easy one So that was just a time I got a great job out of it. Yeah home life was not stable enough for me to be able to sustain it.
+- **[5:11:26 PM] Andy**: for a long time I even quit. I quit tweaking on my own for like a year when care was born exactly. I kind of quit for a year on my own smoking too six months maybe drinking or something
+- **[5:11:46 PM] Andrea**: for six months.
+- **[5:11:47 PM] Andy**: I remember the story in this day where I started smoking again and drinking this relationship with these people that Katie brought in. It just made me very uncomfortable with the situation especially because she wouldn't, she would do things when I wasn't home. So I mean we got through that part but I remember smoking and drinking again. So she was acting a certain way but my behavior my way of dealing with it was as I was very uncomfortable and I just started drinking more and going out and staying late at night. I didn't do anything with anybody. So I became a drunk. And that progressed through the whole marriage.
+- **[5:13:05 PM] Andy**: And we had some good points there and it was mainly the stuff with the kids and up and up and clean stuff. But then she had these people that I didn't trust and women friends that I didn't trust. And I just couldn't handle it and I didn't know recognize I wasn't able to handle it. I was handling it but I wasn't handling it in an unskillful way. You know what I mean So that's why I talked about emotional sobriety so much. I was emotionally not able to handle what was going on. And so that's why I ended up breaking. I mean she was acting out and we were I told you one time she slept with somebody and she ends up going to the mental hospital and I'm the one
+- **[5:13:59 PM] Andrea**: I'm having to take care of the family.
+- **[5:14:08 PM] Andy**: Whatever was her way of you know but I mean I'm just you know I say these things because I'm glad I got grateful that I got through that or I didn't really I mean my role, Remember Duncan is all involved in this kids are involved in this but I mean I was a good person a loving person the whole time You know the way I do things as I beat myself up I don't really I mean I've never been someone to get angry with others And that's where we're this all started. We were talking about it.
+- **[5:14:57 PM] Andrea**: I just felt started just getting deeper deeper feeling sorry for myself. I have to say with all that that you brought a smile over my face today.
+- **[5:15:18 PM] Andy**: I'm glad to have you around.
+- **[5:15:21 PM] Andrea**: Thank you.
+- **[5:15:28 PM] Andrea**: I know that and I'm just saying that that's not what I'm talking about.
+- **[5:15:31 PM] Andy**: I'm saying you're a warm my heart even though you're angry person. I'm an angry person.
+- **[5:16:14 PM] Andy**: especially being honest with myself. I know I can be very direct and I feel I have to because I'm afraid of talking the way they are even for myself. I can't sit there and pretend I don't want to implode and I have this I can So I got a lot of it. My life is good Yep Politics. Here are these dance people I found They're great They're from Uganda They do all these dance things. No they look at they're doing this thing in the dedication to Mexico Oh it's just great They're awesome.
+- **[5:18:22 PM] Andy**: Oh it's another skit Jesus They do so many of them Yeah. Yep me too.
+- **[5:19:09 PM] Andrea**: I cannot remember the name of the movie
+- **[5:19:12 PM] Andy**: Yeah I can remember that African movie uh that's coming out in a couple months It is Oh here it is I think it is
+- **[5:19:41 PM] Andrea**: Children of Baba and Bone
+- **[5:19:47 PM] Andy**: Blood and Bone I'm watching it again looks awesome children of blood and bone
+- **[5:21:14 PM] Andy**: his base on baconda because it got the same colors and same thing
+- **[5:21:20 PM] Andrea**: It's like a offshoot of Wakanda. Wonder that's where they got the money.
+- **[5:21:38 PM] Andy**: It's awesome.
+- **[5:21:39 PM] Andrea**: It's so cool. I'm going to go into Wakanda.
+- **[5:22:33 PM] Andy**: January.
+- **[5:23:04 PM] Andy**: Oh boy.
+- **[5:23:25 PM] Andy**: AOC's hand on TV Kirk Firms plan to be a team. Become leader of the house. I think that would be awesome. Imagine her in there for 30 years like Pelosi. They can until January. They have to be seated.
+- **[5:24:40 PM] Andy**: I think that the person out there is a lot of people who are interested in this. No no I mean with it I think that the person right down there is a person right down there. Okay we're going to watch some bulbs right? I think we've done some inspiration.
+- **[5:25:14 PM] Andrea**: I think it's too long to be a very diplomaticist.
+- **[5:25:24 PM] Andy**: very diplomatic too.
+- **[5:26:02 PM] Andy**: The Axl had a runway in front of them like, they're not in the left. But Step and Curry's gonna be going out there every night feeling under man. And this is what he signed up for. Step first it should not be trusted to ever lead an NBA against the guy just in the ass. Bobby Walker you should hear a bigger effort than that clown. What's the biggest factor in the Warriors turn around?
+- **[5:26:28 PM] Andy**: How about their defense you know? And listen in the last eight games, this is a team that ranked sport in defense of efficiency. Yes their offense is generally up there. I mean listen we can also point to the depth of this roster. That was one of the biggest questions that we had with them. But when you have Charles Bassy and Anthony Mellon, going for double digits off your bench here, that certainly could sustain where Golden State's trying Look 7.30 is up.
+- **[5:26:56 PM] Andy**: 31 in 29 minutes of night golden state has That's first before once again small sample time But maybe just maybe the secret behind the Warriors success is one of Jimmy Butler Who's like a head coach during last night wins Yeah? Very simple plan that he put on that top board half the ball step I'm not sure about a future in coaching but good news for the Warriors he does. Back on the floor they hope that some point in the middle of the season I mean what's going to happen. They're clear to just start working out again. the top map was in his count instantly expiring contract but Jenny Butler is
+- **[5:27:53 PM] Andy**: return could be one heck of a trade deadline acquisition for the war absolutely the longest active winning train in the league
+- **[5:28:20 PM] Andy**: okay jeez oh so she's gonna play the hard part keep on going up that
+- **[5:30:42 PM] Andrea**: I'm gonna turn it up. Keep going. Son to kick to do this. Fifteen years ago.
+- **[5:31:59 PM] Andy**: Look at it. She's way down there on that trip.
+- **[5:32:02 PM] Andrea**: Cause they have to. I'm like on the guitar.
+- **[5:32:58 PM] Andy**: See how she's crying basically? It's like wow.
+- **[5:33:35 PM] Andrea**: You like naga brain Yeah yeah I love the whole
+- **[5:33:48 PM] Andy**: Fine Then what what you want to say that say the Okay okay you you decide how we go Am I sure you're just watching what was on this yield the Giants versus the Redskins Sorry I keep on saying their old name commanders Here we go
+- **[5:35:24 PM] Andy**: They're demanding to collect. But the Lord you will not yet prepare. Yeah the brother seems to be gathered. Lord of the Lord.
+- **[5:35:35 PM] Andrea**: And I here is no longer a colony of the Lord,
+- **[5:35:38 PM] Andy**: but a fortress for its own.
+- **[5:35:39 PM] Andrea**: I am his commander.
+- **[5:35:41 PM] Andy**: The deliverer of regular and opens of timber, and the construction of his majesty are larger. Nice thank you.
+- **[5:35:48 PM] Andrea**: Please sir. I'll be there. Thank you sir. And please please. Zero! Tell me where you had had his rings. Now let your suffering now. The rings are beyond your reach as I shall be.
+- **[5:36:02 PM] Andy**: Er no.
+- **[5:36:03 PM] Andrea**: That is the full record of Celebrim Force Works. The wisdom of all who have had a twelve in this place. Could you face the crown upon your head? For reason mate.
+- **[5:36:19 PM] Andy**: Sauron's arms are on this aerobic across the area to where all middle earth is within his reach now even then done. The sanctuary protected by the Elden rings.
+- **[5:36:38 PM] Andy**: The wall of the Elden and Sauron is in its fifth year. Sauron had marched his armies across the whole of me, conquering all in his path. Except the three Elden rings forged without Sauron's touch. In their powers of protection and healing two elven rounds in deal, Linked on and driven till fighting to hold back the shadow, but Sauron has rings of his own seven foot offs who so far have been Ka'za Doom! And nine for mortal men the four so evil to his will, But the two most powerful king of the men have yet to declare sight mighty Numenord across the sea,
+- **[5:37:36 PM] Andy**: and whom the vast death of power of the east. And it is whispered that in the land of Mordor the Dark Lord toils without rest, obsessed with harnessing a power to complete his conquest and rule them all. Dozens of years earlier in sword who can get to it first and kill the other two you the birds got it the
+- **[6:11:38 PM] Andy**: She had a weird relationship with him. Yes they were actually pals. Boy did she misread him.
+- **[6:12:30 PM] Andy**: What's his news?
+- **[6:13:23 PM] Andy**: So much. So do you believe me? Never answer my question.
+- **[6:14:21 PM] Andy**: This people that's back where he was living remember I think. And then our people came out of the port and said, we control this place now.
+- **[6:14:43 PM] Andy**: Oh That's the kid. I trust you and my departure is at least used to slacken the rain. The work will continue unabated. For your stage of jobs my father's dealings in the middle outro
+- **[6:15:06 PM] Andy**: I might have done something else in it What's the first summons we received from mortal? Mordor. If any more Mordor's ladies come about peddling magic jewellery, I don't need myself clear.
+- **[6:15:26 PM] Andrea**: I just cut glass. What a vile land.
+- **[6:15:58 PM] Andy**: What about twelve lashes?
+- **[6:20:03 PM] Andy**: The great uh the back door where the uh, fellowship of the ring went through the door. But the dragon. I've changed your book due too much of it.
+- **[6:21:03 PM] Andy**: I've never ever done thrushing into it. The elders of agreement report that your brothers are moved from the iron hill.
+- **[6:21:54 PM] Andy**: If you're with a fearless air you can give my regards to these wounds. the wind oh no so we anymore just toasted the 17th time crumbs but I also don't know for the rest of the time we show turns and stay along the next time right I don't get your ears at a twist about dream I promise we're ready drain
+- **[6:22:39 PM] Andrea**: millenen starboy it sounds like you're murdering whatever poor goat you go that on and from kids
+- **[6:23:53 PM] Andrea**: What's the false stuff Where's the dude's name?
+- **[6:23:56 PM] Andy**: No one can tell that that's what it's like.
+- **[6:23:58 PM] Andrea**: Anyone that says they can't as a liar.
+- **[6:24:02 PM] Andy**: I just want you to link your face.
+- **[6:24:10 PM] Andy**: You don't have a one-west one since before we were not it.
+- **[6:24:17 PM] Andrea**: Haven't I?
+- **[6:24:19 PM] Andy**: Mostly? mostly let's watch a take a breath we know things just come into his respects with blue lords and tall it's rings that are on his mind's not respect you've never liked me and you always welcome to with open arms and how many times he blacked the ice please my older brother they shot and he's all the family I've got
+- **[6:25:06 PM] Andy**: For the Lord's great way again! The welcomes from the Iron Hells Lord Bowell the Beethless. The Beardless. And from the Blue Mountains Lord Troy and Lady Freya the Fair. Cool. And returning to the halls of his birth Frej makes a hunter too. Make a scene.
+- **[6:27:08 PM] Andrea**: Hahaha!
+- **[6:27:10 PM] Andy**: Where did he say?
+- **[6:27:20 PM] Andy**: It would be a long shortly. Would you be so good,
+- **[6:27:48 PM] Andrea**: The twins respectfully become my we've rather to ditch the swan-dancy sauce then. Join us down here in the stairs. For a celebration for fitting a king! If he does it much his princely has to this whole visible loop. How pluck is Beersdirt here by here and feed that joke?
+- **[6:28:30 PM] Andy**: Ahh back and forth!
+- **[6:28:33 PM] Andrea**: I'm going to do it!
+- **[6:28:44 PM] Andrea**: Princely has. Now the tavern must. By order of the king all ends are here by shu- And then we brought to the great hall!
+- **[6:29:08 PM] Andy**: Smart.
+- **[6:29:09 PM] Andrea**: Battle's over here! So they're gonna have to party up there.
+- **[6:30:53 PM] Andy**: Dare to remain to with a means of destroying them.
+- **[6:30:56 PM] Andrea**: Destroy them? When the air's a war hell's their race. Men death the war's cannot be left behind. You're delivering a dagger to a dragon. Pick him up you world rock!
+- **[6:31:25 PM] Andy**: But North even is big.
+- **[6:31:28 PM] Andrea**: You're during the life that's only this hall with such muzziness you know top today Awards or dogs
+- **[6:34:32 PM] Andy**: He knows. And come out now Disa.
+- **[6:34:41 PM] Andrea**: That was a favorite.
+- **[6:34:43 PM] Andy**: Dude it's not a decent part.
+- **[6:34:47 PM] Andrea**: Don't cheat will I Mark? White cheat. I always went. Because you always cheat.
+- **[6:35:03 PM] Andy**: Look at the cheat.
+- **[6:35:15 PM] Andy**: Ever My husband might be blind to your peshpa I'm not buying a drawer off of this stuff Really doing here.
+- **[6:35:31 PM] Andy**: There was never Another aren't even ambushed It was so normal.
+- **[6:35:53 PM] Andy**: lum Create. family Your uncle's brain was just saying how well he thought you did today. you played that gold for a late young woman. I didn't see that though did you?
+- **[6:36:40 PM] Andy**: You've followed me. Be glad it was me and all the blue folk.
+- **[6:36:45 PM] Andrea**: It's their fun that you were supplying the L's you could have You're not after my show not you. You don't have to just come down home! And I'm going to be stopped! Stop!
+- **[6:37:07 PM] Andy**: Orcs Turn code Nope this guy That's the king Or Yasruun.
+- **[6:38:57 PM] Andy**: GANDOL! Yep finally Yeah His staff.
+- **[6:39:33 PM] Andrea**: I have a wizard in room and such a tip return.
+- **[6:39:42 PM] Andy**: It says his power comes from the secret fire itself. Right I will see the gato myself. The dedication of mortal men have arrived in Menonim whom I'd owed my lord, if granted rings these men who must have lead a rebellion against Yvonne Ollie.
+- **[6:40:51 PM] Andrea**: Rings of power and she'll have one step down.
+- **[6:41:44 PM] Andy**: Pretty good start. How would you know that? And three squares of cheese. There's
+- **[6:42:01 PM] Andrea**: I am a
+- **[6:42:03 PM] Andy**: I'm gonna go with my room. Thank you sweetie pie. What'd you say?
+- **[6:42:11 PM] Andrea**: I heard that.
+- **[6:42:23 PM] Andy**: I'm kidding myself.
+- **[6:42:25 PM] Andrea**: Geez four people are beat.
+- **[6:44:32 PM] Andy**: The people want Anna Presley to be speaker.
+- **[6:44:36 PM] Andrea**: I know a lot of people want me.
+- **[6:44:38 PM] Andy**: I would trust that.
+- **[6:44:38 PM] Andrea**: I like her. I think she's one of the ones that got arrested after yeah. I speak so to the university.
+- **[6:44:55 PM] Andy**: High surf sneakerways prompt beach warning along Bay Area coast
+- **[6:45:40 PM] Andy**: I'm sitting with the police whether it's day and along San Francisco and the ocean as you can see the skies on the video.
+- **[6:45:54 PM] Andy**: It's a dream. Thirty feet.
+- **[6:46:06 PM] Andy**: Ocean Beach Pacific Beach.
+- **[6:46:16 PM] Andy**: It's a you know got to know you.
+- **[6:46:18 PM] Andrea**: It's a good sector but when you go tall,
+- **[6:46:21 PM] Andy**: you'll get the height of the can of the tree right now. And in a more way if you have more than two,
+- **[6:47:18 PM] Andy**: I mean I told you at the time that Kira the old man was phenomenal. He would not believe how she was so into her It was beautiful It's like man that's the time. You're right The third things that are burnt into your image you know in your brain and that's one. I forgot about that And then that and Ryan dancing. Yeah I mean you have to do what you have to do Not like yeah. What is it Why are people so surprised about that?
+- **[6:55:11 PM] Andy**: But you still wanna try to involve them.
+- **[6:55:20 PM] Andy**: Quite a line up there.
+- **[6:57:47 PM] Andrea**: I'm going to get the best basketball player ever.
+- **[6:57:59 PM] Andy**: Shit. Nice.
+- **[6:58:01 PM] Andrea**: Nice. Nice. Nice.
+- **[6:58:17 PM] Andy**: Nice.
+- **[6:58:24 PM] Andrea**: Nice. Nice. Nice. Nice. Nice. Nice. Nice. Nice. What's the problem?
+- **[7:00:27 PM] Andrea**: This is a little bit of a change in direction.
+- **[7:01:20 PM] Andrea**: are going to be traveling all over again.
+- **[7:03:21 PM] Andy**: We're gonna bring the light
+- **[7:04:26 PM] Andrea**: Wow this is quite a lineup for the rockets Ethan Easton.
+- **[7:07:02 PM] Andy**: Go for the hoop.
+- **[7:08:01 PM] Andy**: Yaxle.
+- **[7:08:03 PM] Andrea**: Hahahaha!
+- **[7:08:04 PM] Andy**: K.T and Yaxle. Man!
+- **[7:08:50 PM] Andy**: Told you they might play him anyway.
+- **[7:09:48 PM] Andy**: mhm Look at Durant looking at him.
+- **[7:11:05 PM] Andrea**: I'm sorry about leaving the region scoring and turning it off. We just own two games scoring. This is awesome. That's amazing. This team they have to come. Oh shit. You can't take for granted. Just have simple info. Police separate.
+- **[7:11:21 PM] Andrea**: They get ahead of you. Two through that in.
+- **[7:13:41 PM] Andrea**: they're much better off at the more variety. They have more shoes now so it's less strong. And the offense is a good place to reach them. They're looking out for a rally team who's gone up and picked up that perfectly. And this then the Warriors are not the step right now. There's no more offense to wins.
+- **[7:14:22 PM] Andrea**: I'm going to try. I'm going to switch there.
+- **[7:14:38 PM] Andy**: I need him.
+- **[7:14:42 PM] Andrea**: As such a solid start to the team, it's making great and easy to waste any time.
+- **[7:16:03 PM] Andy**: Oh they're down by 7 points We don't see the score. They're about home.
+- **[7:16:58 PM] Andrea**: They really show they rid them off instantly. I don't like their shots like they feel like they're rust.
+- **[7:17:20 PM] Andrea**: So LJ Cryer checking in. He's like lit-bake laying getting out. Good to see his dad here.
+- **[7:20:09 PM] Andy**: It's not a good musical.
+- **[7:20:30 PM] Andy**: They're only done by now so they're catching up. They were 17 so. one more thing.
+- **[7:20:50 PM] Andy**: It's going to be in the end.
+- **[7:20:56 PM] Andy**: Team Crier.
+- **[7:21:05 PM] Andy**: You're going to have some good time to go in.
+- **[7:21:19 PM] Andy**: I was never challenged.
+- **[7:21:59 PM] Andy**: I'm in the end of the 13th this season. To rank my team in the University of Texas. Five. That's a healthy effort. I'll bring the check out about the rewards
+- **[7:22:29 PM] Andrea**: So you're doubling your ass up. You're getting higher back to Earth.
+- **[7:22:36 PM] Andy**: Cool!
+- **[7:22:37 PM] Andrea**: I want the double T you can't do two-three years later. The electronic priors are getting two-three's off a minute.
+- **[7:22:48 PM] Andrea**: So we need some to make a pay on the backside. And Thompson he is not a judge here, so we know he's gonna drive and get his own. He knocked that away. Worry's on the same way and I'll reach. He's starting game. You know who makes them real?
+- **[7:23:03 PM] Andy**: Let's win. This game is closer than I've got. I don't have this score. That's great
+- **[7:23:29 PM] Andy**: Wow it's weird we're behind
+- **[7:24:05 PM] Andrea**: and describe how much it hurts the Warriors. We're going to show you the Warriors the guys. It's one of the biggest we have in the audience. and I'm sure it's just smaller than the top of the ballers in this graphic.
+- **[7:24:25 PM] Andy**: That's that great Everything else is hard.
+- **[7:24:28 PM] Andrea**: Okay we're going to have more confidence in players that they have to find a way out of like 8,000. Get him. And who's got a new fire on his switch and so we're looking forward to the scared change. Cool. That's my good friend. Ah go to New York do it.
+- **[7:25:00 PM] Andy**: Uh oh.
+- **[7:25:13 PM] Andy**: It's a foul and a ning. There's some discrepancy with the score.
+- **[7:26:22 PM] Andy**: it needs to be done for a double pump on me but yeah he found a way.
+- **[7:27:28 PM] Andrea**: He's having a horrible game.
+- **[7:27:44 PM] Andy**: This is like like. He's having a horrible game. He has four of them though.
+- **[7:28:28 PM] Andrea**: All right his heart check is earned on the axle right now. Bell to the drive in. He's breaking on corner and breaks,
+- **[7:28:38 PM] Andy**: All right Marcus is fired he's just so physical down there. Moo they move all around three well three he's shooting. Well he's got seven. He's gonna get up against score and call all the different guys on the activities tonight. He's got to step 30 he's got six and bleed. I'm going to send this to my bail trial.
+- **[7:29:01 PM] Andrea**: I want to be green. She marks her last foot. She actually pulls it. I want to mark this part.
+- **[7:29:24 PM] Andrea**: The mark is marked. That is the end move.
+- **[7:29:29 PM] Andy**: The end move. Way to go. Grow it back. Grow man move Take the little guy. he talks about little that you can't guard me
+- **[7:29:51 PM] Andy**: Marcus Marcy now who he is
+- **[7:30:11 PM] Andy**: and he can't stop that.
+- **[7:31:21 PM] Andy**: 6 and 2 Rockin' Roster is long and
+- **[7:31:31 PM] Andy**: Guys it's way better! Now they are slowly asleep! Also I told you Jaxle. Jaxle what are you doing? Doug!
+- **[7:31:56 PM] Andy**: They are right out there? They are they come back but Jaxle's going off. He's keeping us in the game. Jeez. It's quite great. See he has to be more aggressive. When Terry's there then he's He's going to go to basketball at Jersey but if I did it would be his.
+- **[7:33:18 PM] Andy**: You want me to get you a wax on the jersey? The wax will be pretty good. There are always times that he's over. You know the NBA jersey is expensive. Make a bonus cash on an X-4 plus no games behind X. Have I been cleansed with it like his center sometimes? Go on the good? You can save hundreds on car insurance by switching car to you. So you'll have a long spin no? Game day.
+- **[7:33:44 PM] Andy**: Stop looking at the game. Yes P.M.s got the wrong score and they won't update it.
+- **[7:34:04 PM] Andy**: Yeah you'll see some stuff going on here. What's the glitch you see? No score I still have 45 to 49 and it's been like this on the ESPN the whole time. Something with their sight is whack and I noticed this for the ESPN for a while. It really matters I like to track what's actually happening in the game. and get a little bit of a shit over here.
+- **[7:34:47 PM] Andrea**: It's distracting.
+- **[7:34:53 PM] Andy**: The audience can't stop talking about it. You need to get that fast.
+- **[7:35:01 PM] Andrea**: You're all right.
+- **[7:35:03 PM] Andy**: The russet. You are. Let me look at that. Yeah they're behind it. Their whole play-by-play and everything is just in delayed. Please.
+- **[7:36:40 PM] Andy**: and score right but not the Warriors it's really weird oh wow will Richard great
+- **[7:39:54 PM] Andy**: Can't wait I've got eight to go! The actual one has eighteen now.
+- **[7:40:21 PM] Andy**: And get him Oh wallet's done. Where's he?
+- **[7:40:42 PM] Andy**: How's that?
+- **[7:41:06 PM] Andy**: I have a complete new ramen floor.
+- **[7:41:13 PM] Andrea**: This is the
+- **[7:41:18 PM] Andy**: Easy!
+- **[7:41:49 PM] Andy**: with him Yes and you know who was on the Raptors when he was there. I read.
+- **[7:42:15 PM] Andy**: He's embarrassed.
+- **[7:42:59 PM] Andrea**: Okay sweet that's great. I mean more than okay you've got more than me too.
+- **[7:51:58 PM] Andy**: Switching off.
+- **[7:52:02 PM] Andrea**: These two. They're the other guys that bassist.
+- **[7:53:20 PM] Andy**: There's another guy who's a homie. Boy he was funky delicate. His eddy hazel wasn't with the group the whole time and he played it.
+- **[7:54:13 PM] Andrea**: Wow too.
+- **[7:54:15 PM] Andy**: So he's taking over. Oh somebody else's.
+- **[7:55:35 PM] Andy**: This definitely has an emotion to it. A lot of times it's like bogeying and stuff. I just dropped my thing again somewhere. No no we don't need to do all that. Thank you. You too. This is the Kaiser I mean.
+- **[7:56:57 PM] Andrea**: He's in the volcano is he?
+- **[7:57:32 PM] Andy**: That's the volcano right there.
+- **[7:57:37 PM] Andrea**: Ha ha!
+- **[7:57:43 PM] Andy**: He's going to give a few of my to toss his eggs in the middle of the night. He's going to throw up more of the high cry. Oh The birthday's a coffee. I put a cool job in the different slumptons. Yose of base? Where is that place? They're in the volcano area there. That's that place.
+- **[7:58:27 PM] Andrea**: Look at that place.
+- **[7:58:29 PM] Andy**: That's a big huge volcano everywhere. I'm back into this. This is great news.
+- **[8:02:22 PM] Andy**: Cheap-o-fow. I haven't had an inside guy like him in a while. Well get see who else was good on the inside
+- **[8:13:06 PM] Andy**: Not really center Yeah those kind of things but he's more than a
+- **[8:13:11 PM] Andrea**: Get him the axle pod got another foul Oh Yeah so push them into him Yeah I still got the foul
+- **[8:15:25 PM] Andrea**: She's
+- **[8:16:16 PM] Andrea**: I think for that warning no we won't. I like his disinterding believe that this is basketball as a physical game.
+- **[8:16:55 PM] Andy**: You may turn into a coach currently at the level of football.
+- **[8:16:59 PM] Andrea**: Uh oh. Starting in the end me. The ball pressure has led to the stakes and not the grand end of the game. The man with the steel and the momentum is coming right into your limit room.
+- **[8:17:42 PM] Andrea**: Let her go about afterwards too. It might be time to get the motors strong, and hold a little bit less, but it's smaller. It is not like getting bullied. You just get, so the Warriors just staying in contact now and being right now, and you can give me the bare ball that way back. You don't like getting his pocket picked right now.
+- **[8:18:03 PM] Andrea**: And we just get to a bit less than stay in the league
+- **[8:18:12 PM] Andrea**: He's looking really aggressive which is great
+- **[8:19:02 PM] Andrea**: Nice! Nice! He's playing really well. What is playing? You know like a good job. Don't rap.
+- **[8:19:55 PM] Andrea**: I think the Jensky's upset with them.
+- **[8:21:37 PM] Andrea**: I mean it's definitely something that the Rockets think about impacting the game on that. They haven't done it in this game. He said that they're still here. The keys are not to get them all alive right now. The Rams. You know they're insurable. Right there's airspace. That's after that. They do see that. They really put the knee on it too.
+- **[8:21:58 PM] Andrea**: They brought that elbow to. He's putting down back the mark as smart.
+- **[8:22:57 PM] Andrea**: the axle could make it remember he did it always not in there We met you Katie. It's your day because you feel as you said searching and trying to put the waters out of this game for their safety defense and all the ball pressure look at them. Go V. They name it so physical tonight. Sometimes they're okay. They get out of here.
+- **[8:23:53 PM] Andrea**: You got beat
+- **[8:24:19 PM] Andrea**: There too we got to be sitting with him. But for Gals 15 and the end of one, they were down by the outside. Sitting at eight right now. 20-20 tomorrow is still out of the water. This is the three he stands with Tippa and Viginski. Oh Yaxo come on. Who would he step in? Three minutes to the corner. Five.
+- **[8:24:54 PM] Andrea**: Yaxo knocking out of the counter. I'm sure I could be sitting there and get back and put their hands on the green. Yeah how many big men can triple like him? I mean he's like a guard. Yeah actually got hit in the face. and he's just getting up.
+- **[8:26:42 PM] Andy**: Know
+- **[8:26:54 PM] Andy**: I'm going to go ahead and get the
+- **[8:27:28 PM] Andrea**: in and out whoa that was like a step up
+- **[8:27:44 PM] Andy**: they're going to challenge you to bet
+- **[8:28:01 PM] Andrea**: He pushed off.
+- **[8:28:13 PM] Andy**: They pushed off Yeah look at the me.
+- **[8:28:25 PM] Andy**: So fair it goes. Let's see if they can pull this one out.
+- **[8:28:32 PM] Andrea**: One of the three-armed push-offs was a flight of emphasis.
+- **[8:28:38 PM] Andy**: You can feel your force and you can't go full expensive. See he pushed! He really pushed it on the ground.
+- **[8:29:13 PM] Andrea**: This is just the off-arm the points and emphasis. If they're going to keep them in the point of emphasis, they're going to understand. And because otherwise if this move is legal what's more are we plugging now? If you look at your feet defensively, you're not reaching in and a free arm and just shove you to the ground then block it. It's the forecast. And the one that you're thinking about in this one
+- **[8:29:39 PM] Andrea**: they show at the broadcast meetings for this point to the position of an four second review and it took four minutes.
+- **[8:29:52 PM] Andrea**: every year.
+- **[8:29:53 PM] Andy**: After the new it's when you make the legal contact with the all-for-all that would have turned by Houston Pussy because that's where the car was because a lot is confirmed. He finished all this time out and he's not Thank you.
+- **[8:30:20 PM] Andrea**: That refusion is taking about six seconds. I was getting it right. It also was the same thing for you. I was just dropping another office of bow. We'd be in that category. And the team was just going to stay close to the step around. Oh man There's another one. What no. He's thrown out.
+- **[8:31:06 PM] Andy**: Yeah another off arm. Oh he did. He threw a punch.
+- **[8:31:25 PM] Andrea**: Look at that look at him on the punch bar. Watch the sparkle.
+- **[8:31:31 PM] Andy**: This is nasty.
+- **[8:31:33 PM] Andrea**: Oh he did He threw a punch. That's your full swing That's full ejection. And that's funny.
+- **[8:31:45 PM] Andy**: Look at that They're winning. That's a really poor person.
+- **[8:31:49 PM] Andrea**: That's the face.
+- **[8:31:53 PM] Andy**: You tell him sweetie. It's not right.
+- **[8:31:57 PM] Andrea**: I could understand it.
+- **[8:32:31 PM] Andy**: up to them It looked like he already had his mind made up What is that? Yeah it's fast He didn't do anything It looks like.
+- **[8:32:41 PM] Andrea**: He's got so many collisions and car crashes that hurry was on the first quarter after about four of those collisions And you know both teams have given in got as much as anything that happened between those two did not warrant the swing. This is after a spark threw the punch. Now everybody gets in there and the smart's already grown it. There's nothing after that but you don't normally get a full swing and it'd be a fight.
+- **[8:33:25 PM] Andrea**: I don't see the bassie did anything
+- **[8:33:56 PM] Andrea**: This is where they got locked up. They just kind of get locked up a little bit. They're holding on each other. Nothing. That happens to 100 tons of people. Someone after that is wild. That's funny. The accident's talking about the Warriors being a bad boy. Basically the Draven was like I've got something bad. We're not even close to that.
+- **[8:34:22 PM] Andrea**: But the Warriors do have an extra. And they have they get in these big subs here. They're not afraid to kind of step up to someone.
+- **[8:34:30 PM] Andy**: But the devs are starting it. This kind of stuff happens but again, I think this coach encourages physicalness though. You don't have to think that I can do for him. Yeah that's part of his mentality.
+- **[8:34:50 PM] Andrea**: He doesn't have to be a barrier. We don't want to have full touches thrown. I just said for Fassie he got sworn on and did not react and swing back. That is straight That is composure. Well the Fassie said it's good that he didn't land but in the NBA, the Swimmer punches does not have to land by the way.
+- **[8:35:14 PM] Andrea**: I don't think he's got a glass job. I think.
+- **[8:35:16 PM] Andy**: Oh come on you can't do that. So let's try again a great addition to the Rockets. What they love having the beer. I'm going to do a smart shot with a flavor bar, and then two for contact. They know those with a bunch. We've got to play off of this on a crowd. And then you'll stay away a lot of bottom.
+- **[8:35:40 PM] Andrea**: Thank you. So you have the Ben Thompson basket, Then you have the two flagrant foul free throws and the orange hit possession of the ball. So a bit Thompson's finished and one there, So when people go K there, and so that was a good ball.
+- **[8:36:01 PM] Andy**: Yeah Marcus Martin he's kind of silly.
+- **[8:36:04 PM] Andrea**: I think they exaggerated he didn't hit him in the nose
+- **[8:36:38 PM] Andrea**: Why is he shooting it? Yeah but you don't it's a flagrant So it's a different Oh maybe it is a foul Yeah I see.
+- **[8:36:58 PM] Andrea**: Right you got it Thank you for that fun. That's what I'm gonna do. the left foot from the right foot one thing I know you know we got fell
+- **[8:37:34 PM] Andrea**: we saw her remark and wired and he just felt like it was her head I'm like hey! It's like hey!
+- **[8:37:50 PM] Andrea**: Look at him!
+- **[8:37:58 PM] Andy**: Hey there's one!
+- **[8:38:45 PM] Andrea**: one is not good. I'm getting here now. I'm missing players.
+- **[8:39:09 PM] Andy**: Yeah this is pretty impressive.
+- **[8:39:11 PM] Andrea**: Durott's will soon.
+- **[8:39:20 PM] Andy**: The Yaxle's saving us. I think everybody is shoving off. shoving Ossoff in there and if Ossoff is a gas of
+- **[8:42:56 PM] Andrea**: Gavin Newsom to be honest with you Yeah Oh really The guy that was there for a long time Yeah That we went to a but we went to the good trouble guy Yeah. make it crier with you saying that with what you're saying that that's a good I mean I like that a good mentor so a rice mentor so that's saying something right there John yeah
+- **[8:45:28 PM] Andrea**: just further out than he wanted to be. But for just a minute I could go on some of this. We've put some information in the purchase of a mince. It's all on the ball on the hard run. Jordan's Dank is just cutting in there. Dorar has been found and managing me as well to help you out as well. He could rack up some $2,000 in even though it was early at this course.
+- **[8:46:29 PM] Andrea**: Nice! Wow They're right there! They're going to there! Three This is almost as close as they've been! So I paid for our taxes already I can tax app already.
+- **[8:47:36 PM] Andy**: I have a subscription so I get cheaper. So $40 cheaper. 85 is to 129 or something like that So that's paid for I don't like all these extra little fees and things but
+- **[8:48:24 PM] Andy**: Shit
+- **[8:48:36 PM] Andy**: You left again then we threw the first quarter
+- **[8:48:47 PM] Andrea**: Oh shit It's straight up to a 10-point lead
+- **[8:49:34 PM] Andrea**: and they started six and twenty from a field without first order. and now they're teaching it to get a lot of those people in the water to do it. so they'll come and give it to you. and now they're sitting here with a six last hour to do it. and they're sitting here with a six last hour to do it. and now they're getting into the end. they're still four by five.
+- **[8:50:38 PM] Andrea**: and get the word of the opportunity. Now another three. And it's the only three in a rocket test. It's four five quick. And that's why he was the third fan. And he can see it. And just double back to the next zero. I hope that he lives in the two defenders for the five defenders. And two defenders go to Qatar.
+- **[8:51:07 PM] Andy**: They're giving up open three.
+- **[8:51:09 PM] Andrea**: And now they're hot.
+- **[8:51:10 PM] Andy**: We're up 11 now.
+- **[8:51:12 PM] Andrea**: They were pretty good about themselves. Their own delivers food to chimpanzee just stranded by flood.
+- **[8:54:27 PM] Andy**: So it's still doing some beautiful things with stuff.
+- **[8:54:30 PM] Andrea**: Four point play. They're falling away again.
+- **[8:57:54 PM] Andy**: They're down by 13 now.
+- **[8:58:26 PM] Andrea**: Dude separate. So what do you call them? They're sitting there and they're like, oh they're playing great D.
+- **[8:58:40 PM] Andrea**: Dude. Dude. Dude. Dude. Dude. Dude. Dude. Dude. Dude. Dude.
+- **[8:59:03 PM] Andrea**: Dude. Dude. Dude. Dude. Dude. They're blitzing us.
+- **[8:59:26 PM] Andy**: It doesn't look good sweet. We need double team dump.
+- **[8:59:38 PM] Andrea**: Team Dun for. So the defense is going to go on the board and they pressure those and uh Let's go!
+- **[8:59:52 PM] Andrea**: We'll run away now. They're on fire. They're gonna run right now. Oh my God they're on fire.
+- **[8:59:56 PM] Andy**: They're gonna run.
+- **[9:00:00 PM] Andrea**: See that one? Oh my God. He's still here. He's already through. That's what he's doing. Oh my God I'm done. He's running. Oh my God. I'm gonna run. They're on fire.
+- **[9:00:18 PM] Andy**: They're running right now.
+- **[9:00:20 PM] Andrea**: They're on fire. They're running right now.
+- **[9:00:34 PM] Andrea**: they're not shooting full enough to win and there the other team is shooting well enough
+- **[9:00:51 PM] Andy**: a win
+- **[9:00:55 PM] Andrea**: oh fuck 18 now
+- **[9:01:10 PM] Andy**: mmm
+- **[9:01:14 PM] Andrea**: little bit it's all it's going to We killed us in the fourth quarter.
+- **[9:01:28 PM] Andy**: We went cold and they are staying normal. So yeah that's what's going on.
+
+---

@@ -1,7 +1,11 @@
 ---
 tags:
+- bee-nlm-report
 - bee-reports
 - daily-notes
+- daily-operations
+- idappaccayata
+- krisp-daily-summary
 - logging
 - obsidian
 - physical-wellness
@@ -9,8 +13,7 @@ tags:
 - tai-chi-practice
 - tai-chi-wellness
 - workflow
-- bee-nlm-report
-- krisp-daily-summary
+- workflow-logging
 ---
 # Linearity Recording (02:01:14 AM – 03:39:39 PM PDT), 2026-11-04 07:56:04 - 11-04 MMTCP BAM Group Meeting (5h00m), and Elasound_2026-11-04 08_51_07
 📅 **Date**: Wednesday, November 04, 2026 (2026-11-04)
@@ -278,6 +281,16 @@ tags:
 - **[09:17:50 AM] On Cyberbullying and the Three Poisons**:
   - *Context*: Reflecting on news reports of sports gamblers abusing tennis player Jody Burridge.
   - *Content*: "Yeah, this whole problem of being abusive and angry is definitely a problem... when you track these people, how do you go about it? Is there an incentive for people to be kind? It's just greed, hatred, and delusion. Greed, hatred, and delusion for sure."
+
+---
+
+## 📓 Personal Voice Journal Entries
+Today's contemplative voice reflections have been transcribed, curated, and indexed into the permanent **Personal Voice Journal Archive**:
+- **Monthly Compendium**: [[Personal Voice Journal 2026-11 November#📅 Wednesday, November 04, 2026 (2026-11-04)|Personal Voice Journal 2026-11 November]]
+- **Master Subject Index**: [[Personal Voice Journal Master Subject Index|Personal Voice Journal Master Subject Index]]
+- **Preserved Spoken Reflections (2)**:
+  - **[[Personal Voice Journal 2026-11 November#REFL-01|REFL-01]]**: *Views, Opinions & Egoic Escalation: The 'Jaws Shark Bite' Trap* (02:01 AM)
+  - **[[Personal Voice Journal 2026-11 November#REFL-02|REFL-02]]**: *Cyberbullying, Sports Gambling & The Roots of Anger* (09:17 AM)
 
 ---
 
