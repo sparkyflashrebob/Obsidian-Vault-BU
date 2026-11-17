@@ -26,7 +26,7 @@ Prior to the systematic voice recording archive, Andy documented personal practi
 
 | Month | Primary Journal Archive | Entries | Footprint | Key Doctrinal & Personal Highlights |
 | :--- | :--- | :---: | :---: | :--- |
-| **December 2025** | [[Personal Voice Journal 2025-12 December.md|December 2025]] | **0** | 28.0 KB | *Indra's Pillar*, *Radical Non-Effort*, *Leroy Little Bear*, *The Pricklies*, *The Two Arrows* |
+| **December 2025** | [[Personal Voice Journal 2025-12 December.md|December 2025]] | **0** | 27.6 KB | *Indra's Pillar*, *Radical Non-Effort*, *Leroy Little Bear*, *The Pricklies*, *The Two Arrows* |
 | **January 2026** | [[Personal Voice Journal 2026-01 January.md|January 2026]] | **0** | 24.2 KB | *Turning 65*, *Predictive Brain*, *Overriding 200,000-Yr Software*, *Disarming Māna*, *Retirement Threshold* |
 | **February 2026** | [[Personal Voice Journal 2026-02 February.md|February 2026]] | **0** | 15.7 KB | *Bird with Stump Foot*, *Sandpaper Meditation*, *Capitalist 10% Margin*, *Smuggling Donkeys* |
 | **March 2026** | [[Personal Voice Journal 2026-03 March.md|March 2026]] | **0** | 13.2 KB | *Nibbāna as Unbinding*, *The Acrobats Sutta (SN 47.19)*, *Bedtime Mettā*, *Decommissioning 45-Year Career* |
@@ -37,7 +37,7 @@ Prior to the systematic voice recording archive, Andy documented personal practi
 | **August 2026** | [[Personal Voice Journal 2026-08 August.md|August 2026]] | **75** | 80.1 KB | *Vitakka-Vicāra*, *Baby Bird on the Branch*, *Spirit Walk*, *Jim Armintrout*, *26-Year Sobriety Birthday* |
 | **September 2026** | [[Personal Voice Journal 2026-09 September.md|September 2026]] | **57** | 55.8 KB | *The Two Arrows*, *Spirit Rock Labor Day Retreat*, *Vedanā*, *Equanimity in Sickness*, *Neighbor Care* |
 | **October 2026** | [[Personal Voice Journal 2026-10 October.md|October 2026]] | **61** | 71.3 KB | *Self-Care vs. Punting*, *Sensory Doors*, *Quiet Living*, *Relational Warmth*, *Stream of Awareness* |
-| **November 2026** | [[Personal Voice Journal 2026-11 November.md|November 2026]] | **50** | 57.7 KB | *MMTCP Connect*, *Point Reyes Surf*, *Data Addiction Inquiry*, *Postpartum Non-Contention*, *Sangha Redwoods* |
+| **November 2026** | [[Personal Voice Journal 2026-11 November.md|November 2026]] | **50** | 64.2 KB | *MMTCP Connect*, *Point Reyes Surf*, *Data Addiction Inquiry*, *Postpartum Non-Contention*, *Sangha Redwoods* |
 | **TOTAL** | **12 Monthly Volumes** | **380** | **Curated Archive** | **Complete Contemplative Audio Journal Archive** |
 
 ---
