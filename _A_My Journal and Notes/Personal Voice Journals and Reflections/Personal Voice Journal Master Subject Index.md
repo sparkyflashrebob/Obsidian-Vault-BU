@@ -37,7 +37,7 @@ Prior to the systematic voice recording archive, Andy documented personal practi
 | **August 2026** | [[Personal Voice Journal 2026-08 August.md|August 2026]] | **75** | 80.1 KB | *Vitakka-Vicāra*, *Baby Bird on the Branch*, *Spirit Walk*, *Jim Armintrout*, *26-Year Sobriety Birthday* |
 | **September 2026** | [[Personal Voice Journal 2026-09 September.md|September 2026]] | **57** | 55.8 KB | *The Two Arrows*, *Spirit Rock Labor Day Retreat*, *Vedanā*, *Equanimity in Sickness*, *Neighbor Care* |
 | **October 2026** | [[Personal Voice Journal 2026-10 October.md|October 2026]] | **61** | 71.3 KB | *Self-Care vs. Punting*, *Sensory Doors*, *Quiet Living*, *Relational Warmth*, *Stream of Awareness* |
-| **November 2026** | [[Personal Voice Journal 2026-11 November.md|November 2026]] | **50** | 64.2 KB | *MMTCP Connect*, *Point Reyes Surf*, *Data Addiction Inquiry*, *Postpartum Non-Contention*, *Sangha Redwoods* |
+| **November 2026** | [[Personal Voice Journal 2026-11 November.md|November 2026]] | **50** | 60.7 KB | *MMTCP Connect*, *Point Reyes Surf*, *Data Addiction Inquiry*, *Postpartum Non-Contention*, *Sangha Redwoods* |
 | **TOTAL** | **12 Monthly Volumes** | **380** | **Curated Archive** | **Complete Contemplative Audio Journal Archive** |
 
 ---
@@ -153,7 +153,7 @@ Prior to the systematic voice recording archive, Andy documented personal practi
 ### 2. Canonical Dhamma & Forest Monastic Wisdom
 *Foundational Buddhist insights, classical suttas, Theravada forest lineage (Ajahn Chah, Ajahn Sumedho, Abhayagiri), Two Arrows, Sakkāya-diṭṭhi, Brahmavihāras, Vitakka-Vicāra, Suññatā, and Vedanā.*
 
-**Total Reflections Recorded**: 96
+**Total Reflections Recorded**: 97
 
 | Date | Entry Code & Title | File Source | Thematic Opening / Insight |
 | :--- | :--- | :--- | :--- |
@@ -253,6 +253,7 @@ Prior to the systematic voice recording archive, Andy documented personal practi
 | `2026-11-12` | **[[Personal Voice Journal 2026-11 November#REFL-03|REFL-03]]** — Witnessing Awareness in Community: Vulnerability without Prodding | [[Personal Voice Journal 2026-11 November]] | *"There were distractions around going on, but it was really cool to be grounded—my min..."* |
 | `2026-11-13` | **[[Personal Voice Journal 2026-11 November#REFL-03|REFL-03]]** — Practical Infrastructure: Local Flood Dynamics & Personalized Software | [[Personal Voice Journal 2026-11 November]] | *"Appreciating the reliability of personal technical projects, such as tracking local f..."* |
 | `2026-11-14` | **[[Personal Voice Journal 2026-11 November#REFL-01|REFL-01]]** — MMTCP Connect 2026, Western Dharma Transmission, and Sakkāyadiṭṭhi | [[Personal Voice Journal 2026-11 November]] | *"Looking at the MMTCP network and teacher certifications. It's so easy for spiritual i..."* |
+| `2026-11-15` | **[[Personal Voice Journal 2026-11 November#REFL-01|REFL-01]]** — Intuitive Dhamma, the Hindrances & the Outward Pull of Sakkāya-Diṭṭhi | [[Personal Voice Journal 2026-11 November]] | *"So here's a little journal entry. I'm sitting here with my eyes closed."* |
 
 ---
 
@@ -326,7 +327,7 @@ Prior to the systematic voice recording archive, Andy documented personal practi
 ### 5. Animal Teachers, Nature & Ecological Presence
 *Living lessons from nature: the deer on the path, the heron's stillness, habitualizing birds, the baby bird practicing on the branch, retreat lake geese, the Monterey kitten, and the identical ancestors web.*
 
-**Total Reflections Recorded**: 34
+**Total Reflections Recorded**: 33
 
 | Date | Entry Code & Title | File Source | Thematic Opening / Insight |
 | :--- | :--- | :--- | :--- |
@@ -358,7 +359,6 @@ Prior to the systematic voice recording archive, Andy documented personal practi
 | `2026-10-09` | **[[Personal Voice Journal 2026-10 October#REFL-04|REFL-04]]** — Morning  Session | [[Personal Voice Journal 2026-10 October]] | *"We should probably add to the section where we have the three things that happen to u..."* |
 | `2026-10-13` | **[[Personal Voice Journal 2026-10 October#REFL-06|REFL-06]]** — The Middle Way: Skillful Balance Between Striving and Lethargy | [[Personal Voice Journal 2026-10 October]] | *"*"Standing in the middle, being as skillful as possible is key. What does it actually..."* |
 | `2026-11-01` | **[[Personal Voice Journal 2026-11 November#REFL-03|REFL-03]]** — Western Teachers & Branch 7 Lineage Architecture | [[Personal Voice Journal 2026-11 November]] | *"Within this canvas, is there a practical location within Branch 7 for non-monastic te..."* |
-| `2026-11-01` | **[[Personal Voice Journal 2026-11 November#REFL-04|REFL-04]]** — Audio Transcription & Conversation Classification Rules | [[Personal Voice Journal 2026-11 November]] | *"When we're doing these transcribing, it would be good to first identify whether it's ..."* |
 | `2026-11-02` | **[[Personal Voice Journal 2026-11 November#REFL-08|REFL-08]]** — Domestic Expectations, Conditioned Roles & Contentment | [[Personal Voice Journal 2026-11 November]] | *"And I could see how I can get domesticated that way too. But you know, it's not just ..."* |
 | `2026-11-03` | **[[Personal Voice Journal 2026-11 November#REFL-01|REFL-01]]** — Morning Transition, Physical Condition & Sinus Alleviation | [[Personal Voice Journal 2026-11 November]] | *"I'm delayed this morning. I'm at a little bit of sort of throat and headache... And I..."* |
 | `2026-11-06` | **[[Personal Voice Journal 2026-11 November#REFL-01|REFL-01]]** — The Nature of Freedom: Conditioned Impulse vs. Internal Goodwill | [[Personal Voice Journal 2026-11 November]] | *"Reflecting on the true nature of freedom: conventional freedom tells us we should be ..."* |

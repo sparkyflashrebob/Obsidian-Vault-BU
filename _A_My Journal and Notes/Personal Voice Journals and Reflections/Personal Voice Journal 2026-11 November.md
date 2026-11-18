@@ -62,14 +62,14 @@ tags:
 
 ---
 
-#### 4️⃣ [REFL-04] Audio Transcription & Conversation Classification Rules
-- **Time**: 10:22 AM | **Topic Code**: `REFL-04`
-- **Recording Source**: `Linearity Daily Transcript 261101.md / Daily Note 261101.md`
-- **Verbatim Voice Journal Entry**:
+#### ~~4️⃣ [REFL-04] Audio Transcription & Conversation Classification Rules~~
+- ~~**Time**: 10:22 AM | **Topic Code**: `REFL-04`~~
+- ~~**Recording Source**: `Linearity Daily Transcript 261101.md / Daily Note 261101.md`~~
+- ~~**Verbatim Voice Journal Entry**:~~
 
-> **[10:22 AM] Andy**: When we're doing these transcribing, it would be good to first identify whether it's a conversation. Conversation means with another live human being and not some kind of media or TV program making sound... If I am commenting without anything else, then most likely that's me making voice journaling, observations, or analysis.
+> ~~**[10:22 AM] Andy**: When we're doing these transcribing, it would be good to first identify whether it's a conversation. Conversation means with another live human being and not some kind of media or TV program making sound... If I am commenting without anything else, then most likely that's me making voice journaling, observations, or analysis.~~
 >
-> That stuff should be brought up as separate subjects and themes.
+> ~~That stuff should be brought up as separate subjects and themes.~~
 
 ---
 
@@ -877,55 +877,32 @@ Recorded during the morning and afternoon of Saturday, November 14, 2026, Andy r
 ## 📅 Sunday, November 15, 2026 (2026-11-15)
 - **Date**: 2026-11-15
 - **Entries Recorded**: 1
-- **Last Updated**: 2026-11-16 08:05:57 PDT
-
-### 📌 Subject Index & Summary
-- **[REFL-01] Personal Voice Reflection** (7:45 AM)
-
-### 🎙️ Verbatim Voice Journals & Reflections
-
-#### 1️⃣ [REFL-01] Personal Voice Reflection
-- **Time**: 7:45 AM | **Topic Code**: `REFL-01`
-- **Full Verbatim Journal Entry**:
-> - **[8:55:06 AM] Andy**: There is also a personal voice journal master subject index that we are keeping. All this should be included in the LLM path on the daily notes. This report Voice Journal Report was made regarding the 14th.
-- **[10:01:13 AM] Andy**: meaning the November Voice Journal should have been completed. I don't see the point for redundant data.
-- **[11:21:39 AM] Andy**: It came the miners used mercury to catch the gold,
-- **[11:21:52 AM] Andy**: On the city side the water pulls back
-- **[11:22:00 AM] Andy**: Engineers pumped sand into it to build a world's fair When the Loma Prieta earthquake struck, the sand under the marina turned to look, it boiled up through this and building
-- **[11:22:48 AM] Andy**: It's blossom rock used to sit just a few feet under the water right in the path of ships coming in.
-- **[11:23:24 AM] Andy**: What's left is one narrow winding channel from the Golden Gate past Alcatraz and Angel Island to the Bay Bridge,
-- **[11:23:36 AM] Andy**: Alcatraz now stands on a ridge with deep water on both sides. Under the Old Bay Bridge the floor is dry now and it was never solid. Builders kept driving one pier called E3 down through the mud until it reached 240 feet below the water. In its day no bridge pier in the world went deeper.
-- **[11:24:11 AM] Andy**: Under the mud of today's bay there's more bay mud from another bay entirely.
-- **[11:24:51 AM] Andy**: Buried in the floor between Oakland and San Francisco, Built in sections and sunk into a trench Trains full of commuters run through it every day.
-- **[11:25:17 AM] Andy**: Dozens of giant sand waves some about as tall The geological survey counts them among the largest known area of the world. The moon the tide drives the walking forward, 100 feet the only water left in the whole system is a single trench at the Golden Gate. Keep going and here she is again.
-- **[11:25:55 AM] Andy**: She's been called San Francisco's cannon.
-- **[11:26:04 AM] Andy**: When Noah finally mapped her she was lying in the main shipping lane under ships that pass over her every day under and just west of the bridge.
-- **[11:26:23 AM] Andy**: Twice a day the tide pushes the bay out through this narrow gap and back in again and the
-- **[11:26:36 AM] Andy**: Most of the time it was about 20 feet deep a canyon and cut it. Go back about 20,000 years.
-- **[11:27:04 AM] Andy**: And through this valley ran a river.
-- **[11:27:14 AM] Andy**: It came out through Carquinas crossed the valley floor and cut a gorge through the hill. The canyon under the bridge.
-- **[11:27:48 AM] Andy**: And remember the mud under that pier.
-- **[11:28:09 AM] Andy**: The planet has been doing this for thousands of years so that's the bottom of San Francisco Bay.
-- **[11:29:11 AM] Andy**: to say about society is technology and that is the way that we're getting our information.
-- **[11:29:33 AM] Andy**: But you're expected to have opinions about a much larger world. You may have never been to Palestine or Ukraine or China but you're expected to have opinions
-- **[11:29:57 AM] Andy**: Largely from the internet right?
-- **[11:30:03 AM] Andy**: I don't do Instagram. Maybe you don't. that you're reading the people that you're interacting with at once the people who are voting for the people you're voting for in your election, all of these people are interacting with social media. And I've been having a ginormous people
-- **[11:31:04 AM] Andy**: Good morning.
-- **[11:31:24 AM] Andy**: 115 Democratic women writing the laws of a country
-- **[11:31:35 AM] Andrea**: I'm so glad we're going to put together with each other with Van Hollen and Schumberg,
-- **[11:31:53 AM] Andrea**: Macapocalypse now.
-- **[11:32:09 AM] Andy**: Real men are not threatened by competent women. Real Men don't need a woman to be smaller so they can feel bigger.
-- **[11:32:35 AM] Andrea**: compromises our masculinity for God's sake.
-- **[11:34:38 AM] Andy**: So when cops demand things from you it tells you something very important.
-- **[11:58:31 AM] Andrea**: and I got all day long asleep first And actually Ajahn Amra was the most of you in the night,
-- **[11:59:06 AM] Andy**: Amra He doesn't seem to move from sort of waist up it's all down low. I couldn't see his legs because I was sitting at the back. He was on some sort of trolley just gliding up. I remember him sitting down and he'd get a case of wonderful teachings, particularly around the four level truths. And this is the first time I've been on Boston,
-- **[12:00:04 PM] Andy**: What I really remember about that retreat was how awful it was in terms of my experience.
-- **[12:01:59 PM] Andy**: And you've stayed in the one's dream you know you went to the monastery and suddenly all those things you were doing you can't do anymore.
-- **[12:03:00 PM] Andy**: I know there's stuff in my face with cakes and I look behind me and then two other anaerophes would be there and we'd have a collected cake frenzy. and then I remember there was an aniguric car that was very strict and she opened the
-- **[12:03:48 PM] Andy**: But over the years you know gradually you know it was a challenge for me to tell you,
-- **[12:04:39 PM] Andy**: Even though no one really knows what he's thinking and attachment.
-- **[12:05:05 PM] Andy**: The meditation was trying to manipulate everything to get what I wanted.
-- **[12:06:06 PM] Andy**: Grasping.
+- **Last Updated**: 2026-11-16 16:45:00 PDT
+- **Primary Recorders**: Elasound NZ007 Hardware Recorder (Morning Ingest)
 
 ---
 
+### 📌 Subject Index & Summary
+1. **[REFL-01] Intuitive Dhamma, the Hindrances & the Outward Pull of Sakkāya-Diṭṭhi** (08:42 AM)
+   * Contemplating Dhamma as an intuitive reality verified through direct experience rather than books, observing how greed, hatred, delusion, and the five hindrances condition awareness, and recognizing the subtle self-view (*sakkāya-diṭṭhi*) habit of looking outward to fix others rather than turning awareness inward to one's own mind.
+
+---
+
+### 🎙️ Verbatim Voice Journals & Reflections
+
+#### 1️⃣ [REFL-01] Intuitive Dhamma, the Hindrances & the Outward Pull of Sakkāya-Diṭṭhi
+- **Time**: 08:42 AM – 08:46 AM | **Topic Code**: `REFL-01`
+- **Contemplative Domain**: *Canonical Dhamma & Forest Monastic Wisdom / Somatic Mindfulness*
+- **Recording Source**: `Elasound NZ007 V2026-11-15-08-30-48.WAV` / `Daily Note 261115.md`
+- **Full Verbatim Journal Entry**:
+> **[08:42:26 AM] Andy**: So here's a little journal entry. I'm sitting here with my eyes closed. 
+> 
+> So the Dhamma is something that's very intuitive. We can see it for ourselves. It's not necessarily something written in a book per se. It may have been written there, but it's something that we can know from our direct experience. The way is the nature, the way it is. 
+> 
+> So with the way it is that there is human nature, we have this nature as human beings to be influenced by greed, hatred, and delusion for various reasons, and also under the influence of the hindrances. It's very rare that we are not. Because if we were not under the influence of the hindrances, that is a profound place of being that we strive to in meditation, because that is when the insight into those—saying, oh, into the conditions, they were all conditions, right?
+> 
+> So when we're not under the influence of the hindrances, then that is conducive to deep meditation and profound peace, obviously, because that's one of the aspects of deep meditation is this sense of well-being and peace. Now do I know that personally? I have experienced it. I'd like to experience more, but I too am influenced by greed, hatred, and delusion, hindrances, and causes and conditions. 
+> 
+> And it's really, when I was thinking of this, also that *sakkāya-diṭṭhi*. And it's easier for us to look outside ourselves and judge things and see things that may or may not be right. Now remember we're under these influences, but it's generally easier for us to see signs that other things that people could fix. You could see problems outside of yourself easier, and therefore that's why we try to fix others because we could see their problems. And it's one of the things that humans do is try to fix them. So if you're made aware of it, then you know: "I have a suggestion, why don't you do this?" But it's harder to do that for yourself. So end of journal entry.
+
+---
