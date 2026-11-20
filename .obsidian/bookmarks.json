@@ -221,6 +221,116 @@
           "type": "file",
           "ctime": 1794978465407,
           "path": "_A_My Research/_My Teachers/Thanissaro Bhikkhu/00 - Master Index - Thanissaro Bhikkhu Dharma Talks.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795071640173,
+          "path": "_A_My Research/_My Teachers/Bhikkhu Bodhi/Bhikkhu Bodhi - Master Dharma Talk Index.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795071666475,
+          "path": "_A_My Research/_My Teachers/Ajahn Sumedho/_Master Mind Map - Ajahn Sumedho Archive & Content Nodes.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795071752607,
+          "path": "_A_My Research/_My Teachers/Ajahn Nyaniko/00 - Master Index - Ajahn Nyaniko Dharma Talks.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795071788493,
+          "path": "_A_My Research/_My Teachers/Ajahn Karunadhammo/00 - Master Index - Ajahn Karunadhammo Dharma Talks.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795071948724,
+          "path": "_A_My Research/_My Teachers/Ajahn Chah/00 - Master Index - Ajahn Chah Historical Audio Recordings.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795072787206,
+          "path": "_A_My Research/_My Teachers/Ajahn Sumedho/00 - Master Index - Ajahn Sumedho Dharma Talks.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795074444492,
+          "path": "_A_My Research/_My Teachers/Andrea Fella/00 - Master Index - Andrea Fella Dharma Talks.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795074547456,
+          "path": "_A_My Research/_My Teachers/Gil Fronsdal/00 - Master Index - Gil Fronsdal Dharma Talks.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795074577792,
+          "path": "_A_My Research/_My Teachers/Ram Dass/00 - Master Index - Ram Dass Dharma Talks.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795074597188,
+          "path": "_A_My Research/_My Teachers/Sayadaw U Tejaniya/00 - Master Index - Sayadaw U Tejaniya Dharma Talks.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795074617296,
+          "path": "_A_My Research/_My Teachers/Upasika Kee Nanayon/00 - Master Index - Upasika Kee Nanayon Dharma Talks.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795074661897,
+          "path": "_A_My Research/_My Teachers/Steve Armstrong/00 - Master Index - Steve Armstrong Dharma Talks.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795074717315,
+          "path": "_A_My Research/_My Teachers/Edward Espe Brown/00 - Master Index - Edward Espe Brown Dharma Talks.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795074742751,
+          "path": "_A_My Research/_My Teachers/Dalai Lama/00 - Master Index - Dalai Lama Dharma Talks.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795074777357,
+          "path": "_A_My Research/_My Teachers/S. N. Goenka/00 - Master Index - S. N. Goenka Dharma Talks.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795074792435,
+          "path": "_A_My Research/_My Teachers/Stephen Batchelor/00 - Master Index - Stephen Batchelor Dharma Talks.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795074805918,
+          "path": "_A_My Research/_My Teachers/Shinzen Young/00 - Master Index - Shinzen Young Dharma Talks.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795074851033,
+          "path": "_A_My Research/_My Teachers/Ajahn Pasanno/00 - Master Index - Ajahn Pasanno Dharma Talks.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795103144021,
+          "path": "_A_My Research/_My Teachers/Ajaan Lee Dhammadharo/00 - Master Index - Ajaan Lee Dhammadharo Dharma Talks.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795103239503,
+          "path": "_A_My Research/_My Teachers/James Baraz/00 - Master Index - James Baraz Dharma Talks.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795103259741,
+          "path": "_A_My Research/_My Teachers/Guy Armstrong/00 - Master Index - Guy Armstrong Dharma Talks.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795106193390,
+          "path": "_A_My Research/_My Teachers/Ajahn Jotipalo/00 - Master Index - Ajahn Jotipalo Dharma Talks.md"
         }
       ],
       "title": "Core Org Notes"
@@ -246,6 +356,23 @@
       "type": "folder",
       "ctime": 1794674042852,
       "path": "_A_My Journal and Notes/Daily Reports"
+    },
+    {
+      "type": "group",
+      "ctime": 1795072094835,
+      "items": [
+        {
+          "type": "file",
+          "ctime": 1795072156735,
+          "path": "_A_My Journal and Notes/Master_Stories_and_Insights_Index.md"
+        },
+        {
+          "type": "file",
+          "ctime": 1795072195206,
+          "path": "_A_My Journal and Notes/Personal Voice Journals and Reflections/Personal Voice Journal Master Subject Index.md"
+        }
+      ],
+      "title": "My Journal and Notes"
     }
   ]
 }
