@@ -27,7 +27,7 @@ pdf_link: "[[Daily Reflections_ A Book of Reflections by A.A. Members for A.A. M
 
 ## Notable Quotes & Citations
 ### Saved Highlights from Kindle / Readwise
-*(Extracted from [[Daily Reflections_ A Book of Reflections by A.A. Members for A.A. Members.md]] via _Book Markups\Kindle Glasp Sync)*
+*(Extracted from [[_A_My Research/_Recovery and Addiction/Recovery - AA - Buddhist Recovery/AA-NA Books (Core)/Daily Reflections_ A Book of Reflections by A.A. Members for A.A. Members]] via _Book Markups\Kindle Glasp Sync)*
 
 > The only amends I can make to those untraceable individuals, the only “changes for the better” I can offer, are indirect amends made to other people, whose paths briefly cross mine. Courtesy and kindness, regularly practiced, help me to live in emotional balance, at peace with myself.
 

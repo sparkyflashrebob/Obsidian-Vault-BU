@@ -29,7 +29,7 @@ pdf_link: "[[Twelve Steps and Twelve Traditions.pdf]]"
 
 ## Notable Quotes & Citations
 ### Saved Highlights from Kindle / Readwise
-*(Extracted from [[Twelve Steps and Twelve Traditions.md]] via Readwise\Books)*
+*(Extracted from [[_A_My Research/_Recovery and Addiction/Recovery - AA - Buddhist Recovery/AA-NA Books (Core)/Twelve Steps and Twelve Traditions]] via Readwise\Books)*
 
 > alcohol—that ([Location 172](https://readwise.io/to_kindle?action=open&asin=B00HGJL79Q&location=172))
 

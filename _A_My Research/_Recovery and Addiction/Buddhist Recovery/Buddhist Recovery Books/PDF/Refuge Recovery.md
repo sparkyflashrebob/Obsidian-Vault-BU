@@ -29,7 +29,7 @@ pdf_link: "[[Refuge Recovery.pdf]]"
 
 ## Notable Quotes & Citations
 ### Saved Highlights from Kindle / Readwise
-*(Extracted from [[Refuge Recovery.md]] via Readwise\Books)*
+*(Extracted from [[_A_My Research/_Recovery and Addiction/Buddhist Recovery/Buddhist Recovery Books/PDF/Refuge Recovery]] via Readwise\Books)*
 
 > addiction creates suffering. ([Location 323](https://readwise.io/to_kindle?action=open&asin=B00FJ3155C&location=323))
 

@@ -27,7 +27,7 @@ pdf_link: "[[As Bill Sees It - Bruce.pdf]]"
 
 ## Notable Quotes & Citations
 ### Saved Highlights from Kindle / Readwise
-*(Extracted from [[As Bill Sees It.md]] via Readwise\Books)*
+*(Extracted from [[Glasp Kindle Highlights/As Bill Sees It]] via Readwise\Books)*
 
 > It is plain that a life which includes deep resentment leads only to futility and unhappiness. ([Location 345](https://readwise.io/to_kindle?action=open&asin=B00QKLHN2Q&location=345))
 

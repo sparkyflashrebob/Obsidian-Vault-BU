@@ -29,6 +29,7 @@ tags:
 | **01** | `[[1979 - 1979 IMS Visit - Ajahn Chah - Day Discussion - Dying Before You Die]]` | 51:41 | 23.68 MB | Historic IMS Visit 1979: 'Dying before you die', *Maraṇānussati*, non-self, student Q&A with Jack Kornfield |
 | **02** | `[[1979 - 1979 IMS Visit - Ajahn Chah - Evening Dharma Talk - The Natural Peace of the Heart]]` | 47:21 | 21.69 MB | Historic IMS Visit 1979: Mental chaos on retreat, rainwater and dyes, patient endurance, monastic blessing |
 | **03** | `[[With Mindfulness & Wisdom together]]` | 11:24 | 15.67 MB | Guided Meditation Instructions: Head-to-toe body scan, unforced natural breath, *Sati* and *Sampajañña* |
+| **04** | `[[Bodhinyana - A Collection of Dharma Talks (American Monk Readings)]]` | 03:24:42 | Complete Book | **Bodhinyāna & 108 Dhamma Similes**: 64 Chapters read by American Monk, full verbatim transcripts & Pāli doctrinal bridge |
 | **Total** | **3 Historical Audio Discs** | **110:26** | **61.04 MB** | **Complete Ajahn Chah Voice Archive at IMS Barre** |
 
 ---

@@ -16,7 +16,7 @@ tags:
 ### *Grounded in the Discourses of the Buddha and the Living Thai Forest Tradition*
 
 > [!NOTE] Orientation
-> This dictionary compiles core Pāli and Sanskrit terms, monastic vocabulary, doctrinal formulations, and psychological concepts used throughout the teachings of **Ajahn Chah, Ajahn Sumedho, Ajahn Amaro, Bhikkhu Bodhi, Ven. Anālayo, Ajahn Sucitto, Ajahn Pasanno, Ajahn Brahm**, and the classical Pāli Canon.
+> This dictionary compiles core Pāli and Sanskrit terms, monastic vocabulary, doctrinal formulations, and psychological concepts used throughout the teachings of **Ajahn Chah, Ajahn Sumedho, Ajahn Amaro, Bhikkhu Bodhi, Joseph Goldstein, Ven. Anālayo, Ajahn Sucitto, Ajahn Pasanno, Ajahn Brahm**, and the classical Pāli Canon.
 
 ---
 
@@ -35,6 +35,44 @@ file:"Pali to English Dictionary"
 ## 🔤 Alphabetical Navigation Index
 
 **Jump to Letter:** [[#A|A]] • [[#B|B]] • [[#C|C]] • [[#D|D]] • [[#E|E]] • [[#F|F]] • [[#G|G]] • [[#H|H]] • [[#I|I]] • [[#J|J]] • [[#K|K]] • [[#L|L]] • [[#M|M]] • [[#N|N]] • [[#O|O]] • [[#P|P]] • [[#R|R]] • [[#S|S]] • [[#T|T]] • [[#U|U]] • [[#V|V]] • [[#Y|Y]] • [[#Ā|Ā]]
+
+---
+
+## 📐 Pāli Grammar, Prefixes & Language Notes
+
+Pāli (*Pāḷi*, literally "line" or "canonical text") is a Middle Indo-Aryan Prakrit language preserved for oral chanting. Understanding a small set of prefixes (*upasagga*) and compounding rules unlocks hundreds of doctrinal terms—especially how Pāli forms **opposites** and **related nuances** from a single root.
+
+### 1. Prefixes That Form Opposites & Negations
+
+| Prefix | Function / Meaning | Base Word $\leftrightarrow$ Opposite / Negated Word |
+| :--- | :--- | :--- |
+| **`a-`** *(before consonants)* | **Not / Non- / Without** (direct negation) | *Nicca* (permanent) $\leftrightarrow$ [[#Anicca\|Anicca]] (impermanent)<br>*Vijjā* (knowledge) $\leftrightarrow$ [[#Avijjā\|Avijjā]] (ignorance)<br>[[#Kusala\|Kusala]] (wholesome) $\leftrightarrow$ [[#Akusala\|Akusala]] (unwholesome)<br>*Pamāda* (heedlessness) $\leftrightarrow$ [[#Appamāda\|Appamāda]] (heedfulness) |
+| **`an-`** *(before vowels)* | **Not / Non- / Free from** (direct negation) | [[#Attā\|Attā]] (self) $\leftrightarrow$ [[#Anattā\|Anattā]] (non-self)<br>[[#Āsava\|Āsava]] (taints) $\leftrightarrow$ *Anāsava* (taint-free)<br>[[#Upādāna\|Upādāna]] (clinging) $\leftrightarrow$ *Anupādāna* (non-clinging) |
+| **`vi-`** | **Apart / Away from / Reversal / Clear-seeing** | [[#Rāga\|Rāga]] (passion/lust) $\leftrightarrow$ [[#Virāga\|Virāga]] (dispassion)<br>*Passanā* (seeing) $\rightarrow$ [[#Vipassanā\|Vipassanā]] (clear-seeing insight)<br>*Ñāṇa* (knowledge) $\rightarrow$ [[#Viññāṇa\|Viññāṇa]] (discerning consciousness) |
+| **`ni-` / `nir-` / `nis-`** | **Out of / Free from / Extinction of** | *Sāmisa* (worldly/carnal) $\leftrightarrow$ *Nirāmisa* (unworldly/spiritual)<br>*Āhāra* (fuel) $\rightarrow$ [[#Nirodha\|Nirodha]] (cessation)<br>*Vāna* (craving/weaving) $\rightarrow$ [[#Nibbāna\|Nibbāna]] (unbinding) |
+| **`du-` / `dur-` vs. `su-`** | **Difficult / Bad / Painful** vs. **Good / Easy / Pleasant** | [[#Dukkha\|Dukkha]] (suffering/unsatisfactory) $\leftrightarrow$ [[#Sukha\|Sukha]] (ease/happiness)<br>*Duggati* (woeful realm) $\leftrightarrow$ *Sugati* (happy realm) |
+
+### 2. Prefixes That Form Related & Intensified Terms
+
+| Prefix | Meaning | Canonical Examples in This Dictionary |
+| :--- | :--- | :--- |
+| **`sa-` / `saṁ-` / `sam-`** | **With / Together / Complete / Thorough** | [[#Samādhi\|Samādhi]] (collectedness), [[#Sampajañña\|Sampajañña]] (clear comprehension), [[#Saṅkhāra\|Saṅkhāra]] (formations), [[#Saṁyojana\|Saṁyojana]] (fetters) |
+| **`anu-`** | **Along with / Following after / Repeated** | *Anupassanā* (close, repeated contemplation — as in [[#Satipaṭṭhāna\|Satipaṭṭhāna]]), *Anussati* (recollection) |
+| **`abhi-`** | **Higher / Further / Toward / Mastery** | [[#Abhidhamma\|Abhidhamma]] (higher teaching), [[#Abhiññā\|Abhiññā]] (higher knowledges), [[#Abhibhāyatana\|Abhibhāyatana]] (bases of mastery) |
+| **`adhi-`** | **Supreme / Over / Directing toward** | *Adhisīla* (higher virtue), *Adhicitta* (higher mind), [[#Adhiṭṭhāna\|Adhiṭṭhāna]] (firm determination) |
+| **`upa-`** | **Near / Close to / Supporting / Taking up** | [[#Upādāna\|Upādāna]] (clinging/fuel), [[#Upekkhā\|Upekkhā]] (looking upon evenly / equanimity), [[#Upāsaka\|Upāsaka]] (lay follower) |
+| **`paṭi-` / `pati-`** | **Back / Against / In return / Dependent on** | [[#Paṭiccasamuppāda\|Paṭiccasamuppāda]] (dependent origination), [[#Paṭigha\|Paṭigha]] (aversion / striking back) |
+
+### 3. Notes on Pāli Grammar, Compounds & Pronunciation
+
+* **Compound Words (*Samāsa*)**: Pāli frequently stacks nouns, adjectives, and participles into single doctrinal compounds without spaces. Reading them from right to left often clarifies the meaning (e.g., *kāya-gatā-sati* = mindfulness [*sati*] gone-to [*gatā*] the body [*kāya*]; *saḷ-āyatana* = six [*saḷ*] sense-bases [*āyatana*]).
+* **Euphonic Joining (*Sandhi*)**: Because Pāli was optimized for oral recitation, adjacent vowels and consonants merge smoothly (e.g., *a* + *a* $\rightarrow$ *ā*; *na* + *atthi* $\rightarrow$ *natthi* ["there is not"]; *cha* + *āyatana* $\rightarrow$ *saḷāyatana* ["six sense bases"]; *appamāda* = *a-* + *pamāda*, where the *p* doubles after *a-*).
+* **Pronunciation & Diacritics**:
+  * **Long Vowels (`ā, ī, ū`)**: Held roughly twice as long as short vowels (`a, i, u`). Vowel length changes meaning (e.g., *sati* = mindfulness, *satī* = chaste; *kāma* = sensual desire, *kamma* = action).
+  * **Retroflexes (`ṭ, ḍ, ṇ, ḷ`)**: Pronounced with the tip of the tongue curled slightly back against the roof of the mouth.
+  * **Nasalization (`ṃ` / `ṁ`, *Niggahīta*)**: Pronounced as a soft nasal *ng* or *m* (like *ng* in *sing*).
+  * **Consonants (`c`, `ñ`)**: `c` is always pronounced *ch* as in *church* (*citta* = *chit-ta*); `ñ` is pronounced *ny* as in *canyon* (*ñāṇa* = *nyā-na*).
+* **Vault Grammar Reference**: For full declensions, verb conjugations, and syntax, see [[A Practical grammar of the pali - Charles Duroiselle]] in the vault.
 
 ---
 
@@ -216,6 +254,7 @@ Tags: #akusala #ethics---psychology #pali-dictionary
 * **Canonical Sutta References:** *MN 9* (Sammādiṭṭhi Sutta) — Unwholesome roots and unwholesome courses of action; *AN 3.65* (Kālāma Sutta).
 * **Vault Study Notes & Reports:** [[Report - Karma, Skillfulness, Sakkayaditthi, and Sankharas, How to Treat Experience|Report: Karma, Skillfulness & Saṅkhāras]]
 * **Context from the Teachers:** Mindfulness practice observes akusala states without judgment or guilt, seeing them as impermanent mental conditions to be understood and released.
+* **Opposite / Antonym:** [[#Kusala|Kusala]] *(wholesome / skillful)*
 * **Related Pāli Terms:** `Kusala`, `Lobha`, `Dosa`, `Moha`, `Kamma`
 
 ---
@@ -304,7 +343,8 @@ Tags: #anatt #three-characteristics--tilakkha-a #pali-dictionary
 * **Doctrinal Definition:** The core Buddhist insight that all physical and mental phenomena (the five aggregates) are devoid of an enduring, autonomous, permanent ego, soul, or core entity. Things arise dependent on conditions, perform functions, and pass away without an owner.
 * **Canonical Sutta References:** *SN 22.59* (Anattalakkhaṇa Sutta) — The second discourse; *SN 35.85* (Suñña Sutta); *MN 148* (Chachakka Sutta).
 * **Vault Study Notes & Reports:** [[Universal_Truth_3_Anatta_Non_Self_and_the_Release_of_Ownership|Universal Truth 3: Anattā — Non-Self & Release of Ownership]] • [[Anatta.canvas|Anattā Canvas Mind Map]]
-* **Context from the Teachers:** Ajahn Sumedho emphasizes that noticing 'I am angry' vs 'There is anger' shifts awareness from identity to anattā. Ajahn Chah asked, 'If this body is yours, why can't you command it not to age or get sick?'
+* **Context from the Teachers:** Ajahn Sumedho emphasizes that noticing 'I am angry' vs 'There is anger' shifts awareness from identity to anattā. Ajahn Chah asked, 'If this body is yours, why can't you command it not to age or get sick?' [[_My Teachers/Joseph Goldstein/00 - Master Index - Joseph Goldstein Dharma Talks|Joseph Goldstein]] frequently illustrates anattā through the phrase *'thoughts without a thinker'*, demonstrating that mental events arise through conditions rather than an autonomous owner.
+* **Opposite / Antonym:** [[#Attā|Attā]] *(self / soul / fixed ego)*
 * **Related Pāli Terms:** `Tilakkhaṇa`, `Anicca`, `Dukkha`, `Khandha`, `Sakkāyadiṭṭhi`
 
 ---
@@ -320,6 +360,7 @@ Tags: #anicca #three-characteristics--tilakkha-a #pali-dictionary
 * **Canonical Sutta References:** *SN 22.59* (Anattalakkhaṇa Sutta); *SN 35.1* (Ajjhattānicca Sutta); *AN 3.136* (Uppādā Sutta); *Dhp 277*.
 * **Vault Study Notes & Reports:** [[Universal_Truth_1_Anicca_Impermanence_and_the_Flow_of_Experience|Universal Truth 1: Anicca — Impermanence & the Flow of Experience]]
 * **Context from the Teachers:** Ajahn Chah called anicca 'the standard of the Dhamma'. His famous phrase 'Mai Nae' (Thai for 'It's not sure, it's uncertain') is the direct contemplation of anicca in daily monastic life.
+* **Opposite / Antonym:** *Nicca* *(permanent / unchanging)*
 * **Related Pāli Terms:** `Tilakkhaṇa`, `Anattā`, `Dukkha`, `Vaya-dhamma`, `Udayabbaya`
 
 ---
@@ -423,6 +464,7 @@ Tags: #appam-da #core-virtue #pali-dictionary
 * **Canonical Sutta References:** *Dhammapada 21–32* (Appamādavagga); *DN 16* (Mahāparinibbāna Sutta) — The Buddha's final words; *SN 3.17*.
 * **Vault Study Notes & Reports:** [[Meghiya_Sutta_Udana_4.1_AN_9.3_Ripening_the_Immature_Mind|Meghiya Sutta Study Report]]
 * **Context from the Teachers:** Ajahn Chah and Bhikkhu Bodhi translate this as being wide awake to the present consequences of our actions, guarding the mind as a mother guards her only child.
+* **Opposite / Antonym:** *Pamāda* *(heedlessness / negligence)*
 * **Related Pāli Terms:** `Sati`, `Viriya`, `Sampajañña`, `Kusala`
 
 ---
@@ -735,6 +777,7 @@ Tags: #att #philosophy #pali-dictionary
 * **Canonical Sutta References:** *Dhammapada 160* ("Attā hi attano nātho"); *SN 44.10* (Ānanda Sutta / Vacchagotta) — Silence on the cosmic self.
 * **Vault Study Notes & Reports:** [[Universal_Truth_3_Anatta_Non_Self_and_the_Release_of_Ownership|Universal Truth 3: Anattā — Non-Self & Release of Ownership]]
 * **Context from the Teachers:** Buddhism accepts self (attā) as a useful conventional designation for everyday communication, but denies its ultimate existence.
+* **Opposite / Antonym:** [[#Anattā|Anattā]] *(non-self / not-self)*
 * **Related Pāli Terms:** `Anattā`, `Sakkāyadiṭṭhi`, `Māna`, `Ahamkāra`
 
 ---
@@ -820,6 +863,7 @@ Tags: #avijj #core-defilement---dependent-origination #pali-dictionary
 * **Doctrinal Definition:** The fundamental lack of true insight into the Four Noble Truths, the Three Characteristics, and Dependent Origination. It is the primary root of all suffering and the first link (nidāna) in the chain of Dependent Origination (Paṭiccasamuppāda).
 * **Canonical Sutta References:** *SN 12.2* (Paticcasamuppāda-vibhaṅga Sutta); *MN 9* (Sammādiṭṭhi Sutta); *Itivuttaka 14* — Ignorance as the primary root.
 * **Context from the Teachers:** Ajahn Chah: 'Ignorance is simply not knowing things as they actually are—taking the impermanent to be permanent, the painful to be pleasant, and the non-self to be a self.'
+* **Opposite / Antonym:** *Vijjā* *(true knowledge / wisdom)*
 * **Related Pāli Terms:** `Moha`, `Paṭiccasamuppāda`, `Taṇhā`, `Vijjā`, `Kilesa`
 
 ---
@@ -1401,6 +1445,7 @@ Tags: #dukkha #four-noble-truths---three-characteristics #pali-dictionary
 * **Canonical Sutta References:** *SN 56.11* (Dhammacakkappavattana Sutta); *SN 36.6* (Sallatha Sutta); *SN 45.165* (Dukkhatā Sutta).
 * **Vault Study Notes & Reports:** [[Universal_Truth_2_Dukkha_The_Architecture_of_Stress_and_Unsatisfactoriness|Universal Truth 2: Dukkha — Architecture of Stress]] • [[The Architecture of Stress and Suffering|The Architecture of Stress and Suffering Report]] • [[Report - Saṅkhāra-Dukkha - The Structural Friction of Conditioned Formations|Report: Saṅkhāra-Dukkha — Structural Friction]]
 * **Context from the Teachers:** Ajahn Sumedho: 'Dukkha is the noble truth to be understood, not a personal flaw to be ashamed of.'
+* **Opposite / Antonym:** [[#Sukha|Sukha]] *(ease / happiness / pleasure)*
 * **Related Pāli Terms:** `Ariyasacca`, `Anicca`, `Anattā`, `Taṇhā`, `Nirodha`
 
 ---
@@ -2039,6 +2084,7 @@ Tags: #kusala #ethics---psychology #pali-dictionary
 * **Category / Domain:** `Ethics / Psychology`
 * **Doctrinal Definition:** Thoughts, intentions, speech, and deeds that are rooted in non-greed (alobha), non-aversion (adosa), and non-delusion (amoha). They purify the mind, foster happiness, and support awakening.
 * **Context from the Teachers:** The Buddha summarized the entire Dhamma: 'Abandon all unwholesome (akusala), cultivate the wholesome (kusala), and purify your own mind.'
+* **Opposite / Antonym:** [[#Akusala|Akusala]] *(unwholesome / unskillful)*
 * **Related Pāli Terms:** `Akusala`, `Kamma`, `Puñña`, `Sīla`, `Paññā`
 
 ---
@@ -2399,6 +2445,7 @@ Tags: #nibb-na #ultimate-goal---third-noble-truth #pali-dictionary
 * **Canonical Sutta References:** *Ud 8.1* (Paṭhamasugatavagga); *MN 26* (Ariyapariyesanā Sutta); *SN 43.14* (Asaṅkhata Saṃyutta) — The Unconditioned cessation.
 * **Vault Study Notes & Reports:** [[TB-0710 - 090616 Equanimity Isn't Nibbana - 00 - 2009 Dhamma Talks|TB-0710: Equanimity Isn't Nibbana]] • [[TB-0744 - 090813 You're Already Dead - 00 - 2009 Dhamma Talks|TB-0744: The Ecology of Unbinding]]
 * **Context from the Teachers:** Ajahn Chah and Ajahn Amaro stress that Nibbāna is not annihilation or an afterlife heaven, but the unconditioned peace realized here and now when clinging ceases. Thanissaro Bhikkhu translates *Nibbāna* as 'Unbinding', drawing on ancient Indian physics where fire was considered trapped or bound to its fuel; when released, it cooled into total freedom. Liberation is thus the complete unbinding of consciousness from the heat and constraints of craving and grasping.
+* **Opposite / Antonym:** [[#Saṁsāra|Saṁsāra]] *(conditioned wandering / rebirth)*
 * **Related Pāli Terms:** `Nirodha`, `Arahant`, `Asaṅkhata`, `Vimutti`, `Santi`
 
 ---
@@ -2874,6 +2921,7 @@ Tags: #r-ga #defilements #pali-dictionary
 * **Category / Domain:** `Defilements`
 * **Doctrinal Definition:** Intense desire, lust, passion, and attachment that colors and stains consciousness, driving one to cling to sensory forms and conceptual identities.
 * **Context from the Teachers:** Directly antidoted by Virāga (dispassion/fading of lust).
+* **Opposite / Antonym:** [[#Virāga|Virāga]] *(dispassion / fading of lust)*
 * **Related Pāli Terms:** `Lobha`, `Taṇhā`, `Virāga`, `Kāma`, `Kilesa`
 
 ---
@@ -3022,6 +3070,21 @@ Tags: #sakkayaditthi #identity-view #personality-belief #fetters #samyojana #pal
 * **Vault Study Notes & Reports:** [[Authenticity, Imposter Syndrome, Recovery, and Mental Health -- The Dissolution of Sakkāya-Diṭṭhi|Authenticity & Dissolution of Sakkāya-Diṭṭhi Report]] • [[Report - The Architecture of Recovery - Sakkāya-Diṭṭhi, Trauma, Sangha, and the Path from Compulsion to Liberation|Architecture of Recovery & Sakkāya-Diṭṭhi Report]]
 * **Context from the Teachers:** Ajahn Chah and Ajahn Sumedho emphasize that sakkāya-diṭṭhi is the root of psychological suffering, imposter syndrome, and self-defensiveness. When we cling to concepts of 'I am Andy,' 'I am broken,' or 'I am successful,' we create unnecessary suffering (*dukkha*). Seeing through personality belief allows life to unfold as conditions without a defensive ego center.
 * **Related Pāli Terms:** `Anattā`, `Asmimāna`, `Diṭṭhi`, `Sotāpanna`, `Pañcakkhandha`
+
+---
+
+### Saḷāyatana
+*(Skt: Ṣaḍāyatana)*
+Tags: #salayatana #ayatana #six-sense-bases #sense-doors #satipatthana #paticcasamuppada #dhammanupassana #pali-dictionary
+
+* **Primary Translation:** **The Six Sense Bases / Six Sense Doors / Sixfold Sensory Field**
+* **Literal Root Meaning:** *Six (cha / saḷ) + meeting-places, spheres, or abodes (āyatana)*
+* **Category / Domain:** `Sense Bases / Satipaṭṭhāna (Dhammānupassanā) / Dependent Origination / Phenomenology`
+* **Doctrinal Definition:** The six internal sense faculties (*ajjhattikāyatana*: eye *cakkhu*, ear *sota*, nose *ghāna*, tongue *jivhā*, body *kāya*, mind *mano*) together with their six corresponding external sense objects (*bāhirāyatana*: visible forms *rūpa*, sounds *sadda*, odors *gandha*, tastes *rasa*, tactile sensations *phoṭṭhabba*, and mental objects *dhammā*). In the *Satipaṭṭhāna Sutta* (*MN 10* / *DN 22*, *Dhammānupassanā*), practitioners contemplate each internal and external base and the fetter (*saṃyojana*) that arises in dependence on both. In Dependent Origination (*Paṭiccasamuppāda*), *saḷāyatana* is the fifth link, conditioned by *nāmarūpa* (mind-and-body) and conditioning contact (*phassa*), feeling (*vedanā*), and craving (*taṇhā*).
+* **Canonical Sutta References:** *MN 10* / *DN 22* (*Satipaṭṭhāna Sutta*); *MN 148* (*Chachakka Sutta*); *MN 137* (*Saḷāyatanavibhaṅga Sutta*); *SN 35* (*Saḷāyatana-saṃyutta*).
+* **Vault Study Notes & Reports:** [[MMR No 152 The Six Sense Bases]], [[00 - Master Index - Teaching Mindfulness & Meditation via the Satipatthana]], [[2013 - Abhayagiri Winter Retreat - Mindfulness of Dhammas]]
+* **Context from the Teachers:** Treated in Living Mindfully and Theravāda practice as the lived doorway where experience "enters our senses" (eye, ear, nose, tongue, body, mind). Recognizing thoughts as *dhamma* objects entering the mind-door (*mano*) interrupts personal identification before the Second Arrow of reactivity lands.
+* **Related Pāli Terms:** `Āyatana`, `Mano`, `Phassa`, `Viññāṇa`, `Vedanā`, `Saṁyojana`, `Paṭiccasamuppāda`, `Nāmarūpa`
 
 ---
 
@@ -3217,6 +3280,7 @@ Tags: #sa-s-ra #cosmology---core-doctrine #pali-dictionary
 * **Category / Domain:** `Cosmology / Core Doctrine`
 * **Doctrinal Definition:** The beginningless cycle of birth, death, and rebirth driven by karma, ignorance (avijjā), and craving (taṇhā). Characterized by inherent instability, suffering (dukkha), and lack of permanent refuge until Nibbāna is attained.
 * **Context from the Teachers:** Ajahn Chah: 'Saṁsāra is not somewhere out there in outer space; it is the wandering mind moving from thought to thought, mood to mood, birth to birth in this very moment.'
+* **Opposite / Antonym:** [[#Nibbāna|Nibbāna]] *(unbinding / liberation)*
 * **Related Pāli Terms:** `Nibbāna`, `Kamma`, `Taṇhā`, `Avijjā`, `Paṭiccasamuppāda`
 
 ---
@@ -3452,7 +3516,7 @@ Tags: #satipa--h-na #core-meditation-system #pali-dictionary
 * **Literal Root Meaning:** *Establishing / stations (upaṭṭhāna) of mindfulness (sati)*
 * **Category / Domain:** `Core Meditation System`
 * **Doctrinal Definition:** The comprehensive meditation framework taught in the Satipaṭṭhāna Sutta (MN 10) and Mahāsatipaṭṭhāna Sutta (DN 22): (1) Kāyānupassanā: Mindfulness of the Body (breath, postures, 32 parts, elements, cemetery); (2) Vedanānupassanā: Mindfulness of Feelings (pleasant, unpleasant, neutral); (3) Cittānupassanā: Mindfulness of Mind (greed, hatred, delusion, expansive/contracted states); (4) Dhammānupassanā: Mindfulness of Phenomena (5 hindrances, 5 aggregates, 6 sense bases, 7 factors of awakening, 4 Noble Truths).
-* **Context from the Teachers:** Ven. Analayo's extensive treatises and the Thai Forest masters establish the Satipaṭṭhānas as the direct path (ekāyano maggo) to liberation.
+* **Context from the Teachers:** Ven. Analayo's extensive treatises and the Thai Forest masters establish the Satipaṭṭhānas as the direct path (ekāyano maggo) to liberation. In his landmark 46-part retreat series on the *Satipaṭṭhāna Sutta*, [[_My Teachers/Joseph Goldstein/00 - Master Index - Joseph Goldstein Dharma Talks|Joseph Goldstein]] unpacks the four foundations not as sequential stages, but as mutually reinforcing windows of unentangled bare knowing.
 * **Related Pāli Terms:** `Sati`, `Kāyagatāsati`, `Vedanā`, `Citta`, `Dhamma`, `Bojjhaṅga`
 
 ---
@@ -3581,6 +3645,7 @@ Tags: #sukha #core-experience---jh-na-factor #pali-dictionary
 * **Doctrinal Definition:** Pleasant physical ease, mental happiness, deep emotional contentment, and blissful peace. The opposite of Dukkha. A crucial factor in the first three jhānas, fostering the stability needed for deep insight.
 * **Canonical Sutta References:** *AN 4.62* (Anaṇa Sutta - Bliss of Debtlessness); *MN 44*; *DN 2* — Wholesome pleasure, joy, and deep physical ease.
 * **Context from the Teachers:** The Buddha stated: 'The concentrated mind sees things as they truly are; and the happy mind becomes concentrated.' Sukha is not an obstacle, but the nourishment of samādhi.
+* **Opposite / Antonym:** [[#Dukkha|Dukkha]] *(suffering / unsatisfactoriness)*
 * **Related Pāli Terms:** `Dukkha`, `Pīti`, `Passaddhi`, `Samādhi`, `Jhāna`
 
 ---
@@ -4308,6 +4373,7 @@ Tags: #vir-ga #liberation---awakening #pali-dictionary
 * **Category / Domain:** `Liberation / Awakening`
 * **Doctrinal Definition:** The progressive fading away of feverish passion, craving, and clinging as wisdom reveals the unsatisfactoriness and impermanence of conditioned things. A direct synonym for and pathway to Nibbāna.
 * **Context from the Teachers:** Not cold indifference or depression, but the profound cooling of spiritual freedom where the heart is no longer addicted to sensory highs.
+* **Opposite / Antonym:** [[#Rāga|Rāga]] *(passion / lust / greed)*
 * **Related Pāli Terms:** `Nibbāna`, `Nirodha`, `Rāga`, `Taṇhā`, `Nibbidā`
 
 ---

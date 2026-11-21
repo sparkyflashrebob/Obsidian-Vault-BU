@@ -156,13 +156,6 @@ Tags: #arahant #english-to-pali
   * **Literal:** One who is worthy (arahati) of homage, offerings, and reverence; one who has slain the defilements
   * **Summary:** A person who has eradicated all ten fetters (saṁyojana), completely destroyed all defilements (āsavas), attained full Nibbāna in this life, and ended the cycle of rebirth (saṁsāra).
 
-### **Arhat**
-Tags: #arhat #english-to-pali
-
-* 👉 **[[Pali to English Dictionary#Arahant|Arahant]]** *(Skt: Arhat)* — *Worthy One / Fully Enlightened Being*
-  * **Literal:** One who is worthy (arahati) of homage, offerings, and reverence; one who has slain the defilements
-  * **Summary:** A person who has eradicated all ten fetters (saṁyojana), completely destroyed all defilements (āsavas), attained full Nibbāna in this life, and ended the cycle of rebirth (saṁsāra).
-
 ### **Arrogance**
 Tags: #arrogance #english-to-pali
 
@@ -264,6 +257,13 @@ Tags: #awareness #english-to-pali
 ---
 
 ## B
+
+### **Bare Knowing**
+Tags: #bare-knowing #english-to-pali #mindfulness
+
+* 👉 **[[Pali to English Dictionary#Sati|Sati]]** *(Skt: Smṛti)* — *Mindfulness / Receptive Presence*
+  * **Summary:** The receptive, non-reactive registration of present-moment experience without added conceptual overlay or judgment. A central hallmark in the teachings of [[_My Teachers/Joseph Goldstein/00 - Master Index - Joseph Goldstein Dharma Talks|Joseph Goldstein]] and Mahāsi Vipassanā.
+
 
 ### **Balance**
 Tags: #balance #english-to-pali
@@ -864,26 +864,12 @@ Tags: #dhamma #english-to-pali
   * **Literal:** That which upholds or sustains (dhar); truth; the way things are
   * **Summary:** A multi-layered term in Buddhism meaning: (1) The ultimate Truth or Law of Nature; (2) The teachings, discourses, and doctrine of the Buddha; (3) All conditioned and unconditioned phenomena/things (dhammā); (4) Moral duty and righteousness.
 
-### **Dharma**
-Tags: #dharma #english-to-pali
-
-* 👉 **[[Pali to English Dictionary#Dhamma|Dhamma]]** *(Skt: Dharma)* — *Truth / Natural Law / Teaching of the Buddha / Phenomena*
-  * **Literal:** That which upholds or sustains (dhar); truth; the way things are
-  * **Summary:** A multi-layered term in Buddhism meaning: (1) The ultimate Truth or Law of Nature; (2) The teachings, discourses, and doctrine of the Buddha; (3) All conditioned and unconditioned phenomena/things (dhammā); (4) Moral duty and righteousness.
-
 ### **Dhutanga**
 Tags: #dhutanga #english-to-pali
 
 * 👉 **[[Pali to English Dictionary#Tudong|Tudong]]** *(Skt: Dhūtāṅga (Pali))* — *Forest Wandering / Ascetic Pilgrimage (Thai / Pali)*
   * **Literal:** From Pali Dhutaṅga (means of shaking off defilements); wandering on foot
   * **Summary:** In the Thai Forest Tradition, the practice of wandering on foot through jungles, mountains, and villages with only bowl and umbrella-tent (glot), enduring wild beasts, weather, and hardships to deepen renunciation and meditation.
-
-### **Dhyana**
-Tags: #dhyana #english-to-pali
-
-* 👉 **[[Pali to English Dictionary#Jhāna|Jhāna]]** *(Skt: Dhyāna)* — *Meditative Absorption / Deep Stillness*
-  * **Literal:** Burning up (defilements), contemplating, focused meditation
-  * **Summary:** Deep, unified states of meditative absorption characterized by profound stillness, peace, and joy. The Four Form Rūpa-Jhānas progress through: (1) Initial application (vitakka), sustained application (vicāra), joy (pīti), bliss (sukha), and one-pointedness (ekaggatā); (2) Internal confidence, joy, bliss, one-pointedness; (3) Equanimous bliss; (4) Pure equanimity and purified mindfulness.
 
 ### **Diligence**
 Tags: #diligence #english-to-pali
@@ -1308,13 +1294,6 @@ Tags: #five-hindrances #english-to-pali
 * 👉 **[[Pali to English Dictionary#Nīvaraṇa|Nīvaraṇa]]** *(Skt: Nīvaraṇa)* — *Hindrances / Mental Obstacles*
   * **Literal:** Coverings, obstacles, veils, barriers (ni-var)
   * **Summary:** The Five Hindrances (Pañca Nīvaraṇā) that blind mental vision, weaken wisdom, and obstruct concentration (samādhi): (1) Sensual Desire, (2) Ill-will, (3) Sloth and Torpor, (4) Restlessness and Worry, (5) Doubt.
-
-### **Five skandhas**
-Tags: #five-skandhas #english-to-pali
-
-* 👉 **[[Pali to English Dictionary#Five Aggregates|Five Aggregates]]** *(Skt: Pañcaskandha)* — *Pañcakkhandha (Five Heaps of Clinging)*
-  * **Literal:** Five (pañca) bundles, heaps, or aggregates (khandha)
-  * **Summary:** See Khandha. The five components that make up a human being: Form/Body (rūpa), Feeling (vedanā), Perception/Recognition (saññā), Mental Formations/Volition (saṅkhārā), and Consciousness (viññāṇa).
 
 ### **Forbearance**
 Tags: #forbearance #english-to-pali
@@ -1852,13 +1831,6 @@ Tags: #kalyanamitta #english-to-pali
 
 ### **Kamma**
 Tags: #kamma #english-to-pali
-
-* 👉 **[[Pali to English Dictionary#Kamma|Kamma]]** *(Skt: Karma)* — *Action / Volition / Intentional Deed*
-  * **Literal:** Action, deed, work (kṛ)
-  * **Summary:** The law of moral cause and effect. In Buddhism, kamma is explicitly defined by the Buddha as volition/intention (cetanā): 'Intention, O monks, is what I call kamma.' Wholesome actions yield pleasant, liberating fruits (vipāka); unwholesome actions yield suffering.
-
-### **Karma**
-Tags: #karma #english-to-pali
 
 * 👉 **[[Pali to English Dictionary#Kamma|Kamma]]** *(Skt: Karma)* — *Action / Volition / Intentional Deed*
   * **Literal:** Action, deed, work (kṛ)
@@ -2417,13 +2389,6 @@ Tags: #nirodha #english-to-pali
 * 👉 **[[Pali to English Dictionary#Nirodha|Nirodha]]** *(Skt: Nirodha)* — *Cessation / Quenching of Suffering*
   * **Literal:** Unbinding, cessation, confining, suppression (ni-rodha)
   * **Summary:** The Third Noble Truth: Dukkha-nirodha-ariyasacca. The complete cessation and ending of suffering through the relinquishment, letting go, and fading away of craving (taṇhā). Synonymous with Nibbāna.
-
-### **Nirvana**
-Tags: #nirvana #english-to-pali
-
-* 👉 **[[Pali to English Dictionary#Nibbāna|Nibbāna]]** *(Skt: Nirvāṇa)* — *Unconditioned Peace / Extinguishment / Ultimate Liberation*
-  * **Literal:** Extinguishment (of a fire due to lack of fuel), cooling down, unbinding (ni-vāna)
-  * **Summary:** The ultimate goal of Buddhism. The complete extinguishing of the fires of greed (lobha), hatred (dosa), and delusion (moha). The unconditioned reality (asankhata-dhātu) free from birth, aging, death, and all forms of suffering.
 
 ### **No soul**
 Tags: #no-soul #english-to-pali
@@ -3232,6 +3197,13 @@ Tags: #senior-monk #english-to-pali
   * **Literal:** Firm, steadfast, elder, senior
   * **Summary:** A fully ordained Buddhist monk who has completed at least ten rains retreats (vassa). A monk with twenty or more vassa is designated a Mahāthera (Great Elder).
 
+### **Sense base / Sense doors**
+Tags: #sense-base #sense-doors #ayatana #salayatana #english-to-pali
+
+* 👉 **[[Pali to English Dictionary#Āyatana|Āyatana]]** / **[[Pali to English Dictionary#Saḷāyatana|Saḷāyatana]]** *(Skt: Āyatana / Ṣaḍāyatana)* — *Sense Base / Sphere of Cognition / Sense Door*
+  * **Literal:** Stretch, extent, sphere, abode, or meeting-place (`ā` + `yat`, to extend or reach out)
+  * **Summary:** The foundational doorways through which all experience operates: six internal sense faculties (eye, ear, nose, tongue, body, mind) paired with six external sense objects (forms, sounds, odors, tastes, tangibles, mental objects).
+
 ### **Sense consciousness**
 Tags: #sense-consciousness #english-to-pali
 
@@ -3325,6 +3297,13 @@ Tags: #situational-awareness #english-to-pali
 * 👉 **[[Pali to English Dictionary#Sampajañña|Sampajañña]]** *(Skt: Samprajanya)* — *Clear Comprehension / Situational Awareness*
   * **Literal:** Knowing clearly, thoroughly, and contextually (sam-pa-jānanā)
   * **Summary:** The active, functional discernment that operates hand-in-hand with mindfulness (sati). Clear comprehension operates in four ways: (1) Purpose (is this beneficial?), (2) Suitability (is this the right time/place?), (3) Domain (keeping the mind within meditation), (4) Non-delusion (seeing things free from self-view).
+
+### **Six Sense Bases**
+Tags: #six-sense-bases #salayatana #ayatana #satipatthana #paticcasamuppada #english-to-pali
+
+* 👉 **[[Pali to English Dictionary#Saḷāyatana|Saḷāyatana]]** *(Skt: Ṣaḍāyatana)* — *The Six Sense Bases / Sixfold Sensory Field*
+  * **Literal:** Six (cha / saḷ) + meeting-places, spheres, or abodes (āyatana)
+  * **Summary:** The six internal sense faculties (eye, ear, nose, tongue, body, mind) paired with their six external objects (forms, sounds, odors, tastes, tangibles, mental objects). Contemplated under Dhammānupassanā in the Satipaṭṭhāna Sutta (MN 10) regarding the fetter (*saṃyojana*) that arises in dependence on both, and serves as the fifth link in Dependent Origination (*Paṭiccasamuppāda*).
 
 ### **Skandhas**
 Tags: #skandhas #english-to-pali
@@ -3593,6 +3572,13 @@ Tags: #sympathetic-joy #mudita #brahmavihara #english-to-pali
 ---
 
 ## T
+
+### **Thoughts Without a Thinker**
+Tags: #thoughts-without-a-thinker #english-to-pali #anatta
+
+* 👉 **[[Pali to English Dictionary#Anattā|Anattā]]** *(Skt: Anātman)* — *Non-Self / Selflessness of Phenomena*
+  * **Summary:** The direct meditative realization that thoughts, feelings, and sensations arise and cease dependent on conditions without an autonomous, enduring agent or 'thinker'. Core insight articulated by [[_My Teachers/Joseph Goldstein/00 - Master Index - Joseph Goldstein Dharma Talks|Joseph Goldstein]].
+
 
 ### **Taints / Inflows / Effluents (Āsava)**
 Tags: #taints #inflows #effluents #asava #defilements #bhikkhu-bodhi #thanissaro-bhikkhu #english-to-pali

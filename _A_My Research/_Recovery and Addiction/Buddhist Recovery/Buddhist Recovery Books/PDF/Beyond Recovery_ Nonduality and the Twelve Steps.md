@@ -29,7 +29,7 @@ pdf_link: "[[Beyond Recovery_ Nonduality and the Twelve Steps.pdf]]"
 
 ## Notable Quotes & Citations
 ### Saved Highlights from Kindle / Readwise
-*(Extracted from [[Beyond Recovery_ Nonduality and the Twelve Steps.md]] via _Book Markups\Kindle Glasp Sync)*
+*(Extracted from [[_A_My Research/_Recovery and Addiction/Buddhist Recovery/Buddhist Recovery Books/PDF/Beyond Recovery_ Nonduality and the Twelve Steps]] via _Book Markups\Kindle Glasp Sync)*
 
 > Our problems are not necessarily solved, but we do find that most of them will lose their charge.
 

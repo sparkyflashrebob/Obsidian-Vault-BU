@@ -27,7 +27,7 @@ pdf_link: "[[Healing and Recovery.pdf]]"
 
 ## Notable Quotes & Citations
 ### Saved Highlights from Kindle / Readwise
-*(Extracted from [[Healing and Recovery.md]] via Readwise\Books)*
+*(Extracted from [[_A_My Research/_Recovery and Addiction/Buddhist Recovery/Buddhist Recovery Books/PDF/Healing and Recovery]] via Readwise\Books)*
 
 > healing is the result of not ([Location 84](https://readwise.io/to_kindle?action=open&asin=B00M1P0HEQ&location=84))
 

@@ -29,7 +29,7 @@ pdf_link: "[[WHAT+IS+REFUGE+RECOVERY+(Preamble+Pg.+229).pdf]]"
 
 ## Notable Quotes & Citations
 ### Saved Highlights from Kindle / Readwise
-*(Extracted from [[Refuge Recovery.md]] via Readwise\Books)*
+*(Extracted from [[_A_My Research/_Recovery and Addiction/Sources/Refuge Recovery]] via Readwise\Books)*
 
 > addiction creates suffering. ([Location 323](https://readwise.io/to_kindle?action=open&asin=B00FJ3155C&location=323))
 
