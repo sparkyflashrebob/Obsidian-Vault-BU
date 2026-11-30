@@ -11,12 +11,27 @@ status: "complete"
 transcription_engine: "faster-whisper (base.en)"
 transcription_quality: "verbatim-complete"
 tags:
+  - appreciative-joy
+  - brahmavihara
+  - compassion
+  - dharma
   - dharma-talk-report
-  - teacher/spirit-rock-teachers-james-baraz-eve-decker-howard-cohn-etc
+  - equanimity
+  - eve-decker
+  - gratitude
+  - labor-day-retreat-2026
+  - loving-kindness
   - meditation
   - mindfulness
-  - dharma
-  - venue/spirit-rock
+  - mudita
+  - my-teachers
+  - pain
+  - retreat-talk
+  - spirit-rock
+  - srmc
+  - suffering
+  - sympathetic-joy
+  - upekkha
 ---
 
 # Spirit Rock Teachers (James Baraz, Eve Decker, Howard Cohn, etc.): Eve_Decker-SR-joy_and_equanimity_retreat_at_spirit_rock-99270

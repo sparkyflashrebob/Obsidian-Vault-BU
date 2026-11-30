@@ -181,7 +181,7 @@ All five of these aggregates are central aspects of what is usually taken as "I"
 
 The powerful images that emerge from these passages offer themselves as aids for the contemplation of emptyness. 
 
-In Tara Brach's book [[Radical Compassion]] 
+In Tara Brach's book [[_A_My Research/_Book Markups & Highlights/Readwise/Books/Radical Compassion]] 
 	She calls the realization of no self or emptiness 
 		the 1st Dimension of Freedom
 > 		referring to the lack of any confining sense of self-centeredness, of self-solidity, or of self-permanence.

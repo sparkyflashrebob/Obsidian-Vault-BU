@@ -11,12 +11,26 @@ status: "complete"
 transcription_engine: "faster-whisper (base.en)"
 transcription_quality: "verbatim-complete"
 tags:
+  - body-awareness
+  - breath-awareness
+  - compassion
+  - dharma
   - dharma-talk-report
-  - teacher/spirit-rock-teachers-james-baraz-eve-decker-howard-cohn-etc
+  - energy
+  - freedom
+  - gratitude
+  - heart-practice
+  - jack-kornfield
+  - kindness
+  - labor-day-retreat-2026
+  - loving-awareness
   - meditation
   - mindfulness
-  - dharma
-  - venue/spirit-rock
+  - my-teachers
+  - pain
+  - retreat-talk
+  - spirit-rock
+  - srmc
 ---
 
 # Spirit Rock Teachers (James Baraz, Eve Decker, Howard Cohn, etc.): Jack_Kornfield-SR-dharma_talk_retreat_at_spirit_rock-99265

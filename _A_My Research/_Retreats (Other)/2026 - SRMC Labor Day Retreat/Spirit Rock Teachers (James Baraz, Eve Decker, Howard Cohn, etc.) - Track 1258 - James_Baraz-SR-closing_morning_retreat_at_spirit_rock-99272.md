@@ -11,12 +11,26 @@ status: "complete"
 transcription_engine: "faster-whisper (base.en)"
 transcription_quality: "verbatim-complete"
 tags:
+  - closing-morning
+  - community
+  - dharma
   - dharma-talk-report
-  - teacher/spirit-rock-teachers-james-baraz-eve-decker-howard-cohn-etc
+  - energy
+  - impermanence
+  - james-baraz
+  - joy
+  - labor-day-retreat-2026
+  - letting-go
+  - loving-awareness
   - meditation
   - mindfulness
-  - dharma
-  - venue/spirit-rock
+  - my-teachers
+  - noble-silence
+  - refuge
+  - retreat-talk
+  - sangha
+  - spirit-rock
+  - srmc
 ---
 
 # Spirit Rock Teachers (James Baraz, Eve Decker, Howard Cohn, etc.): James_Baraz-SR-closing_morning_retreat_at_spirit_rock-99272

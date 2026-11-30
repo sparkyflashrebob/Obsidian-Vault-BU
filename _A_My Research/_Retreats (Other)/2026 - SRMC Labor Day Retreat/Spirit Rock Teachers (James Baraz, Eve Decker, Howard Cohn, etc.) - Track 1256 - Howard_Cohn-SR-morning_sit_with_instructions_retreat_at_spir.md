@@ -11,12 +11,25 @@ status: "complete"
 transcription_engine: "faster-whisper (base.en)"
 transcription_quality: "verbatim-complete"
 tags:
+  - big-sky-mind
+  - body-awareness
+  - dharma
   - dharma-talk-report
-  - teacher/spirit-rock-teachers-james-baraz-eve-decker-howard-cohn-etc
+  - heart-practice
+  - howard-cohn
+  - joy
+  - labor-day-retreat-2026
+  - loving-awareness
   - meditation
   - mindfulness
-  - dharma
-  - venue/spirit-rock
+  - morning-sit
+  - my-teachers
+  - open-awareness
+  - retreat-talk
+  - right-effort
+  - sky-like-mind
+  - spirit-rock
+  - srmc
 ---
 
 # Spirit Rock Teachers (James Baraz, Eve Decker, Howard Cohn, etc.): Howard_Cohn-SR-morning_sit_with_instructions_retreat_at_spirit_rock-99268

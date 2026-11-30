@@ -57,7 +57,7 @@ Here we are using the sense-spheres but Analayo notes there are differing versio
    Consciousness And then with consciousness, this provides the ground of mental experience and easily tends to be appropriated as a subtle basis for the notion of a self. On examination it turns out to be just like a magical illusion. The creations of such a magical illusion have no basis whatsoever in reality. Whereas perception is comparable to a mirage and thereby, connected to what soemthing we can beleive to be real, consciousness is so thoroughly delusive that it is like a hallucination, totally void of anything real at all.
    All five of these aggregates are central aspects of what is usually taken as "I", "me" and "mine" And when comtemplated and investigated they are shown to be totally empty of any real substance. As the similies describe Like foam, bubbles, a mirage, plaintain sheaths, and a magic trick. That is all.
    The powerful images that emerge from these passages offer themselves as aids for the contemplation of emptyness.
-   In Tara Brach's book [[Radical Compassion]] She calls the realization of no self or emptiness the 1st Dimension of Freedom
+   In Tara Brach's book [[_A_My Research/_Book Markups & Highlights/Readwise/Books/Radical Compassion]] She calls the realization of no self or emptiness the 1st Dimension of Freedom
 
 ```
 	and with understanding...

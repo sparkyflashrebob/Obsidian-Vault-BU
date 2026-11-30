@@ -11,12 +11,25 @@ status: "complete"
 transcription_engine: "faster-whisper (base.en)"
 transcription_quality: "verbatim-complete"
 tags:
+  - anger
+  - body-awareness
+  - breath-awareness
+  - compassion
+  - dawn-mauricio
+  - dharma
   - dharma-talk-report
-  - teacher/spirit-rock-teachers-james-baraz-eve-decker-howard-cohn-etc
+  - emotions
+  - heart-practice
+  - labor-day-retreat-2026
   - meditation
   - mindfulness
-  - dharma
-  - venue/spirit-rock
+  - my-teachers
+  - rain-practice
+  - retreat-talk
+  - somatic-awareness
+  - spirit-rock
+  - srmc
+  - thoughts
 ---
 
 # Spirit Rock Teachers (James Baraz, Eve Decker, Howard Cohn, etc.): Dawn_Mauricio-SR-morning_instructions_rain_with_emotions_and_thoughts_retreat_at_spirit_rock-99266

@@ -11,12 +11,27 @@ status: "complete"
 transcription_engine: "faster-whisper (base.en)"
 transcription_quality: "verbatim-complete"
 tags:
-  - dharma-talk-report
-  - teacher/spirit-rock-teachers-james-baraz-eve-decker-howard-cohn-etc
-  - meditation
-  - mindfulness
+  - brahmavihara
+  - community
+  - compassion
   - dharma
-  - venue/spirit-rock
+  - dharma-talk-report
+  - eve-decker
+  - heart-practice
+  - joy
+  - karuna
+  - labor-day-retreat-2026
+  - loving-kindness
+  - meditation
+  - metta
+  - mindfulness
+  - my-teachers
+  - pain
+  - retreat-talk
+  - self-compassion
+  - spirit-rock
+  - srmc
+  - suffering
 ---
 
 # Spirit Rock Teachers (James Baraz, Eve Decker, Howard Cohn, etc.): Eve_Decker-SR-compassion_and_self_compassion_retreat_at_spirit_rock-99261

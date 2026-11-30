@@ -11,12 +11,26 @@ status: "complete"
 transcription_engine: "faster-whisper (base.en)"
 transcription_quality: "verbatim-complete"
 tags:
+  - body-awareness
+  - compassion
+  - desire
+  - dharma
   - dharma-talk-report
-  - teacher/spirit-rock-teachers-james-baraz-eve-decker-howard-cohn-etc
+  - everything-is-here
+  - five-hindrances
+  - howard-cohn
+  - labor-day-retreat-2026
+  - letting-go
+  - loving-awareness
   - meditation
   - mindfulness
-  - dharma
-  - venue/spirit-rock
+  - my-teachers
+  - present-moment
+  - retreat-talk
+  - sati
+  - spirit-rock
+  - srmc
+  - suffering
 ---
 
 # Spirit Rock Teachers (James Baraz, Eve Decker, Howard Cohn, etc.): Howard_Cohn-SR-everything_is_here_retreat_at_spirit_rock-99269

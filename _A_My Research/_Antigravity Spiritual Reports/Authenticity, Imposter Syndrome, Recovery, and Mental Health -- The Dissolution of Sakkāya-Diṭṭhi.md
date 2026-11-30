@@ -96,7 +96,7 @@ Authenticity understood not as an idealized, curated "True Self," but as **radic
 
 ### 5. Condensed Version of the Teachings
 Imposter syndrome is not a personal character defect or a mere lack of self-esteem; it is the direct experiential friction of **personality view (*sakkāya-diṭṭhi*)** operating alongside **conceit (*māna*)**. When we construct an idealized persona ("the competent professional, the serene meditator, the perfect sober person") and hold it against our raw, conditioned human feelings, we trap ourselves in a painful split. 
-
+``
 Maintaining this pretense carries an exhausting nervous system tax, keeping our body in threat-mode. In nature, when a deer flees a predator, it shakes off the biological shock once safe and returns to peaceful grazing. We humans, however, keep the threat alive in conceptual thought: *"We think about the tiger when there is no tiger."* When things enter our senses—at the checkout counter, in traffic, when paying bills, or facing bodily aches—that raw sensory contact is merely the First Arrow. The added mental spinning, self-condemnation, and fear of exposure is the Second Arrow (*dukkha*). 
 
 Freedom does not come from puffing up the ego. It comes from discovering that inside the suit of armor, there is no permanent, fixed entity to defend, prove, or hide. Authenticity is dropping the measuring tape entirely and resting in the natural wholeness that has been present all along.

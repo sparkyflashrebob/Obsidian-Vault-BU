@@ -11,12 +11,27 @@ status: "complete"
 transcription_engine: "faster-whisper (base.en)"
 transcription_quality: "verbatim-complete"
 tags:
+  - compassion
+  - dawn-mauricio
+  - dharma
   - dharma-talk-report
-  - teacher/spirit-rock-teachers-james-baraz-eve-decker-howard-cohn-etc
+  - doubt
+  - dukkha
+  - energy
+  - five-hindrances
+  - labor-day-retreat-2026
   - meditation
   - mindfulness
-  - dharma
-  - venue/spirit-rock
+  - my-teachers
+  - nivarana
+  - pain
+  - restlessness
+  - retreat-talk
+  - sensual-desire
+  - sloth-and-torpor
+  - spirit-rock
+  - srmc
+  - suffering
 ---
 
 # Spirit Rock Teachers (James Baraz, Eve Decker, Howard Cohn, etc.): Dawn_Mauricio-SR-the_gift_of_hindrances_retreat_at_spirit_rock-99267

@@ -11,12 +11,24 @@ status: "complete"
 transcription_engine: "faster-whisper (base.en)"
 transcription_quality: "verbatim-complete"
 tags:
+  - anapanasati
+  - body-awareness
+  - breath-awareness
+  - dharma
   - dharma-talk-report
-  - teacher/spirit-rock-teachers-james-baraz-eve-decker-howard-cohn-etc
+  - howard-cohn
+  - kayanupassana
+  - kayasati
+  - labor-day-retreat-2026
   - meditation
   - mindfulness
-  - dharma
-  - venue/spirit-rock
+  - my-teachers
+  - present-moment
+  - retreat-talk
+  - right-effort
+  - somatic-grounding
+  - spirit-rock
+  - srmc
 ---
 
 # Spirit Rock Teachers (James Baraz, Eve Decker, Howard Cohn, etc.): Howard_Cohn-SR-1st_morning_mindfulness_of_breath_and_body_retreat_at_spirit_rock-99264

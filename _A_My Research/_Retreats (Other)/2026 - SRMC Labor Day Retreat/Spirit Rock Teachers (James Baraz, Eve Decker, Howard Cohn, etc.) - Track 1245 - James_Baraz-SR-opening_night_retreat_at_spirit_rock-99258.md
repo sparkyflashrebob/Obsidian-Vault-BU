@@ -11,12 +11,27 @@ status: "complete"
 transcription_engine: "faster-whisper (base.en)"
 transcription_quality: "verbatim-complete"
 tags:
+  - awakening
+  - body-awareness
+  - community
+  - dharma
   - dharma-talk-report
-  - teacher/spirit-rock-teachers-james-baraz-eve-decker-howard-cohn-etc
+  - five-precepts
+  - heart-practice
+  - james-baraz
+  - labor-day-retreat-2026
   - meditation
   - mindfulness
-  - dharma
-  - venue/spirit-rock
+  - my-teachers
+  - noble-silence
+  - opening-night
+  - refuge
+  - retreat-talk
+  - sangha
+  - sila
+  - spirit-rock
+  - srmc
+  - three-refuges
 ---
 
 # Spirit Rock Teachers (James Baraz, Eve Decker, Howard Cohn, etc.): James_Baraz-SR-opening_night_retreat_at_spirit_rock-99258

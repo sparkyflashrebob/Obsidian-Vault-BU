@@ -7,12 +7,24 @@ type: "retreat-qa-report"
 status: "complete"
 total_talks: 15
 tags:
-  - retreat
-  - srmc
-  - spirit-rock
+  - brahmaviharas
+  - dawn-mauricio
+  - dharma
+  - eve-decker
+  - five-hindrances
+  - howard-cohn
+  - impermanence
+  - jack-kornfield
+  - james-baraz
+  - labor-day-retreat-2026
   - master-index
-  - labor-day-retreat
   - meditation
+  - mindfulness
+  - open-awareness
+  - rain-practice
+  - retreat
+  - spirit-rock
+  - srmc
 ---
 
 # 🏛️ Master Index — 2026 SRMC Labor Day Retreat
@@ -41,6 +53,25 @@ tags:
 | **13** | `[[Spirit Rock Teachers (James Baraz, Eve Decker, Howard Cohn, etc.) - Track 1257 - James_Baraz-SR-impermanence_letting_go_and_showing_up_retrea]]` | Spirit Rock Teachers | Complete Verbatim |
 | **14** | `[[Spirit Rock Teachers (James Baraz, Eve Decker, Howard Cohn, etc.) - Track 1258 - James_Baraz-SR-closing_morning_retreat_at_spirit_rock-99272]]` | Spirit Rock Teachers | Complete Verbatim |
 | **15** | `[[Spirit Rock Teachers (James Baraz, Eve Decker, Howard Cohn, etc.) - Track 1259 - James_Baraz-SR-early_morning_meditation_retreat_at_spirit_ro]]` | Spirit Rock Teachers | Complete Verbatim |
+
+---
+
+## 📄 Companion Retreat Handouts & Source Archive
+*(Located in `2026 - Spirit Rock Labor Day Retreat/`)*
+- `[[3 Refuges and 5 Precepts]]`
+- `[[Labor Day retreat chants 2026]]`
+- `[[Everyday Grace - Stella Nesanovich]]`
+- `[[_PDF References]]`
+
+---
+
+## 🎙️ Personal Plaud Retreat Recordings (Small Group Q&As & Closing Ceremony)
+
+| Date | Session Report | Teachers / Participants | Core Focus |
+| :---: | :--- | :--- | :--- |
+| **2026-09-04** | `[[Plaud Session 01 - 2026-09-04 - James Baraz Small Group QA (Sleepy Buddha)]]` | James Baraz & Andy McGuire | Muscle-relaxer dullness, *jhāna* striving, *"Sleepy Buddha,"* Dipa Ma & Joseph Goldstein |
+| **2026-09-06** | `[[Plaud Session 02 - 2026-09-06 - Howie Cohn Small Group QA (Breath Anchors)]]` | Howard (Howie) Cohn & Andy McGuire | Nostrils vs. abdomen breath anchor, habit strength, & choiceless awareness |
+| **2026-09-07** | `[[Plaud Session 03 - 2026-09-07 - Closing Circle and Ball of Merit (Dawn Mauricio)]]` | Dawn Mauricio & Teaching Team | Closing Circle & *Ball of Merit* (*Pattidāna* / releasing spiritual grasping) |
 
 ---
 
