@@ -52,7 +52,7 @@ tags:
 | **Series / Album** | 2012 Abhayagiri Thanksgiving Monastic Retreat | Annual monastic retreat archive |
 | **Artist / Speaker** | Ajahn Pasanno | Abbot, Abhayagiri Buddhist Monastery |
 | **Recording Date** | November 25, 2012 (Closing Day) | Formal retreat completion |
-| **Liturgy Used** | Precepts Renewal & Pattidāna (pp. 27, 72) | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#Requesting the Three Refuges and Five Precepts|Abhayagiri Chanting Book]] |
+| **Liturgy Used** | Precepts Renewal & Pattidāna (pp. 27, 72) | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#Requesting the Three Refuges and Five Precepts\|Abhayagiri Chanting Book]] |
 
 ---
 

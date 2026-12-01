@@ -35,6 +35,10 @@ His presentations provide practical contemplative tools for working with spiritu
 | **The Gradual Path: Navigating Plateaus and Discouragement** | 2009-08-20 | Abhayagiri Dhamma Talks (Track 0) | 47:20 | AN 8.19, MN 107; working with spiritual plateaus and gradual training (*anupubba-sikkhā*). | [[Ajahn Karunadhammo - 2009 - The Gradual Path\|View Report]] |
 | **Not Self Daylong: Part 1 (Morning Session)** | 2024-05-05 | Santa Rosa Meditation Center (SRMC) | 111:14 | Somatic investigation of Anattā; the body's autonomous biological intelligence. | [[SRMC - Ajahn Karunadhammo - Not Self Daylong- Part 1\|View Report]] |
 | **Not Self Daylong: Part 2 (Afternoon Session & QA)** | 2024-05-05 | Santa Rosa Meditation Center (SRMC) | 144:55 | Experiential deconstruction of identity view; extensive practitioner Q&A on selfhood. | [[SRMC - Ajahn Karunadhammo - Not Self Daylong- Part 2\|View Report]] |
+| **Day 1 Evening (Opening Reflections)** | 2026-11-21 | 2026 Abhayagiri Thanksgiving Retreat | 41:18 | Opening reflections with Luang Por Pasanno, Ajahn Ñāṇiko, Debbie Stamp & Jill Satterfield. | [[2026 - Abhayagiri Thanksgiving Retreat - Day 1 Opening Reflections - Retreat Teachers\|View Report]] |
+| **Day 2 Afternoon Q&A (9 Qs)** | 2026-11-22 | 2026 Abhayagiri Thanksgiving Retreat | — | Doubt (*vicikicchā*), *citta* vs. *viññāṇa* vs. *manas*, tinnitus, *anattā* (Ship of Theseus). | [[2026 - Abhayagiri Thanksgiving Retreat - Day 2 Q+A - Ajahn Karunadhammo\|View Report]] |
+| **Day 5 Evening Discourse** | 2026-11-25 | 2026 Abhayagiri Thanksgiving Retreat | 47:40 | Formal evening Dhamma talk at Applegate Jesuit Retreat Center. | [[2026 - Abhayagiri Thanksgiving Retreat - Day 5 Evening - Ajahn Karunadhammo\|View Report]] |
+| **Day 7 Morning Instructions** | 2026-11-27 | 2026 Abhayagiri Thanksgiving Retreat | 40:52 | Morning Dhamma talk & practice instructions. | [[2026 - Abhayagiri Thanksgiving Retreat - Day 7 Morning - Ajahn Karunadhammo\|View Report]] |
 
 ---
 

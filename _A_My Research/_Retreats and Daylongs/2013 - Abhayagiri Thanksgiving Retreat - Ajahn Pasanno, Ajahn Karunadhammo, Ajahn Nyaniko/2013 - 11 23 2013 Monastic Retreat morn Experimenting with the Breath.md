@@ -46,7 +46,7 @@ tags:
 | **Series / Album** | 2013 Abhayagiri Thanksgiving Monastic Retreat | Annual monastic retreat archive |
 | **Artist / Speaker** | Ajahn Pasanno | Abbot, Abhayagiri Buddhist Monastery |
 | **Recording Date** | 2013-11-23 | Angela Center sanctuary |
-| **Liturgy Cross-Ref** | Traditional Morning / Evening Chanting | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#Morning Chanting (Pubbaṇha Pūjā)|Abhayagiri Chanting Book]] |
+| **Liturgy Cross-Ref** | Traditional Morning / Evening Chanting | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#Morning Chanting (Pubbaṇha Pūjā)\|Abhayagiri Chanting Book]] |
 
 ---
 

@@ -4,7 +4,7 @@ author: "Andy McGuire (Living Mindfully)"
 type: "spiritual-research-report"
 category: "master-compilation"
 status: "completed"
-date: 2026-11-20
+date: 2026-11-30
 tags:
   - trauma
   - trauma-sensitive-mindfulness
@@ -51,9 +51,16 @@ tags:
 
 ---
 
-## 🗂️ 2. Vault Research Archives (`_B_TPAW`, `Decode Your Trauma`, & `_Psychology`)
+## 🗂️ 2. Vault Research Archives (`_Trauma`, `_B_TPAW`, `Decode Your Trauma`, & `_Psychology`)
 
-### A. `_B_TPAW - Trauma - Pain - Addiction - Wellbeing` (`189` Markdown Sources + `5` Synthesis Artifacts)
+### A. `_Trauma` (Standalone Research Reports & Somatic Notes)
+* `[[Trauma-Informed Education, Mindfulness, and Somatics]]` *(Updated 2026-11-30: MYRIAD cluster RCT, Britton's meditation-related adverse effects, Neurosequential Model in Education, Trauma-Sensitive Mindfulness adaptations, and 2026 Polyvagal scientific critique)*
+* `[[The Architecture of Trauma - Somatic Imprints, Karma, and Healing]]`
+* `[[Feeling Empty Inside - Exploring Trauma]]`
+* `[[Trauma and Pain]]`
+* **Mind-Body Connection (`B_Mind-Body Connection/Sources/`):** `[[Mind Your Body]]` *(Added 2026-11-30)*
+
+### B. `_B_TPAW - Trauma - Pain - Addiction - Wellbeing` (`189` Markdown Sources + `5` Synthesis Artifacts)
 * **Major Synthesis Artifacts:**
   * `[[Decoding Your Trauma Report_ A Beginner’s Guide to Recognizing Overt and Covert Trauma]]`
   * `[[The Intersections of Spirit and Science_ A Comprehensive Guide to Integrative Trauma Recovery]]`
@@ -97,3 +104,7 @@ tags:
 2. **Animals vs. Humans in Threat Response:** A deer runs from danger, shakes off the shock, and returns to grazing; humans keep the threat alive in thought (*"thinking about the tiger when there is no tiger"*).
 3. **Choice-Based Anchors & Window of Tolerance:** Never force breath awareness if the breath feels triggering; offer feet on the floor, hands on the lap, ambient sound, or eyes-open grounding.
 4. **Ready-to-Teach Scripts:** `[[Satipatthana 01 - Breath and Somatic Grounding (Anapanasati Draft)]]`, `[[Satipatthana 02 - Accessible Body Awareness for Mobility, Chronic Pain, and Neurodivergence (Draft)]]`, `[[Satipatthana 04 - Impermanence and Honoring the Changing Body (Trauma-Sensitive Asubha Bridge Draft)]]`, `[[MMTCP 01 - RAIN with a Personal Difficulty (Tara Brach - Andy Adapt Draft)]]`, and `[[MMTCP 04 - Mindfulness of Pain and Discomfort (MMTCP - Andy Adapt Draft)]]`.
+5. **2026 Abhayagiri Somatic & Trauma Teachings (Jill Satterfield & Upasikā Debbie Stamp):**
+   * `[[2026 - Abhayagiri Thanksgiving Retreat - Day 4 Evening - Jill Satterfield]]` — *Embodiment, the Language of the Body, and the Breath as an Ally* (softening physical contractions, *nāma-rūpa*, preventing *papañca*)
+   * `[[2026 - Abhayagiri Thanksgiving Retreat - Day 5 Q+A - Debbie Stamp and Jill Satterfield]]` — *Working with Childhood Trauma, Physical Pain, Breath Regulation, and Conditioned Anxiety/Depression*
+   * `[[2026 - Abhayagiri Thanksgiving Retreat - Day 6 Morning - Jill Satterfield]]` — *Morning Dhamma Talk & Guided Somatic Meditation* (somatic spaciousness, tenderness, and *mettā*)

@@ -43,7 +43,7 @@ tags:
 | **Series / Album** | 2013 Abhayagiri Thanksgiving Monastic Retreat | Annual monastic retreat archive |
 | **Artist / Speaker** | Ajahn Pasanno | Abbot, Abhayagiri Buddhist Monastery |
 | **Recording Date** | December 1, 2013 (Closing Morning) | Angela Center sanctuary |
-| **Liturgy Cross-Ref** | Blessings of Giving (*Yathā Vārivahā*) | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#Blessings of Giving|Abhayagiri Chanting Book]] |
+| **Liturgy Cross-Ref** | Blessings of Giving (*Yathā Vārivahā*) | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#Blessings of Giving\|Abhayagiri Chanting Book]] |
 
 ---
 

@@ -50,7 +50,7 @@ tags:
 | **Series / Album** | 2013 Abhayagiri Thanksgiving Monastic Retreat | Annual monastic retreat archive |
 | **Artist / Speaker** | Ajahn Ñāṇiko | Senior Monk, Abhayagiri Buddhist Monastery |
 | **Recording Date** | November 28, 2013 (Thanksgiving Day Afternoon) | Angela Center sanctuary |
-| **Liturgy Cross-Ref** | Chanting Book: Chants on Death and Dedication | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#Verses of Sharing and Aspiration|Abhayagiri Chanting Book]] |
+| **Liturgy Cross-Ref** | Chanting Book: Chants on Death and Dedication | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#Verses of Sharing and Aspiration\|Abhayagiri Chanting Book]] |
 
 ---
 

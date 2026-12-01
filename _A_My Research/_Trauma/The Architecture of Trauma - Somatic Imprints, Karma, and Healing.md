@@ -253,7 +253,7 @@ Standard meditation instructions (e.g., *"Just sit still, close your eyes, and w
 | **Eyes-Closed Stillness** | Can induce panic or trigger dissociative voids by cutting off visual safety signals. | **Eyes-Open Practice / Orienting**: Keep eyes soft and gently scan the physical room, registering visual cues of current safety. |
 | **Pure Breath Focus** | The chest/breath can be the exact somatic locus of suffocation, panic, or terror. | **External Anchor / Periphery**: Place attention on the soles of the feet touching the floor, palms resting on the knees, or soundscapes. |
 | **Forced Equanimity** | Can be co-opted by the mind as spiritual bypassing or intellectual dissociation. | **Somatic Titration & Pendulation**: Touch into the difficult somatic knot for 5 seconds, then deliberately pendulate back to a felt resource of comfort. |
-| **Dry Insight / Vipassanā** | Deconstructs identity too rapidly without sufficient physiological regulation. | **Warm Somatic Compassion ([[Brahmavihara|Karuṇā]] & [[Mettā]])**: Infusing bodily sensations with profound kindness and relational safety before examining non-self. |
+| **Dry Insight / Vipassanā** | Deconstructs identity too rapidly without sufficient physiological regulation. | **Warm Somatic Compassion ([[Brahmavihara\|Karuṇā]] & [[Mettā]])**: Infusing bodily sensations with profound kindness and relational safety before examining non-self. |
 
 ---
 

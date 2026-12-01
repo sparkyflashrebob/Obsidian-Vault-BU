@@ -52,7 +52,7 @@ tags:
 | **Series / Album** | 2012 Abhayagiri Thanksgiving Monastic Retreat | Annual monastic retreat archive |
 | **Artist / Speaker** | Ajahn Pasanno | Abbot, Abhayagiri Buddhist Monastery |
 | **Recording Date** | November 22, 2012 (Thanksgiving Day Morning) | Angela Center sanctuary |
-| **Liturgy Cross-Ref** | Chanting Book: Morning Pūjā & Verses of Sharing | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#Suffusion with the Divine Abidings|Abhayagiri Chanting Book]] |
+| **Liturgy Cross-Ref** | Chanting Book: Morning Pūjā & Verses of Sharing | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#Suffusion with the Divine Abidings\|Abhayagiri Chanting Book]] |
 
 ---
 

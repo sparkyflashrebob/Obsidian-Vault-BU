@@ -50,7 +50,7 @@ tags:
 | **Series / Album** | 2012 Abhayagiri Thanksgiving Monastic Retreat | Annual monastic retreat archive |
 | **Artist / Speaker** | Ajahn Pasanno | Abbot, Abhayagiri Buddhist Monastery |
 | **Recording Date** | November 19, 2012 (Day 2 Morning) | Angela Center sanctuary |
-| **Liturgy Cross-Ref** | Morning Pūjā Liturgy (pp. 18–24) | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#Morning Chanting (Pubbaṇha Pūjā)|Abhayagiri Chanting Book]] |
+| **Liturgy Cross-Ref** | Morning Pūjā Liturgy (pp. 18–24) | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#Morning Chanting (Pubbaṇha Pūjā)\|Abhayagiri Chanting Book]] |
 
 ---
 

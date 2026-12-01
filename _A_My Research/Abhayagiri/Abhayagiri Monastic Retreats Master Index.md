@@ -19,7 +19,7 @@ tags:
 ---
 
 # 🌲 Abhayagiri Monastic Retreats — Comprehensive Master Index
-### *Annual Thanksgiving Monastic Retreats (2008–2023)*
+### *Annual Thanksgiving Monastic Retreats (2008–2026)*
 #### *Lineage of Abhayagiri Buddhist Monastery & Wat Nong Pah Pong*
 
 ---
@@ -52,7 +52,8 @@ The annual Thanksgiving Monastic Retreat is an intensive 10-day cloistered pract
 | **2016 Thanksgiving Retreat** | 26 Sessions | Abhayagiri Sangha, Ajahn Karuṇadhammo, Ajahn Sudanto, Upāsikā Debbie |
 | **2022 Thanksgiving Retreat** | 8 Sessions | Ajahn Cunda, Ajahn Karuṇadhammo, Ajahn Sudhiro, Ajahn Ñāṇiko |
 | **2023 Thanksgiving Retreat** | 20 Sessions | Abhayagiri Sangha, Ajahn Karuṇadhammo, Ajahn Sudhiro, Ajahn Ñāṇiko |
-| **TOTAL SESSIONS** | **218 Sessions** | **Abhayagiri Monastic Community** |
+| **2026 Thanksgiving Retreat** | 17 Sessions | Luang Por Pasanno, Ajahn Karuṇādhammo, Ajahn Ñāṇiko, Upasikā Debbie Stamp, Jill Satterfield |
+| **TOTAL SESSIONS** | **235 Sessions** | **Abhayagiri Monastic Community** |
 
 ---
 
@@ -348,6 +349,31 @@ The annual Thanksgiving Monastic Retreat is an intensive 10-day cloistered pract
 | 18 | **Abhayagiri Thanksgiving Retreat 2023   Day 6 Q+A   Ajahn Karunadhammo** | Q&A Session | **Ajahn Karuṇadhammo** | Morning Pūjā Liturgy |
 | 19 | **Abhayagiri Thanksgiving Retreat 2023   Day 7 Closing Ceremony** | Closing Session & Blessings | **Abhayagiri Sangha** | Pattidāna (Sharing of Blessings) |
 | 20 | **Abhayagiri Thanksgiving Retreat 2023   Opening Night** | Opening Orientation & Refuges | **Abhayagiri Sangha** | Three Refuges & Eight Precepts |
+
+---
+
+## 📅 2026 Thanksgiving Retreat (17 Sessions — Applegate Jesuit Retreat Center)
+*Full Retreat Index: [[00 - Index - 2026 Abhayagiri Thanksgiving Monastic Retreat]] | Q&A Index: [[00 - Q&A Index - 2026 Abhayagiri Thanksgiving Monastic Retreat]]*
+
+| # | Session Title / Focus | Session Type | Teacher / Speaker | Report Link |
+| :---: | :--- | :--- | :--- | :--- |
+| 01 | **Day 1 Evening (Opening Reflections)** | Opening Orientation & Refuges | **Retreat Teachers** | [[2026 - Abhayagiri Thanksgiving Retreat - Day 1 Opening Reflections - Retreat Teachers]] |
+| 02 | **Day 2 Morning** | Morning Instructions | **Luang Por Pasanno** | [[2026 - Abhayagiri Thanksgiving Retreat - Day 2 Morning - Luang Por Pasanno]] |
+| 03 | **Day 2 Afternoon Q&A** | Q&A Session | **Ajahn Karuṇādhammo** | [[2026 - Abhayagiri Thanksgiving Retreat - Day 2 Q+A - Ajahn Karunadhammo]] |
+| 04 | **Day 2 Evening** | Evening Dhamma Talk | **Ajahn Ñāṇiko** | [[2026 - Abhayagiri Thanksgiving Retreat - Day 2 Evening - Ajahn Nyaniko]] |
+| 05 | **Day 3 Morning** | Morning Instructions | **Luang Por Pasanno** | [[2026 - Abhayagiri Thanksgiving Retreat - Day 3 Morning - Luang Por Pasanno]] |
+| 06 | **Day 3 Afternoon Q&A** | Q&A Session | **Ajahn Ñāṇiko** | [[2026 - Abhayagiri Thanksgiving Retreat - Day 3 Q+A - Ajahn Nyaniko]] |
+| 07 | **Day 3 Evening** | Evening Dhamma Talk | **Upasikā Debbie Stamp** | [[2026 - Abhayagiri Thanksgiving Retreat - Day 3 Evening - Debbie Stamp]] |
+| 08 | **Day 4 Morning** | Morning Instructions | **Luang Por Pasanno** | [[2026 - Abhayagiri Thanksgiving Retreat - Day 4 Morning - Luang Por Pasanno]] |
+| 09 | **Day 4 Afternoon Q&A** | Q&A Session | **Luang Por Pasanno** | [[2026 - Abhayagiri Thanksgiving Retreat - Day 4 Q+A - Luang Por Pasanno]] |
+| 10 | **Day 4 Evening** | Evening Dhamma Talk | **Jill Satterfield** | [[2026 - Abhayagiri Thanksgiving Retreat - Day 4 Evening - Jill Satterfield]] |
+| 11 | **Day 5 Morning** | Morning Instructions | **Upasikā Debbie Stamp** | [[2026 - Abhayagiri Thanksgiving Retreat - Day 5 Morning - Debbie Stamp]] |
+| 12 | **Day 5 Afternoon Q&A** | Q&A Session | **Upasikā Debbie Stamp & Jill Satterfield** | [[2026 - Abhayagiri Thanksgiving Retreat - Day 5 Q+A - Debbie Stamp and Jill Satterfield]] |
+| 13 | **Day 5 Evening** | Evening Dhamma Talk | **Ajahn Karuṇādhammo** | [[2026 - Abhayagiri Thanksgiving Retreat - Day 5 Evening - Ajahn Karunadhammo]] |
+| 14 | **Day 6 Morning (Thanksgiving)** | Morning Dhamma & Somatic Meditation | **Jill Satterfield** | [[2026 - Abhayagiri Thanksgiving Retreat - Day 6 Morning - Jill Satterfield]] |
+| 15 | **Day 6 Afternoon Q&A (Thanksgiving)** | Q&A Session | **Ajahn Ñāṇiko** | [[2026 - Abhayagiri Thanksgiving Retreat - Day 6 Q+A - Ajahn Nyaniko]] |
+| 16 | **Day 6 Evening (Thanksgiving)** | Evening Dhamma Talk | **Luang Por Pasanno** | [[2026 - Abhayagiri Thanksgiving Retreat - Day 6 Evening - Luang Por Pasanno]] |
+| 17 | **Day 7 Morning** | Morning Instructions | **Ajahn Karuṇādhammo** | [[2026 - Abhayagiri Thanksgiving Retreat - Day 7 Morning - Ajahn Karunadhammo]] |
 
 ---
 

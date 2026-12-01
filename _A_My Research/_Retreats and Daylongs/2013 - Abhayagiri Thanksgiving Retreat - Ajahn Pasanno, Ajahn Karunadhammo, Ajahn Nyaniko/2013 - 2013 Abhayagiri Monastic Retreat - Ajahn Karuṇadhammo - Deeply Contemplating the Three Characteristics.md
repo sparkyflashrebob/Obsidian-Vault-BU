@@ -48,7 +48,7 @@ tags:
 | **Series / Album** | 2013 Abhayagiri Thanksgiving Monastic Retreat | Annual monastic retreat archive |
 | **Artist / Speaker** | Ajahn Karuṇadhammo | Senior Monk, Abhayagiri Buddhist Monastery |
 | **Recording Date** | November 29, 2013 (Day 7 Afternoon) | Angela Center sanctuary |
-| **Liturgy Cross-Ref** | Traditional Chant on the Three Characteristics | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#Characteristic of Non-Self|Abhayagiri Chanting Book]] |
+| **Liturgy Cross-Ref** | Traditional Chant on the Three Characteristics | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#Characteristic of Non-Self\|Abhayagiri Chanting Book]] |
 
 ---
 

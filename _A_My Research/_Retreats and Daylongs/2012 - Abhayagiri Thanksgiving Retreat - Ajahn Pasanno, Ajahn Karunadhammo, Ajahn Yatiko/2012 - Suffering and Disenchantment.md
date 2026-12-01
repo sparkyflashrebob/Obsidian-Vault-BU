@@ -51,7 +51,7 @@ tags:
 | **Series / Album** | 2012 Abhayagiri Thanksgiving Monastic Retreat | Annual monastic retreat archive |
 | **Artist / Speaker** | Ajahn Karuṇadhammo | Senior Monk, Abhayagiri Buddhist Monastery |
 | **Recording Date** | November 24, 2012 (Day 7 Afternoon) | Angela Center sanctuary |
-| **Liturgy Cross-Ref** | Chanting Book: Anattalakkhaṇa Sutta Reflections | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#Characteristic of Non-Self|Abhayagiri Chanting Book]] |
+| **Liturgy Cross-Ref** | Chanting Book: Anattalakkhaṇa Sutta Reflections | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#Characteristic of Non-Self\|Abhayagiri Chanting Book]] |
 
 ---
 

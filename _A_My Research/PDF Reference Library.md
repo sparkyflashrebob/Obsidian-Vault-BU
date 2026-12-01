@@ -30,46 +30,46 @@ This master catalog indexes all **1,481** research reference documents moved fro
 
 | Category | Documents | Size (MB) |
 | :--- | :--- | :--- |
-| [[#A_My Teaching Recovery at Recovery Centers|A_My Teaching Recovery at Recovery Centers]] | 1 | 12.95 MB |
-| [[#Activism|Activism]] | 1 | 0.08 MB |
-| [[#Articles (other)|Articles (other)]] | 33 | 49.53 MB |
-| [[#BUD_Retreats (In Obs)|BUD_Retreats (In Obs)]] | 1 | 15.14 MB |
-| [[#BUD_Thanissaro Bhikkhu (In Obs)|BUD_Thanissaro Bhikkhu (In Obs)]] | 1 | 0.11 MB |
-| [[#BUD_Viriya - Abhayagiri Winter Retreat 2005 (In Obs)|BUD_Viriya - Abhayagiri Winter Retreat 2005 (In Obs)]] | 1 | 14.52 MB |
-| [[#B_Indigineous and Native American Spirituality - Vision Quest|B_Indigineous and Native American Spirituality - Vision Quest]] | 1 | 0.07 MB |
-| [[#B_Philosophy Spirituality Society and Politics|B_Philosophy Spirituality Society and Politics]] | 1 | 14.04 MB |
-| [[#Books|Books]] | 3 | 2.16 MB |
-| [[#C_Game Theory|C_Game Theory]] | 1 | 16.95 MB |
-| [[#Diversity, Equity, Inclusion & Acceptance|Diversity, Equity, Inclusion & Acceptance]] | 17 | 82.48 MB |
-| [[#Inspirational - Poems - Quotes|Inspirational - Poems - Quotes]] | 39 | 109.05 MB |
-| [[#Institute of  Noetic Sciences|Institute of  Noetic Sciences]] | 1 | 0.12 MB |
-| [[#My Pali Dictionary|My Pali Dictionary]] | 3 | 2.48 MB |
-| [[#P_Resistance - ICE - Activism|P_Resistance - ICE - Activism]] | 1 | 19.06 MB |
-| [[#Qigong|Qigong]] | 2 | 1.10 MB |
-| [[#SIY Global|SIY Global]] | 1 | 7.39 MB |
-| [[#Sadhguru Info and Spirituality|Sadhguru Info and Spirituality]] | 1 | 14.60 MB |
-| [[#Sub_Perception|Sub_Perception]] | 1 | 12.49 MB |
-| [[#The Architecture of Self-Honesty|The Architecture of Self-Honesty]] | 2 | 32.78 MB |
-| [[#_AI and Technology Concerns|_AI and Technology Concerns]] | 1 | 4.51 MB |
-| [[#_A_My Teaching - Living Mindfully Subject - Research - Themes|_A_My Teaching - Living Mindfully Subject - Research - Themes]] | 4 | 0.04 MB |
-| [[#_BUD_Brahmaviharas - Compassion - Lovingkindness - Sympathic Joy - Equanimity (In Obs)|_BUD_Brahmaviharas - Compassion - Lovingkindness - Sympathic Joy - Equanimity (In Obs)]] | 1 | 15.15 MB |
-| [[#_Buddhism|_Buddhism]] | 992 | 1662.85 MB |
-| [[#_Chanting|_Chanting]] | 4 | 2.31 MB |
-| [[#_DEIA - Racial Equality|_DEIA - Racial Equality]] | 14 | 69.84 MB |
-| [[#_Fidelity and Financial Information|_Fidelity and Financial Information]] | 1 | 0.09 MB |
-| [[#_MMTCP Education|_MMTCP Education]] | 75 | 32.75 MB |
-| [[#_Meditation|_Meditation]] | 27 | 5.89 MB |
-| [[#_My Teachers|_My Teachers]] | 22 | 62.30 MB |
-| [[#_Native American - Indigenous|_Native American - Indigenous]] | 18 | 51.41 MB |
-| [[#_Philosophy|_Philosophy]] | 15 | 31.33 MB |
-| [[#_Psychology|_Psychology]] | 20 | 75.83 MB |
-| [[#_Qigong and Tai Chi NB|_Qigong and Tai Chi NB]] | 1 | 14.77 MB |
-| [[#_Recovery and Addiction|_Recovery and Addiction]] | 128 | 115.34 MB |
-| [[#_Retreats and Daylongs|_Retreats and Daylongs]] | 9 | 20.26 MB |
-| [[#_Spiritual Books Quotes Poems Stories|_Spiritual Books Quotes Poems Stories]] | 3 | 0.68 MB |
-| [[#_Spirituality|_Spirituality]] | 3 | 1.01 MB |
-| [[#_Trauma|_Trauma]] | 27 | 65.11 MB |
-| [[#_Vision Quest|_Vision Quest]] | 4 | 63.03 MB |
+| [[#A_My Teaching Recovery at Recovery Centers\|A_My Teaching Recovery at Recovery Centers]] | 1 | 12.95 MB |
+| [[#Activism\|Activism]] | 1 | 0.08 MB |
+| [[#Articles (other)\|Articles (other)]] | 33 | 49.53 MB |
+| [[#BUD_Retreats (In Obs)\|BUD_Retreats (In Obs)]] | 1 | 15.14 MB |
+| [[#BUD_Thanissaro Bhikkhu (In Obs)\|BUD_Thanissaro Bhikkhu (In Obs)]] | 1 | 0.11 MB |
+| [[#BUD_Viriya - Abhayagiri Winter Retreat 2005 (In Obs)\|BUD_Viriya - Abhayagiri Winter Retreat 2005 (In Obs)]] | 1 | 14.52 MB |
+| [[#B_Indigineous and Native American Spirituality - Vision Quest\|B_Indigineous and Native American Spirituality - Vision Quest]] | 1 | 0.07 MB |
+| [[#B_Philosophy Spirituality Society and Politics\|B_Philosophy Spirituality Society and Politics]] | 1 | 14.04 MB |
+| [[#Books\|Books]] | 3 | 2.16 MB |
+| [[#C_Game Theory\|C_Game Theory]] | 1 | 16.95 MB |
+| [[#Diversity, Equity, Inclusion & Acceptance\|Diversity, Equity, Inclusion & Acceptance]] | 17 | 82.48 MB |
+| [[#Inspirational - Poems - Quotes\|Inspirational - Poems - Quotes]] | 39 | 109.05 MB |
+| [[#Institute of  Noetic Sciences\|Institute of  Noetic Sciences]] | 1 | 0.12 MB |
+| [[#My Pali Dictionary\|My Pali Dictionary]] | 3 | 2.48 MB |
+| [[#P_Resistance - ICE - Activism\|P_Resistance - ICE - Activism]] | 1 | 19.06 MB |
+| [[#Qigong\|Qigong]] | 2 | 1.10 MB |
+| [[#SIY Global\|SIY Global]] | 1 | 7.39 MB |
+| [[#Sadhguru Info and Spirituality\|Sadhguru Info and Spirituality]] | 1 | 14.60 MB |
+| [[#Sub_Perception\|Sub_Perception]] | 1 | 12.49 MB |
+| [[#The Architecture of Self-Honesty\|The Architecture of Self-Honesty]] | 2 | 32.78 MB |
+| [[#_AI and Technology Concerns\|_AI and Technology Concerns]] | 1 | 4.51 MB |
+| [[#_A_My Teaching - Living Mindfully Subject - Research - Themes\|_A_My Teaching - Living Mindfully Subject - Research - Themes]] | 4 | 0.04 MB |
+| [[#_BUD_Brahmaviharas - Compassion - Lovingkindness - Sympathic Joy - Equanimity (In Obs)\|_BUD_Brahmaviharas - Compassion - Lovingkindness - Sympathic Joy - Equanimity (In Obs)]] | 1 | 15.15 MB |
+| [[#_Buddhism\|_Buddhism]] | 992 | 1662.85 MB |
+| [[#_Chanting\|_Chanting]] | 4 | 2.31 MB |
+| [[#_DEIA - Racial Equality\|_DEIA - Racial Equality]] | 14 | 69.84 MB |
+| [[#_Fidelity and Financial Information\|_Fidelity and Financial Information]] | 1 | 0.09 MB |
+| [[#_MMTCP Education\|_MMTCP Education]] | 75 | 32.75 MB |
+| [[#_Meditation\|_Meditation]] | 27 | 5.89 MB |
+| [[#_My Teachers\|_My Teachers]] | 22 | 62.30 MB |
+| [[#_Native American - Indigenous\|_Native American - Indigenous]] | 18 | 51.41 MB |
+| [[#_Philosophy\|_Philosophy]] | 15 | 31.33 MB |
+| [[#_Psychology\|_Psychology]] | 20 | 75.83 MB |
+| [[#_Qigong and Tai Chi NB\|_Qigong and Tai Chi NB]] | 1 | 14.77 MB |
+| [[#_Recovery and Addiction\|_Recovery and Addiction]] | 128 | 115.34 MB |
+| [[#_Retreats and Daylongs\|_Retreats and Daylongs]] | 9 | 20.26 MB |
+| [[#_Spiritual Books Quotes Poems Stories\|_Spiritual Books Quotes Poems Stories]] | 3 | 0.68 MB |
+| [[#_Spirituality\|_Spirituality]] | 3 | 1.01 MB |
+| [[#_Trauma\|_Trauma]] | 27 | 65.11 MB |
+| [[#_Vision Quest\|_Vision Quest]] | 4 | 63.03 MB |
 
 ---
 

@@ -3,8 +3,8 @@ title: "Master Q&A Index — Unified Buddhist & Mindfulness Research Archive"
 type: "master-qa-index"
 location: "Flashrebob Obsidian / _A_My Research"
 total_collections: 3
-total_sessions: 54
-total_cataloged_questions: 860
+total_sessions: 59
+total_cataloged_questions: 904
 traditions:
   - "Theravada Forest Tradition (Thai Forest / Ajahn Chah Lineage)"
   - "Contemporary Insight & Mindfulness Meditation (MMTCP / Spirit Rock / IMCW)"
@@ -36,11 +36,11 @@ tags:
 
 Welcome to the centralized **Master Questions & Answers (Q&A) Index**. This archive unites the transcribed and indexed question-and-answer dialogues across both monastic Theravada traditions and contemporary teacher training curriculums:
 
-1. **Abhayagiri Monastic Retreats Archive** (14 Retreats/Daylongs, 529 Questions): Monastic teachings from the Thai Forest tradition of Ajahn Chah and Ajahn Sumedho, led by Ajahn Pasanno, Ajahn Amaro, and the sangha.
+1. **Abhayagiri Monastic Retreats Archive** (15 Retreats/Daylongs, 573 Questions): Monastic teachings from the Thai Forest tradition of Ajahn Chah and Ajahn Sumedho, led by Ajahn Pasanno, Ajahn Amaro, and the sangha.
 2. **MMTCP Podcasts Series** (22 In-Depth Podcasts, 143 Questions & Core Inquiries): Master classes on meditation, neuroscience, inquiry, and pedagogical wisdom led by Jack Kornfield, Tara Brach, and guest teachers.
 3. **MMTCP Live Broadcast Replays & AMAs** (17 Interactive Sessions, 188 Student Consultations): Live student case consultations, practicum dilemmas, and teacher-seat guidance.
 
-**Grand Total:** **860 Cataloged Questions & Practice Inquiries**
+**Grand Total:** **904 Cataloged Questions & Practice Inquiries**
 
 ---
 
@@ -48,11 +48,11 @@ Welcome to the centralized **Master Questions & Answers (Q&A) Index**. This arch
 
 | Collection / Program | Primary Tradition & Teachers | Scope & Source Records | Questions Cataloged | Master Document Link |
 |---|---|---|---|---|
-| **Abhayagiri Monastic Retreats** | Theravada Forest Tradition (Ajahn Pasanno, Ajahn Amaro, Ajahn Karunadhammo) | 14 Retreats/Daylongs (2008–2023), SRMC & Angela Center recordings | **529 Qs** | [[_Abhayagiri/Abhayagiri Retreats Q&A - Master Index|Abhayagiri Master Index]] |
-| **MMTCP Podcasts Series** | Contemporary Mindfulness (Jack Kornfield, Tara Brach, Kristin Neff, Dan Siegel) | 22 Master Training Podcasts, Sounds True Audio Archive | **143 Qs** | [[_MMTCP Education/MMTCP Podcasts - Q&A Transcripts & Question Index|MMTCP Podcasts Q&A Index]] |
-| **MMTCP Live Broadcasts & AMAs** | Teacher Training Practicum (Jack Kornfield, Tara Brach, Zenju Manuel, Frank Ostaseski) | 17 Live Broadcast Replays & Student Consultations | **188 Qs** | [[_MMTCP Education/MMTCP Broadcast Replays & Live Q&A Sessions|MMTCP Live Broadcasts & AMAs]] |
-| **College of Marin & Sangha Q&A Queue** | Contemporary Mindfulness & Western Psychology (Tara Brach, William James, MMTCP) | Practical Student Inquiries, Attention, Habit Loops & Classroom Dialogues | **Core Inquiries** | [[_A_My Research/Meditation Teaching Q&A Queue - College of Marin & Living Mindfully|College of Marin Q&A Queue]] |
-| **All Collections Combined** | **Unified Dhamma & Mindfulness Research Vault** | **53 Complete Audio/Video Programs** | **860 Total Qs** | *(Current Central Master File)* |
+| **Abhayagiri Monastic Retreats** | Theravada Forest Tradition (Ajahn Pasanno, Ajahn Amaro, Ajahn Karunadhammo) | 15 Retreats/Daylongs (2008–2026), SRMC, Angela Center & Applegate recordings | **573 Qs** | [[_Abhayagiri/Abhayagiri Retreats Q&A - Master Index\|Abhayagiri Master Index]] |
+| **MMTCP Podcasts Series** | Contemporary Mindfulness (Jack Kornfield, Tara Brach, Kristin Neff, Dan Siegel) | 22 Master Training Podcasts, Sounds True Audio Archive | **143 Qs** | [[_MMTCP Education/MMTCP Podcasts - Q&A Transcripts & Question Index\|MMTCP Podcasts Q&A Index]] |
+| **MMTCP Live Broadcasts & AMAs** | Teacher Training Practicum (Jack Kornfield, Tara Brach, Zenju Manuel, Frank Ostaseski) | 17 Live Broadcast Replays & Student Consultations | **188 Qs** | [[_MMTCP Education/MMTCP Broadcast Replays & Live Q&A Sessions\|MMTCP Live Broadcasts & AMAs]] |
+| **College of Marin & Sangha Q&A Queue** | Contemporary Mindfulness & Western Psychology (Tara Brach, William James, MMTCP) | Practical Student Inquiries, Attention, Habit Loops & Classroom Dialogues | **Core Inquiries** | [[_A_My Research/Meditation Teaching Q&A Queue - College of Marin & Living Mindfully\|College of Marin Q&A Queue]] |
+| **All Collections Combined** | **Unified Dhamma & Mindfulness Research Vault** | **58 Complete Audio/Video Programs** | **904 Total Qs** | *(Current Central Master File)* |
 
 ---
 
@@ -119,7 +119,7 @@ This index bridges classical Theravada Dhamma analysis and contemporary mindfuln
 
 Below is the complete inventory of all individual session documents in this vault:
 
-### Part A: Abhayagiri Monastic Retreats (13 Documents)
+### Part A: Abhayagiri Monastic Retreats (14 Documents)
 1. [[_Abhayagiri/Q&A Transcripts/2008 SRMC Monastic Retreat - Q&A Sessions|2008 SRMC Monastic Retreat]] (61 Qs) — [Open File](file:///G:/Google Drive (260611)/Obsidian Master Vault/Flashrebob Obsidian/_A_My Research/_Abhayagiri/Q&A Transcripts/2008 SRMC Monastic Retreat - Q&A Sessions.md)
 2. [[_Abhayagiri/Q&A Transcripts/2009 Thanksgiving Monastic Retreat - Q&A Transcripts|2009 Thanksgiving Retreat]] (1 Q) — [Open File](file:///G:/Google Drive (260611)/Obsidian Master Vault/Flashrebob Obsidian/_A_My Research/_Abhayagiri/Q&A Transcripts/2009 Thanksgiving Monastic Retreat - Q&A Transcripts.md)
 3. [[_Abhayagiri/Q&A Transcripts/2010 Thanksgiving Monastic Retreat - Q&A Transcripts|2010 Thanksgiving Retreat]] (9 Qs) — [Open File](file:///G:/Google Drive (260611)/Obsidian Master Vault/Flashrebob Obsidian/_A_My Research/_Abhayagiri/Q&A Transcripts/2010 Thanksgiving Monastic Retreat - Q&A Transcripts.md)
@@ -133,6 +133,7 @@ Below is the complete inventory of all individual session documents in this vaul
 11. [[_Abhayagiri/Q&A Transcripts/2022 Thanksgiving Monastic Retreat - Q&A Transcripts|2022 Thanksgiving Retreat]] (6 Qs) — [Open File](file:///G:/Google Drive (260611)/Obsidian Master Vault/Flashrebob Obsidian/_A_My Research/_Abhayagiri/Q&A Transcripts/2022 Thanksgiving Monastic Retreat - Q&A Transcripts.md)
 12. [[_Abhayagiri/Q&A Transcripts/2023 Thanksgiving Monastic Retreat - Q&A Transcripts|2023 Thanksgiving Retreat]] (13 Qs) — [Open File](file:///G:/Google Drive (260611)/Obsidian Master Vault/Flashrebob Obsidian/_A_My Research/_Abhayagiri/Q&A Transcripts/2023 Thanksgiving Monastic Retreat - Q&A Transcripts.md)
 13. [[_Abhayagiri/Q&A Transcripts/Anapanasati Retreat 1 & Viveka - Q&A Transcripts|Anapanasati Retreat 1 & Viveka]] (2 Qs) — [Open File](file:///G:/Google Drive (260611)/Obsidian Master Vault/Flashrebob Obsidian/_A_My Research/_Abhayagiri/Q&A Transcripts/Anapanasati Retreat 1 & Viveka - Q&A Transcripts.md)
+14. [[00 - Q&A Index - 2026 Abhayagiri Thanksgiving Monastic Retreat|2026 Abhayagiri Thanksgiving Monastic Retreat]] (44 Qs across 5 sessions) — [Open File](file:///G:/Google Drive (260611)/Obsidian Master Vault/Flashrebob Obsidian/_A_My Research/_Retreats and Daylongs/2026 - Abhayagiri Thanksgiving Retreat - Luang Por Pasanno, Ajahn Karunadhammo, Ajahn Nyaniko, Debbie Stamp, Jill Satterfield/00 - Q&A Index - 2026 Abhayagiri Thanksgiving Monastic Retreat.md)
 
 ### Part B: MMTCP Teacher Training Collections (2 Master Documents)
 1. [[_MMTCP Education/MMTCP Podcasts - Q&A Transcripts & Question Index|MMTCP Podcasts — Q&A Transcripts & Question Index]] (22 Podcasts, 143 Inquiries) — [Open File](file:///G:/Google Drive (260611)/Obsidian Master Vault/Flashrebob Obsidian/_A_My Research/_MMTCP Education/MMTCP Podcasts - Q&A Transcripts & Question Index.md)
@@ -141,3 +142,7 @@ Below is the complete inventory of all individual session documents in this vaul
 ---
 
 *This Master Index is designed to serve as an ongoing central hub in `_A_My Research`. As additional audio archives and retreat recordings are transcribed, they will be cataloged directly into this structure.*
+
+### 🔗 Related Resource & Teacher Hubs
+* **Book Library (Thematic & Author Views):** [[Book Library - Subject & Topic Index]] • [[Book Library Master Index]] • [[PDF Reference Library]]
+* **Teacher Audio Master Indexes:** [[Book Library - Subject & Topic Index#🧘 Teachers & Audio Archives Bridge (`_My Teachers`)|46 Teacher Master Indexes (`_My Teachers`)]] • [[_Master Mind Map - Living Lineages and Practice]] • [[Abhayagiri Monastic Retreats Master Index]]

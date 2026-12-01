@@ -48,7 +48,7 @@ tags:
 | **Series / Album** | 2012 Abhayagiri Thanksgiving Monastic Retreat | Annual monastic retreat archive |
 | **Artist / Speaker** | Ajahn Pasanno | Abbot, Abhayagiri Buddhist Monastery |
 | **Recording Date** | November 22, 2012 (Thanksgiving Day Midday Meal) | Angela Center dining hall |
-| **Liturgy Cross-Ref** | Traditional Food Reflection (*Paṭisaṅkhā yoniso*) | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#Recollection Before Using Requisites|Abhayagiri Chanting Book]] |
+| **Liturgy Cross-Ref** | Traditional Food Reflection (*Paṭisaṅkhā yoniso*) | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#Recollection Before Using Requisites\|Abhayagiri Chanting Book]] |
 
 ---
 

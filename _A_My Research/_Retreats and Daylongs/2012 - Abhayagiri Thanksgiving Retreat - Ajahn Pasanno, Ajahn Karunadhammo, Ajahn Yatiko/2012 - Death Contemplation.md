@@ -48,7 +48,7 @@ tags:
 | **Series / Album** | 2012 Abhayagiri Thanksgiving Monastic Retreat | Annual monastic retreat archive |
 | **Artist / Speaker** | Ajahn Karuṇadhammo | Senior Monk, Abhayagiri Buddhist Monastery |
 | **Recording Date** | November 19, 2012 (Day 2 Afternoon) | Angela Center sanctuary |
-| **Liturgy Cross-Ref** | Chanting Book: Five Subjects for Frequent Recollection | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#Five Subjects for Frequent Recollection|Abhayagiri Chanting Book]] |
+| **Liturgy Cross-Ref** | Chanting Book: Five Subjects for Frequent Recollection | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#Five Subjects for Frequent Recollection\|Abhayagiri Chanting Book]] |
 
 ---
 

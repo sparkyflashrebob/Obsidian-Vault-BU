@@ -42,7 +42,7 @@ tags:
 | **Series / Album** | 2013 Abhayagiri Thanksgiving Monastic Retreat | Annual monastic retreat archive |
 | **Artist / Speaker** | Ajahn Pasanno | Abbot, Abhayagiri Buddhist Monastery |
 | **Recording Date** | November 22, 2013 (Opening Night) | Angela Center sanctuary |
-| **Liturgy Cross-Ref** | Requesting the Eight Precepts & Evening Pūjā | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#The Eight Precepts|Abhayagiri Chanting Book]] |
+| **Liturgy Cross-Ref** | Requesting the Eight Precepts & Evening Pūjā | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#The Eight Precepts\|Abhayagiri Chanting Book]] |
 
 ---
 

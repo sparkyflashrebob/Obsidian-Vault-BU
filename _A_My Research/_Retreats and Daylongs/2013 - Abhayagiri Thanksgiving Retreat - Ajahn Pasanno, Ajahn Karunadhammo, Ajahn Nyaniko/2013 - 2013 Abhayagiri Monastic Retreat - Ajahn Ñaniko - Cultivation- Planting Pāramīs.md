@@ -48,7 +48,7 @@ tags:
 | **Series / Album** | 2013 Abhayagiri Thanksgiving Monastic Retreat | Annual monastic retreat archive |
 | **Artist / Speaker** | Ajahn Ñāṇiko | Senior Monk, Abhayagiri Buddhist Monastery |
 | **Recording Date** | November 30, 2013 (Day 9 Afternoon) | Angela Center sanctuary |
-| **Liturgy Cross-Ref** | Traditional Chant on the Ten Perfections (*Dasa Pāramiyo*) | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#Verses of Sharing and Aspiration|Abhayagiri Chanting Book]] |
+| **Liturgy Cross-Ref** | Traditional Chant on the Ten Perfections (*Dasa Pāramiyo*) | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#Verses of Sharing and Aspiration\|Abhayagiri Chanting Book]] |
 
 ---
 

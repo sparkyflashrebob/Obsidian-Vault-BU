@@ -37,7 +37,8 @@ tags:
 | **2023 Abhayagiri Thanksgiving Monastic Retreat** | `2023-11-18 to 2023-11-24` | Ajahn Nyaniko, Ajahn Sudhiro, Ajahn Karunadhammo | 6 | 13 | [[2023 Thanksgiving Monastic Retreat - Q&A Transcripts]] |
 | **2018 SRMC Daylong (Fully Understanding Dukkha)** | `2018-08-12` | Ajahn Karunadhammo | 2 | 19 | [[2018 SRMC Daylong (Fully Understanding Dukkha) - Q&A Transcripts]] |
 | **Anapanasati Retreat 1 & Viveka Q&A Clips** | `2005` | Ajahn Pasanno, Ajahn Amaro, Viveka | 2 | 2 | [[Anapanasati Retreat 1 & Viveka - Q&A Transcripts]] |
-| **TOTAL** | — | — | — | **529** | — |
+| **2026 Abhayagiri Thanksgiving Monastic Retreat** | `2026-11-21 to 2026-11-29` | Ajahn Karuṇādhammo, Ajahn Ñāṇiko, Luang Por Pasanno, Upasikā Debbie Stamp, Jill Satterfield | 5 | 44 | [[00 - Q&A Index - 2026 Abhayagiri Thanksgiving Monastic Retreat]] |
+| **TOTAL** | — | — | — | **573** | — |
 
 ---
 
@@ -614,3 +615,14 @@ Questions from all retreats categorized by central Dhamma practice themes:
 | 17 | `07:21:16` | Global Suffering, Everyday News & Burnout | Woman 1 | Compassion (*karuṇā*) paired with equanimity (*upekkhā*) |
 | 18 | `07:28:18` | Embodied Suffering, Trauma & Chronic Pain | Woman 2 | Direct experience vs. conceptual proliferation (*papañca*) |
 | 19 | `07:33:13` | Sense of Self, Narrative Therapy & Not-Self | Andy | 'A story of not making stories'; not-self as deconstruction |
+
+---
+
+### 2026 Abhayagiri Thanksgiving Monastic Retreat — Questions & Answers (44 Inquiries)
+*Speakers: Ajahn Karuṇādhammo, Ajahn Ñāṇiko, Luang Por Pasanno, Upasikā Debbie Stamp, Jill Satterfield | Dates: 2026-11-22 to 2026-11-26 | Venue: Applegate Jesuit Retreat Center | Complete Catalog: [[00 - Q&A Index - 2026 Abhayagiri Thanksgiving Monastic Retreat]]*
+
+* **Day 2 Afternoon Q&A** (Ajahn Karuṇādhammo, 9 Qs): [[2026 - Abhayagiri Thanksgiving Retreat - Day 2 Q+A - Ajahn Karunadhammo]]
+* **Day 3 Afternoon Q&A** (Ajahn Ñāṇiko, 19 Qs): [[2026 - Abhayagiri Thanksgiving Retreat - Day 3 Q+A - Ajahn Nyaniko]]
+* **Day 4 Afternoon Q&A** (Luang Por Pasanno, 16 Qs): [[2026 - Abhayagiri Thanksgiving Retreat - Day 4 Q+A - Luang Por Pasanno]]
+* **Day 5 Afternoon Q&A** (Upasikā Debbie Stamp & Jill Satterfield — childhood trauma, physical pain, breath regulation, *mettā*): [[2026 - Abhayagiri Thanksgiving Retreat - Day 5 Q+A - Debbie Stamp and Jill Satterfield]]
+* **Day 6 Afternoon Q&A** (Ajahn Ñāṇiko): [[2026 - Abhayagiri Thanksgiving Retreat - Day 6 Q+A - Ajahn Nyaniko]]

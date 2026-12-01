@@ -41,6 +41,10 @@ His talks emphasize cultivating spiritual endurance (*khanti*), transforming ord
 | **The Power of Patient Endurance: Khanti as Supreme Purifier** | 2024-06-30 | Abhayagiri Dhamma Talks | 18:22 | Ovāda Pātimokkha, MN 21; *khantī paramaṃ tapo titikkhā*—meeting physical and emotional distress with spacious patience. | [[Ajahn Nyaniko - 2024 - The Power of Patient Endurance\|View Report]] |
 | **The Real Practice: Beyond Ritual into Unentangled Knowing** | 2023-08-28 | Dhamma Talks 2023 | 26:48 | SN 35.28; moving beyond spiritual performance into unentangled knowing (*the one who knows*). | [[Ajahn Nyaniko - 2023 - The Real Practice\|View Report]] |
 | **Turn Your Life Into a Dhamma Practice: Seamless Integration** | 2024-05-26 | Abhayagiri Dhamma Talks | 26:03 | AN 8.53, MN 10; using chores, conversations, and delays as direct practice grounds. | [[Ajahn Nyaniko - 2024 - Turn Your Life Into a Dhamma Practice\|View Report]] |
+| **Day 1 Evening (Opening Reflections)** | 2026-11-21 | 2026 Abhayagiri Thanksgiving Retreat | 41:18 | Opening reflections with Luang Por Pasanno, Ajahn Karuṇādhammo, Debbie Stamp & Jill Satterfield. | [[2026 - Abhayagiri Thanksgiving Retreat - Day 1 Opening Reflections - Retreat Teachers\|View Report]] |
+| **Day 2 Evening Discourse** | 2026-11-22 | 2026 Abhayagiri Thanksgiving Retreat | — | Evening Dhamma talk at Applegate Jesuit Retreat Center. | [[2026 - Abhayagiri Thanksgiving Retreat - Day 2 Evening - Ajahn Nyaniko\|View Report]] |
+| **Day 3 Afternoon Q&A (19 Qs)** | 2026-11-23 | 2026 Abhayagiri Thanksgiving Retreat | — | Worry, *anattā*, *ekaggatā*, *jhāna*, *saṅkhāra*, family harmony, and somatic grounding. | [[2026 - Abhayagiri Thanksgiving Retreat - Day 3 Q+A - Ajahn Nyaniko\|View Report]] |
+| **Day 6 Afternoon Q&A (Thanksgiving)** | 2026-11-26 | 2026 Abhayagiri Thanksgiving Retreat | 45:55 | Thanksgiving afternoon Q&A session at Applegate Jesuit Retreat Center. | [[2026 - Abhayagiri Thanksgiving Retreat - Day 6 Q+A - Ajahn Nyaniko\|View Report]] |
 
 ---
 

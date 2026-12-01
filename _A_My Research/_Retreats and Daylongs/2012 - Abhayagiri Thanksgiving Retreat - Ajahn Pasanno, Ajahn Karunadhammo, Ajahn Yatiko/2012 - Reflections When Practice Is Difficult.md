@@ -51,7 +51,7 @@ tags:
 | **Series / Album** | 2012 Abhayagiri Thanksgiving Monastic Retreat | Annual monastic retreat archive |
 | **Artist / Speaker** | Ajahn Karuṇadhammo | Senior Monk, Abhayagiri Buddhist Monastery |
 | **Recording Date** | November 22, 2012 (Thanksgiving Day Afternoon) | Angela Center sanctuary |
-| **Liturgy Cross-Ref** | Traditional Recollections of Sīla and Cāga | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#Recollection Before Using Requisites|Abhayagiri Chanting Book]] |
+| **Liturgy Cross-Ref** | Traditional Recollections of Sīla and Cāga | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#Recollection Before Using Requisites\|Abhayagiri Chanting Book]] |
 
 ---
 

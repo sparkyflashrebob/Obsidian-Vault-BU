@@ -48,7 +48,7 @@ tags:
 | **Series / Album** | 2013 Abhayagiri Thanksgiving Monastic Retreat | Annual monastic retreat archive |
 | **Artist / Speaker** | Ajahn Karuṇadhammo | Senior Monk, Abhayagiri Buddhist Monastery |
 | **Recording Date** | November 24, 2013 (Day 2 Afternoon) | Angela Center sanctuary |
-| **Liturgy Cross-Ref** | Chanting Book: The Noble Eightfold Path | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#The Noble Eightfold Path|Abhayagiri Chanting Book]] |
+| **Liturgy Cross-Ref** | Chanting Book: The Noble Eightfold Path | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#The Noble Eightfold Path\|Abhayagiri Chanting Book]] |
 
 ---
 

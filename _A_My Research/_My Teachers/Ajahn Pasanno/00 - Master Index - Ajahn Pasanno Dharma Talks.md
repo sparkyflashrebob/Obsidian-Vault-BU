@@ -184,6 +184,17 @@ tags:
 
 ---
 
+## 🌲 Module 5: 2026 Abhayagiri Thanksgiving Monastic Retreat (Applegate, CA)
+
+* **Day 1 Evening (Opening Reflections)**: [[2026 - Abhayagiri Thanksgiving Retreat - Day 1 Opening Reflections - Retreat Teachers]]
+* **Day 2 Morning**: [[2026 - Abhayagiri Thanksgiving Retreat - Day 2 Morning - Luang Por Pasanno]]
+* **Day 3 Morning**: [[2026 - Abhayagiri Thanksgiving Retreat - Day 3 Morning - Luang Por Pasanno]]
+* **Day 4 Morning**: [[2026 - Abhayagiri Thanksgiving Retreat - Day 4 Morning - Luang Por Pasanno]]
+* **Day 4 Afternoon Q&A (16 Qs)**: [[2026 - Abhayagiri Thanksgiving Retreat - Day 4 Q+A - Luang Por Pasanno]]
+* **Day 6 Evening (Thanksgiving)**: [[2026 - Abhayagiri Thanksgiving Retreat - Day 6 Evening - Luang Por Pasanno]]
+
+---
+
 ## 🔗 Master Vault Cross-References & Study Hubs
 
 - **Teacher Hubs**:

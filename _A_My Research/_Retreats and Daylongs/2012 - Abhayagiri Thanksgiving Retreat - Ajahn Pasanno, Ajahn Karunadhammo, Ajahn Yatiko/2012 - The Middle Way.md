@@ -47,7 +47,7 @@ tags:
 | **Series / Album** | 2012 Abhayagiri Thanksgiving Monastic Retreat | Annual monastic retreat archive |
 | **Artist / Speaker** | Ajahn Pasanno | Abbot, Abhayagiri Buddhist Monastery |
 | **Recording Date** | November 18, 2012 (Day 1 Morning) | Angela Center sanctuary |
-| **Liturgy Cross-Ref** | Chanting Book: Dhammacakkappavattana Sutta | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#Dhammacakkappavattana Sutta|Abhayagiri Chanting Book]] |
+| **Liturgy Cross-Ref** | Chanting Book: Dhammacakkappavattana Sutta | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#Dhammacakkappavattana Sutta\|Abhayagiri Chanting Book]] |
 
 ---
 

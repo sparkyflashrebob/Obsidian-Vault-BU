@@ -44,7 +44,7 @@ comments: "Comprehensive sub-master mind map breaking down Buddhist Stories, Par
 
 | Category | Canonical Collection | Pedagogical Function | Direct Link |
 | :--- | :--- | :--- | :--- |
-| **1. The Apadāna Legends & Biographies** | Khuddaka Nikāya (Walters Translation) & Sutta Piṭaka | Biographies of 550 Theras & 40 Therīs; past vows (*abhinīhāra*) and canonical encounters. | [[Buddhist Biographies|Buddhist Biographies Note ↗]] |
+| **1. The Apadāna Legends & Biographies** | Khuddaka Nikāya (Walters Translation) & Sutta Piṭaka | Biographies of 550 Theras & 40 Therīs; past vows (*abhinīhāra*) and canonical encounters. | [[Buddhist Biographies\|Buddhist Biographies Note ↗]] |
 | **2. The Jātaka Tales** | Khuddaka Nikāya (547 Rebirth Stories) | Archetypal training of the Bodhisatta developing the 10 Pāramīs across lifetimes. | [[#2 The Jātaka Rebirth Tales]] |
 | **3. Dhammapada Commentary** | *Dhammapada-aṭṭhakathā* (Buddhaghosa) | The living human crises (grief, pride, loss, intrigue) that prompted each verse. | [[#3 Dhammapada Origin Narratives Dhp-A]] |
 | **4. The Simile of the Saw** | Majjhima Nikāya 21 (*Kakacūpama Sutta*) | Radical non-retaliation; keeping the heart anchored in loving-kindness when harmed. | [[#4 The Simile of the Saw MN 21]] |
@@ -52,7 +52,7 @@ comments: "Comprehensive sub-master mind map breaking down Buddhist Stories, Par
 | **6. The Raft Simile** | Majjhima Nikāya 22 (*Alagaddūpama Sutta*) | Dhamma as vehicle for crossing, not dogma to be carried on one's head. | [[#6 The Raft Simile MN 22]] |
 | **7. The Two Acrobats** | Saṃyutta Nikāya 47.19 (*Sedaka Sutta*) | The balance between tending one's own mindfulness and caring for the community. | [[#7 The Two Acrobats SN 4719]] |
 | **8. The Extinguished Fire** | Majjhima Nikāya 72 (*Aggivacchagotta Sutta*) | Beyond conceptual categories; Nibbāna as cool release when fuel is exhausted. | [[#8 The Extinguished Fire MN 72]] |
-| **9. Living Forest Parables of Luang Por Chah** | Thai Forest Tradition (Wat Nong Pah Pong) | Modern wilderness similes pointing directly to Anicca, Dukkha, Anattā, and everyday practice. | [[#4 Living Forest Tradition Parables & Similes of Luang Por Chah|Section 4 ↗]] \| [[_Ajahn Chah stories_]] |
+| **9. Living Forest Parables of Luang Por Chah** | Thai Forest Tradition (Wat Nong Pah Pong) | Modern wilderness similes pointing directly to Anicca, Dukkha, Anattā, and everyday practice. | [[#4 Living Forest Tradition Parables & Similes of Luang Por Chah\|Section 4 ↗]] \| [[_Ajahn Chah stories_]] |
 
 ---
 

@@ -45,7 +45,7 @@ tags:
 | **Series / Album** | 2013 Abhayagiri Thanksgiving Monastic Retreat | Annual monastic retreat archive |
 | **Artist / Speaker** | Ajahn Pasanno | Abbot, Abhayagiri Buddhist Monastery |
 | **Recording Date** | December 1, 2013 (Closing Morning) | Angela Center sanctuary |
-| **Liturgy Cross-Ref** | Requesting the Five Precepts & Closing Parittas | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#The Five Precepts|Abhayagiri Chanting Book]] |
+| **Liturgy Cross-Ref** | Requesting the Five Precepts & Closing Parittas | [[_A_My Research/Abhayagiri/Abhayagiri Chanting Book#The Five Precepts\|Abhayagiri Chanting Book]] |
 
 ---
 
