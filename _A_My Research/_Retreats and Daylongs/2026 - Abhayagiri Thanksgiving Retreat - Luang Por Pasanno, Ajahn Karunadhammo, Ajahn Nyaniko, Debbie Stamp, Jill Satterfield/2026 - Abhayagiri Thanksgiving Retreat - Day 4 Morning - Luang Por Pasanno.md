@@ -1,5 +1,5 @@
 ---
-title: "Day 4 Morning — Morning Dhamma Talk & Citta-Saṅkhāra Instructions"
+title: "Day 4 Morning — Mind Formations, Blameless Joy, and the Unentangled Knowing"
 speaker: "Luang Por Pasanno"
 retreat: "Abhayagiri Thanksgiving Monastic Retreat 2026"
 date: 2026-11-24
@@ -11,26 +11,27 @@ status: completed
 transcription_engine: "faster-whisper (base.en)"
 transcription_quality: verbatim-complete
 sutta_references:
-  - ānāpānasati-sutta
+  - ānāpānasati sutta (MN 118)
+  - mahāsaccaka sutta (MN 36)
 tags:
-  - abhayagiri
   - luang-por-pasanno
+  - abhayagiri
+  - thai-forest-tradition
   - anapanasati
   - citta-sankhara
-  - joy
-  - happiness
-  - patience
-  - samadhi
-  - mindfulness
-  - thai-forest-tradition
+  - citta
+  - piti-sukha
+  - khanti
+  - parami
+  - unentangled-knowing
   - applegate-retreat-2026
 ---
 
-# Day 4 Morning — Morning Dhamma Talk & Citta-Saṅkhāra Instructions
-*Abhayagiri Thanksgiving Monastic Retreat 2026 — Applegate Jesuit Retreat Center, Applegate, CA*
+# Day 4 Morning — Mind Formations, Blameless Joy, and the Unentangled Knowing
+*Abhayagiri Thanksgiving Monastic Retreat 2026 — Applegate, CA*
 
 > [!INFO] Discourse Overview
-> Luang Por Pasanno addresses retreatants' questions regarding *citta-saṅkhāra* (mental formations) within the framework of the *Ānāpānasati Sutta*. Emphasizing the pitfalls of intellectual speculation and doubt, he highlights why the Buddha placed joy (*pīti*) and happiness (*sukha*) prior to the contemplation of mental formations. Drawing on encounters with senior Thai Forest elders like Taṇhaṅkur Muni and Ajahn Chah, Luang Por underscores the necessity of building a solid, blameless foundation of well-being and patient endurance (*khanti*) rather than forcing the mind toward premature insights.
+> Responding to the many Q&A questions about *citta* and *cittasaṅkhāra* from the previous day, Luang Por Pasanno walks through the second and third tetrads of the *Ānāpānasati Sutta* (feeling and mind). He warns against skipping over *pīti* (joy) and *sukha* (happiness/well-being) in a rush to analyze mental formations, recalls the Buddha's pivotal memory under the rose-apple tree of a "blameless happiness," and unpacks *citta* as an "inward-staying, unentangled knowing" distinct from the mind's conditioned movements.
 
 ---
 
@@ -38,21 +39,19 @@ tags:
 
 | Field | Value |
 | :--- | :--- |
-| **Title/Session** | Day 4 Morning — Morning Dhamma Talk & Citta-Saṅkhāra Instructions |
-| **Speaker(s)** | Luang Por Pasanno |
-| **Actual Retreat Date** | November 24, 2026 |
-| **Venue** | Applegate Jesuit Retreat Center, Applegate, CA |
+| **Session Title** | Day 4 Morning — Mind Formations, Blameless Joy, and the Unentangled Knowing |
+| **Speaker** | Luang Por Pasanno |
 | **Retreat** | Abhayagiri Thanksgiving Monastic Retreat 2026 (Nov 21–29, 2026) |
-| **Source Audio File** | `2026-11-25 Day 4 - Morning Dhamma Talk.mp3` |
+| **Venue** | Applegate Jesuit Retreat Center, Applegate, CA |
+| **Actual Retreat Date** | November 24, 2026 |
+| **Recording File Date** | November 25, 2026 |
+| **File Name** | `2026-11-25 Day 4 - Morning Dhamma Talk.mp3` |
 | **Archival Path** | `D:\Buddhist - Indigenous and Spiritual - Psychology of Mind\0.1.6 Retreats\Abhayagiri Thanksgiving Monastic Retreat 2026\2026-11-25 Day 4 - Morning Dhamma Talk.mp3` |
 | **File Size** | 51.62 MB (54,124,748 bytes) |
 | **Duration** | 37:35 (2255.12 seconds) |
-| **Audio Bitrate** | 192 kbps |
-| **Sample Rate** | 44100 Hz |
-| **Channels** | 1 (Mono) |
-| **Format / Codec** | MP3 |
+| **Audio Bitrate / Format** | 192 kbps / MP3 (44100 Hz, Mono) |
 | **Recording Engineer** | Ajahn Kai (Phra Chalermpol Chandadhammo) |
-| **Transcription Engine** | faster-whisper (base.en, int8, Silero VAD) |
+| **Transcription Engine** | `faster-whisper (base.en, int8, Silero VAD)` |
 
 ---
 
@@ -61,91 +60,78 @@ tags:
 | Field | Value |
 | :--- | :--- |
 | **Location** | Applegate Jesuit Retreat Center, Applegate, California |
-| **Canonical Setting** | *Ānāpānasati Sutta* (Majjhima Nikāya 118) — Second Tetrad (Feeling and Mind Formations) |
-| **Circumstances** | Day 4 morning session of the 2026 Thanksgiving Retreat, following numerous participant questions during Q&A regarding the exact definitions of *citta* and *saṅkhāra* |
-| **People Involved** | Luang Por Pasanno (Speaker), Ajahn Kai (Recording Engineer), Ajahn Ñāṇiko (mentioned), Ajahn Karuṇādhammo (mentioned), Ajahn Man Bhūridatta (historical reference), Ajahn Chah (historical reference), Taṇhaṅkur Muni (historical reference) |
-| **Theme of the Dharma Talk** | Navigating mind formations (*citta-saṅkhāra*) through the breath, avoiding intellectual doubt, honoring the sequential order of the *Ānāpānasati Sutta*, and establishing a blameless foundation of joy (*pīti*) and well-being (*sukha*) |
-| **Condensed Version of the Teachings** | Getting entangled in abstract definitions of *citta-saṅkhāra* only feeds doubt and restlessness. Instead of skipping ahead to analyze mental states or forcing insights, practitioners must follow the Buddha's precise structural order in the *Ānāpānasati Sutta*: calming the body, establishing joy and happiness, and only then investigating and settling the mind. True practice relies on patience (*khanti*), trust, and cultivating a blameless foundation of well-being from which wisdom naturally grows. |
+| **Canonical Setting** | *Ānāpānasati Sutta* (MN 118), *Mahāsaccaka Sutta* (MN 36, rose-apple tree memory), and Thai Forest teachings of Ajahn Mun, Luang Pu Tate, and Ajahn Chah |
+| **Circumstances** | Day 4 morning Dhamma talk, directly addressing the previous day's Q&A questions on *citta* and *cittasaṅkhāra* |
+| **People Involved** | Luang Por Pasanno, Ajahn Kai (recording engineer), monastics, and lay retreatants |
+| **Theme of the Dharma Talk** | Differentiating *citta* from *cittasaṅkhāra* ("mind ends"), honoring the sequence of *pīti* and *sukha* (blameless happiness) in *Ānāpānasati*, and cultivating *khanti* (patient endurance) as a *pāramī*. |
+| **Condensed Version of the Teachings** | Speculating endlessly about the definition of *citta* and *cittasaṅkhāra* often feeds doubt and pulls us into "mind ends" rather than the steady, peaceful mind itself. In the *Ānāpānasati Sutta*, the Buddha intentionally places experiencing joy (*pīti*) and happiness (*sukha*) *before* experiencing and calming mental formations (*cittasaṅkhāra*). Just as the Bodhisatta recalled the blameless pleasure of stillness beneath the rose-apple tree as the true basis for the path, we must allow embodied well-being to settle the heart so we can discern feeling (*vedanā*) and perception (*saññā*) without being dragged along by them, resting in "inward-staying, unentangled knowing" and patient endurance (*khanti*). |
 
 ---
 
 ## 3. Expanded Version of the Teachings
 
-### 1. The Danger of Intellectual Speculation Over Practice
-Luang Por Pasanno opens by addressing the heavy volume of questions from the previous day regarding *citta* (mind), *cetasika* (mental factors), and *saṅkhāra* (formations). He notes that when practitioners get caught up in debating definitions and dissecting doctrinal terms, it often functions as a subtle way to feed doubt within the mind. Rather than bringing peace, this intellectual scrounging leaves the practitioner out of balance and restless. Luang Por reminds the assembly of Ajahn Chah's frequent teaching: the mind itself is already peaceful by nature; any agitation or lack of peace arises entirely from our own mental proliferations (*papañca*). Seeking absolute security through intellectual answers is a trap ("good luck"). Instead, the path requires developing trust (*saddhā*) through personal inquiry, observing the agitated mind versus the peaceful mind, and patiently applying effort.
+### 1. The Mind Itself vs. "Mind Ends" (*Citta* and *Cittasaṅkhāra*)
+Addressing the flurry of questions about *citta* and *cittasaṅkhāra*, Luang Por Pasanno recalls a phrase from Luang Pu Tate (a senior disciple of Ajahn Mun) contrasting the **mind itself**—clear, steady, and peaceful—with **"mind ends"**, the outward-moving products, thoughts, and proliferations of the mind. When we try to think our way into a solid, concrete definition of *cittasaṅkhāra* to feel secure, we feed skeptical doubt. Learning to trust the path comes from experiencing both the agitated mind and the peaceful mind directly, just as Ajahn Chah would turn away theoretical questions with *"Go back to your kuṭi, practice, and be patient."*
 
-### 2. Honoring the Sequential Order of the Ānāpānasati Sutta
-Recalling his time translating for the senior scholar-monk Taṇhaṅkur Muni of Wat Bowonniwet—a master known for both his fiery temperament and deep kindness—Luang Por reflects on a lesson regarding the Buddha's structured teachings. Taṇhaṅkur Muni sternly corrected him for mixing up the sequence of a canonical list, emphasizing that the Buddha never arranged teachings randomly. 
+### 2. Do Not Skip Over Joy (*Pīti*) and Happiness (*Sukha*)
+In the second tetrad of the *Ānāpānasati Sutta* (feeling), the Buddha prescribes:
+1. Experiencing joy (*pīti-paṭisaṁvedī*)
+2. Experiencing pleasure/well-being (*sukha-paṭisaṁvedī*)
+3. Experiencing mental formations (*cittasaṅkhāra-paṭisaṁvedī*)
+4. Calming mental formations (*passambhayaṁ cittasaṅkhāraṁ*)
 
-In the *Ānāpānasati Sutta*, after the first tetrad focusing on the body, the practice moves through feeling (*vedanā*): experiencing joy (*pīti*) and happiness/pleasure (*sukha*). A common pitfall in meditation is skipping over these vital steps, rushing past joy and happiness because the mind wants to jump straight to "knowing about mental formations" or achieving advanced insight (*vipassanā*). Luang Por stresses that if the heart lacks a foundation of well-being and ease, no intellectual answer will satisfy it because the mind remains restless and uncomfortable.
+Luang Por warns that practitioners often skip over *pīti* and *sukha* to analyze *cittasaṅkhāra*. Recalling a senior Bangkok scholar-monk (Tan Chao Khun at Wat Bowonniwet, Dhammayut order) who gently corrected him when he translated a list out of order, Luang Por stresses that the Buddha's sequence is intentional. Without cultivating a baseline of embodied ease and blameless well-being, the mind remains restless and unsatisfied. Joy does not have to be explosive; simply being alive, healthy enough to be on retreat, and grounded in the body—even on the "far end of the conveyor belt of life" (an image from Ajahn Karuṇādhammo)—is cause for genuine joy.
 
-### 3. Cultivating Blameless Happiness and Resisting the Urge to Measure
-Developing joy and happiness in meditation takes patience because human beings are habitually conditioned to look for delight elsewhere—in another time, place, or person. Luang Por encourages practitioners to intentionally allow themselves to feel joy and ease during sitting meditation, rather than making the joy itself an obstacle by constantly measuring it ("Is this enough to qualify as real joy?"). 
-* This happiness must be *blameless*—grounded in stillness, virtue (*sīla*), and renunciation rather than fleeting sensual gratification (*kāmasukhalikānuyoga*). 
-* He recalls the Buddha's boyhood memory of sitting quietly under a rose apple tree during a festival, experiencing a profound, blameless peace that ultimately pointed him toward the Middle Way.
-* Acknowledging the bodily limitations of aging, sickness, and death—themes reflected in the daily recollections—is not depressing; it is simply reality. Recognizing the sheer gift of having sufficient health to attend a retreat forms a fertile basis for genuine gladness.
+### 3. The Buddha's Rose-Apple Tree Memory and Blameless Happiness
+In the *Mahāsaccaka Sutta*, after exhausting himself with extreme austerities, the Bodhisatta remembered sitting quietly beneath a rose-apple tree as a boy, experiencing a deep, blameless stillness and pleasure. That memory gave him conviction that the path to awakening must be built on a **blameless happiness** rather than sensory gratification or self-mortification. Once the mind settles into that ease, it becomes clear enough to observe *cittasaṅkhāra*—specifically **feeling (*vedanā*)** and **perception (*saññā*)**, which color every mind-moment—and to relinquish what is unbeneficial.
 
-### 4. Unraveling Citta-Saṅkhāra (Mind Formations and Conditioners)
-In the second tetrad of mindfulness of breathing, the practitioner breathes in and out while experiencing (*patisaṃvedi*) the mental formations (*citta-saṅkhāra*). Luang Por explains that *citta-saṅkhāra* encompasses feelings (*vedanā*) and perceptions (*saññā*), which are fundamental conditioners present in every single mental state. 
-* Every moment of mind has a feeling tone and an associative memory attached to it. 
-* These foundational functions attempt to make sense of experience, quickly pushing the mind toward thought, emotion, and reaction.
-* By first establishing a baseline of ease and well-being, the practitioner gains the stability needed to observe where the mind is heading and how it constructs a sense of "self" out of these transient conditions.
+### 4. Experiencing the Mind (*Citta*) and Gladdening It
+Moving into the third tetrad (*citta-paṭisaṁvedī* and *abhippamodayaṁ cittaṁ*):
+* **Unentangled Knowing:** Luang Por cites the classic Thai Forest verse: *"An inward-staying, unentangled knowing; all outward-going knowing cast aside."* Following Ajahn Mun and Ajahn Chah, the training is to separate the knowing mind from its conditioned objects without forcing—since forcing is itself another *cittasaṅkhāra*.
+* **Gladdening the Mind (*Abhippamodayaṁ cittaṁ*):** Using *sikkhati* (training), we actively seed and uplift the mind through wholesome recollections (*anussati*): recollection of the Buddha, Dhamma, *sīla*, generosity, and spiritual friends.
 
-### 5. Inward-Staying, Unentangled Knowing
-Moving into the third tetrad (focusing directly on the mind, *citta*), Luang Por highlights the profound instruction passed down through Ajahn Man and Ajahn Chah: learning to differentiate between the conditions of the mind (*citta-saṅkhāra*) and the mind itself (*citta*). 
-* When attention is constantly grabbed by transient mind conditions, we are dragged along behind them in confusion.
-* When we settle into the mind itself, we find an "island of safety"—what he describes memorably as **"inward-staying, unentangled knowing, all outward-going knowing cast aside."**
-* This unentangled knowing cannot be forced; force itself is just another *citta-saṅkhāra*. It requires a delicate tuning of balance.
-
-### 6. Gladdening the Mind and the True Meaning of Khanti
-The *Ānāpānasati Sutta* next instructs the practitioner to gladden the mind (*abhippamodayaṃ cittaṃ*). The Buddha does not abandon joy after the feeling tetrad; he explicitly brings delight back into the practice as a conscious training (*sikkhati*). When natural gladness is lacking, the practitioner can actively seed and encourage wholesome states through recollection (*anussati*) of the Buddha, Dhamma,Saṅgha, virtue (*sīla*), and generosity (*dāna*). 
-
-Concluding with a reflection on patience (*khanti*), Luang Por notes that English translations often reduce patience to merely "putting up with things until they change." In the Pāli tradition, *khanti* is a *pāramī* (perfection)—a wholesome quality of willingness to be fully present with experience. Just as a gardener prepares the soil, aerates, fertilizes, and waters a fruit tree without forcefully pulling on its branches to make it grow faster, the practitioner must solidy lay the foundations of mindfulness, joy, and patience. The fruits of awakening will naturally follow in their own time.
+### 5. *Khanti* (Patience) as a *Pāramī* and Tending the Fruit Tree
+Luang Por notes that the English word "patience" sounds passive ("just put up with it"), whereas Pali *khanti* is a *pāramī*—a quality that carries us across from confusion to clarity, from *dukkha* to *sukha*. It is the **willingness to be present with experience**. Echoing Ajahn Chah's simile of planting a fruit tree (digging the hole, aerating and fertilizing the soil, watering, and keeping off pests), our job is to tend the foundations; the fruit will ripen on its own schedule.
 
 ---
 
 ## 4. Topic Breakdown & Supporting Practices
 
-| Practice / Topic | Canonical Basis | Practical Application |
-| :--- | :--- | :--- |
-| **Mindful Breathing (Ānāpāna)** | *Ānāpānasati Sutta* (MN 118) | Using the breath as an anchor through successive tetrads: body, feeling, mind, and dhammas. |
-| **Experiencing Joy & Happiness (*Pīti / Sukha*)** | Second Tetrad (*Vedanānupassanā*) | Intentionally allowing a sense of well-being and blameless happiness to arise rather than skipping ahead to dry analysis. |
-| **Calming Mental Formations (*Citta-Saṅkhāra*)** | Second Tetrad (*Cittānupassanā*) | Recognizing feelings (*vedanā*) and perceptions (*saññā*) as foundational mental conditioners and settling them through bodily relaxation. |
-| **Unentangled Knowing (*Citta*)** | Third Tetrad | Disengaging attention from outward-going mental content to rest in the clear, steady, unentangled awareness of the mind itself. |
-| **Gladdening the Mind (*Abhippamodayaṃ Cittaṃ*)** | Third Tetrad | Actively uplifting the heart through recollections (*anussati*) of the Triple Gem, virtue, and generosity when energy is low. |
-| **Patient Endurance (*Khanti*)** | Ten *Pāramīs* | Developing the courageous willingness to remain present with difficult conditions and foundations without forcing results. |
+| Thematic Area | Canonical / Traditional Term | Practical Application | Antidote / Result |
+| :--- | :--- | :--- | :--- |
+| **Mind vs. Mind Ends** | *Citta* vs. *Cittasaṅkhāra* | Noticing the clear, steady knowing rather than chasing outward-moving proliferations. | Cuts through theoretical doubt and conceptual entanglement. |
+| **Blameless Well-Being** | *Pīti* & *Sukha* | Allowing embodied joy and ease before trying to dissect mental formations. | Settles the heart; follows the Buddha's exact *Ānāpānasati* order. |
+| **Conditioners of Mind** | *Vedanā* & *Saññā* | Observing the feeling tone and memory/perception behind every thought and mood. | Prevents being dragged behind the mind "kicking and screaming." |
+| **Uplifting the Heart** | *Abhippamodayaṁ cittaṁ* / *Anussati* | Deliberately recollecting Buddha, Dhamma, virtue, and generosity. | Counters dullness and discouragement without proliferation. |
+| **Transcendent Patience** | *Khanti Pāramī* | Willingness to stay present with experience and lay solid foundations. | Carries the heart across from *dukkha* to *sukha*. |
 
 ---
 
 ## 5. Stories & Anecdotes Offered
-
-1. **Taṇhaṅkur Muni and Canonical Accuracy:** Luang Por shares an early monastic memory traveling as a translator for Taṇhaṅkur Muni, a highly senior scholar-monk from Wat Bowonniwet in Bangkok who was considered on par with Phra Pariyattidhammaṭhān in his command of the suttas. After giving a fiery Dhamma talk, the senior monk kindly but firmly corrected Luang Por for mixing up the sequence of a canonical list, impressing upon him that the Buddha never arranged teachings randomly and that order is essential to preserving the integrity of the path.
-2. **The Bodhisatta Under the Rose Apple Tree:** Luang Por recounts the Buddha's retrospective reflection in the suttas regarding his grueling years of self-mortification. Exhausted and still unawakened despite surpassing all previous ascetics in effort, the Buddha recalled sitting quietly as a young boy under a rose apple tree while his father attended a royal festival. Remembering the deep, blameless pleasure and peace of that childhood stillness, the Buddha realized that spiritual awakening must be built upon a foundation of blameless happiness rather than sensual indulgence or self-torture.
-3. **The Conveyor Belt of Life at Pacific Hermitage:** Recalling a recent visit to Pacific Hermitage in Washington State with Ajahn Karuṇādhammo, Luang Por shares Ajahn Karuṇādhammo's vivid imagery of standing "on the far end of the conveyor belt of life." Rather than inspiring despair, acknowledging aging and bodily decline highlights the immense, joyful opportunity of coming into contact with the Dhamma while still capable of practice.
-4. **The Fruit Tree Analogy:** Echoing Ajahn Chah's frequent teaching style, Luang Por compares spiritual practice to cultivating a fruit tree. A gardener cannot force a tree to grow faster or fruit on demand; instead, the gardener focuses entirely on preparing the soil, aerating, fertilizing, watering, and protecting it from pests. Once the foundations are properly established, the tree grows and yields fruit of its own accord according to its natural nature.
+* **Luang Pu Tate on "Mind Ends":** Luang Por recalled trying unsuccessfully to look up an exact quote from Luang Pu Tate distinguishing the mind itself from "mind ends," using the recollection to frame *citta* versus *cittasaṅkhāra*.
+* **Tan Chao Khun at Wat Bowonniwet:** While living in Thailand and translating for a fiery yet deeply kind senior Dhammayut scholar-monk in Bangkok, Luang Por once remembered a sutta list out of order. The monk kindly corrected him: when the Buddha gives a teaching in a particular order, it is for a purpose.
+* **The Far End of the Conveyor Belt:** Recalling a recent trip with Ajahn Karuṇādhammo to Pacific Hermitage's *Pah Pah* ceremony in Washington, Luang Por shared Ajahn Karuṇādhammo's vivid image of aging retreatants being "on the far end of the conveyor belt of life"—and how fortunate it still is to have the health and opportunity to practice.
+* **The Bodhisatta Under the Rose-Apple Tree:** Retelling the *Mahāsaccaka Sutta* memory of a young boy sitting peacefully in stillness during a festival, illustrating that the Eightfold Path rests on blameless happiness.
+* **Ajahn Chah's Fruit Tree Simile:** Just as a gardener cannot force a tomato plant, apple tree, or walnut tree to fruit faster—only prepare the soil, water, and protect it—practitioners tend the foundations and let awakening ripen naturally.
 
 ---
 
 ## 6. Notable Verbatim Quotes with Audio Timestamps
 
-1. **[01:52]** *"The mind itself is clear and steady and peaceful until it moves and then it starts to move out and toward some end somewhere. And a lot of the practice is learning how to not get entangled in those mind ends."*
-2. **[03:00]** *"A lot of this path is learning how to trust. You put the effort into the practice. You do the investigation. You do the study and the contemplation. In the end, there's a great degree of trust that is required."*
-3. **[11:00]** *"When the Buddha gives the teaching and it's in a particular order, it's in an order for a purpose. And the Buddha didn't do anything randomly. And you really have to get that order correct. Otherwise, you might be misrepresenting the Buddha's teaching."*
-4. **[12:38]** *"If I only got my samadhi together, then I'd be happy. If I really got my vipassanā together, then I'd be happy. It's a symptom of the whole problem of dukkha."*
-5. **[23:05]** *"Perhaps the path really has to be built on a happiness that is blameless, like the happiness of peace, the happiness of stillness, the well-being of the settled mind."*
-6. **[27:57]** *"Inward-staying, unentangled knowing, all outward-going knowing cast aside... It's very simple, but it's incredibly liberating."*
-7. **[34:53]** *"In English, it's sort of like, 'I'll just be patient. Just put up with it until it changes,' which is not a particularly bright mental state... but the quality of khanti is a pāramī. It is a wholesome quality that has the capacity for transcendence."*
+1. **[01:55]** *"The mind itself is clear and steady and peaceful until it moves, and then it starts to move out and toward some end somewhere. And a lot of the practice is learning how to not get entangled in those mind ends."*
+2. **[10:25]** *"When the Buddha gives the teaching and it's in a particular order, it's in an order for a purpose. And the Buddha didn't do anything randomly... you don't want to skip over the joy and happiness."*
+3. **[23:00]** *"Perhaps the path really has to be built on a happiness that is blameless—like the happiness of peace, the happiness of stillness, the well-being of the settled mind."*
+4. **[25:34]** *"In the end, this is a path of relinquishment, renunciation, where what we gain or attain is of much less importance than what we're willing to let go of."*
+5. **[28:40]** *"An inward-staying, unentangled knowing; all outward-going knowing cast aside. And it's just this—it's very simple, but it's incredibly liberating."*
+6. **[35:42]** *"So maybe khanti—we think of patience more as a quality of the willingness to be present with experience, that willingness to be there for it."*
 
 ---
 
 ## 7. Doctrinal Concordance & Vault Cross-References
-
-- [[Pali to English Dictionary#citta|Citta]] — The heart/mind, explored here in distinction from its transient conditions (*citta-saṅkhāra*).
-- [[Pali to English Dictionary#saṅkhāra|Saṅkhāra]] — Formations; specifically mental conditioners (*citta-saṅkhāra*) comprising feeling (*vedanā*) and perception (*saññā*).
-- [[Pali to English Dictionary#pīti|Pīti]] & [[Pali to English Dictionary#sukha|Sukha]] — Joy and happiness as essential preparatory factors in the *Ānāpānasati Sutta*.
-- [[Pali to English Dictionary#khanti|Khanti]] — Patient endurance and receptive willingness as a foundational *pāramī*.
-- [[Pali to English Dictionary#anussati|Anussati]] — Recollection and reflection as tools for gladdening the mind (*abhippamodayaṃ cittaṃ*).
-- [[00 - Index - 2026 Abhayagiri Thanksgiving Monastic Retreat|Abhayagiri Thanksgiving Monastic Retreat 2026 Index]] — Master archival index for the Applegate retreat sessions.
+* `[[Pali to English Dictionary#citta-sankhara|Cittasaṅkhāra]]` — Mental formations (feeling and perception as conditioners of mind).
+* `[[Pali to English Dictionary#piti|Pīti]]` & `[[Pali to English Dictionary#sukha|Sukha]]` — Joy and blameless well-being in the second tetrad of *Ānāpānasati*.
+* `[[Pali to English Dictionary#khanti|Khanti]]` — Patient endurance as a *pāramī* ("carrying across").
+* `[[00 - Index - 2026 Abhayagiri Thanksgiving Monastic Retreat]]` — Master retreat index.
 
 ---
 

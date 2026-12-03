@@ -104,19 +104,11 @@ Rather than battling these hindrances like a "knight in armor," one simply recog
 ### 6. Canonical Similes of Liberation from the Hindrances
 Luang Por unpacks the classic similes from the *Sāmaññaphala Sutta* (DN 2), emphasizing the profound sense of relief (*niramisa-sukha*) that arises when each hindrance is abandoned:
 
-```
-[Sensual Desire]    --> Like clearing a heavy financial DEBT (Ānaṇya)
-[Ill Will/Aversion] --> Like recovering from a debilitating FEVER (Ārogya)
-[Sloth & Torpor]    --> Like being released from IMPRISONMENT (Bandhanā Mukto)
-[Restlessness/Worry]--> Like being freed from SLAVERY (Bhujissa)
-[Skeptical Doubt]   --> Like completing a dangerous DESERT JOURNEY (Khemantabhūmi)
-```
-
-* **Clearing Debt**: Relinquishing constant sensory demands feels like paying off a long-standing mortgage.
-* **Recovering from Illness**: Dropping resentment and irritation brings the physical and mental relief of a fever breaking.
-* **Release from Prison**: Overcoming dullness restores spacious, boundless qualities of mind (*brahmavihāras*).
-* **Freedom from Slavery**: Letting go of anxiety restores internal autonomy and calm.
-* **Safe Arrival**: Overcoming doubt brings the profound relief of crossing a dangerous wilderness intact.
+* **Clearing Debt (*Ānaṇya*) — Sensual Desire**: Relinquishing constant sensory demands feels like paying off a long-standing mortgage.
+* **Recovering from Illness (*Ārogya*) — Ill Will & Aversion**: Dropping resentment and irritation brings the physical and mental relief of a fever breaking.
+* **Release from Prison (*Bandhanā Mukto*) — Sloth & Torpor**: Overcoming dullness restores spacious, boundless qualities of mind (*brahmavihāras*).
+* **Freedom from Slavery (*Bhujissa*) — Restlessness & Worry**: Letting go of anxiety restores internal autonomy and calm.
+* **Safe Arrival (*Khemantabhūmi*) — Skeptical Doubt**: Overcoming doubt brings the profound relief of crossing a dangerous wilderness intact.
 
 ### 7. Well-Being (*Sukha*) as an Integral Path Component
 Luang Por concludes by clarifying that happiness and well-being are not distant rewards to be enjoyed only at the final stage of enlightenment. Well-being is an integral component cultivated through every step of the Eightfold Path:
@@ -147,9 +139,9 @@ Recognizing and appreciating the well-being that arises when hindrances temporar
 * **Narrative**: Upaka noticed the Buddha's radiant complexion and asked who his teacher was. The Buddha delivered a grand, fearless declaration of his self-directed enlightenment. Upaka responded skeptically (*"May it be so, friend"*), shook his head, took a side path, and left. 
 * **Lesson**: The Buddha recognized that soaring, theoretical proclamations of absolute reality are ineffective for most practitioners. He adapted his teaching methodology to present practical, step-by-step frameworks (the Four Noble Truths and Eightfold Path). Meditators must similarly abandon grand ideals and apply practical tools.
 
-### 2. The Abhayagiri Katina Flu Outbreak & LP's 103-Year-Old Mother
+### 2. The Abhayagiri Kaṭhina Flu Outbreak & LP's 103-Year-Old Mother
 * **Context**: Events leading up to the retreat at Abhayagiri Buddhist Monastery.
-* **Narrative**: Right before the annual Katina ceremony, a flu strain swept through the monastery. Monastics had to strictly isolate to protect guests—especially Luang Por Pasanno's visiting 103-year-old mother. Ajahn Karuṇādhammo contracted the illness early on, helping contain the spread, though several monastics missed the ceremony. Shortly after, Luang Por escorted his mother back to Canada, flew back to California, packed for Thailand, and arrived at the retreat exhausted.
+* **Narrative**: Right before the annual Kaṭhina ceremony, a flu strain swept through the monastery. Monastics had to strictly isolate to protect guests—especially Luang Por Pasanno's visiting 103-year-old mother. Ajahn Karuṇādhammo contracted the illness early on, helping contain the spread, though several monastics missed the ceremony. Shortly after, Luang Por escorted his mother back to Canada, flew back to California, packed for Thailand, and arrived at the retreat exhausted.
 * **Lesson**: Illustrates the reality of physical fatigue and bodily ill health. Luang Por shares his own morning experience with sloth and torpor, demonstrating that despite external frenzy and bodily tiredness, applying the mind to a skillful object immediately brightens consciousness.
 
 ### 3. Senior Monastic at Wat Pah Nanachat Fighting Sleep
@@ -194,7 +186,7 @@ Recognizing and appreciating the well-being that arises when hindrances temporar
 ### Primary Canonical Sources
 * **Majjhima Nikāya 26 (*Ariyapariyesana Sutta*)** — The Noble Search; details the Buddha's encounter with Upaka the Ājīvaka.
 * **Dīgha Nikāya 2 (*Sāmaññaphala Sutta*)** — The Fruits of the Contemplative Life; contains the canonical similes for abandoning the five hindrances.
-* **Anguttara Nikāya 4.13 (*Padhāna Sutta*)** — The Four Right Efforts.
+* **Aṅguttara Nikāya 4.13 (*Padhāna Sutta*)** — The Four Right Efforts.
 
 ### Vault Index Reference
 * [[00 - Index - 2026 Abhayagiri Thanksgiving Monastic Retreat]]

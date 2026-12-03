@@ -2,8 +2,8 @@
 title: "Day 2 Afternoon Q&A Session"
 speaker: "Ajahn Karuṇādhammo"
 retreat: "Abhayagiri Thanksgiving Monastic Retreat 2026"
-date: "2026-11-23"
-recorded_file_date: "2026-11-23"
+date: 2026-11-22
+recorded_file_date: 2026-11-23
 venue: "Applegate Jesuit Retreat Center, Applegate, CA"
 collection: "Abhayagiri Monastic Retreats"
 type: retreat-qa-report
@@ -29,7 +29,7 @@ tags:
 
 > [!INFO] Session Overview
 > - **Speaker:** Ajahn Karuṇādhammo
-> - **Date:** November 23, 2026
+> - **Date:** November 22, 2026 (Day 2 Afternoon)
 > - **Location:** Applegate, California
 > - **Session Focus:** This afternoon Q&A session covers a broad range of practical and doctrinal inquiries from retreatants, including the interpretation of the Dhamma "beautiful in the beginning, middle, and end," working with skeptical doubt, managing knee pain and chronic tinnitus, the skillful use of ritual, distinguishing between consciousness (*viññāṇa*) and the knowing heart (*citta*), deconstructing mental proliferation (*papañca*) and self-blame, analyzing the worldly winds of honor and glory, and contemplating *anattā* (not-self) through the classic philosophical analogy of the Ship of Theseus.
 
@@ -43,6 +43,8 @@ tags:
 | Speaker | Ajahn Karuṇādhammo |
 | Venue | Applegate Jesuit Retreat Center, Applegate, CA |
 | Retreat | Abhayagiri Thanksgiving Monastic Retreat 2026 (Nov 21–29, 2026) |
+| Actual Retreat Date | November 22, 2026 (Day 2 Afternoon) |
+| Recorded File Date | November 23, 2026 |
 | Audio File Name | `2026-11-23 Day 2 - Q&A Session.mp3` |
 | Archival Path | `D:\Buddhist - Indigenous and Spiritual - Psychology of Mind\0.1.6 Retreats\Abhayagiri Thanksgiving Monastic Retreat 2026\2026-11-23 Day 2 - Q&A Session.mp3` |
 | File Size | 58.14 MB (60,963,400 bytes) |
@@ -104,8 +106,8 @@ tags:
 ### Question 4: The Role and Value of Rituals in Practice ([13:25])
 - **Underlying Issue / Hindrance / Dilemma**: Western conditioning creating aversion or skepticism toward devotional practices like chanting and bowing, viewing them as superfluous or "blind faith."
 - **Core Teaching / Doctrinal Principle Referenced**: Fetters (*saṁyojana*)—specifically attachment to rites and rituals (*sīlabbataparāmāsa*)—and skillful means (*upāya*).
-- **Skillful Means / Practical Remedies**: Rituals are tools (*upāya*) to soften the heart (*citta*), open emotional affect, and bypass the overactive intellect. While attachment to rituals as intrinsically salvific is a fetter, utilizing them skillfully helps dissolve mental rigidity and allows the heart to settle.
-- **Verbatim Teacher Quote**: *"Attachment to rights and rituals is one of the fetters... So we're not attached to them with the belief that in and of themselves are going to liberate us, but we use them as skillful means to open the heart, soften the heart and allow the practice to unfold."* — **([16:16])**
+- **Skillful Means & Practical Remedies**: Rituals are tools (*upāya*) to soften the heart (*citta*), open emotional affect, and bypass the overactive intellect. While attachment to rituals as intrinsically salvific is a fetter, utilizing them skillfully helps dissolve mental rigidity and allows the heart to settle.
+- **Verbatim Teacher Quote**: *"Attachment to rites and rituals is one of the fetters... So we're not attached to them with the belief that in and of themselves are going to liberate us, but we use them as skillful means to open the heart, soften the heart and allow the practice to unfold."* — **([16:16])**
 
 ---
 

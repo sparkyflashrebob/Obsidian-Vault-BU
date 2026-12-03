@@ -11,7 +11,8 @@ status: completed
 transcription_engine: "faster-whisper (base.en)"
 transcription_quality: verbatim-complete
 sutta_references:
-  - "samyuttanikaya"
+  - "MN 57 (Kukkuravatika Sutta — Dog-Duty Ascetic)"
+  - "SN 35 / Saṁyutta Nikāya (Sandiṭṭhiko)"
 tags:
   - ajahn-naniko
   - applegate-retreat-2026
@@ -65,11 +66,11 @@ tags:
 | Context Field | Description |
 | :--- | :--- |
 | **Location** | Applegate Jesuit Retreat Center, Applegate, California |
-| **Canonical Setting** | *Samyutta Nikāya* (Connected Discourses with random bhikkhus asking about the Dhamma being *paccattaṃ* / apparent here and now) and the Majjhima Nikāya story of Seniya the dog-duty ascetic (*Kukkuravatīya Sutta*). |
+| **Canonical Setting** | *Saṁyutta Nikāya* (Connected Discourses on the Dhamma being *sandiṭṭhiko* / apparent here and now) and the *Majjhima Nikāya* story of Seniya the dog-duty ascetic (*Kukkuravatika Sutta*, MN 57). |
 | **Circumstances** | Evening of the second full day of the retreat; retreatants are experiencing initial fatigue, vulnerability, raw mental states, and the settling-in pains of intensive sitting. |
 | **People Involved** | Ajahn Ñāṇiko (Speaker), Ajahn Kai (Recording Engineer), Luang Por Pasanno, Luang Por Chah, retreatants, monastics. |
 | **Theme of the Talk** | Untangling self-created suffering through the investigation of mental signs (*nimittas*), avoiding extreme self-punishment (the dog-duty ascetic parable), and utilizing the "not sure" (*aniccatā*) practice. |
-| **Condensed Teaching** | Suffering is not hurled at us from the outside; our minds generate mental signs (*nimittas*) of attraction and aversion and then suffer over their own creations. By grounding ourselves in foundational virtue, examining anger and desire as they arise (*sanditthiko*), and applying the gentle antidote of "not sure," the mind naturally retracts from suffering as the hand retracts from fire. |
+| **Condensed Teaching** | Suffering is not hurled at us from the outside; our minds generate mental signs (*nimittas*) of attraction and aversion and then suffer over their own creations. By grounding ourselves in foundational virtue, examining anger and desire as they arise (*sandiṭṭhiko*), and applying the gentle antidote of "not sure," the mind naturally retracts from suffering as the hand retracts from fire. |
 
 ---
 
@@ -94,7 +95,7 @@ Meditation alone does not automatically extinguish greed and anger unless direct
 * **Encountering Dissatisfaction in Service:** When practicing generosity, subtle expectations arise ("Nobody noticed what I did," "I am being taken advantage of"). Rather than suppressing these feelings, we investigate them: *Who is offended?*
 * ***Sandiṭṭhiko* (Apparent Here and Now):** Referencing a *Samyutta Nikāya* exchange where a bhikkhu asks how the Dhamma is apparent here and now, the Buddha replies that when a thought of anger or a desire for recognition arises, one simply knows it has arisen. The worldly reaction is self-beratement ("I shouldn't feel this way"); the Dhamma reaction is recognition ("Wanting recognition is like this").
 
-### 5. The Parable of the Dog-Duty Ascetic (*Kukkuravatīya Sutta*)
+### 5. The Parable of the Dog-Duty Ascetic (*Kukkuravatika Sutta*, MN 57)
 To caution against extreme self-punishment and the dangerous misconception that one must "wear out all kamma" through self-torture, Ajahn Ñāṇiko shares the famous Pāli canon story of Seniya, the dog-duty ascetic, and his friend, the ox-duty ascetic:
 * Seniya practiced living, eating, and sleeping like a dog on all fours out of a misinterpretation of past-life karma.
 * When brought before the Buddha, he repeatedly asked where his extreme asceticism would lead. 
@@ -103,7 +104,7 @@ To caution against extreme self-punishment and the dangerous misconception that 
 * **The Lesson:** Do not torture yourself under the illusion of "burning off karma." Drop extreme self-punishment and apply compassionate awareness.
 
 ### 6. The Liberating Practice of "Not Sure" (*Aniccatā*)
-Ajahn Ñāṇiko introduces the Thai Forest contemplative tool of *maiแน่ใจ* (*maiแน่*, "not sure"), which is the internal application of *aniccata* (impermanence). 
+Ajahn Ñāṇiko introduces the Thai Forest contemplative tool of *mai nae* (*ไม่แน่*, "not sure"), which is the internal application of *aniccatā* (impermanence). 
 When the mind spirals into catastrophic predictions ("Nobody likes me," "The world is ending," "AI will destroy everything"), applying **"Not sure"** punctures the rigid assumptions of the ego. It brings awareness back to what can actually be known in the immediate present: *The feeling is like this right now; the mind is like this right now.*
 
 ---
@@ -135,7 +136,7 @@ When the mind spirals into catastrophic predictions ("Nobody likes me," "The wor
 3. **[06:33]** *"What we call Buddho or the inner knowing, the unconditioned knowing, or what we would call the deathless, the deathless awareness, the deathless knowing, which is the Buddha, then we might try to objectify that... The knowing is just the knowing. It's known only by its function, which is to know."*
 4. **[08:02]** *"If I put my hand in a fire and it's burning me and it's horrible pain, I don't need to say, wait a minute, I need to consult the instruction manual about what do I do when I put my hand in a fire... The hand automatically retracts from the fire because it's so painful."*
 5. **[15:12]** *"The Buddha says, when a thought of anger arises, one knows a thought of anger as arisen. That is how the Dhamma is apparent here and now."*
-6. **[17:58]** *"The Dharma reaction would be, oh, wanting praise is like this. It's a natural thing. It's normal. It's natural. It's okay."*
+6. **[17:58]** *"The Dhamma reaction would be, oh, wanting praise is like this. It's a natural thing. It's normal. It's natural. It's okay."*
 7. **[26:30]** *"Nobody likes me. Not sure. Maybe somebody likes you. Oh, everybody loves that person. Not sure. Maybe there's somebody who doesn't. The end of the world is coming. Not sure. AI is going to destroy everything. Not sure. We're going to apply not sure to everything."*
 
 ---
@@ -147,7 +148,7 @@ When the mind spirals into catastrophic predictions ("Nobody likes me," "The wor
 - [[Pali to English Dictionary#Sīla|Sīla / Virtue]]
 - [[Pali to English Dictionary#Anicca|Anicca / Impermanence]]
 - [[Pali to English Dictionary#Sandiṭṭhiko|Sandiṭṭhiko / Apparent Here and Now]]
-- [[Pali to English Dictionary#Kukkuravatīya Sutta|Kukkuravatīya Sutta / Dog-Duty Ascetic]]
+- [[Pali to English Dictionary#Kukkuravatika Sutta|Kukkuravatika Sutta / Dog-Duty Ascetic]]
 - [[00 - Index - 2026 Abhayagiri Thanksgiving Monastic Retreat]]
 
 ---

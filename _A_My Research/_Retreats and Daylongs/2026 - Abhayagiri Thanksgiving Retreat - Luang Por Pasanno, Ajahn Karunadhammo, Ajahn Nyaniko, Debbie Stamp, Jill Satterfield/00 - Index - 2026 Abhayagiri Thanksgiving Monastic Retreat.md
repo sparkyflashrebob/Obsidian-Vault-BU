@@ -60,23 +60,23 @@ Each full day of the retreat followed the traditional Ajahn Chah monastic schedu
 | **03** | 2026-11-22 | Day 2 Afternoon Q&A | Ajahn Karuṇādhammo | `—` | [[2026 - Abhayagiri Thanksgiving Retreat - Day 2 Q+A - Ajahn Karunadhammo\|Day 2 Afternoon Q&A ↗]] |
 | **04** | 2026-11-22 | Day 2 Evening | Ajahn Ñāṇiko | `—` | [[2026 - Abhayagiri Thanksgiving Retreat - Day 2 Evening - Ajahn Nyaniko\|Day 2 Evening ↗]] |
 | **05** | 2026-11-23 | Day 3 Morning | Luang Por Pasanno | `40:14` | [[2026 - Abhayagiri Thanksgiving Retreat - Day 3 Morning - Luang Por Pasanno\|Day 3 Morning ↗]] |
-| **06** | 2026-11-23 | Day 3 Afternoon Q&A | Ajahn Ñāṇiko | `—` | [[2026 - Abhayagiri Thanksgiving Retreat - Day 3 Q+A - Ajahn Nyaniko\|Day 3 Afternoon Q&A ↗]] |
-| **07** | 2026-11-23 | Day 3 Evening | Upasikā Debbie Stamp | `—` | [[2026 - Abhayagiri Thanksgiving Retreat - Day 3 Evening - Debbie Stamp\|Day 3 Evening ↗]] |
+| **06** | 2026-11-23 | Day 3 Afternoon Q&A | Ajahn Ñāṇiko | `40:38` | [[2026 - Abhayagiri Thanksgiving Retreat - Day 3 Q+A - Ajahn Nyaniko\|Day 3 Afternoon Q&A ↗]] |
+| **07** | 2026-11-23 | Day 3 Evening | Upasikā Debbie Stamp | `30:52` | [[2026 - Abhayagiri Thanksgiving Retreat - Day 3 Evening - Debbie Stamp\|Day 3 Evening ↗]] |
 | **08** | 2026-11-24 | Day 4 Morning | Luang Por Pasanno | `37:35` | [[2026 - Abhayagiri Thanksgiving Retreat - Day 4 Morning - Luang Por Pasanno\|Day 4 Morning ↗]] |
-| **09** | 2026-11-24 | Day 4 Afternoon Q&A | Luang Por Pasanno | `—` | [[2026 - Abhayagiri Thanksgiving Retreat - Day 4 Q+A - Luang Por Pasanno\|Day 4 Afternoon Q&A ↗]] |
-| **10** | 2026-11-24 | Day 4 Evening | Jill Satterfield | `—` | [[2026 - Abhayagiri Thanksgiving Retreat - Day 4 Evening - Jill Satterfield\|Day 4 Evening ↗]] |
+| **09** | 2026-11-24 | Day 4 Afternoon Q&A | Luang Por Pasanno | `35:28` | [[2026 - Abhayagiri Thanksgiving Retreat - Day 4 Q+A - Luang Por Pasanno\|Day 4 Afternoon Q&A ↗]] |
+| **10** | 2026-11-24 | Day 4 Evening | Jill Satterfield | `46:15` | [[2026 - Abhayagiri Thanksgiving Retreat - Day 4 Evening - Jill Satterfield\|Day 4 Evening ↗]] |
 | **11** | 2026-11-25 | Day 5 Morning | Upasikā Debbie Stamp | `34:40` | [[2026 - Abhayagiri Thanksgiving Retreat - Day 5 Morning - Debbie Stamp\|Day 5 Morning ↗]] |
 | **12** | 2026-11-25 | Day 5 Afternoon Q&A | Upasikā Debbie Stamp & Jill Satterfield | `—` | [[2026 - Abhayagiri Thanksgiving Retreat - Day 5 Q+A - Debbie Stamp and Jill Satterfield\|Day 5 Afternoon Q&A ↗]] |
 | **13** | 2026-11-25 | Day 5 Evening | Ajahn Karuṇādhammo | `47:40` | [[2026 - Abhayagiri Thanksgiving Retreat - Day 5 Evening - Ajahn Karunadhammo\|Day 5 Evening ↗]] |
-| **14** | 2026-11-26 | Day 6 Morning (Thanksgiving) | Jill Satterfield | `—` | [[2026 - Abhayagiri Thanksgiving Retreat - Day 6 Morning - Jill Satterfield\|Day 6 Morning (Thanksgiving) ↗]] |
-| **15** | 2026-11-26 | Day 6 Afternoon Q&A (Thanksgiving) | Ajahn Ñāṇiko | `45:55` | [[2026 - Abhayagiri Thanksgiving Retreat - Day 6 Q+A - Ajahn Nyaniko\|Day 6 Afternoon Q&A (Thanksgiving) ↗]] |
+| **14** | 2026-11-26 | Day 6 Morning (Thanksgiving) | Jill Satterfield | `33:47` | [[2026 - Abhayagiri Thanksgiving Retreat - Day 6 Morning - Jill Satterfield\|Day 6 Morning (Thanksgiving) ↗]] |
+| **15** | 2026-11-26 | Day 6 Afternoon Q&A (Thanksgiving) | Ajahn Ñāṇiko | `—` | [[2026 - Abhayagiri Thanksgiving Retreat - Day 6 Q+A - Ajahn Nyaniko\|Day 6 Afternoon Q&A (Thanksgiving) ↗]] |
 | **16** | 2026-11-26 | Day 6 Evening (Thanksgiving) | Luang Por Pasanno | `28:22` | [[2026 - Abhayagiri Thanksgiving Retreat - Day 6 Evening - Luang Por Pasanno\|Day 6 Evening (Thanksgiving) ↗]] |
 | **17** | 2026-11-27 | Day 7 Morning | Ajahn Karuṇādhammo | `40:52` | [[2026 - Abhayagiri Thanksgiving Retreat - Day 7 Morning - Ajahn Karunadhammo\|Day 7 Morning ↗]] |
 
 ---
 
 ## ❓ Master Q&A Index
-* [[00 - Q&A Index - 2026 Abhayagiri Thanksgiving Monastic Retreat|Master Q&A Index & Question Catalog (44 Questions across 5 Sessions) ↗]]
+* [[00 - Q&A Index - 2026 Abhayagiri Thanksgiving Monastic Retreat|Master Q&A Index & Question Catalog (85 Questions across 5 Sessions) ↗]]
 
 ---
 

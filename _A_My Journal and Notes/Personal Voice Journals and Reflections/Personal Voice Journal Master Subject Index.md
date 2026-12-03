@@ -16,9 +16,8 @@ Welcome to the master thematic index for Andy's ongoing **Personal Voice Journal
 
 ---
 
-## 📜 Precursor Typed Journal Archive (2021–2023) & Early Standalone Reflections
-Prior to the systematic voice recording archive, Andy documented personal practice, recovery insights, and workplace stress reflections in typed journal notes and standalone early voice recordings:
-* **[[Personal Voice Journal 2020-05-17 - Sticking To It.md|2020-05-17 — Sticking To It]]**: Early 9-minute pandemic reflection on practice momentum, misapplied non-dual teachings, human vs. animal realms, spiritual gatherings, and carrying the message.
+## 📜 Precursor Typed Journal Archive (2021–2023)
+Prior to the systematic voice recording archive, Andy documented personal practice, recovery insights, and workplace stress reflections in typed journal notes:
 * **[[Legacy Typed Journals Master Index (2021-2023).md|Legacy Typed Journals Master Index (2021–2023)]]**: **30 verified typed personal entries** spanning Point Reyes surf meditations, Bayside teaching reflections, work incidents, *Sakkāya-diṭṭhi*, and early book disclaimers.
 
 ---

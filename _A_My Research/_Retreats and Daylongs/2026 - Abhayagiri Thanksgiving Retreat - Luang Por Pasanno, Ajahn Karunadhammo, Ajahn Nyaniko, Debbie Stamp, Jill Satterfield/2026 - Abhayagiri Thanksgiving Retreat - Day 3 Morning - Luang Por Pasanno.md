@@ -11,7 +11,8 @@ status: completed
 transcription_engine: "faster-whisper (base.en)"
 transcription_quality: verbatim-complete
 sutta_references:
-  - ānāpānasati sutta
+  - "MN 118 Ānāpānasati Sutta"
+  - "SN 54.1 Ekadhamma Sutta"
 tags:
   - luang-por-pasanno
   - abhayagiri
@@ -43,7 +44,8 @@ tags:
 | **Speaker** | Luang Por Pasanno |
 | **Retreat** | Abhayagiri Thanksgiving Monastic Retreat 2026 (Nov 21–29, 2026) |
 | **Venue** | Applegate Jesuit Retreat Center, Applegate, CA |
-| **Recording Date** | November 23, 2026 |
+| **Actual Retreat Date** | November 23, 2026 (Day 3 Morning) |
+| **Recorded File Date** | November 24, 2026 |
 | **File Name** | `2026-11-24 Day 3 - Morning Dhamma Talk.mp3` |
 | **Archival Path** | `D:\Buddhist - Indigenous and Spiritual - Psychology of Mind\0.1.6 Retreats\Abhayagiri Thanksgiving Monastic Retreat 2026\2026-11-24 Day 3 - Morning Dhamma Talk.mp3` |
 | **File Size** | 55.28 MB (57,961,613 bytes) |
@@ -86,7 +88,7 @@ When observing the breath:
 Moving into the subsequent steps of the *Ānāpānasati Sutta*:
 * **Experiencing the Whole Body (*sabbakāya-paṭisaṁvedī*):** The verb *paṭisaṁvedī* involves feeling fully (*paṭi-* and *sam-* as amplifiers). Awareness roams through and pervades the entire physical form—face, neck, shoulders, chest, torso, legs, and feet.
 * **Training and Repetition:** Unlike the first two steps (*pajānāti*), the later steps use *sikkhati* (to train, to learn). In the oral tradition of the Buddha and Ajahn Chah, learning occurred through repetition and active engagement (*sikkhati*) rather than book study. Repetition anchors teachings in memory and transforms the heart.
-* **Calming Bodily Formations (*kāya-sasaṅkhāra-paṭisaṁvetti*):** The breath is the primary bodily formation (*kāya-sankhāra*) that keeps the physical organism alive. By learning to calm and soothe the breath, the practitioner calms the physical conditioner, directly quelling the constant restlessness (*saṁsāra*) of the human mind.
+* **Calming Bodily Formations (*passambhayaṁ kāya-saṅkhāraṁ*):** The breath is the primary bodily formation (*kāya-saṅkhāra*) that keeps the physical organism alive. By learning to calm and soothe the breath, the practitioner calms the physical conditioner, directly quelling the constant restlessness (*saṁsāra*) of the human mind.
 
 ### 4. Overcoming Hindrances with Jhāna Factors
 When mental hindrances arise (sensual desire, ill will, sloth/torpor, restlessness/worry, doubt), Luang Por recommends employing the five constituent factors of the first *jhāna* as active countermeasures:
@@ -107,14 +109,14 @@ Language in the Dhamma points to experience; the ultimate test of any practice i
 | **Grounding** | *Kāyagatāsati* / *Parimukhaṁ Sati* | Bringing awareness down from conceptual thought into the body; placing mindfulness to the fore. | Overcomes head-driven proliferation (*papañca*). |
 | **Breath Observation** | *Ānāpānasati* (*Pajānāti*) | Clearly knowing long and short breaths without forcing or rigid tension. | Settles mental agitation into a natural rhythm. |
 | **Embodied Awareness** | *Sabbakāya-paṭisaṁvedī* | Fully feeling (*paṭisaṁvedī*) the entire physical body breathing in and out. | Cultivates integrated, embodied presence. |
-| **Calming Formations** | *Kāya-sankhāra* | Tranquilizing and soothing the breath as the primary life conditioner. | Quiets the wandering tendencies of *saṁsāra*. |
+| **Calming Formations** | *Kāya-saṅkhāra* | Tranquilizing and soothing the breath as the primary life conditioner. | Quiets the wandering tendencies of *saṁsāra*. |
 | **Jhāna Factors** | *Vitakka*, *Vicāra*, *Pīti*, *Sukha*, *Ekaggatā* | Proactively applying directed thought, evaluation, joy, happiness, and unification. | Overcomes the five mental hindrances. |
 
 ---
 
 ## 5. Stories & Anecdotes Offered
 * **The Racehorse Zippy Chippy:** Luang Por shared a news article about a famous racehorse named *Zippy Chippy* who lost all 100 of his races despite having a prestigious pedigree (including Northern Dancer, the first Canadian-bred horse to win the Kentucky Derby). Despite never winning, the horse received a massive funeral and was deeply beloved. Luang Por used this to illustrate how human beings measure success in idiosyncratic ways, whereas in practice, the true value lies simply in showing up and training.
-* **Neuroscience Conference in Thailand:** Luang Por recalled being invited to give meditation instruction to an international conference of neuroscientists and neurologists in Thailand. During the conference, discussions arose regarding how medical science defines the boundary between life and death. While brain activity can sometimes flat-line and return, the neurologists noted that the breath remains the most reliable, ancient biological boundary marker for life—underscoring why the Buddha focused so heavily on the breath (*kāya-sankhāra*).
+* **Neuroscience Conference in Thailand:** Luang Por recalled being invited to give meditation instruction to an international conference of neuroscientists and neurologists in Thailand. During the conference, discussions arose regarding how medical science defines the boundary between life and death. While brain activity can sometimes flat-line and return, the neurologists noted that the breath remains the most reliable, ancient biological boundary marker for life—underscoring why the Buddha focused so heavily on the breath (*kāya-saṅkhāra*).
 * **Scholarly Discussions on Pali Terminology:** Mentioning recent travels to Tisarana Buddhist Monastery with Ajahn Ñāṇiko, Luang Por discussed translating *ekaggatā* as "oneness" or "unification" rather than strict "one-pointedness." They consulted Venerable Amrasuriya (an Indian-born Pali and Sanskrit scholar and former Brahman priest), who confirmed that the Pali language is flexible and designed primarily to point toward direct experiential realization rather than rigid dogmatic definitions.
 
 ---
@@ -127,7 +129,7 @@ Language in the Dhamma points to experience; the ultimate test of any practice i
 4. **[12:48]** *"Just being able to settle into that rhythm of the breath... and to know it clearly, discern it clearly. There's a sharpness of mind that inevitably arises because of that, to attend to the breath. But embodying it, it's like an embodied breath... your whole body is breathing."*
 5. **[17:45]** *"Ajahn Chah used to complain about his memory failing, but... after, you know, even as a senior monk, senior teacher, he could still quote scripture, he could still quote stories... because it was all learned through this repetition. And it sticks in the mind."*
 6. **[20:24]** *"The body is always here. The body is always in the present moment, our mind, no guarantees. But body is always in the present moment. And just being able to make sure we plug in."*
-7. **[37:17]** *"That's the whole point of language is to point to an experience... You can point the mind one point so that it's so cheerful and tight and rigid... Whereas a mind of awareness that is maybe a broader point that includes, that's not shaken by anything, it's not moved by anything."*
+7. **[37:17]** *"That's the whole point of language is to point to an experience... Whereas a mind of awareness that is maybe a broader point that includes, that's not shaken by anything, it's not moved by anything."*
 
 ---
 
@@ -135,7 +137,7 @@ Language in the Dhamma points to experience; the ultimate test of any practice i
 * [[Pali to English Dictionary#ānāpānasati]] — Mindfulness of breathing as taught in the [[00 - Index - 2026 Abhayagiri Thanksgiving Monastic Retreat]].
 * [[Pali to English Dictionary#pajānāti]] — Clear knowing and discernment.
 * [[Pali to English Dictionary#sabbakāya-paṭisaṁvedī]] — Experiencing the entire body in meditation.
-* [[Pali to English Dictionary#kāya-sankhāra]] — Bodily formations / the breath as life conditioner.
+* [[Pali to English Dictionary#kāya-saṅkhāra|Kāya-saṅkhāra]] — Bodily formations / the breath as life conditioner.
 * [[Pali to English Dictionary#jhāna factors]] — Vitakka, vicāra, pīti, sukha, and ekaggatā as antidotes to the five hindrances (*nīvaraṇa*).
 * [[Abhayagiri Monastic Tradition]] — Teaching style of Luang Por Pasanno emphasizing pragmatic, embodied practice over rigid conceptualism.
 

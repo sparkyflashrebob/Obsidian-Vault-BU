@@ -1,8 +1,8 @@
 ---
-title: "Day 5 Morning — Morning Dhamma Talk & Reflections"
+title: "Day 5 Morning — Uncertainty, Forgiveness & Sweeping the Leaves in Front of Your Broom"
 speaker: "Upasikā Debbie Stamp"
 retreat: "Abhayagiri Thanksgiving Monastic Retreat 2026"
-date: 2026-11-26
+date: 2026-11-25
 recorded_file_date: 2026-11-26
 venue: "Applegate Jesuit Retreat Center, Applegate, CA"
 collection: "Abhayagiri Monastic Retreats"
@@ -10,44 +10,48 @@ type: dharma-talk-report
 status: completed
 transcription_engine: "faster-whisper (base.en)"
 transcription_quality: verbatim-complete
-sutta_references: []
+sutta_references:
+  - anicca-uncertainty
+  - metta-karaniya
 tags:
+  - abhayagiri
   - debbie-stamp
-  - applegate-retreat-2026
-  - forgiveness
-  - heart-opening
   - uncertainty
   - anicca
-  - sweeping-leaves-metaphor
+  - forgiveness
+  - metta
+  - sharing-of-merit
+  - caregiving
   - family-dynamics
-  - body-awareness
-  - sharing-merits
-  - kalyanamitta
   - thai-forest-tradition
+  - applegate-retreat-2026
 ---
 
-# Day 5 Morning — Morning Dhamma Talk & Reflections
-*Speaker: Upasikā Debbie Stamp*
+# Day 5 Morning — Uncertainty, Forgiveness & Sweeping the Leaves in Front of Your Broom
+*Abhayagiri Thanksgiving Monastic Retreat 2026 — Applegate Jesuit Retreat Center, Applegate, CA*
 
 > [!INFO] Discourse Overview
-> Upasikā Debbie Stamp offers a deeply personal, gentle morning reflection on Day 5 of the Abhayagiri Thanksgiving Monastic Retreat. Drawing from decades of practice within the Thai Forest tradition (including her time at Amaravati and Abhayagiri, and caring for her aging father and family), she explores the inevitability of uncertainty (*anicca*), the transformative power of self-forgiveness and forgiveness of others, the danger of shutting the heart, and the vital practice of keeping the heart soft through the sharing of blessings (*pattāpattana*). She concludes with the famous teaching shared at Wat Pa Pong: "Just sweep the leaves in front of your broom."
+> Upasikā Debbie Stamp reflects on the mid-retreat "sweet spot" between beginning and end, using an exploding cup during morning meditation and memories of the Loma Prieta earthquake to illustrate how quickly we forget life's fundamental uncertainty (*anicca*). Drawing on deeply personal stories—a guilt-laden memory of her great-aunt at Amaravati Monastery, five years of caring for her aging father alongside six siblings, and a debilitating back injury during a winter retreat at Abhayagiri—she highlights three practical pillars for keeping the heart open: self-forgiveness and forgiving the actor (not the action), daily *puñña* (sharing of blessings/merits), and the Wat Pah Nanachat maxim to "just sweep the leaves in front of your broom."
 
 ---
 
 ## 1. Source & Technical Media Metadata
 
-| Field (Obsidian Metadata) | Value (Session Detail) |
+| Field | Value |
 | :--- | :--- |
-| **Title / Session** | Day 5 Morning — Morning Dhamma Talk & Reflections |
+| **Title/Session** | Day 5 Morning — Uncertainty, Forgiveness & Sweeping the Leaves in Front of Your Broom |
 | **Speaker(s)** | Upasikā Debbie Stamp |
-| **Actual Retreat Date** | November 26, 2026 |
+| **Actual Retreat Date** | November 25, 2026 |
 | **Venue** | Applegate Jesuit Retreat Center, Applegate, CA |
 | **Retreat** | Abhayagiri Thanksgiving Monastic Retreat 2026 (Nov 21–29, 2026) |
 | **Source Audio File** | `2026-11-26 Day 5 - Morning Dhamma Talk.mp3` |
 | **Archival Path** | `D:\Buddhist - Indigenous and Spiritual - Psychology of Mind\0.1.6 Retreats\Abhayagiri Thanksgiving Monastic Retreat 2026\2026-11-26 Day 5 - Morning Dhamma Talk.mp3` |
 | **File Size** | 47.62 MB (49,936,796 bytes) |
 | **Duration** | 34:40 (2080.63 seconds) |
-| **Audio Bitrate / Specs** | 192 kbps, 44100 Hz, Mono, MP3 |
+| **Audio Bitrate** | 192 kbps |
+| **Sample Rate** | 44100 Hz |
+| **Channels** | 1 (Mono) |
+| **Format / Codec** | MP3 |
 | **Recording Engineer** | Ajahn Kai (Phra Chalermpol Chandadhammo) |
 | **Transcription Engine** | faster-whisper (base.en, int8, Silero VAD) |
 
@@ -55,98 +59,81 @@ tags:
 
 ## 2. Structured Contextual Metadata
 
-| Context Category | Description |
+| Field | Value |
 | :--- | :--- |
 | **Location** | Applegate Jesuit Retreat Center, Applegate, California |
-| **Canonical Setting** | Informal monastic retreat setting (Thai Forest tradition lineage teaching) |
-| **Circumstances** | Morning session on Day 5 of the Thanksgiving Retreat; preceded by guided breath/body meditation with Jill Satterfield; morning disruptions (a tea cup exploding spontaneously due to pressure) setting the stage for teachings on uncertainty. |
-| **People Involved** | Upasikā Debbie Stamp (Speaker), Ajahn Kai (Recording Engineer), Jill Satterfield, Luang Por Pasanno, Ajahn Karuṇādhammo, Ajahn Ñāṇiko, Sister Kavesi, Anāgārika Tristan, Debbie's family members and late father. |
-| **Theme of the Dharma Talk** | Navigating uncertainty (*anicca*), the courage to keep the heart open, the healing power of forgiveness, family dynamics, and the practice of sweeping the leaves right in front of you. |
-| **Condensed Version of the Teachings** | We spend our lives seeking comfort, routine, and control, only to be jolted awake by unexpected disruptions—from exploding tea cups to earthquakes and aging parents. Instead of hardening our hearts against vulnerability, the practice invites us to lean into uncertainty, cultivate radical self-forgiveness and forgiveness of others, share merits daily to keep the heart soft, and deal simply with whatever is directly in front of us: *"Just sweep the leaves in front of your broom."* |
+| **Canonical Setting** | Thai Forest Monastic Practice Reflections — *Anicca* (Impermanence/Uncertainty), *Mettā*, *Puññānumodanā* (Sharing of Merit), and *Khanti* |
+| **Circumstances** | Day 5 morning talk at the midpoint of the nine-day Thanksgiving retreat, building directly on Jill Satterfield's somatic talk the previous evening |
+| **People Involved** | Upasikā Debbie Stamp (Speaker), Ajahn Kai (Recording Engineer), Jill Satterfield (mentioned), Luang Por Pasanno (mentioned), Ajahn Karuṇādhammo (mentioned), Ajahn Ñāṇiko (mentioned), Stephen Levine (quoted) |
+| **Theme of the Dharma Talk** | Embracing uncertainty, practicing forgiveness to soften and unburden the heart, sharing merit as a daily *mettā* foundation, and meeting life's unexpected challenges one step at a time |
+| **Condensed Version of the Teachings** | Even when meditation feels settled, life's conditions remain outside our control; we forget that "the cup is already broken." To keep the heart open amidst unexpected disruptions, family friction, aging, and grief, practitioners can rely on three accessible tools: forgiving oneself and others ("forgiving the actor, not the actions"), cultivating daily gratitude and sharing of blessings before *pūjā*, and staying present with the task immediately at hand—just sweeping the leaves in front of one's broom. |
 
 ---
 
 ## 3. Expanded Version of the Teachings
 
-### 3.1. Encountering Uncertainty and the Illusion of Control
-Debbie opens with a common human tendency: when meditation feels settled and life runs smoothly, we mistakenly believe we have secured stability. Yet a simple event—such as a tea cup exploding on its own from pressure during morning meditation—shatters this illusion. Reflecting on her experience during the Loma Prieta earthquake, she notes how quickly humans return to routine habits after catastrophic reminders of impermanence (*anicca*). 
-- **The Core Insight:** We can set up favorable conditions, but we ultimately have zero control over them. Acknowledging that "that beautiful cup is already broken" prevents us from collapsing into despair when minor or major disruptions occur.
-- **The Red Flag of Complacency:** When the mind thinks it is finally "on track," it serves as a subtle warning sign to pay closer attention, as unpredictability is always around the corner.
+### 1. The Illusion of Control & "The Cup Is Already Broken"
+Debbie begins by noting how settled she felt waking up after Jill Satterfield's embodied breath talk—only to have a cup spontaneously explode during morning meditation from built-up pressure. This small shock points to a universal human habit: we set up routines and convince ourselves we are in control, forgetting that we can arrange conditions but never dictate outcomes. Recalling the 1989 Loma Prieta earthquake on the Peninsula, she observes how people felt profound powerlessness and clarity in the moment, yet returned to their habitual routines the very next morning.
 
-### 3.2. The Transformative Power of Forgiveness
-Recalling an early retreat at Amaravati Monastery around the anniversary of her great aunt's passing, Debbie describes unearthing a hidden burden of guilt. She had made a parting promise to return the next morning before her aunt died, but left early out of fear and discomfort around death. 
-- **Internal Dialogue:** Walking the monastery's fields for hours, caught between a harsh inner critic ("You shouldn't have made a promise you couldn't keep") and an understanding voice ("You didn't mean to deceive; you were acting out of fear"), a spontaneous inner voice emerged: *"Debbie, I forgive you."*
-- **Stephen Levine's Counsel:** Citing the grief worker Stephen Levine, Debbie reminds listeners that forgiveness is not about condoning harmful actions, but about **forgiving the actor** to allow the heart to soften and open. 
-- **The Mirror of Metta:** Practices like *mettā* (loving-kindness) and forgiveness do not merely target others; they primarily serve as tools to develop, open, and soften our own hearts.
+### 2. The Liberating Power of Forgiveness
+Turning to skillful means, Debbie shares an early *mettā* retreat at Amaravati Buddhist Monastery in England that coincided with the anniversary of her great-aunt's death from throat cancer. As her heart opened on retreat, hidden guilt surfaced over a white lie she had told as a young person—promising to return the next morning when she knew she was leaving town. Walking round and round the field at Amaravati, an inner judge and defender argued until a quiet voice simply said, *"Debbie, I forgive you."* The immediate calm revealed how much hidden weight we carry. Quoting death-and-dying teacher Stephen Levine, she distinguishes between **forgiving the actor and forgiving the actions**: forgiveness does not condone harm, but frees and softens our own heart so it does not shut down.
 
-### 3.3. Family Dynamics, Boundaries, and Open-Hearted Communication
-Caring for her father in his final years and interacting with her six siblings during the COVID-19 pandemic brought complex family conditioning to the surface. 
-- **The Phone Call at 2:00 AM:** A frantic call from a sibling overwhelmed by a broken doorbell system and fear of living alone in a large house revealed deep-seated anxieties. 
-- **Skillful Resolution:** Rather than reacting with judgment or frustration over differing temperaments, Debbie recognized the sibling's underlying fear. Returning home, she approached the sibling from an open-hearted space, expressing deep gratitude for their initial sacrifice while offering a clear, compassionate boundary ("I think you've done enough... go home and be with your partner"). Because the communication carried no hidden resentment, it was received immediately and healed lingering family friction.
+### 3. Keeping the Heart Open Amidst Caregiving & Family Dynamics
+Reflecting on five years of caring for her aging father alongside six siblings during the turbulence of COVID-19, Debbie describes how keeping a raw, open heart allows us to notice emotions arising and let them fade before acting. When a fearful, overwhelmed sibling called at 2:00 a.m. over a beeping Ring doorbell, Debbie recognized the underlying anxiety beneath the sibling's controlling behavior. Because she waited until her own mind was clear and free of judgment, she was able to express genuine gratitude and gently relieve that sibling of duties—leading to noticeable healing in both of them.
 
-### 3.4. The Metaphor of the Sweeping Leaves (Wat Pa Pong Anecdote)
-Sharing a classic story from Wat Pa Pong in Thailand, Debbie recounts a layman and an anāgārika sweeping leaves amidst a constant cascade of falling foliage.
-- **The Layman's Lament:** *"Oh my gosh, there's so many leaves. How are we ever going to sweep them all?"*
-- **The Anāgārika's Reply:** *"Just sweep the ones in front of your broom."*
-- **Application:** This simple instruction is a profound anchor for daily practice. We do not need to manufacture things to worry about; life will supply plenty of leaves. Our sole task is to apply the Dhamma tools to the immediate moment—the "leaves" right in front of our broom.
+### 4. Sweeping the Leaves in Front of Your Broom
+Sharing a classic story from Wat Pah Nanachat, where a layman despaired at the endless falling leaves in Thailand and an *anāgārika* advised, *"Just sweep the ones in front of your broom,"* Debbie applies this to daily practice. Some leaves are wet and stick to the ground, requiring patience, yet we never need to manufacture problems—the leaves will arrive on their own.
 
-### 3.5. Cultivating Softness Through Sharing Merits (*Pattāpattana*)
-To guard against the heart hardening amidst rawness, grief, or aging, Debbie shares her daily devotional practice:
-1. **Gratitude to the Buddha:** For understanding that human beings could grasp subtle teachings, and for choosing to teach.
-2. **Gratitude to Teachers & Kalyāṇamittatā:** Recognizing the patience and generosity of spiritual friends and mentors.
-3. **Gratitude to Parents & Family:** Honoring the solid foundation laid by her parents and learning from sibling relationships.
-4. **Sharing the Merits (*Puñña*):** Intentionally sharing the fruits of her practice and wholesome intentions with her parents, deceased brother, family members, and individuals currently suffering from illness, gradually expanding outward like *mettā*.
+### 5. Sharing of Blessings as a Daily Heart-Opening Practice
+To guard against the heart closing in the face of aging, illness, and impending separation, Debbie describes her daily morning practice before *pūjā*: bowing in gratitude to the Buddha, to her teachers and *kalyāṇamitta* (spiritual friends), to her parents, her late brother, her family, and anyone currently facing illness, intentionally sharing any merit or steadiness of practice with them. Like *mettā*, sharing blessings acts as a mirror that softens and expands the practitioner's own heart.
 
-### 3.6. Bodily Vulnerability and the Wisdom of Pain
-Recalling a debilitating back injury during a winter retreat at Abhayagiri—where severe leg pain initially misdiagnosed as knee trouble forced her to spend weeks lying flat on her stomach—Debbie reflects on how physical vulnerability shatters the ego's illusion of infallibility.
-- **The Hidden Goldmine:** Physical pain and limitations forced her to develop genuine bodily awareness rather than relying on past athletic habits. The very obstacles we feel we cannot face often become our most profound teachers.
+### 6. Learning from Physical Vulnerability
+Finally, Debbie recounts a winter retreat at Abhayagiri about ten years earlier when severe knee pain turned out to be a back injury, confining her to lying on her stomach for the second half of the retreat. What seemed like a setback became "the pot of gold at the end of a dark rainbow," exposing how little genuine body awareness she actually had despite her athletic background, and teaching her humility and patience.
 
 ---
 
 ## 4. Topic Breakdown & Supporting Practices
 
-| Thematic Area | Dhamma Principle / Psychological Insight | Practical Application in Daily Life |
+| Practice / Topic | Canonical / Lineage Basis | Practical Application |
 | :--- | :--- | :--- |
-| **Uncertainty (*Anicca*)** | Recognizing the total lack of control over external conditions. | Pausing when life disrupts routines; treating disruptions as reminders of impermanence rather than personal insults. |
-| **Forgiveness** | Relieving hidden burdens of guilt and resentment. | Allowing the inner dialogue to soften; forgiving the actor (self or others) to prevent the heart from closing. |
-| **Family Systems** | Transcending personal ego (*me and mine*) in relational conflict. | Pausing until emotional agitation settles; communicating from shared vulnerability and gratitude rather than judgment. |
-| **Present-Moment Focus** | The Wat Pa Pong leaf-sweeping metaphor. | Dropping overwhelming mental projections about the future; addressing only what is directly in front of you. |
-| **Heart Softening** | Daily sharing of blessings (*pattāpattana*). | Bowing at the shrine daily to express gratitude to teachers, parents, and the sick, extending merit outward. |
-| **Physical Pain & Aging** | Working mindfully with bodily breakdown and limitations. | Cultivating genuine body awareness; treating physical debility as a teacher rather than an enemy. |
+| **Contemplating Uncertainty (*Anicca*)** | Three Characteristics (*Tilakkhaṇa*) | Remembering that conditions are never under our control; noticing the "little red flag" when we grow complacent in comfort. |
+| **Forgiveness (*Khamāpana*)** | *Mettā* & *Karuṇā* | Forgiving oneself and others ("forgiving the actor, not the actions") to release buried guilt and soften the heart. |
+| **Skillful Speech in Family Conflict** | Right Speech (*Sammā-Vācā*) | Waiting for emotional turbulence to settle so difficult conversations come from clarity and gratitude rather than "me and mine." |
+| **Sweeping the Leaves in Front of You** | Wat Pah Nanachat / Thai Forest | Focusing on the immediate condition at hand without projecting ten years ahead or creating extra agitation. |
+| **Sharing of Merit (*Puññānumodanā*)** | Morning/Evening *Pūjā* Chanting | Bowing and offering wholesome merits sequentially to the Buddha, teachers, *kalyāṇamitta*, parents, family, and the sick. |
 
 ---
 
 ## 5. Stories & Anecdotes Offered
 
-1. **The Exploding Tea Cup:** On the morning of Day 5, Debbie's tea cup spontaneously exploded during meditation due to pressure buildup, serving as an immediate, visceral reminder of life's unpredictability.
-2. **The Loma Prieta Earthquake:** Recalling her presence on the peninsula during the major shaker, noting how quickly people forget profound lessons in impermanence once they return to routine habits the next day.
-3. **The Great Aunt's Death and Forgiveness:** A detailed personal account of carrying hidden guilt for decades over leaving her dying great aunt with a hollow promise to return in the morning, resolved through hours of walking meditation at Amaravati and a spontaneous inner voice saying, *"Debbie, I forgive you."*
-4. **The Sibling at 2:00 AM:** The story of a frantic late-night phone call from a fearful sibling struggling to reset a ring doorbell in a large house during COVID, leading to a compassionate, clear-eyed family boundary discussion that transformed their relationship.
-5. **The Wat Pa Pong Leaf Sweeping Tale:** The classic monastic anecdote of the layman overwhelmed by falling leaves and the anāgārika's timeless advice: *"Just sweep the ones in front of your broom."*
-6. **Luang Por Pasanno Moved by a Prison Documentary:** An early monastery memory of watching a VCR documentary about Vipassanā in prisons (*Doing Time, Doing Vipassanā*), where Luang Por Pasanno openly wept, modeling emotional tenderness and responsiveness for monastics.
-7. **The Abhayagiri Winter Retreat Back Injury:** Debbie's experience of debilitating back pain during a winter retreat that forced her to spend weeks lying on her stomach, listening to teachings remotely on an iPad, and discovering true bodily awareness.
+1. **The Exploding Cup & Loma Prieta Earthquake:** A cup bursting spontaneously during morning meditation reminds Debbie how fragile our sense of control is, echoing how survivors of the 1989 Loma Prieta earthquake briefly saw through worldly illusions before slipping right back into daily habits.
+2. **Amaravati Field & Her Great-Aunt:** During an early *mettā* retreat at Amaravati, Debbie walked the monastery field wrestling with long-buried guilt over promising to visit her dying great-aunt and not returning, until an inner realization of *"Debbie, I forgive you"* dissolved the tension into stillness.
+3. **The 2:00 a.m. Ring Doorbell & Caring for Her Father:** While helping her father remain safely at home with her siblings during COVID-19, a late-night phone call revealed a sibling's deep fear of being alone. Responding later from an unburdened, grateful heart transformed their family dynamic.
+4. **Sweeping Leaves at Wat Pah Nanachat:** When a lay visitor felt overwhelmed by the endless leaves falling in Thailand, the *anāgārika*'s simple counsel—*"Just sweep the ones in front of your broom"*—captured the essence of manageable, present-moment practice.
+5. **Luang Por Pasanno & *Doing Time, Doing Vipassana*:** Debbie recalls watching the prison meditation documentary on VCR in Abhayagiri's early days and seeing Luang Por Pasanno quietly wiping tears because he found it so moving—showing that an open heart feels deeply without collapsing.
+6. **Winter Retreat Back Injury at Abhayagiri:** Forced to spend half a winter retreat lying on her stomach doing cobra stretches after a sudden knee/back crisis, Debbie discovered a "pot of gold at the end of a dark rainbow" by confronting her lack of somatic awareness.
 
 ---
 
 ## 6. Notable Verbatim Quotes with Audio Timestamps
 
-1. **[00:53]** *"We forget that that beautiful cup is already broken. We forget that we can take care of things. We can plan our day, plan the things around us, and then the milk for our coffee is sour, or it could be any number of things..."*
-2. **[07:23]** *"Finally this voice just said, 'Debbie, I forgive you.' And it was real and my mind just went into this really place of calm. And I think that's the power. If anybody had told me about that, I would have been [skeptical], but I experienced it, the power of forgiveness."*
-3. **[08:29]** *"Stephen Levine used to remind people all the time that you're not forgiving actions necessarily. What you're doing is you're forgiving the actor, but you're not forgiving the actions. And in forgiving the actor... all it means is that you're allowing your heart to soften and open."*
-4. **[18:41]** *"The layman's comment was looking around and going, 'Oh my gosh, there's so many leaves. How are we going to ever sweep them all?' And the anāgārika said, 'Just sweep the ones in front of your broom.'"*
-5. **[24:55]** *"The Buddha doesn't really need it... my teachers maybe don't need it, but I need to share the merit. It's a really wholesome heart-opening practice. And I do it with that intention that I wanna keep my heart at least a little bit soft."*
-6. **[28:44]** *"Somebody comes in and says, 'Good morning,' and I say, 'What's so good about it?' And I don't even know why I'm saying that. So it's kind of like, this is just the human experience."*
-7. **[32:32]** *"And that's often the case too, is the things that we feel are, we can't deal with, we can't face. Those are the things that really teach us, that we can really learn from, that guide us, that help us to open up."*
+1. **[01:53]** *"We forget that that beautiful cup is already broken. We forget that we can take care of things, we can plan our day... and then the milk for our coffee is sour, or it could be any number of things."*
+2. **[07:31]** *"And finally this voice just said, 'Debbie, I forgive you.' And it was real, and my mind just went into this real place of calm."*
+3. **[08:04]** *"Stephen Levine... used to remind people all the time that you're not forgiving actions necessarily. What you're doing is you're forgiving the actor, but you're not forgiving the actions. And in forgiving the actor, all it means is that you're allowing your heart to soften and open."*
+4. **[18:43]** *"The layman's comment was looking around and going, 'Oh my gosh, there's so many leaves. How are we going to ever sweep them all?' And the anāgārika said, 'Just sweep the ones in front of your broom.'"*
+5. **[24:23]** *"The Buddha doesn't really need it, and many of my teachers maybe don't need it, but I need to share the merit. It's a really wholesome, heart-opening practice."*
+6. **[32:31]** *"It was kind of the pot of gold at the end of this dark rainbow. And that's often the case too: the things that we feel we can't deal with, we can't face—those are the things that really teach us, that guide us, that help us to open up."*
 
 ---
 
 ## 7. Doctrinal Concordance & Vault Cross-References
 
-- [[Pali to English Dictionary#Anicca|Anicca (Impermanence / Uncertainty)]]
-- [[Pali to English Dictionary#Puñña|Puñña (Merit / Sharing of Blessings)]]
-- [[Pali to English Dictionary#Mettā|Mettā (Loving-kindness)]]
-- [[Pali to English Dictionary#Kalyāṇamittatā|Kalyāṇamittatā (Spiritual Friendship)]]
-- [[00 - Index - 2026 Abhayagiri Thanksgiving Monastic Retreat]]
+- [[Pali to English Dictionary#anicca|Anicca]] — Impermanence and the fundamental uncertainty of conditioned life.
+- [[Pali to English Dictionary#metta|Mettā]] — Loving-kindness and softening the heart toward oneself and others.
+- [[Pali to English Dictionary#kalyanamitta|Kalyāṇamitta]] — Spiritual friendship acknowledged in daily merit-sharing.
+- [[Pali to English Dictionary#punna|Puñña]] — Wholesome merit shared as a heart-opening contemplative practice.
+- [[Pali to English Dictionary#khanti|Khanti]] — Patient willingness to stay present with sticky, difficult "leaves."
+- [[00 - Index - 2026 Abhayagiri Thanksgiving Monastic Retreat|Abhayagiri Thanksgiving Monastic Retreat 2026 Index]] — Master archival index for the Applegate retreat sessions.
 
 ---
 
