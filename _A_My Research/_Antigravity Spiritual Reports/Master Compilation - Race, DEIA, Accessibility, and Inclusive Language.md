@@ -62,8 +62,9 @@ tags:
   * `[[Architecting Inclusion_ The Executive Blueprint for Cultural Belonging]]`
   * `[[Alternative to Walking Meditation]]` & `[[Accessible Mindfulness Through Movement and Sensitivity]]`
 
-### B. `_DEIA - Racial Equality` (`16` Book-Study & Reference Files)
-* `[[Black and Buddhist]]`, `[[Mindful of Race]]`, `[[You Belong]]`, `[[Caste (Oprah_s Book Club)]]`, `[[Blindspot]]`, `[[Beyond Ally_ The Pursuit of Racial Justice]]`, `[[Racing to Justice]]`, `[[You Are Your Best Thing]]`, `[[The 1619 Project]]`, `[[A People_s History of the United States]]`, `[[3 Books In 1 - Unconscious Bias + Diversity And Inclusion In Organizations + Equality & Equity]]`.
+### B. `_DEIA - Racial Equality` (`17` Book-Study & Talk Reference Files)
+* **Book Notes & References:** `[[Black and Buddhist]]`, `[[Mindful of Race]]`, `[[You Belong]]`, `[[Caste (Oprah_s Book Club)]]`, `[[Blindspot]]`, `[[Beyond Ally_ The Pursuit of Racial Justice]]`, `[[Racing to Justice]]`, `[[You Are Your Best Thing]]`, `[[The 1619 Project]]`, `[[A People_s History of the United States]]`, `[[3 Books In 1 - Unconscious Bias + Diversity And Inclusion In Organizations + Equality & Equity]]`.
+* **Dharma & Recovery Talks:** `[[BRN - Fresh Lev White - Practicing In Sangha (Diversity and Belonging 2022-09-04)|Fresh! (Lev White) — Practicing in Sangha: Diversity and Belonging (BRN, 2022-09-04)]]`
 
 ### C. `_B_TPAW` Decolonizing & Bias Sources
 * `[[(Mis)Diagnosed_ How Bias Distorts Our Perception of Mental Health_nodrm.epub]]`
