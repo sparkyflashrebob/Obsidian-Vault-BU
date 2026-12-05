@@ -195,6 +195,12 @@ tags:
 
 ---
 
+## 🎙️ Additional Individual Talks (2026-12-04 Archive Ingestion)
+
+* **This Is the Practice** (`Pasanno this is the practice.m4a`): [[Ajahn Pasanno - This Is the Practice]]
+
+---
+
 ## 🔗 Master Vault Cross-References & Study Hubs
 
 - **Teacher Hubs**:

@@ -212,3 +212,16 @@ While your vault and PDF library are extraordinarily strong in canonical scholar
 | **Future Self** | `[[MMTCP 02 - Calling on Your Future Self (Tara Brach - Andy Adapt Draft)]]` | MMTCP Mod 12 (Tara Brach) | Resourcing via an older, wiser future self; receiving guidance already living within us |
 | **Arriving** | `[[MMTCP 03 - Arriving Where We Are (MMTCP - Andy Adapt Draft)]]` | MMTCP / *Power of Awareness* (Jack & Tara) | 10-minute six-sense-door grounding ("halfway between heaven and earth") |
 | **Pain & Discomfort** | `[[MMTCP 04 - Mindfulness of Pain and Discomfort (MMTCP - Andy Adapt Draft)]]` | MMTCP Mod 04 & *Sallatha Sutta* | Separating raw sensation (First Arrow) from mental resistance (Second Arrow) + pendulation |
+
+---
+
+## 📚 Foundational Course Archive: *The Power of Awareness* (Jack Kornfield & Tara Brach)
+
+- **Master Course Index**: `[[00 - Master Index - Power of Awareness]]` (61 Gold Standard reports: 35 Dharma Talks / Study Guides + 26 Faster-Whisper Guided Meditations covering Breath, Body, Feelings, Thoughts, RAIN, Forgiveness, *Mettā*, Spacious Awareness, and Daily Life Integration)
+- **Course Meditation FAQ**: `[[Power of Awareness – Meditation FAQ and Resources.pdf]]`
+
+---
+
+## 🧠 Neuroscience, Consciousness & Psychology of Mind (Science-Dhamma Bridge)
+
+- **Phenomenal Self-Model, Pure Awareness & *Anattā***: `[[Aeon Essay - What Altered States Reveal About the Shape of the Mind]]` (Webb Wright / Thomas Metzinger — "Ego Tunnel", Minimal Phenomenal Experience / pure awareness without ego, and *Bewusstseinskultur* ethics)

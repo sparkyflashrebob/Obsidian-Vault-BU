@@ -928,13 +928,18 @@ tags:
 
 ---
 
-## Curated Standalone Root Discourses (2 talks)
+## Curated Standalone Root Discourses (7 talks)
 
 | File | Date | Duration | Talk Report | Primary Themes / Sutta Reference |
 | :--- | :---: | :---: | :--- | :--- |
 | `Root` |  | `—` | [[Commitment to Buddho - The Witnessing Position - Ajahn Sumedho\|Commitment to Buddho - The Witnessing Position - Ajahn Sumedho]] | Spacious awareness, non-clinging, the unconditioned |
 | `Root` | 1978-01-01 | `—` | [[1978 Brahma Viharas - Talk 01 (Mindfulness and Sati)\|1978 Brahma Viharas - Talk 01: Mindfulness, Sati, and Awareness]] | Brahmaviharas |
+| `Audio` | 2026-12-04 | `24:06` | [[Ajahn Sumedho - Asking Yourself Questions\|Ajahn Sumedho - Asking Yourself Questions]] | Saṅkhāra, Nāmarūpa, Anicca/Dukkha/Anattā |
+| `Audio` | 2026-12-04 | `25:36` | [[Ajahn Sumedho - Brahma Viharas\|Ajahn Sumedho - Brahma Viharas]] | Buddho, Ānāpānasati, Mettā & Self-Respect |
+| `Audio` | 2026-12-04 | `57:36` | [[Ajahn Sumedho - I'm Right, You Are Wrong\|Ajahn Sumedho - I'm Right, You Are Wrong]] | Sakkāya-diṭṭhi, Tathatā, Sotāpanna as Relinquishment |
+| `Audio` | 2026-12-04 | `84:38` | [[Ajahn Sumedho - Opinions\|Ajahn Sumedho - Opinions]] | Diṭṭhi, Mettā, Surrendering Ego-Plans |
+| `Audio` | 2026-12-04 | `71:36` | [[Ajahn Sumedho - Sensual Pleasure\|Ajahn Sumedho - Sensual Pleasure]] | Kāma-rāga, Paired Opposites, Sound of Silence |
 
 ---
 
-*Grand Total Talks Indexed: 824*
+*Grand Total Talks Indexed: 829*

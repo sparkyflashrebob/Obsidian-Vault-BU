@@ -1,0 +1,137 @@
+# Elasound NZ007 Transcript - Wednesday, December 02, 2026
+
+**Date**: 2026-12-02  
+**Source Device**: Elasound NZ007 Wearable Hardware Recorder  
+**Original File**: `V2026-12-02-23-27-36.WAV`  
+**Time Span**: 11:27:36 PM – 01:27:36 AM PST  
+**Total Duration**: 2h 0m 0s  
+**Participants**: Andy McGuire, Andrea McGuire, Interlocutors  
+
+---
+
+## 🎙️ Session: Elasound Recording (11:27:36 PM – 01:27:36 AM PST)
+
+- **Source File**: `V2026-12-02-23-27-36.WAV`
+- **Audio Specs**: 24,000 Hz, stereo, ADPCM IMA WAV
+
+- **[11:50:07 PM] Andy**: You know, I was emotional, son, wife, I thought I was an asshole, now it's vanishing me forever. And so my feeling is that I'm not gonna, I don't wanna apologize for expressing myself and being emotional, I want everybody have a right to do that. I don't have a right to go and just harm people, but I didn't mean to harm her. And so how do I go about that is, She doesn't want to talk to me.
+
+- **[11:50:45 PM] Andy**: I can't do my grandkids here. I like that. I think what is cake for you. The key success is beyond life. It's a projectile prize. It's really hard sometimes. I have a situation where my person the person she ever wanted to have in her life. Oh my god. And that was six months ago. And that was exactly what I wanted. He gave me a hug but we were the whole time because I also I'm glad to be here. So I'm not and that's kind of... Yeah. And ourselves with forgiveness and growing Yeah, right. Yeah, I'm going to use an I made you see a that way. Right. Please let me leave it with that. Yeah.
+
+- **[11:52:38 PM] Andy**: I'm shot. Yeah. Yeah. Well, that's what I'm going to do. But I right now I'm yeah, I'm holding off into my emotions are more balanced because right now I'm unsettled with it. and not being respected so on the set that they are for. But the power in anger is when it is not expressed, but the lessons of anger are... Yeah, yeah. Yeah, that's true. That's cool. Yeah, that's... No, I know that.
+
+- **[11:53:34 PM] Andy**: And, you know, you see how resentment is not a good thing to hold. And, you know... It only depends. I'm the one, Berke. My karma, I've got to deal with it. And instantly, like, fluids rain for my body. And it's a mistake. I wrote, so there's a Buddhist teaching on a gift. So one time we said, these people didn't like to build a lot of people in the town.
+
+- **[11:54:17 PM] Andy**: And they somehow, a lady became, who was pregnant, and said that, hey, you're my baby daddy or whatever. And so he says, you know, when you invited somebody over to your house, and you do that sometimes in old days, flowers or the top, or whatever. Okay, follow a line, whatever the tradition is. But you bring a gift, and then you give, what is the person doing the accepted gift?
+
+- **[11:54:52 PM] Andy**: who's your favorite? Obviously, it's mine. If I go for you something, you say no, that's right, I don't want it, then I still own it. I still have it. So it's the same thing. So, you know, the... Or, you know, or something, you know, something with... You don't... I think of it more as... The... The... The... The... The... The... The... The... The... The... The... The... The... The...
+
+- **[11:55:22 PM] Andy**: The... The... to because we are, you know, other than the field of burn. Well, what if I, so that's good for me, it's like to say, well, what if I burn, I still get the answer on somebody else? Then it burns me as well. It burns me as well, but I've also burned them. So I have to give them all. So they're actually, right, right, right. I'm not the answer to it.
+
+- **[11:55:47 PM] Andy**: No. But I do have to, I do have to apologize for harming her and for harming anybody else. And that was that line, thank you. I mean, rates of great tax assets. Oh yeah, for sure. So when you express your anger or your disgruntled that I said people, that's acid. As opposed to, I thought it's so hard, I've learned the like, and I'm not a master, but by any means, but yeah, like, that's it off, like, when I talk to my mom, I have to stop.
+
+- **[11:56:20 PM] Andy**: And that's just the immediate deal, She's like adding the other day. Oh, can you bring me those little tank tops, types of features? Oh, you mean white feeders? Uh, click. You know. Unlike white, you know, what I mean. Right, right, right. For you and for me, I would be no big deal to say that. Right, right. Because for her, she took it personal. Oh, yeah. And so it was just a big thing.
+
+- **[11:56:44 PM] Andy**: And, you know, it takes a couple of days. You know, I said, I'm sorry, but you can just just stop those.
+
+- **[11:57:22 PM] Andy**: people can't handle. I mean, it's so beautiful that so many people just can't even handle that. So I feel that way myself too, because I kind of say my mind about things, and I don't think I'm necessarily wrong about what I'm saying. It's a difficult thing to do that. I'm the same way. Yeah, I think you're right. It's very difficult to be that kind of person, but and they're the sensors of like allegiance to oneself that you hope you know you gotta watch that too because I know it's healthy too right?
+
+- **[11:57:57 PM] Andy**: you do but you gotta watch that though because you know then you know you gotta watch that because then they just get to the I'm going to sit with this and I'm going to sit with this and I'm going to sit with I'm glad you were here for me to talk. I'm going to say, and then I'm going to be in the hospital. Which I always do.
+
+- **[11:58:43 PM] Andy**: Which I know that. Which is great. Well, no, no, I'm not going to do that. I'm going to talk. I'm going to say, you know, I'm going to do exactly what you talked about. I'm going to apologize for my actions, where I might have harmed her. Don't don't drain and defend anything. She says, just that yet. Don't stop and neglect. and neglect. Yeah. Well, I'm going to depend on a right to have a motive.
+
+- **[11:59:08 PM] Andy**: Don't defend anything in this conversation, Jess. It's quiet. Yeah. I'm going to have my ticket back there. Do you know? I'm going to have my ticket back. Oh, yeah, I know. When did they say? Oh, I know. Yeah. I didn't know that instinctively. It's a woman. There's someone who's not got that. Right? Yeah. So it's a quiet. Right. Don't kind of. Right? Yeah. So it's required. Right.
+
+- **[11:59:35 PM] Andy**: Don't kind of end yourself. Yeah. Just apologize and be quiet. I don't have to say anything else after your apologize. Just be quiet. You should be forever sure. I'm just going to say thank you. Thank you. Thank you. Goodbye. Good bye. Good bye. Good bye. Good bye. Good bye. Good bye. Good bye. Good bye. Good bye. Good bye. Good bye. Good bye. Good bye.
+
+- **[12:00:41 AM] Andy**: I'm going to get this stuff on. You know, involving a new console? Yeah. You're going to step away from that and feel like it's a tight spot. So, like, I feel like some of it's better than I was able to go back to college the hour and throw my plate and now I throw on about my day. I don't have any attachments to outcome. I'm moving forward.
+
+- **[12:01:08 AM] Andy**: I have to let go of it. I have to sit here. Eh? Yeah. Yeah. I'm still feeling it and so I'm not going to respond. I try not to respond. That's kind of the theme that's coming up with me is that I'm still holding this self-justification and pride. Funny I was out there. It's a flood stuff because I wanted, again I got another alert and I was trying to fix that so that we don't get that.
+
+- **[12:19:03 AM] Andy**: I'm just in Alabama. And Patrick was out there. So I had to talk with him. Didn't go in all the details, but enough that we had a meaningful conversation. And he told me that I shouldn't say anything justifying my feelings. because that's just going to invite more conflict. And so that's why I'm saying, yeah. Well, he said he had a situation on Thanksgiving where he was with family and he has a niece or whatever who told him last year that she wants to have.
+
+- **[12:20:00 AM] Andy**: He's not the type of person that she wants to be around and she wants nothing to do with him. And so he was at the meeting, he was, he went to Thanksgiving and she was there and she gave him a hug, but he never, he didn't get engaged the whole day. So which is very big to him. I'm proud of him. And so we talk about anger.
+
+- **[12:20:30 AM] Andy**: We, you know, he's got anger, I got anger. He acknowledged, you know, the spiritual things, the work we're doing and everybody's doing that today. But, and then I told him that, you know, I, you know, I do, I'm willing to apologize for my problems. But I'm still have, I have a right to express myself, but I don't have a right to harm anybody. So I'm dealing with that right now until I can get that kind of resolved, I mean, resolved where I can let go of that.
+
+- **[12:21:18 AM] Andy**: I'm not going to respond. I don't want to respond to her in a way that I am not authentic with myself. I have to mean it. I want to mean it when I say I apologize with no strings attached. Yes, there's still about anger in these wounds. Yeah, then. People have to accept it to pick up on... Yeah, and it's false. It's just... It's just... Because that's the other thing that matters.
+
+- **[12:21:47 AM] Andy**: It's going to make you feel good. I don't want to do that. So unfortunately that means I'm going to have to sit with this for a while. Oh thank you sweetie. I don't want to even talk to care about it. Why would you? Because in me I need some outlets to talk about this. talking with him was great, but I don't really have, I was just thinking it would be nice for me to talk to Tony about it, but I don't think he's really in a position to really, I don't know, know that, so maybe I'll try to give him a call.
+
+- **[12:22:38 AM] Andy**: I think it's a little bit of a little bit of a problem. Maybe you will. You would be one. It's a little bit of a season. Even if I was your family. That's a good piece of hall. Even if I was your family. That's a good piece of hall. Even if I was your birth. Yeah, well the thing is that I'm a little it's a little transactional piece and Bernie right now.
+
+- **[12:23:02 AM] Andy**: So I don't want somebody that's just going to um, he's just probably going to be fine. Um, I don't think Bernie from what I hear here from Steven whatever it is he is balanced even though he would probably just support me and that's cool having support but I would say will right now and Jack will and will as the person I talk to the most about things so right now even Dave would be probably okay Yeah, I do.
+
+- **[12:23:55 AM] Andy**: Yeah, well that's what I was just going to say when I thought this evening, and tell me that you've gone to a meeting or whatever, like there's something wrong with me. There's nothing wrong with me. I'm not going to drink over this. I've got a certain amount of solidity with my program and all that. I've been cutting this block through the talk list, but I... Yeah, me too.
+
+- **[12:24:25 AM] Andy**: I mean, I do. I mean, feel otherwise, but I mean, this is something I am holding. So... I'm going to talk into a monk or a monk? I'd want to go up and see them instead of just talking on the phone. Yeah. And then missed out on Tuesday night when they were going to be there. there because I didn't go for laziness or whatever. Yeah, well, I sort of...
+
+- **[12:24:57 AM] Andy**: When I was in the half of the authority that I was going to leave, I was thinking I said sorry to happen, because then I came home and I was treating the police. He had some heat and then all this and all this emotion. It's okay, you know, that's something I've already recognized too. I actually, this is the way it is, so it's not something. I don't have any regrets to that because I feel that it's something I need to.
+
+- **[12:25:33 AM] Andy**: It's happened to me so many times on retreat. I mean, I came home from retreat a couple times and I was confronted with things a couple times. time she knows not letting the rats in is one of them and I had another one with Katie with some bullshit that she I don't know what what it was but I know it was like a lot of stuff on me that was unnecessary baggage from way back I think she's probably the part that's here about it no no I like the apartment maybe like a lot of the energy she sent some pictures this morning by the way they're very cute you need to look you need to look he's why do I opened and I said I said you cheered me up thank you and so she hasn't caught on me saying that you know I needed cheering up but We'll see. And that's another thing. I've talked to Katie. I've texted with Duncan.
+
+- **[12:27:07 AM] Andy**: So she's holding this too. And so we're both holding this. And I'm going to be fine. I'm going to... I always look on the photos. I downloaded them. The R-Share photos. Look at Google photos. What? You see the flood thing this morning? Yeah. In favor of there's a, um, on the top right where your picture is, when you click, don't click on anything else. Is there a little thing spinning like it's sinking?
+
+- **[12:28:01 AM] Andy**: Because it, when it's, when it's sinking. Where do I want to see it? I'm there cute. It might cheer you up like it cheered me up. I will. I try to figure out what that is. Is that your hand? When is that? A picture. I can't wear pictures. Oh, delete it. Oh, let's have to look at that. So anyway, what were we talking about? Is that why I came out here?
+
+- **[12:28:44 AM] Andy**: You know, the reason why I came out here is we were talking anyway. You wanted to tell me what you were doing. Yeah. That's why you were doing. I was about to do my language stuff. OK. I'll go now so that you can do that and yeah I'm not unfeeling yet. The part of here is that it was your self-awareness and your practice and... Too raw and too sensitive.
+
+- **[12:29:15 AM] Andy**: Well, of course you were. You were just out of time, didn't you? No, but that's okay. It's still... I also see this is a good time because it means I think your childhood trauma stuff is up and... I think it's just doing that for a few months. It's been a long time. I'll be right out. I think you're in this. I updated that clock so you can see what it was doing.
+
+- **[12:29:57 AM] Andy**: I know it's very interesting. Was this sitting in a little bit on what you said? I'm checking my stable way to check your subscriptions. So I'm checking all this to see what the hell it is and is it current? What am I paying for or not? You don't mind that I talked a little bit about? I heard that. That was wonderful. In fact, it was like, it sounds like I'm doing great.
+
+- **[12:35:18 AM] Andy**: I heard you. You are so excited. Oh, gotcha. I'm really doing all your stuff you're doing. I'm going to keep my courage up. I encourage you to, yeah, I mean, making money is important, having the freedom to express yourself on, you know, it's another, it's different, you know, I would not be, yeah, I, I, I, I would always have to keep myself occupied by creating things, but that's cool. Cool. I like to have a lot of cool projects. But one thing that you did say, is that I want to maybe talk to you about some more, is that you were talking about the difference between emotions and moods. Yeah, moods are longer term and emotions are more immediate.
+
+- **[12:36:32 AM] Andy**: But it looks like feeling tone versus center. Well, another thing is my mood affects my emotions. So is the emotion more stronger than the mood or is the mood stronger than the emotion? It's kind of like converse is acute too. Yeah. Like about energy or like something. Yeah, so yeah, it's very interesting. Like when you could reach further and emotion. When you were in that room before, that was him.
+
+- **[12:37:04 AM] Andy**: It's like, yeah, I didn't think I'd do something like that. Yeah, that's it. You know, I really like the same bird too. See, right, I had that shirt there from when I was teaching this. I was there. And then there's another one about surfing the waves, you know, right there on the bottom there. And we can, yeah, choose which one to surf. Now, can we? Do we have that choice?
+
+- **[12:37:35 AM] Andy**: So where do we get that choice? Seems like I'm victimized by them for the most part. I think I have choice. And in some ways I do have a choice. But on some of them I'm helpless. I'm helpless. Interesting. I know, I still get that. I'm just curious if I can. Yeah, like right now I'm having this, you know, the whole thing about sadness and anger. And it's still there.
+
+- **[12:38:04 AM] Andy**: I feel it in my eyes. You know, music. You know, I bring it up. Remember what's telling you about what anxiety and panic? Yeah. That's something that's there too, that you can feel and know if that's something that I'm saying that, Marla, I know you. That's something I could reply to tomorrow. I know you. I can't disappoint you, and I'm even yelling at this way. Would you be upset if I did not go into anything today?
+
+- **[12:38:39 AM] Andy**: That's fine. You're fine. You're not just a little. That's fine. That's fine. I think you're going to have to be so... We'll see. I've got to get to that too. So I just had a picture reading, and then I was noticed in emails from people who joined in. I'm going to go to Will's thing. He sent an email saying that he would introduce me and encourage people to join my class.
+
+- **[12:39:18 AM] Andy**: So we'll see how long I last. But I just want to schedule, I mean you should eat early and plan on going into the Italian things, you know, after. It'll be okay. I kind of wanted to go at night, too. You did? It was about like, I mean. Oh, great. Okay, then it's going to work out time anyway. So, we can maybe even buy something there. And I mean, it's probably, it's probably have that there.
+
+- **[12:39:48 AM] Andy**: Okay. Yeah. If you like the room chair, or the digging chair, but they have those cables. Okay. We'll see. There's the. Yeah. Yeah. Okay. I have to do a little better by then, to walk around that. Okay. Well, we'll take it from there. Okay. I'm happy to, you know, with the wind unit. So that should be fine. Okay. You ready to do it? Well. Do what? Oh, I can't do it too remotely.
+
+- **[12:40:13 AM] Andy**: Yeah. That's okay. That's okay. That's okay. I feel the same way. But now I've got gifts for you or for us. I had been eyeing up on this travel luggage thing that I saw. It's really cool. But I wanted to think about it. I wanted to talk to you about it before. I went any further because I know how you are how you are buying stuff and your thoughts on those things. You're like, I don't know why we have this. We don't need this. I don't know why we have this. I'm just saying it would, yeah, I mean we do have luggage. Okay. Okay. Okay. Well, I just talked about that. I just, I mean I just had an idea for a couple things that I would be interested in having and that I thought it was neat for both of us to have and so that's why I'm asking about it.
+
+- **[12:44:52 AM] Andy**: Okay and then there's two products. One is like a backpack kind of thing so that you could actually close in for like a weekend more trip kind of thing but that's okay we can easily if we're gonna do that we can easily do that well then okay so then what I'll do is I yeah I don't have really a backpack the pack packs I have or it was fine for work or whatever but they're not designed to travel they're just regular gym kind of thing if I can And so I'm fine with that.
+
+- **[12:45:59 AM] Andy**: How did doing an experience as a Christmas gift? Hmm. Can you just use the candlelight things that we could do other than Hans Zimmer? I'll look at those, I guess. I was supposed to go to sleep soon again. I used to go do a back thing, a float. I was trying to get Ryan and I hooked up together, but she said that she would get back to me and she hasn't.
+
+- **[12:46:34 AM] Andy**: So I don't know if she's what's going on with her. I don't want to add that emotional baggage to what I've already got going. I'm worried about her floundering. She's in sober living, but yeah, I'm a worried. She's in town just north of Vallejo, between Napa and Vallejo. Mary G. Bush is a shitty city. You're gonna fly right now or no? I don't know. That's why I wanted to get her and go float maybe have lunch together or something like that.
+
+- **[12:47:22 AM] Andy**: You know what I mean? I'll pose it again for next week. Otherwise, I'm gonna go float by myself. I would like to do that. And, okay, so I wanted to line myself with what we're talking about, so I'll think about things otherwise. Thanks, John, and I'm very happy with the activities that I think it's possible. Yeah, I'm going to keep my eyes up and for some things I'm going to be planning on.
+
+- **[12:48:17 AM] Andy**: I don't want to talk to you about the training and the best of the world after that. Okay. Possibly hiring a new guy to keep a little bit easier for all of us. It works out so he could do it as a necessity. Worrying would be to do that. Also, someone would do something. Okay. It happened. But then I probably, yeah, he was in yesterday. And so that was happening while he was leaving.
+
+- **[12:49:13 AM] Andy**: I don't know, I don't really know. Yes, I do. Okay. Okay. You guys can really really need a driver to meet another to accept. You never recreate windows. You never stop working. You never see my computer. You're not seeing my computer. You're not seeing our company still going. I heard again yesterday that we had no money. It's been months now. I don't even know. I'm not even.
+
+- **[12:49:45 AM] Andy**: I'm changed. It's a miracle that we're all getting paid. It's a crazy. But Lori was kind of offhand about it. about it. He said, well, if somebody was there and he didn't get it on the planet, I had the time, earlier time, I was a Christian and then my folks won't be here. Did the time it? I mean, early retirement, you know, you have to. There's a couple things that you won't be able to love the door, be paying $1,000 for Kaiser if you don't have a job. And we would you would be basically just pleading my funds.
+
+- **[12:50:45 AM] Andy**: You'd have to get on Medicare. You'd have to get on Medicare. Not Medicare, but Medi-Cal. I don't think it's going to happen. that means you wouldn't do your Kaiser relationship. I don't think that there is a, you can go to Medi-Cal with Kaiser. There's something to look at. Yeah. I mean, I like it that I feel the thing that is that that early is that you can retire for better.
+
+- **[12:51:27 AM] Andy**: meaning you won't get the full benefits from our from retiring like a post-school so for seven percent for you every year before so from what I just read it's like a 45% reduction that go at 52 is to the 67 45% reduction so we're planning on 1800 a month, but medical and not kick in, I think regardless of 65. So I would say that the earliest, well I was going to say the earliest you probably could retire would be, if you target 65 that would probably be the earliest without having a job.
+
+- **[12:52:41 AM] Andy**: Just over four years, just a little over four years which is nicer than seven. Well, you're six, so yeah, it's a you know for the pressures but I do want you to be able to. Now the other thing is that maybe Social Security is not as important, meaning your plans may allow you to retire earlier than that and I don't know what that is on you because you know what your matter-swab thing is, 67. So but that is is the goal and not necessarily the law.
+
+- **[12:53:27 AM] Andy**: So what I'm saying is, is if, what if your health health goes to shit? What are your odds? That's what I would think is it would be the important question. If you could not work, when could you start drawing on that? That's the question, I think. And just not that that's the intention, because I know you're gonna want, you're gonna want to move, you want to work to 70 or 80 because that's what you're mind.
+
+- **[12:54:03 AM] Andy**: If I'm a right person, I'm going to work until I die. And you get what I'm saying. So I know you have your, I mean, I feel I have a certain amount of... You definitely have that work, I think. Yeah, and I did only because I realized my health was going deteriorating. You know, it still is. It's still is, but it's much better. And hopefully in January, that's one of the things that I'm going to be able to incorporate into a routine so that I can definitely get better that way.
+
+- **[12:54:53 AM] Andy**: It's hard for me to motivate to go over that. That be hot over there and go and use that material. That stuff. I just don't feel if somebody's in there or it's not enough. I don't want to miss you. If you want to work together that would help motivate others. Like I said in January I'll be... Well... I just am not up there right now. Well that's saying in January I'll have a gym so it won't matter.
+
+- **[12:55:24 AM] Andy**: I'm not doing my shoulder. I've got a few more over it. Okay. That's not getting any better? It's only been two days. It's going to take time. Not even sure that this is going to help. This is a weird thing. Okay. All right. Well, go do your thing. I just wanted to check in there. I'm just going to put it on the other side. I'm just going to put it on the other side.
+
+- **[12:56:03 AM] Andy**: I might find something for you. Gotcha. Did you? Wow. You're on and off. What I would like to do is be able to have them automatically come on. Someone walked into the room. If there is no activity after, say, five minutes. five minutes to turn off. If the lights are turned on by a voice command, then that would override this temporarily. We reset when the voice command or physical command turns the light off.
+
+- **[01:05:58 AM] Andy**: This automation mode would only be available during times when folks are awake and not when they're asleep. They would not want the lights to come on in the middle of night when someone goes up to go to the bathroom. I see that we have not actually turned and added the lights into the whole system yet. Sounds like that would be the first step. My understanding is the Google Nest app.
+
+- **[01:06:59 AM] Andy**: A device I have in the bedroom has occupancy sensor built into it. I have a separate device to select. I press and hold the light. I get add to favorites, device history, send feedback, get help and then the name of the light, the home and it's in which is Sparky Dragon, the bedroom, and the technical information. It's connected through Wiz, through the manufacturer Wiz, and the models of A19.
+
+- **[01:08:50 AM] Andy**: That's how I have. I don't have anything about tap-linked matter apps and services at all. In this discovered section, there is a matter thing, but no is. There is also an eye beacon tracker, but I don't know what that is being seen for or where it is. Do I need to look under devices? Should I turn on all of the lights? The living room lights are using a different device.
+
+- **[01:10:14 AM] Andy**: They're using a wall switch indicator. These are the Go-Be devices putting on the home automation system. Okay. Google, turn on the office light. I have turned all of the automated lights on in the house. Too bright? Give me a second. I'll help. Okay. Uh-oh. Hey Google, turn off office lights. I still turn on matter. It does show up. Oh yeah, you don't know everything else. Okay.

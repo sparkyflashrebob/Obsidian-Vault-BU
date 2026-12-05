@@ -124,5 +124,6 @@ The continuing education library hosted in `_MMTCP Education/MMTCP Alumni/`:
 ## 🔗 Cross-References & Master Vault Hubs
 
 - **Spiritual Reports Master Index**: `[[00 - Master Index - Spiritual Reports]]`
+- **Power of Awareness Course Archive**: `[[00 - Master Index - Power of Awareness]]` (61 Gold Standard reports: 35 Dharma Talk PDFs + 26 Faster-Whisper Guided Meditations)
 - **Abhayagiri Thanksgiving Monastic Retreats**: `[[00 - Master Index - Abhayagiri Thanksgiving Monastic Retreats (2005–2023)]]`
 - **Master Pāli Dictionary**: `[[Pali to English Dictionary]]`
