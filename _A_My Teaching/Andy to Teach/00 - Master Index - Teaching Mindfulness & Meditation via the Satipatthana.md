@@ -225,3 +225,9 @@ While your vault and PDF library are extraordinarily strong in canonical scholar
 ## 🧠 Neuroscience, Consciousness & Psychology of Mind (Science-Dhamma Bridge)
 
 - **Phenomenal Self-Model, Pure Awareness & *Anattā***: `[[Aeon Essay - What Altered States Reveal About the Shape of the Mind]]` (Webb Wright / Thomas Metzinger — "Ego Tunnel", Minimal Phenomenal Experience / pure awareness without ego, and *Bewusstseinskultur* ethics)
+
+---
+
+## 🏥 Recovery Center Teachings Archive: Bayside Marin
+
+- **Master Teachings & Q&A Summary**: `[[Bayside Marin - Complete Teachings & Q&A Master Summary]]` (179 substantive group sessions + 7 near-empty/mic-check logs summarized by date with core teachings, client Q&A themes, and notable quotes)
