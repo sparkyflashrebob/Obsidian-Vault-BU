@@ -1,0 +1,79 @@
+# Elasound NZ007 Transcript - Sunday, December 06, 2026
+
+**Date**: 2026-12-06  
+**Source Device**: Elasound NZ007 Wearable Hardware Recorder  
+**Original File**: `V2026-12-06-09-45-47.WAV`  
+**Time Span**: 09:45:47 AM – 11:45:47 AM PST  
+**Total Duration**: 2h 0m 0s  
+**Participants**: Andy McGuire, Andrea McGuire, Interlocutors  
+
+---
+
+## 🎙️ Session: Elasound Recording (09:45:47 AM – 11:45:47 AM PST)
+
+- **Source File**: `V2026-12-06-09-45-47.WAV`
+- **Audio Specs**: 24,000 Hz, stereo, ADPCM IMA WAV
+
+- **[09:47:14 AM] Andy**: I try to uh, right now. I don't really need a lot during 56% of my five-hour limit. I'm not going to use any but that means you know I've used about and then it in three hours four hours this is outdated. Um, no then for the weekly I have 80% seven percent still so I got plenty of bandwidth. last week and I did some things differently because I had like 200 of those inside things because I was you know so 200 so I was doing 200 reports and that was including the transcript so every all the text that you included those things take up bandwidth and it's It's okay usually, but when you're doing it the way I'm doing it, you're uploading the transcript and then you're also downloading the transcript and then they're adding the text, you know, all the stuff they tell you.
+
+- **[09:48:51 AM] Andy**: So it's like, wow, it's like you're doubling and tripling up things. See, I can listen to this for just like white noise to me. Yeah, it's coming to that hole there. It's really neat That's a that's a lava tube there too like that Beautiful these guys have them all over So all of those eruptions that we were watching this is a compilation of all of those nice You watch that during yesterday.
+
+- **[09:51:12 AM] Andy**: You might want to get a first-time shot. That was not a break before. I think we had a couple of questions that I think, and I said, I guess I get used to it, but what did you do? I was like, if we took up the guy's shot, that's a really good one. But I would say that I might have seen you do that and so we can get back to work.
+
+- **[09:51:34 AM] Andy**: We may be proposed that I would say, but certainly one of those How long that important ever on this without the light meter and a short period of time and a short period of time. So, God, it could be, it could be open. I mean, oh my God, I went into the community during yesterday. Okay, so I think I, I think they don't get access to the blue.
+
+- **[09:51:57 AM] Andy**: I think they do it over the land, and then you can, for the Christian land, and pass it into the highest region. You know, no one in the politics of standing in, having to, you know, And then first let's say a moment to celebrate the fact that we had a week period of both high-burned apparently or national security in the world, and I don't know what's worth a sentence bomb basically either made or made it into irrevocably or intentionally endangering and they are the first to start the conference operating off of them for long and they are American troops.
+
+- **[09:52:41 AM] Andy**: Yeah, that's amazing. Yeah, it's completely amazing. Whoa. And our first show. And on the first day of connection, New Zealand seems to be a rush of a report about America's youngest 18 years. And the for-profit, the Billy Immigration Project in general is the notorious and himself. inside their feelings. Children and their parents are being held in at foreign conditions. They are living with untreated illnesses and foul smelling water and children playing with rocks for toys. On day one of this show, I shared multiple parts of a piece of report that we were born out in collaboration with the Marshall Project. We found that at least 500 babies and toddlers spent time in the custody of US Immigration and Customs Enforcement since President Trump turned to office in 2025. Since then we've talked a lot about D.O.E. and what people on the inside at D.O.E. are being forced to in Europe. And that is where we are going to start today. We're going to go for a full proposal. We are going to present you a new, connect special report that takes us inside that family prison.
+
+- **[09:54:06 AM] Andy**: And for them that is exactly what D.O.E. is. They're the prison for families for kids. in the United States of America, which is so much about it, but rarely do you get the first hand experience of the people inside. And this is a story that's important, of course, in my heart. I've covered an invasion and the family's been impacted by U.S. policies for a long time now.
+
+- **[09:54:27 AM] Andy**: We've had sure their experience was under fraud staff. I've seen it as a reporter. I've heard their words and their stories. It is a big part of what this broadcast is all about. and the case of Billy, the court accounts just in time. And so did the calls to close it. Last week you might remember I spoke with Congress and Washington Castro, Texas, he had some calling for Billy to be shut down.
+
+- **[09:54:49 AM] Andy**: This one told me about losing this to the Texas Senate. I did it right before the election. There were only 49 kids still wearing Billy, and my goal was to shut Billy down with the hand child attention that I speak from America. Right now, if you know Jacob, They won't let the press in. They won't let the state legislators in. They won't let the black city council member in, who govern the cities in which these facilities are located.
+
+- **[09:55:18 AM] Andy**: Congress and Castro is right. The press is not allowed inside of the city. I experienced that myself. I went there in May with a congressional delegation led by Congressman Castro. As a journalist, I was barred from going inside the river, just letting you use the rest of that. It does about as far as I got. I waited for the lawmakers to come back out and tell me what they thought.
+
+- **[09:55:38 AM] Andy**: on the bus leaving really that day, Congressman Christian Menatees told me about a woman that he had met inside. And on the record, the front and close to the next area of space is riding and there's no young boys. The road makes sense. Why? Because there's no other road you're going to provide to the front and east of Pittsburgh, alongside her as a university as well as someone's top rope and friends.
+
+- **[09:56:47 AM] Andy**: And we're about to do it. We've got to know it at the time, but the woman who was talking about is Merriam Thomasendy. We've spoken about her family story on the show before. Merriam is a professor of psychology and statistics at Los Angeles Pierce College and had lived here in LA County for some high-quality home person and their teenage son were abruptly detained by ICE in April.
+
+- **[09:57:24 AM] Andy**: Every single one of them were lawful permanent residents. They had no criminal justice in the government, or in their arrest. The Miriam's mother-in-law, who worked as a spokesperson for the 1979 hostage papers in Iran, beautiful Miriam's husband was even born. Miriam and her son had been at dilly for eight months now, exactly 240 days. They remained separated from her husband who had been a nearby ICE attention center in Peter Falls, Texas.
+
+- **[09:57:52 AM] Andy**: And when I spoke to Congressman Menacie back in May, which was just about a month into their attention to Billy, the connoissement told me that Murray was a very, very, very solo. Murray started writing about the unbearable conditions which he and our family are living in, which he published two off-eds in the nation about their night-air ice-attention. Back in September, I spoke about Murray's story on air, and just two weeks ago, on November 21st, I read part of her second letter from Billy.
+
+- **[09:58:53 AM] Andy**: That end of Merriam are counted how every day is, quote, lived, endured, and marched by harm with the same without a doubt the longest-term out of experience of our lives. And it has felt like in eternity more than seven months of absolute health. Well, it turned out that our segment reached Merriam. And she responded to her from inside the walls of the early Merriam, wrote to me in an email receipt.
+
+- **[09:59:18 AM] Andy**: And I want to read her for you. Quote, I didn't. I don't have access to internet, but I ask my friends to search all email addresses that might get you to use or write this. I have only one hour daily access to the email box where I'm writing the case. I hope this message gets to you somehow. As a fellow angel, we know I've been watching your show connections and stories. The country has paid the table on MS now.
+
+- **[09:59:43 AM] Andy**: And I appreciate how you try to elevate the voices and violence on just the exact part of lawlessness or disadministration. The honest emotional read of my second op-ad was close to the moment of the day, in despair because of this regime of Trump. It seemed to be confronted by individuals. It was necessary for us to not feel alone and not really hope, we didn't know. So thank you for that, in solidarity, Maryam.
+
+- **[10:00:10 AM] Andy**: I could not believe I should have heard from her. And I hear from a lot of you before and after at the show, But it does not have a person who has been broadcasting our networks might be playing inside and dealing. I think it speaks for everybody here at Kness when I say we are so humbled and delighted to hear from Maryam and to know that MS Now and our show is reaching people inside and dealing with, you know, back and forth this week and Maryam said she wanted to write another note to share more examples of the harm that are being done to parents and children and to advocate for as many families as she can.
+
+- **[10:00:41 AM] Andy**: Here's what she sent her up on Wednesday for me to read today. today. He was dancing well in this day, obviously, for all immigrants and families who have done nothing but follow the rules and regulations and still find themselves harmed by the system that has deliberately de-humanized everyone it comes across, including children. To build at March 240 days, eight months of our family's attention, I still taught myself as an Angelino, I have lived in LA County for 12 years and served as a community college professor in Los Angeles, Pure College for six years in addition to teaching graduate at the Chicago School in downtown LA.
+
+- **[10:01:21 AM] Andy**: I have the privilege of traveling to all of our beautiful diverse county and teaching college classes to young minds who are the teacher of our city. I am proud of the work of me and my husband we're doing every day, taking our son to school and then working full time as educators, volunteering, advocating for communities, then coming back home at the end of the day, grabbing groceries from Trader Joe's to make dinner and doing this all over again.
+
+- **[10:01:49 AM] Andy**: My time in caring husband who has volunteered more than 3,000 hours of his time for a mental health NGO in LA and has mentored and shared dozens of speech-innovates interdictations in the majority of whom were learned. My husband who spent his birthday alone and separated from us in a different facility 15 miles away from Billy. Man, extraordinary cruelty of this is still jarring. They're thinking of a part by 15 minutes and don't let my son see his dad or talk to him more than 10 minutes every week.
+
+- **[10:02:22 AM] Andy**: The patient has left the phone on death pool. What can you say? It is so the reward. World Tribal Alliance. This is about the day the levy broke. It's about the 1989 floods in California. a lot of central valley and Sacramento and all that.
+
+- **[10:03:00 AM] Andy**: Okay, what'd you say? What's the general? I know. This is a girl, Endern. So it's right here, she helps to reveal a bathroom bill in North Carolina for ya. Keep some help up. Is that what you are? No, bro. I'm one time to you. It looks like you need it. Not yet. I have this, but you have to do with that. That means you're a hand that will be every party, and for your last treatment will be.
+
+- **[10:34:31 AM] Andy**: And I'm natural at the rate, important to the girl easy. Lots in your own body, a lot, don't be brought to you. And they know where to go. And too, who knows you? For me to know, no one else likes me. It's not for me, it's for the rest of you. It's so low you can't but understand what you will promise. More human than human than the flow, I mean, it's a circle.
+
+- **[10:36:07 AM] Andy**: Taiwan is more. What comes next? Better than anything, the more. That's why you gave us time. Enough to say every universe out there. I don't think my work is here. There's only two more here left. Anybody? No. When? That's what it's right. You know where you're there? Three-body problems on Netflix? Really? Well I put on the calendar is it date? Shoot I'm totally out of Lulu.
+
+- **[10:41:11 AM] Andy**: What do you think today is? What's the day? Today. It may be this week though. Low. Holy day. See 11, isn't it? Chingima. Tai Chi. Mindfully, I exam, what? Legal observer, EPCs of capitalization, oh, capitalism, human-dyed, D.O. I'm seeing where I'm from. Sorry. Cared the hell out of me! A pilgrim! Tyrell. Oh, Tyrell, don't worry. You're half of the time, though. Get the ball. Hold it down.
+
+- **[10:43:31 AM] Andy**: Hold it down. Hold it down. Two of them. Remember, remember? They were both number one. Pull back. I found it. Not really. Forty-five left. Stop. The window is no temperature regulation. You can't make it in there. Run. Run. Right back. Stop. In half. Stop. In his 20-28. No, no, no, no. I'm sorry, I just tried to near it so late.
+
+- **[10:45:45 AM] Andy**: That's what he should have done. But because he's showing his own time ending, he's wanting to replace everyone's soldiers once he made me there. Would you be getting any other options? I'll get them out. Or is it dropping? Is it important? Maybe not. I think he's going to betray her. So, as soon as it's possible, the amount of the model is changing. The female, the person, the youth, they got themselves.
+
+- **[11:10:34 AM] Andy**: There's a lot of right here, and we don't need you, we have our own connected ones. I have to go, I believe it's you. You can do the die. You're the rest of us, and I have to keep up with you. I do. Every day I get to make you a good work time. You can kill that though, is the economy going to shit. I can't go.
+
+- **[11:29:14 AM] Andy**: If it goes like this another year, I'll have to go and work again for a while. at least we'll see where that happens 360 right now. It's not too bad. In April when I was in April, once a year, I'm going to have to reevaluate and reevaluate based on taxes and where we're at with things. I actually did do conservative things that provide all this out. So maybe it did the right thing, you know, the way I did it, it worked.
+
+- **[11:31:14 AM] Andy**: You know, for both of us, don't want you to move here for a second, okay? Hey Google, turn off the bedroom light. Go ahead and move your arms. Turn off the bedroom light. Turn off the light. Then walk in to test. Hit and turn on again. I can wait to do this later. Okay, well we haven't took the clock. So I'll tell you what, you just do it anyway.
+
+- **[11:33:30 AM] Andy**: You can, you know, and I have to, I think I have to wait, let it wait for like 30 seconds for it to reset. That's why I didn't turn on. So, hey Google turn off the bedroom light. When I walked in, it detected, then it didn't turn on. It looks like what did trigger was the bedroom five minute auto off and reset Bedroom motion light on does not show that it ever triggered on bedroom motion light on Show that has never triggered the state of all three is On entity ID is correct and at 832 it did detect some motion Make sure that the M-Wave thing works up in five minutes. She has already turned it on
