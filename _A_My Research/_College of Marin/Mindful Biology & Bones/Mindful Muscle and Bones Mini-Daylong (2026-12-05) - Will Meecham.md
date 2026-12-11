@@ -37,6 +37,32 @@ tags:
 
 # Mindful Muscle & Bones Mini-Daylong — Dr. Will Meecham (2026-12-05)
 
+## 📝 My Notes
+
+Okay, worried about Wispr Flow not working but I'm taking some notes from Will Stay Long so far.
+
+1. Very interesting to note: pointing towards just knowing and being aware of things versus thinking, as a common thing about mindfulness.
+2. I like the idea of him talking about, first of all, the skeleton helping us: it's actually in support of the muscles, and that the calcium is "we're made of nature."
+3. The connection to nature is a good thing.
+4. Emphasizing the somatic experience, the felt sense of things.
+
+I want to incorporate these things into when I teach, hopefully, the course here coming up in the summer and ongoing.
+
+I got a few people who have signed up for the ESCom class so that's really nice to see. If we can get more support here for that
+
+Yeah for myself, I'm noticing I have a lot of ongoing tension. He was mentioning micro-movements and I'm wondering if some of that has to do with strength in muscles. Some of what I might be experiencing is just not having strong enough muscles to keep things in place so hopefully I can work on those things with some weight training.
+
+"Joy" was also interested
+Added
+Tom, Carolyn
+Bob wants to talk (teaches at Vivalon)
+
+My energy is low. Pressure on eyes. Wondering if allergies.
+
+Tingling in my head. Top of skull and left side above ears.
+
+---
+
 ## 📋 Source & Technical Media Metadata
 
 | Metadata Field | Details |

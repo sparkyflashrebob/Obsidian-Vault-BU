@@ -1,6 +1,6 @@
 # Master Index of Personal Stories & Spiritual Insights
 
-*Last Updated: December 6, 2026*
+*Last Updated: December 10, 2026*
 
 An index and thematic compilation of lived experiences, historical roots, recovery milestones, and contemplative insights drawn directly from Andy's personal journals, standalone memoirs, daily reports, retreat transcripts, and essays—mapped directly to the **Book Architecture** for manuscript review.
 
@@ -122,7 +122,22 @@ Every daily report in [`Daily Reports`](file:///G:/Google%20Drive%20%28260611%29
 
 ---
 
-## 7. Structure of the Mirrored Sandbox Folder
+## 7. Personal Teaching, Recovery & Community Leadership Archives
+
+Beyond individual journals and daily notes, Andy's direct teaching, recovery mentoring, and community facilitation across Marin and Sonoma counties form a major body of lived stories, Q&A dialogues, and practical Dhamma metaphors.
+
+| Program / Community | Master Index / Synthesis File in Vault | Book Alignment | Scope & Core Themes |
+| :--- | :--- | :--- | :--- |
+| **Living Mindfully ESCOM Club** | [`Living Mindfully ESCOM Club - Master Topic Index & Teaching Quotes.md`](file:///G:/Google%20Drive%20%28260611%29/Obsidian%20Master%20Vault/Flashrebob%20Obsidian/_A_Living%20Mindfully%20ESCOM%20Club/Reports/Living%20Mindfully%20ESCOM%20Club%20-%20Master%20Topic%20Index%20&%20Teaching%20Quotes.md) | **Part I, Part III & Part IV** | **8 full sessions** (Oct–Dec 2026) with anonymized participant shares and verbatim quotes: mindfulness as remembering (*sati*), non-striving, concentration as collecting leaves, Rockefeller Forest redwoods, and *The Guest House*. |
+| **Bayside Marin Recovery Center** | [`Bayside Marin - Complete Teachings & Q&A Master Summary.md`](file:///G:/Google%20Drive%20%28260611%29/Obsidian%20Master%20Vault/Flashrebob%20Obsidian/_A_My%20Research/A_My%20Teaching%20Recovery%20at%20Recovery%20Centers/Bayside%20Marin%20-%20Complete%20Teachings%20&%20Q&A%20Master%20Summary.md) | **Intro, Part I & Part III** | **179 summarized sessions** (*Canyon* & *Mountain*, Dec 2020–Oct 2021) plus [`Bayside Mountain Foundations`](file:///G:/Google%20Drive%20%28260611%29/Obsidian%20Master%20Vault/Flashrebob%20Obsidian/_A_My%20Research/A_My%20Teaching%20Recovery%20at%20Recovery%20Centers/Sources/Bayside%20Mountain%20Foundations%20of%20Mindfulness%20and%20Recovery.md) and [`The Knife of Awareness`](file:///G:/Google%20Drive%20%28260611%29/Obsidian%20Master%20Vault/Flashrebob%20Obsidian/_A_My%20Research/A_My%20Teaching%20Recovery%20at%20Recovery%20Centers/Sources/The%20Knife%20of%20Awareness_%20Bayside%20Mountain%E2%80%99s%20Philosophy%20of%20Liberation.md): *"the knower,"* *sakkāya-diṭṭhi*, Two Arrows, deer vs. lion, and early recovery Q&A. |
+| **Azure Acres Recovery Center** | [`Mindfulness and Recovery: Insights from the Azure Acres Meditation Sessions.md`](file:///G:/Google%20Drive%20%28260611%29/Obsidian%20Master%20Vault/Flashrebob%20Obsidian/_A_My%20Research/A_My%20Teaching%20Recovery%20at%20Recovery%20Centers/Sources/Mindfulness%20and%20Recovery_%20Insights%20from%20the%20Azure%20Acres%20Meditation%20Sessions.md) | **Intro, Part III & Part IV** | Meditation sessions at Azure Acres (*Avalon* & main sessions; see also [`Teaching Recovery - Azure Acres.md`](file:///G:/Google%20Drive%20%28260611%29/Obsidian%20Master%20Vault/Flashrebob%20Obsidian/_A_My%20Journal%20and%20Notes/_A_My%20Daily%20Note%20Summaries%20251129-260618/Sources/Teaching%20Recovery%20and%20Mindfulness%20Spiritual%20Principles%20-%20Azure%20Acres.md)): *"Coming Home,"* the Spiritual Warrior, predictive negativity bias, and self-compassion. |
+| **Marin Mindful Recovery (MMR)** | [`Marin Mindful Recovery: Subjects and Audio Alignment.md`](file:///G:/Google%20Drive%20%28260611%29/Obsidian%20Master%20Vault/Flashrebob%20Obsidian/_A_Marin%20Mindful%20Recovery/MMR%20Audio/Notes/Marin%20Mindful%20Recovery_%20Subjects%20and%20Audio%20Alignment.md) | **Part I & Part III** | Curriculum and recorded talks in [`_A_Marin Mindful Recovery/`](file:///G:/Google%20Drive%20%28260611%29/Obsidian%20Master%20Vault/Flashrebob%20Obsidian/_A_Marin%20Mindful%20Recovery): *Buddhist Views and the Path to Liberation*, *The Fetters of Self View*, and 2020–2021 Sunday group sessions. |
+| **Buddhist Recovery & Living Mindfully Meetings** | [`Buddhist Recovery - Master Topic and Resource Index.md`](file:///G:/Google%20Drive%20%28260611%29/Obsidian%20Master%20Vault/Flashrebob%20Obsidian/_A_My%20Research/Buddhist%20Recovery/Buddhist%20Recovery%20-%20Master%20Topic%20and%20Resource%20Index.md) | **All Parts** | Broad recovery-and-Dhamma synthesis alongside [`_A_Living Mindfully Meetings`](file:///G:/Google%20Drive%20%28260611%29/Obsidian%20Master%20Vault/Flashrebob%20Obsidian/_A_Living%20Mindfully%20Meetings) and [`_A_Head & Heart Together`](file:///G:/Google%20Drive%20%28260611%29/Obsidian%20Master%20Vault/Flashrebob%20Obsidian/_A_Head%20&%20Heart%20Together). |
+| **Psychology Today & Side of the Street** | [`What Social Media Does to Serious Mental Illness.md`](file:///G:/Google%20Drive%20%28260611%29/Obsidian%20Master%20Vault/Flashrebob%20Obsidian/Clippings/Psychology%20Today/What%20Social%20Media%20Does%20to%20Serious%20Mental%20Illness.md) | **Intro, Part II (Ch 4) & Part III** | Connecting Patrick William Kelly's research on social media validation and mania (*"seen but not noticed"*) to Andy's observation on *"caught in a story"* (pointing fingers outward) vs. *"looking at your own side of the street."* |
+
+---
+
+## 8. Structure of the Mirrored Sandbox Folder
 
 To make these writings effortlessly reviewable from within the active Obsidian vault, the sandbox files are mirrored to:
 * **Mirror Location**:  
@@ -139,6 +154,7 @@ _A_My Journal and Notes/
 └── Sandbox Mirror/
     ├── Books and Writings/
     │   ├── Book_Architecture_and_Thematic_Compilation_Discussion.md
+    │   ├── Introduction_Draft.md
     │   └── Master_Stories_and_Insights_Index.md
     ├── Journaling/
     │   ├── AGENTS.md, GEMINI.md, README.md

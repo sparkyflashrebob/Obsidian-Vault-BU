@@ -45,12 +45,12 @@ tags:
 ---
 # Daily Report - Tuesday, December 08, 2026
 📅 **Date**: Tuesday, December 08, 2026 (2026-12-08)
-👥 **Attendees**: Andy
-🎙️ **Primary Data Source**: **Linearity High-Fidelity Audio Recorder (Local Whisper AI)**
+👥 **Attendees**: Andrea (Wife), Andy, Female + [⚠️ Unrecognized Frequent Speaker (Review needed)](http://localhost:8765/?session=2026-12-08%2014_03_16&date=2026-12-08)
+🎙️ **Primary Data Source**: **Linearity High-Fidelity Audio Recorder (PRIMARY) & Plaud NotePin (SECONDARY)**
 📊 **Linearity Sessions Processed (PRIMARY)**: **1**
-📊 **Plaud Sessions Processed (SECONDARY)**: **0**
+📊 **Plaud Sessions Processed (SECONDARY)**: **6**
 📊 **Elasound Sessions Processed (SECONDARY BACKUP)**: **6**
-🔄 **Report Revision Date**: **2026-12-09 02:49:50 PDT**
+🔄 **Report Revision Date**: **2026-12-10 00:35:38 PDT**
 ### ⚙️ Pipeline Status & Data Ingestion Log
 - ⚡ **Plaud Direct Ingest**: ✅ **Active** (0 Cloud Minutes Spent, 0 Phone Taps Needed)
 - 🎙️ **Linearity Hi-Fi Parallel Stream**: ✅ **Active** (1 High-Fidelity Session Processed)
@@ -58,8 +58,12 @@ tags:
 - 🎙️ **Elasound Backup Ambient Ingest**: ✅ **Active** (6 Sessions Processed)
 - 📧 **Gmail & Financial Ingest**: ✅ **Active**
 - 📅 **Google Calendar**: ✅ **Active**
-- 🗣️ **Speaker Verification**: ✅ Solo dictation / Andy primary speaker (No unrecognized frequent speakers)
-- ⚠️ **0 Plaud Primary Sessions Found**: Report generated using secondary Bee backup.
+- ⚠️ **Action Needed — Unrecognized Frequent Speaker**: Detected **145 turns** (9:03:15 AM – 9:54:21 PM).
+- 🖥️ **Studio Launcher**: [▶️ Launch Voice & Speaker Studio (Batch)](file:///C:/Users/SparkyDesktop/Desktop/Automation%20Batches/Voice%20&%20Speaker%20Studio.bat) • [📁 Open Automation Batches Folder](file:///C:/Users/SparkyDesktop/Desktop/Automation%20Batches)
+- 🎙️ **Open in Voice & Speaker Studio (Click to Review Audio in Web App)**:
+- [🎙️ Open Session 2:03 PM (120 turns) in Studio](http://localhost:8765/?session=2026-12-08%2014_03_16)
+- [🎙️ Open Session 9:03 AM (20 turns) in Studio](http://localhost:8765/?session=2026-12-08%2009_03_15)
+- [🎙️ Open Session 7:03 PM (5 turns) in Studio](http://localhost:8765/?session=2026-12-08%2019_03_16)
 ---
 
 ## 📌 Executive & Core Topics Overview
@@ -90,107 +94,16 @@ ollama, open-webui, gemma-4-12b, local-ai-fallback, meditation-posture, somatic-
 ---
 
 ## 📅 Google Calendar Events Today
-- **Mission Dharma (TBD) Howie Cohn's group** (7:30 PM)
+- *Google Calendar fetch error: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})*
 ---
 ## 📧 Gmail Activity Log
 ### 💰 Financial Account Balances & Bank Alerts
-- **Bank of America** (Total Available Balance: **$8,374.77** across 2 accounts — <font color="red"><b>-$43.77 (Down)</b></font>):
-- Account `SparkyBank - 0372`: **$6,331.78** (12/08/2026 5:33 AM)
-- Account `TwoAndiesSave - 6171`: **$2,042.99** (12/08/2026 5:37 AM)
-- **Fidelity Investments** (Total Value: **$254,486.46** across 2 accounts — <font color="red"><b>-$1,142.50 (Down)</b></font>):
-- Account `XXXXX2492`: **$250,057.74** | Settled Cash: $30,944.65 (12/08/2026 3:51 AM)
-- Account `XXXXX1490`: **$4,428.72** | Settled Cash: $4,428.72 (12/08/2026 3:47 AM)
-- **New York Life Annuity (via Fidelity IRA `267412492`)**:
-- Policy `#77154494` (`NYL Secure Term MVA Fixed Annuity IV`): **$102,823.54** (4.80% Fixed APY | Gain: +$2,723.54 | Issue Date: 05/13/2026 | Guaranteed Death Benefit: $102,823.54)
-- 📈 **Combined Liquid & Annuity Portfolio**: **$365,684.77**
-### 🏃 Physical Activity & Health (Google Health)
-> *Aggregated exclusively from Google Health (Google Fit / Health Connect).*
-- **Daily Total (Tuesday, Dec 08)**:
-- 👟 **Total Steps**: None recorded
-- 📍 **Total Distance**: None recorded
-- 🔥 **Calories**: None recorded (Baseline BMR: ~**2,000** kcal)
-- ⚖️ **Weight**: **234.2lb** *(Google Health)*
-- **Weekly Summary (Nov 29 - Dec 5)**:
-- 👟 **Total Steps**: **30,010** steps (Avg: **4,287** steps/day | Best Day: **10,980**)
-- 📍 **Total Distance**: **5.89** miles
-- 🔥 **Calories**: **15,500** total kcal (Avg: **2,214** kcal/day | Baseline BMR: **2,000**)
-- **Month Total (December Summary)**:
-- 👟 **Total Steps**: **30,010** steps (Daily Avg: **4,287** steps/day)
-- 📍 **Total Distance**: **5.89** miles (Daily Avg: **0.84** mi/day)
-- 🔥 **Calories**: **15,500** total kcal (Daily Avg: **2,214** kcal/day)
+- *Error checking financial alerts: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})*
 ### ✉️ Outgoing Sent Emails & Correspondence
-- **To**: `Unknown Recipient` | **Subject**: (10:32 PM)
-*Summary*: "Andy McGuire (he/him) (415)637-0348 (cell) sparkyflashrebob@gmail.com "
+- *Gmail fetch error: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})*
 ---
 ## 🌅 Your Day Ahead 12/08/2026
-- **Subject**: `Daily morning briefing, December 8, 2026` (7:04 AM)
-> Good morning, Andy. Here is your daily morning briefing for **Tuesday, December 8, 2026** .
->
->
-> ### ☀️ Larkspur Weather & Corte Madera Creek Tides
->
-> - **Current (7:04 AM)**: 43°F, clear with periodic clouds, 0% rain chance, 87% humidity, NE wind 4 mph ( [Google Weather](https://www.google.com/url?q=https://support.google.com/websearch/answer/13687874&source=gmail&ust=1796828676507000&sa=E) ).
-> - **Today**: **Clear & Sunny**, High **61°F** / Low **42°F** (0% precip chance, NE wind 5 mph); clear tonight.
-> - **Midweek Preview**: Sunny Wednesday (60°/44°); partly sunny Thursday (57°/43°, 30% rain chance).
-> - **Today's Tides** ( [Tides.today](https://www.google.com/url?q=https://tides.today/en/%25F0%259F%258C%258D/united-states/california/corte-madera-creek&source=gmail&ust=1796828676507000&sa=E) / [Pathr](https://www.google.com/url?q=https://getpathr.com/tides/california/corte-madera-creek&source=gmail&ust=1796828676507000&sa=E) ): High 12:41 AM (4.7') • Low 5:14 AM (3.1') • **High 10:48 AM (6.1' astronomical)** • Low 6:22 PM (-0.6'). No WET flood alerts this morning.
->
->
-> ### 📅 Today's Schedule
->
-> - **All Day**: [Bodhi Day](https://www.google.com/url?q=https://www.google.com/calendar/event?eid%3DNmdybWFwaGxjcGkzZWI5bGNkZ2plYjlrNjBybTRiOXBjb3AzMmJiNjc0cTM4ZWIxY2NwbWFvcG1jY18yMDI2MTIwOCBzcGFya3lmbGFzaHJlYm9iQG0%26ctz%3DAmerica/Los_Angeles&source=gmail&ust=1796828676508000&sa=E)
-> - **7:30 PM – 8:30 PM**: [Mission Dharma (TBD) Howie Cohn's group](https://www.google.com/url?q=https://www.google.com/calendar/event?eid%3DNHJzaTFhNGxkbWRub2Z0czVvZHBwNGlhN25fMjAyNjEyMDlUMDMzMDAwWiBzcGFya3lmbGFzaHJlYm9iQG0%26ctz%3DAmerica/Los_Angeles&source=gmail&ust=1796828676508000&sa=E) *(Note: Need to sign up for weekly newsletter)*
->
->
-> ### 💳 Billing, Statements & Financial Check
->
-> - **Fidelity Account Summary (Dec 8)**: XXXXX2492 **$250,057.74** ($30,944.65 settled cash) • XXXXX1490 **$4,428.72** ($4,428.72 settled cash) • XXXXX3435 & XXXXX1128 **$0.00** ( [Account Summary](https://www.google.com/url?q=https://mail.google.com/mail/?authuser%3Dsparkyflashrebob@gmail.com%23all/thread-f:1884008422188443453&source=gmail&ust=1796828676508000&sa=E) ).
-> - **Robinhood**: [Crypto monthly statement available](https://www.google.com/url?q=https://mail.google.com/mail/?authuser%3Dsparkyflashrebob@gmail.com%23all/thread-f:1883958519431208605&source=gmail&ust=1796828676508000&sa=E)
-> - **StubHub**: [Updates to User Agreement](https://www.google.com/url?q=https://mail.google.com/mail/?authuser%3Dsparkyflashrebob@gmail.com%23all/thread-f:1883957364763194410&source=gmail&ust=1796828676508000&sa=E)
->
->
-> ### 📬 Notable Unread Emails
->
-> - **Marin DSA**: [UPDATE: Tomorrow's No ICE Protest](https://www.google.com/url?q=https://mail.google.com/mail/?authuser%3Dsparkyflashrebob@gmail.com%23all/thread-f:1883975101623147060&source=gmail&ust=1796828676508000&sa=E) — Board of Supervisors expected to announce an **ICE-Free ordinance around 9:45 AM**.
-> - **DSA Staff Announcements**: [RSVP for NPC December Meeting](https://www.google.com/url?q=https://mail.google.com/mail/?authuser%3Dsparkyflashrebob@gmail.com%23all/thread-f:1883984695426492569&source=gmail&ust=1796828676508000&sa=E) (Sun 12/13 at 10:00 AM PT).
-> - **Meeting Notes Ready**: [Gemini Notes](https://www.google.com/url?q=https://mail.google.com/mail/?authuser%3Dsparkyflashrebob@gmail.com%23all/thread-f:1883979470257434218&source=gmail&ust=1796828676508000&sa=E) & [Wispr Flow Notes](https://www.google.com/url?q=https://mail.google.com/mail/?authuser%3Dsparkyflashrebob@gmail.com%23all/thread-f:1883979255144444258&source=gmail&ust=1796828676508000&sa=E) from “Andrea & Andy SDRT” (Dec 7).
-> - **Larkspur Isle Safety (Nextdoor)**: [Lobby package alert](https://www.google.com/url?q=https://mail.google.com/mail/?authuser%3Dsparkyflashrebob@gmail.com%23all/thread-f:1883984154300691090&source=gmail&ust=1796828676508000&sa=E) (unaddressed bell-shaped neon sign secured in neighbor's garage).
-> - **Larkspur-Corte Madera Patch**: [Deadly Flu Season Takes Hold In Marin County Ahead Of Holidays](https://www.google.com/url?q=https://mail.google.com/mail/?authuser%3Dsparkyflashrebob@gmail.com%23all/thread-f:1884017271438184148&source=gmail&ust=1796828676508000&sa=E) (~2 months early).
-> - **Dr. Kristin Neff**: [How to stop being so hard on yourself](https://www.google.com/url?q=https://mail.google.com/mail/?authuser%3Dsparkyflashrebob@gmail.com%23all/thread-f:1884020595469156876&source=gmail&ust=1796828676508000&sa=E) • **Glasp**: [Daily Kindle highlights](https://www.google.com/url?q=https://mail.google.com/mail/?authuser%3Dsparkyflashrebob@gmail.com%23all/thread-f:1884013289954986275&source=gmail&ust=1796828676508000&sa=E)
->
->
-> ### 🏛️ Top US Political Headlines
->
-> - **AOC Announces 2028 U.S. Senate Run**: Rep. Alexandria Ocasio-Cortez (37) announced Tuesday she will run for U.S. Senate in 2028 to succeed retiring Majority Leader Chuck Schumer, passing on a 2028 presidential bid ( [NPR / Iowa Public Radio](https://www.google.com/url?q=https://www.iowapublicradio.org/news-from-npr/2026-12-08/alexandria-ocasio-cortez-says-she-will-run-for-u-s-senate&source=gmail&ust=1796828676508000&sa=E) | [The 19th](https://www.google.com/url?q=https://19thnews.org/2026/12/alexandria-ocasio-cortez-senate/&source=gmail&ust=1796828676508000&sa=E) ).
-> - **Trump Shutdown Threat Over Ukraine & Troop Deployments**: Ahead of Friday's midnight government funding deadline, President Trump threatened to withdraw U.S. forces from Europe, Asia, and Africa and halt all foreign aid—including to Ukraine—if Congress fails to avert a shutdown, backed by a draft Pentagon memo from Defense Secretary Pete Hegseth ( [Washington Post](https://www.google.com/url?q=https://www.washingtonpost.com/world/2026/12/08/trump-threatens-halt-ukraine-aid-withdraw-troops-case-shutdown/&source=gmail&ust=1796828676508000&sa=E) | [CNN](https://www.google.com/url?q=https://www.cnn.com/2026/12/08/europe/ukraine-kyiv-trump-threat-congress-intl&source=gmail&ust=1796828676508000&sa=E) ).
-> - **Kennedy Center Honors Moved Off-Site**: President Trump attended the 49th Kennedy Center Honors Monday night at Capital One Arena after a federal judge ruled the Kennedy Center can remain closed for two years for renovations ( [NPR / CapRadio](https://www.google.com/url?q=https://www.capradio.org/news/npr/story?storyid%3Dnx-s1-6069104&source=gmail&ust=1796828676508000&sa=E) ).
->
->
-> ### ✅ Prioritized Tasks (72 Uncompleted)
->
-> **Daily Practice & Morning Routine (Today, Dec 8)**
->
-> - [4 Thoughts That Turn The Mind To Practice](https://www.google.com/url?q=https://tasks.google.com/task/eo6m2VtR50bxGSAa?sa%3DDLSA_GEMINI%26authuser%3Dsparkyflashrebob%2540gmail.com&source=gmail&ust=1796828676508000&sa=E) (7:00 AM)
-> - [Buddhist Practice in Action](https://www.google.com/url?q=https://tasks.google.com/task/vcsfqpark0XHS-lh?sa%3DDLSA_GEMINI%26authuser%3Dsparkyflashrebob%2540gmail.com&source=gmail&ust=1796828676508000&sa=E) (7:30 AM)
-> - [10 Stoic Principles](https://www.google.com/url?q=https://tasks.google.com/task/x_cbQILFbUXgar7i?sa%3DDLSA_GEMINI%26authuser%3Dsparkyflashrebob%2540gmail.com&source=gmail&ust=1796828676508000&sa=E) (8:00 AM)
->
-> **Overdue (11 Items)**
->
-> - [Grocery Shopping](https://www.google.com/url?q=https://tasks.google.com/task/WcSSFZxb_9KhhTHB?sa%3DDLSA_GEMINI%26authuser%3Dsparkyflashrebob%2540gmail.com&source=gmail&ust=1796828676508000&sa=E) (Dec 6) • [Explore Sensitivity (emtions/feeling)](https://www.google.com/url?q=https://tasks.google.com/task/aRFeOFuWUKWLOqH7?sa%3DDLSA_GEMINI%26authuser%3Dsparkyflashrebob%2540gmail.com&source=gmail&ust=1796828676508000&sa=E) (Dec 4)
-> - [Recreate Let's Have Some Fun by the Bar-Kays and set Matt Ford](https://www.google.com/url?q=https://tasks.google.com/task/g5czrk15f8Tj6Dos?sa%3DDLSA_GEMINI%26authuser%3Dsparkyflashrebob%2540gmail.com&source=gmail&ust=1796828676508000&sa=E) (Dec 1)
-> - [Develop a photo series with crayon sketch art with funny pictures of people](https://www.google.com/url?q=https://tasks.google.com/task/ikz2La06h50uoMl9?sa%3DDLSA_GEMINI%26authuser%3Dsparkyflashrebob%2540gmail.com&source=gmail&ust=1796828676508000&sa=E) (Dec 1)
-> - [Sign Up for 2 week Insight Retreat for Experienced Practitioners (4/25/27–5/9/27)](https://www.google.com/url?q=https://tasks.google.com/task/Xz5yZSdQZqDMDm1q?sa%3DDLSA_GEMINI%26authuser%3Dsparkyflashrebob%2540gmail.com&source=gmail&ust=1796828676508000&sa=E) (Nov 25)
-> - [Get flyer approved](https://www.google.com/url?q=https://tasks.google.com/task/-PN2vrNEIGMD2r3G?sa%3DDLSA_GEMINI%26authuser%3Dsparkyflashrebob%2540gmail.com&source=gmail&ust=1796828676508000&sa=E) (Nov 20) • [Create Flyer for Living Mindfully Meditations](https://www.google.com/url?q=https://tasks.google.com/task/A21XmWC0PdTQ0isY?sa%3DDLSA_GEMINI%26authuser%3Dsparkyflashrebob%2540gmail.com&source=gmail&ust=1796828676508000&sa=E) (Nov 17)
-> - [Revise Flood App to incorporate Weather](https://www.google.com/url?q=https://tasks.google.com/task/Dq0ZLZNF5CYwIViJ?sa%3DDLSA_GEMINI%26authuser%3Dsparkyflashrebob%2540gmail.com&source=gmail&ust=1796828676508000&sa=E) (Nov 17) • [Research HHT web page](https://www.google.com/url?q=https://tasks.google.com/task/ep8hna2n0viPUhHn?sa%3DDLSA_GEMINI%26authuser%3Dsparkyflashrebob%2540gmail.com&source=gmail&ust=1796828676508000&sa=E) (Nov 16)
-> - [Audit Months Expenses](https://www.google.com/url?q=https://tasks.google.com/task/dJgP6wjdb60koviP?sa%3DDLSA_GEMINI%26authuser%3Dsparkyflashrebob%2540gmail.com&source=gmail&ust=1796828676508000&sa=E) (Nov 12) • [Compile a report on Dana](https://www.google.com/url?q=https://tasks.google.com/task/hdMKLSlCX9b_yS1Y?sa%3DDLSA_GEMINI%26authuser%3Dsparkyflashrebob%2540gmail.com&source=gmail&ust=1796828676508000&sa=E) (Oct 13)
->
-> **Upcoming & Priority Backlog**
->
-> - [Download travel data for Daily Notes and documentation Sync](https://www.google.com/url?q=https://tasks.google.com/task/YZLH0qzfmvTqQlbg?sa%3DDLSA_GEMINI%26authuser%3Dsparkyflashrebob%2540gmail.com&source=gmail&ust=1796828676509000&sa=E) (Due Dec 14)
-> - [Make sure at least $12,150 is in Cash Management Account for Jan - June 2027](https://www.google.com/url?q=https://tasks.google.com/task/YupzUyNj1I6At8Fi?sa%3DDLSA_GEMINI%26authuser%3Dsparkyflashrebob%2540gmail.com&source=gmail&ust=1796828676509000&sa=E) (Due Jan 3, 2027)
-> - [Cancel ACE STUDIO PRO after obtaining lifetime license](https://www.google.com/url?q=https://tasks.google.com/task/TveA4WMF4al_ZF1J?sa%3DDLSA_GEMINI%26authuser%3Dsparkyflashrebob%2540gmail.com&source=gmail&ust=1796828676509000&sa=E) (Due Jan 4, 2027)
-> - [Review Eventbrite promotions for Living Mindfully](https://www.google.com/url?q=https://tasks.google.com/task/1PPWzkcWNvY0O0h6?sa%3DDLSA_GEMINI%26authuser%3Dsparkyflashrebob%2540gmail.com&source=gmail&ust=1796828676509000&sa=E) (Due Mar 1, 2027)
-> - [Evaluate Master Class Subscription prior to renewal](https://www.google.com/url?q=https://tasks.google.com/task/poEDVtCWS1Y8eoSv?sa%3DDLSA_GEMINI%26authuser%3Dsparkyflashrebob%2540gmail.com&source=gmail&ust=1796828676509000&sa=E) (Due Apr 30, 2027)
-> - [Transfer to Fidelity for banking/credit card](https://www.google.com/url?q=https://tasks.google.com/task/Vge33W2fyDYP2lBK?sa%3DDLSA_GEMINI%26authuser%3Dsparkyflashrebob%2540gmail.com&source=gmail&ust=1796828676509000&sa=E) • [Reflect on Karma](https://www.google.com/url?q=https://tasks.google.com/task/w-jPDTwPH-_cnvf9?sa%3DDLSA_GEMINI%26authuser%3Dsparkyflashrebob%2540gmail.com&source=gmail&ust=1796828676509000&sa=E)
+- *Error fetching "Your Day Ahead" email: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})*
 ---
 
 ## 💻 Antigravity AI Sessions & Creative Work Log
@@ -354,6 +267,15 @@ ollama, open-webui, gemma-4-12b, local-ai-fallback, meditation-posture, somatic-
 
 ---
 
+## 📓 Personal Voice Journal Entries
+Today's contemplative voice reflections have been transcribed, curated, and indexed into the permanent **Personal Voice Journal Archive**:
+- **Monthly Compendium**: [[Personal Voice Journal 2026-12 December#📅 Tuesday, December 08, 2026 (2026-12-08)|Personal Voice Journal 2026-12 December]]
+- **Master Subject Index**: [[Personal Voice Journal Master Subject Index|Personal Voice Journal Master Subject Index]]
+- **Preserved Spoken Reflections (1)**:
+  - **[[Personal Voice Journal 2026-12 December#REFL-01|REFL-01]]**: *Personal Voice Reflection* (9:03 AM)
+
+---
+
 ## 🧘 Spiritual and Societal Insights
 
 - **Core Observation**: Real-world peace and healing—whether in family systems, contemplative practice, or civic life—begin when we notice our own reactivity and release the urge to control others.
@@ -410,4 +332,4 @@ ollama, open-webui, gemma-4-12b, local-ai-fallback, meditation-posture, somatic-
 - **Marin County ICE-Free Ordinance**: Discussed Supervisor Brian Colbert's update on drafting a county ordinance for early 2027 and *San Francisco Chronicle* reporting on ICE disregarding county restrictions in Alameda, Monterey, and Santa Clara counties.
 - **AOC & Progressive Movement Critique**: Listened to Brianna Joy Gray on *Katie Halper's* show critiquing Alexandria Ocasio-Cortez's ideological shifts, "Force the Vote," and Iron Dome vote.
 
-*Report automatically generated on 2026-12-09 02:50:08*
+*Report automatically generated on 2026-12-10 00:35:39*
