@@ -2,8 +2,8 @@
 title: "The Mindful Householder: The Way of the Pothole (Master Book Architecture)"
 subtitle: "Integrating Street Survival, High-Precision Systems Engineering, Somatic Recovery, Non-Dual Mindfulness, and the Daily Field Guide"
 author: "Andy McGuire"
-date: "2026-11-06"
-revision: "v2.6"
+date: "2026-12-11"
+revision: "v2.7"
 status: "Master Integrated Manuscript Architecture"
 tags:
   - book-architecture
@@ -37,12 +37,13 @@ reports_integrated:
   - "Master Compendium of Spiritual & Living Stories: Local & Public Figures (2026-10-02)"
   - "October 2026 Dhamma Talks & Blog Syntheses: Double Holding, The Space Between Stimulus and Response, Cleaning the Inner Projector, and Biological Conditionality (2026-10-23)"
   - "November 2026 Field Guide Integrations: Ekaggatā in Daily Life, The Five Hindrances & Sense Restraint, Dukkha as Awakening Alarm, Beauty vs. Repulsive, Three Cravings, and Redefining True Freedom (2026-11-06)"
+  - "December 2026 Introduction Draft & Recovery/Teaching Archives Integration: Revised Introduction (v22), First Vision Quest Backpack & Narrow Rock, Bayside Marin (179 sessions), Azure Acres, Marin Mindful Recovery, Living Mindfully ESCOM Club, and Psychology Today 'Caught in a Story' vs. Side of the Street (2026-12-11)"
 ---
 
 # 📖 Master Manuscript Architecture: The Mindful Householder
 
 ### 📋 Revision Data & Integration History
-* **Revision Version:** `v2.6` (November 6, 2026)
+* **Revision Version:** `v2.7` (December 11, 2026)
 * **Primary Author:** Andy McGuire (with Agentic AI Pair-Programming Assistant Antigravity)
 * **Primary Vault Path:** `G:\Google Drive (260611)\Obsidian Master Vault\Flashrebob Obsidian\_A_My Book Notes and Organization\_Book_Living Mindfully\`
 * **Summary of Integration Changes:**
@@ -98,21 +99,23 @@ reports_integrated:
 | **Master Stories Compendium** (*2026-10-02*) | **All Parts & Chapters** | Cross-referenced empirical case studies: Local/unrecognized figures & Public figures (Ajahn Chah, Ajahn Sumedho, Ram Dass, Munindra, Thich Nhat Hanh, Hakuin, Chuang Tzu, Portia Nelson). |
 | **October 2026 Dhamma Syntheses** (*2026-10-23*) | **Part I (Ch 1), Part III (Ch 5), Part IV (Ch 7)** | Viktor Frankl stimulus-response space; Two Arrows (*Sallatha Sutta*); "Cleaning the Inner Projector vs. Blaming the Screen" (*Hoʻoponopono*); Coining "Double Holding"; Conditionality (*Idappaccayatā*) & *"We think about the tiger when there is no tiger"*. |
 | **November 2026 Practical Field Guide Notes** (*2026-11-06*) | **Intro, Part I (Ch 2), Part IV (Ch 8, 9, 10)** | **Redefining True Freedom (*Vimutti*):** Freedom from conditioned impulse vs. the counterfeit of "doing whatever we want"; **The "Not Quite Right" Compass (*Dukkha-Vedanā*):** Discomfort as the primary automatic awakening alarm; **The Three Cravings (*Taṇhā*):** Sensual (*Kāma*), Becoming (*Bhava*), Non-Becoming (*Vibhava*), and *"I do not have to get into the balloon"*; **The Dual Pull of Beauty vs. The Repulsive (*Subha/Asubha*):** Hyper-sensitivity and restoring equilibrium; **The Five Hindrances in Daily Life:** Mechanics, sense restraint (*Indriya-Saṁvara*), directing attention; **Ekaggatā (One-Pointedness):** Mind unification and single-tasking in domestic and professional routines. |
+| **December 2026 Intro Draft & Recovery/Teaching Archives** (*2026-12-11*) | **Intro, Part I, Part II (Ch 4), Part III & Part IV** | **Drafted Introduction (`v22`):** Pre-bottom homelessness in broadcast equipment truck cab, backyard surrender, Step 3 Higher Power journey (Catholic St. Francis prayer, Nichiren Buddhism, Theravada & Spirit Rock), and *"caught in a story"* vs. *"side of the street"*; **Recovery & Teaching Archives:** Bayside Marin (179 sessions), Azure Acres, Marin Mindful Recovery, O'Connor House, Living Mindfully ESCOM Club (8 sessions); **New Stories:** First Vision Quest (*Backpack & Narrow Rock*), Oakland Acorn Projects & Richmond Roots memoirs, Childhood Space Heater Fire, Welcoming Baby Gago, and *Psychology Today* social-media/mania lens. |
 
 ---
 
 ## 🏛️ Master Chapter Architecture & Detailed Outlines
 
-### Introduction: The Ground of the Householder Path & The Surrender Bottom
+### Introduction: The Ground of the Householder Path and Surrender *(Drafted v22)*
 
 *Establishes the foundational baseline, survival context, and structural maps required to turn real-world householder friction into an active laboratory for awakening.*
 
 * **Core Narrative & Concepts:**
-  * **The April 11th Bottom:** The narrative opens on April 11, 2000, with a "bloody murder" scream in an Oakland backyard—the final collapse of a life lived under the illusion of control (overdose, suicide attempt, 5150 hold). The pivotal moment the author's youngest daughter called 911, forcing a complete surrender (*"Surrender to Win"*).
-  * **The Counterfeit of Freedom vs. True Inner Sovereignty:** Exposing the widespread worldly delusion that freedom means "doing whatever the hell we want without being questioned." In reality, indulging unexamined impulse is the deepest form of bondage—making us puppets to our cravings, resentments, and addictions. True freedom (*Vimutti*) is internal: the sovereignty to be free from conditioned thinking, to cultivate peace and goodwill, and to refuse to remain bound by the prison of our own minds.
-  * **The 26-Year Tingling:** Working with a somatic Buddhist therapist who taught the author to move *toward* physical sensations rather than away. The birth of a "shimmering/tingling" feedback loop that woke up in a recovery meeting 26 years ago and has served as a real-time presence barometer ever since.
-  * **The Attitude Toward Practice:** Codifying the classical stance: *ardent, alert, mindful, and clearly knowing*. Shifting from passive stress relief to an active engineering investigation of consciousness.
-  * **The Four Postures as a Continuum:** Moving beyond the tyranny of the meditation cushion. Mindfulness established continuously across sitting, standing, walking, and lying down.
+  * **The April 11th Surrender:** Opens on April 11, 2000 (40th birthday) after leaving a destructive first marriage, a month of homelessness sleeping in the cab of the remote broadcast equipment truck, and an *"agreement with the devil"* return that collapsed in the backyard (pills, youngest daughter calling 911, sitting on the porch learning what it meant to surrender, local hospital stomach pump, and psychiatric ward 5150 hold).
+  * **Cleaning Up My Side of the Street & "Caught in a Story":** Stepping out of the reactive marriage without dissecting or vilifying his ex-wife—recognizing that pointing fingers outward when unwell (*"caught in a story"*) avoids facing our own conditioning and prevents the other person from looking at theirs. *(Note: Deeper recovery foundation stories—O'Connor House, Dave Moss, sponsor, Living Amends, Bayside Marin, Azure Acres, and MMR—are preserved and expanded in Parts I & III).*
+  * **The Counterfeit of Freedom vs. True Inner Sovereignty:** Exposing the worldly delusion that freedom means "doing whatever the hell we want without being questioned." True freedom (*Vimutti*) is internal: sovereignty over conditioned thinking, clear seeing, and genuine goodwill.
+  * **The Buddhist Therapist, Bare Skylight Room & 26-Year Tingling:** Moving from a dingy downtown room above a Grateful Dead post-concert breakfast restaurant into a skylight room with no TV or possessions; working with a Buddhist therapist who taught inward somatic inquiry, awakening a real-time tingling feedback loop in a large recovery meeting.
+  * **From Recovery to Theravada & Spirit Rock:** Third Step search for a Higher Power (Catholic Latin St. Francis prayer, earlier SF nightclub encounter with Nichiren Buddhism, and transitioning into Theravada Buddhism and Spirit Rock)—framing doctrinal words as pointers toward direct experience rather than things to cling to.
+  * **The Attitude Toward Practice & Four Postures:** Codifying the classical stance (*ardent, alert, mindful, clearly knowing*) across sitting, standing, walking, and lying down—speaking from personal experience so readers can reflect on their own lives.
 * **External References & Visual Assets:**
   * *System List:* A scannable summary sheet of the **Four Foundations of Mindfulness** (*Satipatthana*: Body, Feeling Tone, Mind States, Mental Objects) mapped into modern psychological and engineering terms.
 

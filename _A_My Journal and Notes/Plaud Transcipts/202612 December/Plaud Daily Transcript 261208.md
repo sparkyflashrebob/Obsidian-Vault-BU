@@ -1,11 +1,49 @@
 # Plaud Daily Transcript - Tuesday, December 08, 2026
 - **Date**: 2026-12-08
-- **Total Audio Sessions Processed**: 2
-- **Generated**: 2026-12-10 10:29:34
+- **Total Audio Sessions Processed**: 3
+- **Generated**: 2026-12-11 03:09:33
 
 ---
 
-## 🎙️ Session 1: 2026-12-08 14:03:16 (5h00m)
+## 🎙️ Session 1: 2026-12-08 09:03:15 (5h00m)
+- **Source File**: `2026-12-08 09_03_15.mp3`
+- **Audio ID**: `f_01a25e9d8249777589bb03e51a146790`
+
+- **[9:11:17 AM] Andy**: December 8th sinking all the recorders thought we got away from using Gemini's API key altogether
+- **[9:17:44 AM] Andy**: can you create a Note in my vault for me That gives me instructions on how to use a long Ollama when hydrogen bandwidth runs out Last two times this happened for me with hydrogen I had like three days I had to wait I don't mind waiting on some things but there are some other things I would like to use immediately I would still prioritize using our normal pipeline but just want a way to be able to keep access to some of the processes that we're working
+- **[9:18:46 AM] Andy**: with that makes sense I would like to know which ones make sense and which ones don't that I should wait on For instance maybe the daily note can wait until we come back online Open Ollama I get a list of apps It used to open up differently I thought I was using something in Docker that I would call up a web page and be able to use Gemma I update open web UI. How can I update open web UI from the command line or PowerShell? Edit the docker compose YML open IDE in docker or convert and deploy in kubernetes. Go ahead and make the correction for me changing it to main. Does Gemma 4.12b be the appropriate model to run with when I need to?
+- **[9:44:01 AM] Andy**: any personalizations or do I need to give it access as backup? I currently have this as a system prompt. Is this something I should override or keep? So I just copy both of these two and place them in my system prompt. It's a bar you pull and it's very hard to get it exactly on 16384. Okay I have it at 169.255. I pulled it already. And so do I just paste the text in there? Or how do I access what we're editing? UI a knowledge base.
+- **[10:00:13 AM] Andy**: Should I do anything there? I have the B data for reports which we're now doing way better than and then I have obsidian Library info when I tried to give some knowledge to it previously For the flash revolve obsidian ball it bogged down and it never really worked with my open web UI Is there anything else that would be helpful for me? For instance we created a model. No knowledge no prompts no skills no tools. In Alama I've got some settings here also.
+- **[10:08:47 AM] Andy**: I think the slider to the right means on. In Alama would any of the apps help me out or could I use them at any time or should I not?
+- **[10:10:08 AM] Female**: When I upgraded Ollama you mentioned something about a version I could offload What model should I delete?
+- **[10:11:46 AM] Andy**: Okay I believe I deleted that. Do I have an index of my personal voice journals and reflections? Computer work Now I'm going back to Tation. I gotta give and get a name for this cushion Just say V shaped cushion Thank you for this insight
+- **[10:35:13 AM] Andy**: Those who have not been able to get out because they don't have the resources
+- **[10:36:09 AM] Andy**: We are fighting for a better world in a better United States in the best way that we can This is something hard to do and to remember but that doesn't mean I don't try to aspire to it.
+- **[10:48:09 AM] Andy**: neck back hips like sitting in the V-shaped cushion I have I'm still having neck issues. A lot of my meditation is actually being adjusting to and being with pain in my neck. Right now that was a little bit different It was in a different location previously. more of my legs and knees so my neck is a new thing. I would like to go to the chiropractor for it to see if that helps. But the other thing that I notice in this cushion is I have a tendency to lean to the left and I'm adjusting my arms to balance myself more towards the middle. So there's something about my anatomy or the way I'm putting my legs or something that is pulling me slightly or I'm putting more pressure on the left side of my body. And I think I noticed that even when I'm sitting in my chair in the office. So that's why a lot of times I'll prop up my right leg to lean there.
+- **[11:19:47 AM] Andy**: And this actually causes me a lot of physical problems with putting too much pressure on my buttocks and places. So sitting in a way that's supportive and doesn't cause pain is something difficult. I wonder if these cushions help in some ways but in another way they avoid sitting properly on your sit bones. Meditation in long term meditation I was having problems with sciatica because it It seems like I was hitting a nerve. And so leaning forward it was is sort of better cause I'm actually taking pressure off of where the sciatica is where I think it is.
+- **[11:20:52 AM] Andy**: So I'm gonna try and focus a little bit on understanding this. And I was also reflecting on strength muscle strength, strength muscle strength core strength things which I've kind of always been weak on even from I remember high school at harming hurting to do weightlifting but it's something that I hope to do better at that well work on it's a lifelong thing so I'm sure I'm gonna just run into those things in the future but that's okay That's something I don't have a choice to be but to be with whatever I can be with And also reflecting when I was meditating on using the breath body as a body conditioner I do feel
+- **[11:21:53 AM] Andy**: better right now overall in the body but I haven't done been able to drop down into a deeper meditation yet from the retreat there is a when you're really settled in you naturally fall in I think that's what Samadhi is when you fall into that so a lot of notes here We've been saving my Adele and working with others I'd like to bring in the CRISP reports and any other notes in my vault regarding meeting with Adele into this folder I'm not looking for things that mention Adele, but things where I'm directly meeting with Adele That actually is correct meaning being organized in mentoring because when I first entered into a relationship with Audell it was for mentoring but that has changed over the years to one of friendship. Did we bring in all of the CRISP reports?
+- **[11:55:53 AM] Andy**: Yes please.
+- **[11:55:54 AM] Female**: Can you tell me what my Kaiser health benefits are?
+- **[12:05:19 PM] Andy**: Or where I might be able to add those? Are they in my personal folder? I'm specifically looking for acupuncture chiropractic type of work.
+- **[12:05:37 PM] Female**: That was what I was doing wrong.
+- **[12:08:24 PM] Female**: Mitra sorry for the delay.
+- **[12:12:25 PM] Andy**: I was actually away on a meditation retreat and I'm also finding that my blood pressure is around 142 over 80 and I know that you say that that's too high so now I'm going to be emailing my doctor about this. I have completed the weight loss management program to a certain point and they were going to put me on a non-GLIP medication. But in following up on that they were asking for my blood pressure and they've been in the low of 138 over 80 to 144 over 80 which they say is too high to start So I'm emailing you about your recommendation on what I should do Let's see what they actually do because my belief is that people don't want to look bad in public I just revised or downloaded everything I can from Kaiser and placed them in this folder Some
+- **[12:21:27 PM] Andy**: of them are duplicates and if you could let me know what those are maybe I can rename them or remove them Made some recommended you suggested some recommended renames could Can you do that for me please? What is the name of your chiropractic friend family friend?
+- **[12:46:46 PM] Andy**: look like she is. Her website does not appear to allow me to access it on my browser.
+- **[12:48:53 PM] Female**: I am trying to find my EOC or summary of benefits but I can't find it on the website.
+- **[12:54:03 PM] Andy**: I actually found it. It's actually here. That should be shown on the webpage. I'll look for this standby. I see there's no single document with that. It looks like. Thank you for assisting me. Hello my name is Andy McGuire and I was referred by my wife as knowing Vicki as a good chiropractor. I am on Medicare now and with a Kaiser plan but I don't see your name on the list of providers.
+- **[12:59:45 PM] Andy**: I would like to come to Vicky first but I'm wondering how much it might cost me to do so. I am texting with her to see what my options are. You can text their number or the phone number and they will talk to you. Understood.
+- **[1:04:45 PM] Female**: Thank you for replying.
+- **[1:06:08 PM] Andy**: I'll do some research. I would prefer to come to you. But like I said I'm kind of on a fixed income now and I want to make sure that I can afford this. I have revised the documentation in that folder and subfolders with all of my medical information. I believe that the chiropractic would not come into play until I get my supplemental helpful supplemental benefits in 2027 but Medicare does have something that would apply to me so I'm doing some research on chiropractic. I prefer to go to Marin Family Chiropractic as the woman Vicki Garfalo is a family
+- **[1:08:42 PM] Andy**: friend but her rates are $260 for the initial visit and $90 afterwards so I'm going to do some research. I reached out to Kaiser themselves and they don't have an EOC PDF I can find and I also can't even find how I can get an ASH plan added. I downloaded that information that you requested both the EOC and the summary of benefits. Now I'm looking to see where I can find the ASH plans or any information about it. I am having some ongoing neck issues. Would like to see a chiropractor if possible. It looks like I need to have prior authorization and it must be provided by a network provider. Can you assist me with this?
+- **[1:28:58 PM] Andy**: Are there chiropractic plans? Hey there Olive just an FYI if you plan on doing your swimming in the afternoon on Thursday I have an event at the College of Marin from 2 to 3.30 so we would probably recommend doing it either earlier in the morning or on Friday I have an iProven BPM-2244SBT blood pressure cuff and I thought I had an app that was actually recording the blood pressure readings but I'm not seeing the app it uses. Do you know which one it does? M Health app. Do any of these sync with Google Health or Samsung Health? So it only works within the app is what you're saying.
+- **[1:52:12 PM] Andy**: What is 5'9 in centimeters? If I export my data from the device which format should I get it provided in? CSV Excel SX PDF and should I email it or share it?
+- **[1:58:42 PM] Andy**: Okay I have moved those recent downloads from Kaiser into my health records folder and I also have placed information into the iProven folder within the health records. folder within the health records See here I believe there is some redundant data in here So for instance I have health summaries multiple health summaries So how they overlap Is there something should we extract all the data into one folder and have a master health summary please advise Is there a blood pressure device that syncs up with Google Health Go ahead and clean this up as suggested Is it possible to create my own medical health report that I keep in my vault?
+
+---
+
+## 🎙️ Session 2: 2026-12-08 14:03:16 (5h00m)
 - **Source File**: `2026-12-08 14_03_16.mp3`
 - **Audio ID**: `f_01a25e9d825a7854878e87b96c15568a`
 
@@ -155,7 +193,7 @@
 
 ---
 
-## 🎙️ Session 2: 2026-12-08 19:03:16 (3h07m)
+## 🎙️ Session 3: 2026-12-08 19:03:16 (3h07m)
 - **Source File**: `2026-12-08 19_03_16.mp3`
 - **Audio ID**: `f_01a25e9d82677533925c3d3d61081d52`
 

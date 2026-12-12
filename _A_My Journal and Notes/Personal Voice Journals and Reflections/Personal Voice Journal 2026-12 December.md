@@ -160,3 +160,83 @@
 
 ---
 
+## 📅 Thursday, December 10, 2026 (2026-12-10)
+- **Date**: 2026-12-10
+- **Entries Recorded**: 8
+- **Last Updated**: 2026-12-11 04:39:17 PDT
+
+### 📌 Subject Index & Summary
+- **[REFL-01] Personal Voice Reflection** (9:44 AM)
+- **[MEDI-02] Meditation & Contemplative Reflection** (11:12 AM)
+- **[REFL-03] Personal Voice Reflection** (12:10 PM)
+- **[REFL-04] Personal Voice Reflection** (12:39 PM)
+- **[MEDI-05] Meditation & Contemplative Reflection** (2:00 PM)
+- **[REFL-06] Personal Voice Reflection** (2:42 PM)
+- **[REFL-07] Personal Voice Reflection** (3:34 PM)
+- **[REFL-08] Personal Voice Reflection** (4:12 PM)
+
+### 🎙️ Verbatim Voice Journals & Reflections
+
+#### 1️⃣ [REFL-01] Personal Voice Reflection
+- **Time**: 9:44 AM | **Topic Code**: `REFL-01`
+- **Full Verbatim Journal Entry**:
+> - **[9:44:17 AM] Andy**: Okay I saved it and the hosts. Sounds like I not need to do number two at all. The test in PowerShell it said the command completed successfully but I did not see true come up. I didn't see any response other than this command the command completed successfully. This title for a file looked to fit anything from a by a Gary in 2020. As far as a Dharma talk and Q&A I am looking for the source file Which specific folder on my Google Drive is this contained in I'm looking in personal voice journal for December and
+
+---
+
+#### 2️⃣ [MEDI-02] Meditation & Contemplative Reflection
+- **Time**: 11:12 AM | **Topic Code**: `MEDI-02`
+- **Full Verbatim Journal Entry**:
+> - **[11:12:30 AM] Andy**: I place the Mindful Biology Mindful Muscles and Bones Mini Retreat document. I want to add this text to the top of the note noting as my notes. Please update the December 5 and 6 batches. Let's set up the monthly Plod Cloud Cleanup schedule. this up for the last day of each month and when we set up this schedule we might want to run a cleanup for September and October I'd like us to be able to distinguish and I'm now talking here as a journal note but also as well not as a journal note forget that but in terms of the use of the AI and the transcriptions so that when I am giving some directions generically in terms of organizing the computer doing AI and computer logistical commands that those not be treated as journals
+
+---
+
+#### 3️⃣ [REFL-03] Personal Voice Reflection
+- **Time**: 12:10 PM | **Topic Code**: `REFL-03`
+- **Full Verbatim Journal Entry**:
+> - **[12:10:55 PM] Andy**: I would also like to include as references for our writings on the books anything we also do with the Living Mindfully ESCOM Clubs the Marin Mindful Recovery information, basically anything that I am personally involved in. the Bayside Recovery Center the Asia Acres information and anything that I have been involved in with recovery those notes also.
+
+---
+
+#### 4️⃣ [REFL-04] Personal Voice Reflection
+- **Time**: 12:39 PM | **Topic Code**: `REFL-04`
+- **Full Verbatim Journal Entry**:
+> - **[12:39:48 PM] Andy**: It's a mixture It's not just autobiography It's leading towards It's got recovery and realism in it. It's a whole Yeah So I'm working on the first chapter I mean the first introduction. I'm even So But it's about my Right now it's about my divorce and bottom. Buddy I'm going in too. We'll see how it's gonna Pretty powerful to me I'm just get out of here Wow It's really nice anyway I'm gonna put on a
+
+---
+
+#### 5️⃣ [MEDI-05] Meditation & Contemplative Reflection
+- **Time**: 2:00 PM | **Topic Code**: `MEDI-05`
+- **Full Verbatim Journal Entry**:
+> - **[2:00:47 PM] Andy**: No what I mean by that is start out welcome We're living mindfully for December 10th 2026. We're in the S-COM club room this beautiful room with a view of Mount Tam and my lovely and beautiful and gracious supportive My wife is here with me in the room. There are no online visitors at the moment. So we'll see. I have the back room monitor on so I can see back there.
+- **[2:01:35 PM] Andy**: Hopefully when we get people it might work a little bit and be helpful. So our agenda. So I'll do a check-in in a minute. And then I'll read a passage beautiful passage today, which I shared earlier with the council group by the way. And then we'll meditate. And I will based on the crowd here, not give any instructions at all. And then we'll have some Q&A open discussion. and we'll shoot for three o'clock again today,
+- **[2:06:27 PM] Andy**: because we're you know, One of the things about mindfulness is I've been oh I'm writing a book so I did a little bit of the introduction to that. I've actually been writing the introduction for three or four days now but whenever I get back to it then I update it. I'm fairly pleased with it right now. I've only done the first section. There's like sub-sections in it. So I'm pleased with it right now and looking forward to offering it to folks for feedback. I've got a couple people that I'm going to share it with.
+- **[2:07:44 PM] Andy**: So dealing with that, I'm constantly running into all the teachings. So yeah see how they work me. I like that phrase that our friend Jack provided, is that what's working you, and being mindful about that. So I guess I'm kind of in the middle today with that. not many emotions one way or the other. And that's my check-in really. So I'm looking forward to sharing this poem,
+- **[2:09:33 PM] Andy**: So I unbind you and in doing so I unbind myself I set down the burning stone of of grievance If I have caused harm in thought word or deed knowingly or unknowingly, I ask that the knot be untangled where old memories pull like snagged fish line. Let the waters run clear and quiet I am sorry for the armor I have carried Please forgive the tightness of my judging mind Thank you for the mirror of this human life. I return our relation to love and restore the sacred balance of peace. With that a period of meditation. Start the timer now. Prompts just for a frame of reference. I won't even say why this is chosen for this group too.
+
+---
+
+#### 6️⃣ [REFL-06] Personal Voice Reflection
+- **Time**: 2:42 PM | **Topic Code**: `REFL-06`
+- **Full Verbatim Journal Entry**:
+> - **[2:42:37 PM] Andy**: writing the introduction I actually added something related to cleaning up your side of the street is the way I was saying it And so yeah this is cleaning up my side of the street and if I can forgive then I can be forgiven You know So funny that in Buddhist practice they end all of their retreats with a forgiveness practice In fact yeah and they offer each other gifts and yeah it's a short little prayer but it's related to this So it's really funny In fact it uses some of this for the part If I have caused harm in thought word or deed, knowingly or unknowingly I ask that that not be untangled. Well it actually it's almost the same word. They don't use the word not to the word forgiveness.
+- **[2:44:07 PM] Andy**: So maybe I'll look that up when we get home, the word for forgiveness. And my list of Yeah there's a word for forgiveness and poly Let me see if I can ask since we're here. What is the word for forgiveness in Pali language? Answer is khamma like karma which means patience or forbearance. The quality of forgiving enduring or being patient with others' faults without holding onto resentment It comes from the verb kamati which is to forgive to endure or to be patient. Asking for forgiveness if you want to refer to the act of asking for forgiveness or
+- **[2:49:30 PM] Andy**: You don't have to resist greed. Resist hatred. Resist fear. It's like resistance ultimately there's karma and resistance but it actually is moving in a positive direction Yeah Ultimately you want to go back to being mindful and being aware and without any bad attention to it But I think in the very beginning that there's nothing wrong with it And to me resist is a call to a better world. compassion and sanity. So it's resisting ignorance aspects of traits of things. So I like it.
+- **[2:50:47 PM] Andy**: My Facebook picture. I've never changed that. Never. Okay well unless I was just thinking when we were actually doing the illegal thing when we were meditating some thoughts come up and one of them was that we'll have our meeting next week which will be the 17th but then it doesn't make sense to have it on the 24th or the 31st because those are pre holidays nobody's gonna be interested in that you know what I'm gonna do is I'm there if I haven't done it already I'm checking check right now I am going to have the meeting for next
+
+---
+
+#### 7️⃣ [REFL-07] Personal Voice Reflection
+- **Time**: 3:34 PM | **Topic Code**: `REFL-07`
+- **Full Verbatim Journal Entry**:
+> - **[3:34:41 PM] Andy**: or automations to pull in these meetings Proceed Also create 8.1 for Aldel So this book title we have the ground of a householder path and the surrender bottom I don't really necessarily like that but I see that we also started one called the Mindful Householder the Way of the Pothole which also has a master book architecture So these are two different things If two different ones then I would like to make that clear between these two Otherwise I would consider just one book right now because I see the mindful householder integrating street survival precision systems engineering somatic recovery non-dual mindfulness and daily field guide I thought these were very similar to what we are talking about Please do not change the introduction as we are writing it right now I see that's the theme for the introduction I will
+
+---
+
+#### 8️⃣ [REFL-08] Personal Voice Reflection
+- **Time**: 4:12 PM | **Topic Code**: `REFL-08`
+- **Full Verbatim Journal Entry**:
+> - **[4:12:48 PM] Andy**: in my room My mom was very gracious and did not interrupt me as I practiced But eventually I fell out of favor with that because I noticed that someone was not acting in ways that was in line with being spiritual Is it time Okay I've got a couple So it was with this backdrop that I connected with Theravada Buddhism and actually Western Buddhism as practiced at Spirit Rock Meditation Center Please clean up these additional comments I believe I'm ready to move forward to the first chapter but I'd like to make sure based on the direction I'm giving here that we need to see if we should maybe modify some things going forward Is there an outline that I can refer to to question that I I don't really want to miss certain things from that that we had planned on earlier. So because I did establish my retugreek foundation I don't want to miss any additional information
+
+---
+

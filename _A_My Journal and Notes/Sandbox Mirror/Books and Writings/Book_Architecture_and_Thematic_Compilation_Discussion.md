@@ -2,9 +2,9 @@
 title: "Book Architecture & Thematic Compilation Discussion Record"
 subtitle: "Incorporating Vault Reports, Memoirs, Street Survival, Systems Engineering, Non-Dual Dharma, Locus of Agency & The Daily Field Guide"
 author: "Andy McGuire & Antigravity"
-date: "2026-11-06"
+date: "2026-12-11"
 created: "2026-10-19"
-revision: "v2.6"
+revision: "v2.7"
 status: "Active Working Blueprint & Discussion Archive"
 tags:
   - book-architecture
@@ -99,17 +99,19 @@ The project synthesizes 26 years in recovery, 40 years as a high-precision syste
 | **Master Stories Compendium** (*Oct 2, 2026*) | **All Parts & Chapters** | Cross-referenced empirical case studies: Local/unrecognized figures & Public figures (Ajahn Chah, Ajahn Sumedho, Ram Dass, Munindra, Thich Nhat Hanh, Hakuin, Chuang Tzu, Portia Nelson). |
 | **October 2026 Dhamma Syntheses** (*Oct 23, 2026*) | **Part I (Ch 1), Part III (Ch 5), Part IV (Ch 7)** | Viktor Frankl stimulus-response space; Two Arrows (*Sallatha Sutta*); "Cleaning the Inner Projector vs. Blaming the Screen" (*Hoʻoponopono*); Coining "Double Holding"; Conditionality (*Idappaccayatā*) & *"We think about the tiger when there is no tiger"* (*"You are not the knot"*); Tending our own side of the street. |
 | **November 2026 Practical Field Guide Notes** (*Nov 6, 2026*) | **Intro, Part I (Ch 2), Part IV (Ch 8, 9, 10)** | **Redefining True Freedom (*Vimutti*):** Internal sovereignty vs. the counterfeit of doing whatever we want (*"Not being bound by our own prison"*); **The "Not Quite Right" Compass (*Dukkha-Vedanā*):** Discomfort as the primary automatic awakening alarm; **The Three Cravings (*Taṇhā*):** Sensual (*Kāma*), Becoming (*Bhava* / *"getting into the balloon"*), Non-Becoming (*Vibhava* / *"Disturbed, we move"*); **The Dual Pull of Beauty vs. The Repulsive (*Subha/Asubha*):** Hyper-sensitivity and restoring equilibrium; **The Five Hindrances in Daily Life:** Mechanics, sense restraint (*Indriya-Saṁvara*), directing attention; **Ekaggatā (One-Pointedness):** Mind unification and single-tasking in domestic and professional routines. |
+| **December 2026 Intro Draft & Recovery/Teaching Archives** (*Dec 11, 2026*) | **Intro, Part I, Part II (Ch 4), Part III & Part IV** | **Drafted Introduction (`v22`):** Pre-bottom homelessness in broadcast equipment truck cab, backyard surrender, Step 3 Higher Power journey (Catholic St. Francis prayer, Nichiren Buddhism, Theravada & Spirit Rock), and *"caught in a story"* vs. *"side of the street"*; **Recovery & Teaching Archives:** Bayside Marin (179 sessions), Azure Acres, Marin Mindful Recovery, O'Connor House, Living Mindfully ESCOM Club (8 sessions); **New Stories:** First Vision Quest (*Backpack & Narrow Rock*), Oakland Acorn Projects & Richmond Roots memoirs, Childhood Space Heater Fire, Welcoming Baby Gago, and *Psychology Today* social-media/mania lens. |
 
 ---
 
 ## 4. Master Chapter Architecture & Detailed Outlines
 
-### Introduction: The Ground of the Householder Path & The Surrender Bottom
-* **The April 11th Bottom**: The collapse of control on April 11, 2000 in an Oakland backyard (overdose, suicide attempt, 5150 hold). Youngest daughter's 911 call forcing total surrender (*"Surrender to Win"*).
-* **The Counterfeit of Freedom vs. True Inner Sovereignty**: Exposing the widespread worldly delusion that freedom means "doing whatever the hell we want without being questioned." In reality, indulging unexamined impulse is the deepest form of bondage—making us puppets to our cravings, resentments, and addictions. True freedom (*Vimutti*) is internal: the sovereignty to be free from conditioned thinking, to cultivate peace and goodwill, and to refuse to remain bound by the prison of our own minds.
-* **The 26-Year Tingling**: Encounter with a Buddhist therapist teaching somatic inquiry (moving toward sensation rather than avoiding). The emergence of the real-time "shimmering/tingling" feedback loop.
-* **The Practice Stance**: *Ardent, alert, mindful, and clearly knowing*.
-* **The Four Postures Continuum**: Mindfulness established across sitting, standing, walking, and lying down.
+### Introduction: The Ground of the Householder Path and Surrender *(Drafted v22)*
+* **The April 11th Surrender**: Collapse of control on April 11, 2000 (40th birthday) after leaving a destructive first marriage, a month of homelessness sleeping in the cab of the remote broadcast equipment truck, and an *"agreement with the devil"* return; backyard overdose, youngest daughter calling 911, learning surrender on the porch, local hospital stomach pump, and psychiatric ward 5150 hold.
+* **Cleaning Up My Side of the Street & "Caught in a Story"**: Stepping out of the reactive marriage without vilifying his ex-wife—recognizing how pointing fingers outward when unwell (*"caught in a story"*) avoids facing our own conditioning. *(Deeper recovery foundation stories—O'Connor House, Dave Moss, sponsor, Living Amends, Bayside Marin, Azure Acres, and MMR—are preserved and expanded in Parts I & III).*
+* **The Counterfeit of Freedom vs. True Inner Sovereignty**: Exposing the worldly delusion that freedom means "doing whatever the hell we want without being questioned." True freedom (*Vimutti*) is internal sovereignty over conditioned thinking, clear seeing, and goodwill.
+* **The Buddhist Therapist, Bare Skylight Room & 26-Year Tingling**: Moving from a dingy downtown room above a Grateful Dead post-concert breakfast restaurant into a skylight room with no TV or possessions; working with a Buddhist therapist who taught somatic inquiry, awakening the real-time "shimmering/tingling" feedback loop.
+* **From Recovery to Theravada & Spirit Rock**: Third Step search for a Higher Power (Catholic Latin St. Francis prayer, earlier SF nightclub encounter with Nichiren Buddhism, and connecting with Theravada Buddhism and Spirit Rock)—framing doctrinal words as pointers toward direct experience.
+* **The Practice Stance & Four Postures Continuum**: *Ardent, alert, mindful, and clearly knowing* across sitting, standing, walking, and lying down.
 
 ### Part I: The Knower’s Refuge (The Architecture of Awareness)
 * **Chapter 1: The Submarine Mind: Navigating Chaos & "The Claw"**
