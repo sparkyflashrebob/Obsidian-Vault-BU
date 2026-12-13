@@ -64,7 +64,7 @@ Centralized hub for all direct meetings, SDRT peer calls, and mentoring sessions
 
 ## 4. 2024–2025 Insight Timer Shared Meditation Logs
 
-Brief timer entries recorded in [[Insight Timer Journal - Google Docs]]:
+Brief timer entries recorded in [[_A_My Journal and Notes/Gemini NotebookLM  archive/_A_Andy_s Dharma/Sources/Insight Timer Journal - Google Docs]]:
 - `2024-12-03` (7:28 PM): *"Journal only With Audel. Nice and peaceful. Mindful."*
 - `2025-01-07` (7:17 PM): *"Journal only With Audel"*
 - `2025-05-28` (7:34 PM): *"Journal only With audel"*

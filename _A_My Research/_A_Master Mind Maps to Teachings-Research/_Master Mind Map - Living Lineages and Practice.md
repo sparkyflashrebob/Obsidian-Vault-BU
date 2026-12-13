@@ -71,6 +71,7 @@ comments: "Comprehensive sub-master mind map breaking down Living Lineages and C
 ## 1. The Thai Forest Tradition: Lineage Architecture
 
 > **Master Study Report**: [[Report - The Thai Forest Tradition - Roots, Lineage Architecture, and Living Masters|Detailed Study Report: Roots, Lineage Architecture, and Living Masters ↗]]
+> **Library Book Reports**: [[00 - Abhayagiri Books Master Index|Abhayagiri English Books (41 Reports) ↗]] • [[Book Library Master Index]] • [[Book Library - Subject & Topic Index#5. Thai Forest Lineage|Thai Forest Book Library ↗]]
 
 ### 🌲 Lineage Descent from Ajahn Mun through Ajahn Chah
 All the primary Western forest elders in this branch trace their lineage descent directly to **Phra Ajahn Mun Bhūridatto** (1870–1949), the root patriarch of modern wilderness *kammaṭṭhāna*, through his foremost global disciple, **Luang Por Chah Subhaddo** (1918–1992) of Wat Nong Pah Pong:

@@ -1,0 +1,105 @@
+# Elasound NZ007 Transcript - Friday, December 11, 2026
+
+**Date**: 2026-12-11  
+**Source Device**: Elasound NZ007 Wearable Hardware Recorder  
+**Original File**: `V2026-12-11-00-43-37.WAV`  
+**Time Span**: 12:43:37 AM – 02:43:37 AM PST  
+**Total Duration**: 2h 0m 0s  
+**Participants**: Andy McGuire, Andrea McGuire, Interlocutors  
+
+---
+
+## 🎙️ Session: Elasound Recording (12:43:37 AM – 02:43:37 AM PST)
+
+- **Source File**: `V2026-12-11-00-43-37.WAV`
+- **Audio Specs**: 24,000 Hz, stereo, ADPCM IMA WAV
+
+- **[12:43:41 AM] Andy**: This is getting sour but it feels so lazy. Good. Ha ha ha ha. Will and Mandy retreat in New York. I just got a text from you about Will and Mandy being in New York. I thought it said quicker retreat in New York for New Years. Oh maybe I'm confusing things. Hold on we're not hearing each other. OK, it is now 9-18 on December 11th. Retired four-star general, born in Israel's prime minister, chief of staff of the Israeli Defense Forces.
+
+- **[12:53:52 AM] Andy**: See? And founder of the center-right Yasharri party. So where did you hear this left thing? I'm not a politician, he was yelling at the world.
+
+- **[12:55:26 AM] Andy**: Northern Command, Eisenhower formulated the Diahia Doctrine, a military strategy called for massive disproportionate force against infrastructure and area used by Hezbollah to establish deterrence. So he's the one that formulated this whole thing of just NASA destroying built, yeah, everything. He opposes the two state solution and supports and supports the expansion of the West Bank settlements. Sounds great! Sounds perfect! I feel like I'm getting worse. Yes! But he's different.
+
+- **[12:56:29 AM] Andy**: It's like losing Trump and getting the dude from Florida that was the governor. Santa's. Or worse. I don't know if there's any worse. Probably a lot worse. Probably the MAGA people were... The MAGA movement dead. Before that was the Tea Party. So who knows? I hope they've got a stainer, white, and... That's what I'm talking about. ...many people I've got on Twitter... I think there are very few of those.
+
+- **[12:57:20 AM] Andy**: I think those people are actually central Democrats. Yeah, they're coming to lines really slow. Yeah. They have the conservative... I mean, it does mean conservative ethics, conservative financial primarily, conservative with defense, conservative spending. But it doesn't mean cold hearted and rigid. I don't mind that. A lot of people, what they call conservative, there are various flavors of them. There are some that are liberal with people but conservative with finances. Probably your parents would fit into that. A lot of old people would, except for their finances. I think we are coming to a part in the world where a lot of things are going to change. I think the these AI things have come about. I watched another video that actually balanced out the two that I'd seen before. This one said that with every upheaval in technology or change, it takes years to implement. So what ends up happening, and this is probably what's happening right now is the technology is there and then part of money comes in, exactly what's happening now, then it falls apart.
+
+- **[12:59:45 AM] Andy**: The hardware, the hardware, the accommodation technology. Well, that's what all the money is, it takes time, so that's why they're rushing to try and get all these data centers involved, but what is about happening is then it doesn't meet its promise, probably that's going to happen. So then the economy goes to shit. But then, post that, then what grows up out of that, then is where it happens.
+
+- **[01:00:19 AM] Andy**: So the thing says repeated over and over and over. power. In fact, when power, you go back to when electricity was invented, it wasn't invented but it was discovered. What they had used to do with them, was they used to have motors, I guess when they had oil, is when they discovered motors, right? So the way they powered the machinery then, the first machines, is that, and I'm talking I'm talking about buildings.
+
+- **[01:01:01 AM] Andy**: They would put little motors on every single floor and have pulleys going everywhere. Because they didn't change the building structures at all. They'd just use the same structures and then just put a big motor in the center of the building and then put pulleys all over the place. Well then after that, after the whole, when the buildings got rebuilt, then they started putting them at each station that needed them.
+
+- **[01:01:39 AM] Andy**: So it made it more efficient. But anyway, basically this happened every single, similar to what has happened every single time. So that doesn't mean we're going to be in a weird position here. And I think that what's going to end up happening is, like, they're going to have to pay a universal wage or something similar to that because people will not be able to get entry level jobs. They're going to go away. A lot of They're going to go away.
+
+- **[01:02:31 AM] Andy**: A lot of them are. So cab jobs, for instance, jobs where there are delivery things, things where they can automate them are going to go slowly. We're already experiencing that. So you can't have 20% unemployment. You're going to have to do something. And then the other thing is that a lot of the white collar jobs that people have are going to go away too. So it's just going to be a way of, they're going to have to balance it out.
+
+- **[01:03:25 AM] Andy**: And those companies, a lot of companies rumor they fired their staff and they tried to run on AI and they're like, I turned back this staff. Too abrupt to change? Yeah, too abrupt, yeah. Too knee-jerk. They didn't have the intermediary. Yeah, they didn't have the, yeah, they didn't have the infrastructure. the infrastructure in place to deal with it. I was trying to find those and change those too. I see that the way they write, they to kind of join things without really bridging it properly. So I thought, okay, that's good.
+
+- **[01:04:30 AM] Andy**: Yeah. The wrong time, so it was really clunky to read it. Okay. Also the transition from your personal story into the Buddha, Buddhism was kind of, um, maybe smoother. Like the whole tone changed. It's not all that it was like academic, it's not enough of a breath away. Well I'm trying to move into the, yeah. Okay, so it means I have to do a longer I have been feeding it information for a while. I've been collecting information for a long time. I haven't been organizing it into themes and various details. I've been doing daily reports that I have been collecting all this stuff, doing journal things where I talk about it.
+
+- **[01:06:25 AM] Andy**: it. So I'm collecting all the information and then I had the AI, I had started a kind of an outline of a paragraph of chapters or themes but I abandoned that after I saw how well the AI could do it. So then I had us do a couple of different revisions of that based on new information. I've set it. And then you come up with a theme, an overall theme, which I am going to, while we're doing this review, you guys are doing the review, I'm going back to look at the whole thing to see if I need to revise it and change it a little bit. And then I had it, hold on, then I had it right, the introduction and then I went back and I have been revising it so I'm at revision 15 now where I've been doing revisions and I'm doing it paragraph by paragraph so I got a certain point after the first if you notice with sections just like three or four sections so at the last section I almost left intact. That's the part you're saying you don't like or you think.
+
+- **[01:07:57 AM] Andy**: That's not what I said. Sorry, that needs development because it's abrupt. You said that. The tone. The tone is abrupt and this transition changes. I won't try to put words in your mouth. I'm paraphrasing, okay? I'm saying it the way I need to say it, okay? It's not a putting down of anything, okay? Okay, I'm not making a bad judgment of what you're saying, okay? So, what you said is the way it is, so I'll look at it that way.
+
+- **[01:08:32 AM] Andy**: And Audell also has it. It's my impression. Okay, that's great. No, that's exactly what I want. My only feedback at this point is that I would recommend you use your own eyes and your own sense of flow and read it over yourself. and don't hand it over to me. I would do your own evidence. I did. I said that. You actually read through it yourself without using your hand or anything.
+
+- **[01:09:09 AM] Andy**: I have 15 revisions that I have been reading through it and I've been going paragraph by paragraph, making comments on every line going down. So you're not making, you're making the corrections yourself and not letting them in. No, I'm making the comments for the corrections and telling the machine to implement the corrections. And then I'm reading it over again. Okay. It's the same thing. We're talking to... I'm telling it to change a word.
+
+- **[01:09:44 AM] Andy**: Yeah, yeah, this is... well, my perspective as a... You don't understand the process and you're criticizing the process because you don't want the AI involved at all. Sounds like. I don't. Okay. I wish you didn't even know about it. I'm responsible for it, not the AI. Okay, well I'm not going to say him once because I have my own thoughts about it. I hope you don't say this when it comes out and becomes a very famous book and then all of a sudden you're going to say, Yeah, he didn't really write it though, the AI wrote it.
+
+- **[01:10:29 AM] Andy**: You know what, it's none of my business, but I'm going to read it. Because I have a mental disagreement. You don't like it with the results? I like what you're doing. But you don't like what I wrote. Okay, then that's the important thing. Okay, then what else? I don't understand what the problem is. You're criticizing me using AI to help me. I'm editing its language. We got it reversed. I'm editing its language. And if you find some workplaces where I missed that or it doesn't sound right for you, I'm asking for your input on that.
+
+- **[01:11:46 AM] Andy**: Great, that's great. You can't make changes on it, there's just your opinion on it. I'll make the changes, not that Antigravity is going to make the changes, I'm going to tell Antigravity to make the changes. It's doing the typing for me. I'm pushing two buttons and dictating to it and telling it what to do. So this is a disagreement. I miss some things. Or maybe you have a different opinion on it and so you feel the grammar and flow is different than what I've got in there.
+
+- **[01:12:39 AM] Andy**: So you've had that before AAI even got involved. You find all my spelling errors and my grammar things from way back. Okay, so what's the difference? AAI has nothing to do with that. I'm not completely rewriting it so some of it is AAI. Why would I do that? I like how it's, what's coming out of it, some of the stuff, the sentences are, it's not right.
+
+- **[01:13:13 AM] Andy**: And I am, I am teaching it my style. And it's a lot better than it used to be.
+
+- **[01:13:23 AM] Andy**: But it's not perfect. I mean, I'm not a writer trying to write a book. I'm not a writer trying to write a book. I'm not a writer trying to write a book.
+
+- **[01:13:47 AM] Andy**: So I shouldn't write? Okay, so I'll stop, I'll stop, I'll stop writing the book. I'm not a writer trying to write a book. And you said, well what am I doing? I'm saying I'm trying to write a book. Okay, then what are you saying then? That's why I'm asking for help. Because I haven't written a word twice or something. It's like everybody needs to edit. I agree. That's why I'm asking you to review it. Now we're going in circles.
+
+- **[01:14:34 AM] Andy**: I guess I don't see what the complaint is then, what this is all about. Very discouraging.
+
+- **[01:15:03 AM] Andy**: I was hoping that he would have a more moderate and compassionate approach to dealing with Gaza. Sounds like he's not. Why is it that I seem to get a lot of news in my news feed featuring players from opposing teams that I like. Why is it that I get those stories and I don't get any stories from the teams I like? Especially in college football or basketball 4-4-9-4-5-9. A verb change for awkward transitions. Provide a list for me to look at them myself once you do.
+
+- **[01:22:20 AM] Andy**: I'm writing number one, bullet one, the first instance with regarding to my children to love inside or the person I want to be. The second and the first bullet to over those last few years. The year was becoming, to behavior became unhinged. second bullet, delete the second part that says I had recognized that the relationship was difficult and that I was uncomfortable. The third bullet there, go ahead and change to the, which you show as an option. When I left that final time, it was because of that destructive behavior in the relationship. Number three, bullet point one, add with your recommendation implement one and make the swap building yeah I want your support I want your feedback I'm using I'm using AI to help me it's open this is it's helping me it's overwhelming otherwise and so I get usually confused and I could get lost and that's working so yeah I I appreciate your feedback.
+
+- **[01:29:07 AM] Andy**: I'm not going to tell him I'm using AI to help me. I mean, I might say something, because I'm open and honest about things, but people have a judgment about it. As you can see, the reaction that I've already given, like hey, the way it is, if you want to discount what I'm doing because I'm being aided by AI, then, you know, just like what I was saying, imagine I was having the classes, and I was blind and the AI was telling me look left, there's the apple there right next to your hand.
+
+- **[01:29:51 AM] Andy**: You wouldn't look down on me if I used it for that.
+
+- **[01:30:04 AM] Andy**: Yeah. No, no, no, and I'm trying, and I see some things in here, in fact, one of the things I wanted to tell you is that I opened up your message. There was no notes in it. I just heard a text saying... Where is the text? I see... I read it. Very good. I do have some small tweaks to recommend. Oh, that's all I said. I didn't send anything else.
+
+- **[01:30:33 AM] Andy**: Then how do I know what you recommend? Because I didn't really talk about it. Oh. So, when you open up the PDF, watch this. I tried to do the right thing. Comment. comment. Let me just try it too. You see what I did there? Let me try it here. Let me go here. Oh, you see it shows I like this. It shows I like this. So then what you can do is then just see here if you can do it on your phone here. Add comment. You see how you do it within the comments that it's in there.
+
+- **[01:31:39 AM] Andy**: Yeah. So thank you though. Yeah. Just so that you know that, cause now I'm going back and I don't know, you can tell me about it, but now I have to go back and try and find it. So what I'm doing, that's what I'm doing now. Actually I asked it, find any comments where there is a verb tense change or things are unclear and... I haven't made any comments.
+
+- **[01:32:07 AM] Andy**: I'm asking it to give me your feedback to look at that so I'm making some changes now. And be done in a second. So you, you're, you're, you're, it worked. So it's all since tomorrow that I'm wanting to go through that. You're okay. It's okay for us to, to go through that. Okay? I don't like it, but it was very healthy. Yeah, I mean, I'm not, it's all, we're not, you son of a bitch and you're, you're, you know, putting each other down or anything, we're just, we have to work through those things.
+
+- **[01:32:46 AM] Andy**: And this is part of that. I think communication is really difficult. Yeah. And Alisa and I were texting and she and I were going to have a talk. Oh, okay. At Sparewax. Oh, okay. Yeah. Okay. And the leadership staff can probably get around to talking about the drawing too. Okay. Okay. So, no worries, sweetie. I didn't feel comfortable for either of us and I felt like, am I being pig-headed?
+
+- **[01:33:18 AM] Andy**: No, I just had it off right there because we were going in circles and it wasn't productive and just like, okay, I'm gonna go take care of myself. Yeah, that's what I was trying to say, you know, too. So, I'm about to figure it out and I might have to read it again just to show you where I'm at though. Quote, for the most part at the time.
+
+- **[01:34:02 AM] Andy**: I meant these and those comments for now. About my side of the street, I talk about the Kauai Agency, our own park, clearly so that we can forward. I want to remember later on somewhere where appropriate for my first vision quest where I was trying to find the spot that I had located the day before and had placed my water. water and it wasn't very clear to me. There was just a small opening and I couldn't get through that opening to go beyond it. So I had a backpack and I didn't know where I was going but I had to let go of that backpack and squeeze through the rock and then I realized that was actually the correct way and correct path. After I did then I realized, I mean I went back and got my pack, so I learned a lesson from that of learning to let go of the baggage we carry can help us in the direction that we want to go.
+
+- **[01:47:53 AM] Andy**: Something I want to add in the appropriate space later, do not believe all knowing presence that is judging you. Realize that language is important. I've made some other revisions so that we're in the thing. There's a different people will say it's normal and not to worry about it but to change their mind and say that it's something we got to deal with. Does caffeine affect blood pressure?
+
+- **[02:00:22 AM] Andy**: Sure.
+
+- **[02:02:37 AM] Andy**: within 30 minutes of it. So I might have to get an increase in my blood pressure. Morning and evening. Today now. Before we can go to the forest. Okay, I'll look for it for myself. Keep an eye on the side. I've been over a few. I wanted to get your feedback and reach out to you. Let me know when you have some free time and I'd like to talk to you and check in.
+
+- **[02:16:39 AM] Andy**: Hope all is well. I got some feedback from Andrea, so I made some corrections to the introduction, but I never shared the overview, so I'm not wanting to waste your time. So I'm sending a correction. I'm going to add this for your feedback. Hope all is well. and evaluation. Models for my live prioritization that we're doing upgraded at all the available local upgrade you mentioned. I wanted to get a local key dedicated to place my home automation system and host. We had talked about a computer in the past a small form factor computer that would the place on the network or is that still something that would be available or be plausible and the audio system will change yet. The last time we talked she said that she swims over at the Bay Club around the corner and I think she said somewhere around one would work. So I'm still expecting her around then.
+
+- **[02:29:15 AM] Andy**: I think you're going to love her. And jump over there with that. Adding a GPU to this computer. And I tried to set up this computer. I had difficulty getting a video card to connect and it actually wiped out my whole computer a couple of times when I was setting it up. On the laptop I have on now. I have a manual for a PSU on my computer.
+
+- **[02:36:43 AM] Andy**: Okay, tell you what, I'm gonna come out on the street and I'll go, in 72 hours, and then we'll, I'll cross the road a little bit, okay? I'll be right out in 50 seconds. Yeah, that's great.
+
+- **[02:41:09 AM] Andy**: Did she just, but we alternate. We've got a lot of spots here, you'll see. I tried my hardest again. You did great! You even parked in the parking lot. Most people would, we have people delivering here all the time and they're like, where do I go? She's gonna like you. Do we have a stick shift? Everything. Hahaha. People don't even know how to drive these things. This is automatic.
+
+- **[02:41:41 AM] Andy**: Oh it is? No, it looks like a, okay. No, no, it's so old. Yeah. So I keep going after it. Go here and turn left. Okay. So watch it here. And it gets near where the part thing is. They put a thing in the middle of the street. So watch it. We'll put that thing in the middle of the street so watch it. Oh, how big is that big dog foot?
+
+- **[02:42:09 AM] Andy**: Yeah, let's go past that. And then you see that guy walking? Yes. Park behind that car. Okay. So right here, just pull over to the right now. And stop here. Yeah, right here. Right here. Yeah, right here. There you go. Boom. Perfect. Very nice. the thing they fixed over in the street and all this stuff you see here actually done really well. This sheet would have been flooded.
+
+- **[02:43:13 AM] Andy**: Should I lock it up? If you want to, you don't need to. Nobody's gonna... Oh look at you. Yeah, nobody's gonna steal it. You don't need to do that. I don't. Okay. Okay, here we go. Here we go now.

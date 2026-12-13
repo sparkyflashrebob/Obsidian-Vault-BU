@@ -64,7 +64,7 @@ tags:
     - [🎙️ Open Session 2 in Studio (12:37:39 PM – Ocean Waves & Family Logistics, 629 segments)](http://localhost:8765/?session=2026-11-16%2012_37_39)
     - [🎙️ Open Session 3 in Studio (05:37:40 PM – Evening Domestic & Streaming, 1,887 segments)](http://localhost:8765/?session=2026-11-16%2017_37_40)
   - 📄 **Obsidian Markdown Transcripts (Reference Only)**:
-    - [[Plaud Daily Transcript 261116#🎙️ Session 1: 2026-11-16 07:37:39 (5h00m)|Read Session 1 Text in Obsidian]] • [[Plaud Daily Transcript 261116#🎙️ Session 2: 2026-11-16 12:37:39 (5h00m)|Read Session 2 Text in Obsidian]] • [[Plaud Daily Transcript 261116#🎙️ Session 3: 2026-11-16 17:37:40 (5h00m)|Read Session 3 Text in Obsidian]]
+    - [[_A_My Journal and Notes/Voice Journal Transcripts/Plaud Transcipts/Plaud Daily Transcript 261116#🎙️ Session 1: 2026-11-16 07:37:39 (5h00m)|Read Session 1 Text in Obsidian]] • [[_A_My Journal and Notes/Voice Journal Transcripts/Plaud Transcipts/Plaud Daily Transcript 261116#🎙️ Session 2: 2026-11-16 12:37:39 (5h00m)|Read Session 2 Text in Obsidian]] • [[_A_My Journal and Notes/Voice Journal Transcripts/Plaud Transcipts/Plaud Daily Transcript 261116#🎙️ Session 3: 2026-11-16 17:37:40 (5h00m)|Read Session 3 Text in Obsidian]]
     - 🎙️ **Linearity Hi-Fi Dual Audio (16.03 hrs, 2,183 segments)**: [[Linearity Daily Transcript 261116|Read Full 16-Hour Linearity Daily Transcript in Obsidian]]
 ---
 

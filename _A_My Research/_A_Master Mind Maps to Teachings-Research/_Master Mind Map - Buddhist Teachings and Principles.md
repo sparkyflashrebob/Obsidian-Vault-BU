@@ -18,6 +18,10 @@ tags:
   - brahmaviharas
   - ten-fetters
   - samyojana
+  - right-striving
+  - sammappadhana
+  - samma-vayama
+  - viriya
   - tipitaka
   - sutta-pitaka
   - vinaya-pitaka
@@ -77,7 +81,7 @@ Select any branch below to open its dedicated architectural mind map and visual 
 
 | Branch # | Child Mind Map Title | Focus & Scope | Direct Note Link |
 | :-: | :--- | :--- | :--- |
-| **1** | **Core Buddhist Principles** | The 9 Essential Pillars (*3 Universal Truths, 4 Noble Truths, 8-Fold Path, Precepts, 3 Poisons, Karma, Meditation, Brahmavihāras, 10 Fetters*). | ➡️ **[[_Master Mind Map - Core Buddhist Principles]]** |
+| **1** | **Core Buddhist Principles** | The 10 Essential Pillars (*3 Universal Truths, 4 Noble Truths, 8-Fold Path, Precepts, 3 Poisons, Karma, Meditation, Brahmavihāras, 10 Fetters, Right Striving*). | ➡️ **[[_Master Mind Map - Core Buddhist Principles]]** |
 | **2** | **The Tipiṭaka (The Three Baskets)** | Sutta Piṭaka (*5 Nikāyas: DN, MN, SN, AN, KN*), Vinaya Piṭaka (*Monastic discipline*), and Abhidhamma Piṭaka (*Micro-phenomenology*). | ➡️ **[[_Master Mind Map - The Tipitaka]]** |
 | **3** | **Dramatis Personae (People)** | Inner Monastics, Enlightened Nuns (*Therīs*), Worldly Rulers, Seekers, Brahmins, Lay Supporters, and Outcasts/Trauma cases. | ➡️ **[[_Master Mind Map - Dramatis Personae]]** |
 | **4** | **Canonical Locations (Nidāna)** | Sāvatthī (*Jetavana, Pubbārāma*), Rājagaha (*Veḷuvana, Gijjhakūṭa*), Vesālī, Kosambī, Nādika Gosiṅga Grove, Benares, Kapilavatthu. | ➡️ **[[_Master Mind Map - Canonical Locations]]** |
@@ -99,7 +103,7 @@ flowchart TD
 
     subgraph Col1["🏛️ PILLAR I: DOCTRINE & THE CANON"]
         B1["1. Core Buddhist Principles"]
-        B1 --> B1_details["1. The 3 Universal Truths (Tilakkhaṇa)<br/>2. The Four Noble Truths & 4 Tasks<br/>3. The Eightfold Path (Paññā, Sīla, Samādhi)<br/>4. Precepts & Vinaya (Ethical Container)<br/>5. The 3 Poisons (Lobha, Dosa, Moha)<br/>6. Karma (Intention & Vipāka)<br/>7. Meditation (Samatha, Vipassanā, Jhāna)<br/>8. Brahmaviharas (4 Sublime Abodes)<br/>9. The 10 Fetters (Dasa Saṃyojanāni)"]
+        B1 --> B1_details["1. The 3 Universal Truths (Tilakkhaṇa)<br/>2. The Four Noble Truths & 4 Tasks<br/>3. The Eightfold Path (Paññā, Sīla, Samādhi)<br/>4. Precepts & Vinaya (Ethical Container)<br/>5. The 3 Poisons (Lobha, Dosa, Moha)<br/>6. Karma (Intention & Vipāka)<br/>7. Meditation (Samatha, Vipassanā, Jhāna)<br/>8. Brahmaviharas (4 Sublime Abodes)<br/>9. The 10 Fetters (Dasa Saṃyojanāni)<br/>10. Right Striving (Sammappadhāna / Sammā-vāyāma)"]
         B1_details --> B2["2. Collection of Teachings (Tipiṭaka)"]
         B2 --> B2_details["• Sutta Piṭaka (DN, MN, SN, AN, KN)<br/>• Vinaya Piṭaka (Monastic Sīla & Harmony)<br/>• Abhidhamma (52 Cetasikas, Citta, Rūpa)"]
     end
@@ -141,7 +145,7 @@ flowchart TD
 
 | Major Branch | Primary Scope & Doctrinal Territory | Dedicated Sub-Master Mind Map Note |
 | :--- | :--- | :--- |
-| **Branch 1: Core Principles & Doctrines** | The 9 foundational pillars: 3 Universal Truths, 4 Truths, 8-Fold Path, Precepts, 3 Poisons, Karma, Meditation, Brahmavihāras, 10 Fetters. | ➡️ **[[_Master Mind Map - Core Buddhist Principles]]** |
+| **Branch 1: Core Principles & Doctrines** | The 10 foundational pillars: 3 Universal Truths, 4 Truths, 8-Fold Path, Precepts, 3 Poisons, Karma, Meditation, Brahmavihāras, 10 Fetters, Right Striving. | ➡️ **[[_Master Mind Map - Core Buddhist Principles]]** |
 | **Branch 2: The Tipiṭaka (3 Baskets)** | Canonical structure: Sutta Piṭaka (5 Nikāyas), Vinaya Piṭaka (Ethical container), Abhidhamma (Psychology). | ➡️ **[[_Master Mind Map - The Tipitaka]]** |
 | **Branch 3: Dramatis Personae (People)** | Profiles, temperaments (*carita*), backstories, and relationships to the Buddha. | ➡️ **[[_Master Mind Map - Dramatis Personae]]** |
 | **Branch 4: Canonical Locations (*Nidāna*)** | The physical geography, monasteries, kingdoms, and sociopolitical atmospheres of ancient northern India. | ➡️ **[[_Master Mind Map - Canonical Locations]]** |
@@ -153,7 +157,7 @@ flowchart TD
 
 ## Branch 1: Core Buddhist Principles & Foundational Architecture
 
-The Buddhist path is built upon nine interrelated, operational principles. These are not academic dogmas to memorize, but contemplative diagnostics and practices to cultivate in the body and heart. We will develop dedicated research reports for each:
+The Buddhist path is built upon ten interrelated, operational principles. These are not academic dogmas to memorize, but contemplative diagnostics and practices to cultivate in the body and heart. We will develop dedicated research reports for each:
 
 ---
 
@@ -253,6 +257,21 @@ The Buddhist path is built upon nine interrelated, operational principles. These
   | :--- | :--- | :--- | :--- |
   | **Five Lower Fetters**<br>*(Orambhāgiya)*<br>Binds mind to the sensual realm | 1. `Sakkāya-diṭṭhi`<br>2. `Vicikicchā`<br>3. `Sīlabbata-parāmāsa`<br>4. `Kāmarāga`<br>5. `Byāpāda` | Personality view / illusion of separate self<br>Skeptical doubt in the path<br>Attachment to rites and rituals as saving<br>Sensual desire / craving<br>Ill-will / aversion / resentment | **Stream-Entry (*Sotāpatti*)** severs 1–3.<br><br>**Once-Returner (*Sakadāgāmī*)** weakens 4–5.<br><br>**Non-Returner (*Anāgāmī*)** fully severs 4–5. |
   | **Five Higher Fetters**<br>*(Uddhambhāgiya)*<br>Binds mind to subtle existence | 6. `Rūparāga`<br>7. `Arūparāga`<br>8. `Māna`<br>9. `Uddhacca`<br>10. `Avijjā` | Craving for fine-material rebirth / jhānic form<br>Craving for formless existence<br>Conceit ("I am better, worse, equal")<br>Subtle mental restlessness / vibration<br>Fundamental ignorance of true nature | **Arahantship** fully destroys all remaining fetters (6–10), attaining complete unshakeable release (*Akuppā Cetovimutti*). |
+
+---
+
+### 10. Right Striving (*Sammappadhāna* / *Sammā-vāyāma*)
+* **Hub Note**: `[[Core Principle - Right Striving]]`
+* **Canonical Foundation**: AN 4.13 (*Padhāna Sutta*), AN 4.14 (*Saṃvara Sutta*), SN 45.8 (*Maggavibhaṅga Sutta*), AN 6.55 (*Soṇa Sutta* — The Lute Simile).
+* **The Four Great Strivings (*Cattāri Sammappadhānāni*)**:
+  | Striving Mode (Pāli) | Functional Direction | Practice in Action |
+  | :--- | :--- | :--- |
+  | **1. Restraint / Guarding** (`Saṃvara-padhāna`) | Prevent unarisen unwholesome states | Guarding the sense doors (*indriya-saṃvara*) when difficult things enter our senses, before reactivity hardens into the Second Arrow. |
+  | **2. Abandoning** (`Pahāna-padhāna`) | Let go of arisen unwholesome states | Releasing greed, ill-will, and narrative proliferation rather than feeding them with attention. |
+  | **3. Cultivating** (`Bhāvanā-padhāna`) | Arouse unarisen wholesome states | Actively nurturing mindfulness, investigation, energy, joy, tranquility, stillness, and equanimity (*bojjhaṅga*). |
+  | **4. Sustaining** (`Anurakkhaṇa-padhāna`) | Maintain arisen wholesome states | Protecting and stabilizing clarity, non-remorse, and ease so they mature rather than fading through neglect. |
+* **Balanced Energy (*Soṇa Sutta*, AN 6.55)**: Like tuning a lute, Right Striving (*sammā-vāyāma*) avoids both overly tight, grim willpower (*accāraddha-vīriya*) that produces agitation and overly loose slackness (*atilīna-vīriya*) that invites dullness.
+* **Somatic Resonance**: Right Striving is not a harsh command to force ourselves to feel differently; we can notice when our stomach is tight or knotted up, soften the added struggle, and gently redirect our vital energy toward steadiness and peace.
 
 ---
 

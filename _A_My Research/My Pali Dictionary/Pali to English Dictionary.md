@@ -898,6 +898,67 @@ Tags: #ayatana #salayatana #sense-bases #chachakka-sutta #mn-148 #mano #abhidham
 
 ---
 
+
+---
+
+### Anagārika
+*(Skt: Anāgārika)*
+Tags: #anagarika #monastic-training #eight-precepts #thai-forest #pali-dictionary
+
+* **Primary Translation:** **Homeless One / Eight-Precept Monastic Postulant**
+* **Literal Root Meaning:** *`An-` (not) + `āgārika` (householder) — "one who has gone forth from household life"*
+* **Category / Domain:** `Monastic Training / Vinaya`
+* **Doctrinal Definition:** In the Thai Forest Sangha (Wat Pah Nanachat, Amaravati, Abhayagiri), a white-robed postulant observing the Eight Precepts (*aṭṭha-sīla*) for a probationary period (typically one year) before *pabbajjā* (novice ordination).
+* **Canonical Sutta References:** *Sutta Nipāta* (e.g., *Muni Sutta*, *Sn 1.12* — contrasting *agārika* householder and *anagārika* homeless sage); *DN 2* (*Sāmaññaphala Sutta*).
+* **Vault Study Notes & Reports:** [[A Day in the Life of Abhayagiri - Abhayagiri Sangha]], [[Beginning Our Day Volume One - Abhayagiri Sangha]]
+* **Context from the Teachers:** Ajahn Sumedho and Ajahn Pasanno describe the *anagārika* year as a vital bridge where lay habits are simplified into communal service, *sīla*, and daily contemplation.
+* **Related Pāli Terms:** `Sāmaṇera`, `Bhikkhu`, `Nekkhamma`, `Sīla`, `Pabbajjā`
+
+---
+
+### Añjali
+*(Skt: Añjali)*
+Tags: #anjali #devotion #ritual #mindfulness #pali-dictionary
+
+* **Primary Translation:** **Reverential Salutation / Joining the Palms**
+* **Literal Root Meaning:** *Cupping or joining the two hands together at the heart or brow as a gesture of respect*
+* **Category / Domain:** `Monastic Etiquette / Devotional Practice`
+* **Doctrinal Definition:** The traditional gesture of joining the palms together in reverence toward the Triple Gem, teachers, elders, or during *pūjā* chanting. Practiced mindfully, it softens pride (*māna*) and collects attention in the body.
+* **Canonical Sutta References:** *MN 91* (*Brahmāyu Sutta*); *AN 8.21*; *Vinaya Mahāvagga*.
+* **Vault Study Notes & Reports:** [[Buddhist Rituals and Observances - Ajahn Sucitto & Ajahn Candasiri]], [[Chanting Book Volume 1 - Morning and Evening Chanting and Reflections - Amaravati Sangha]]
+* **Context from the Teachers:** Ajahn Sucitto emphasizes that *añjali* and bowing are not empty superstitions (*sīlabbata-parāmāsa*) when done with *sati*, but embodied gestures of humility and gratitude.
+* **Related Pāli Terms:** `Pūjā`, `Saddhā`, `Gārava`, `Nivāta`, `Sīlabbata-parāmāsa`
+
+---
+
+### Aññā
+*(Skt: Ājñā)*
+Tags: #anna #awakening #arahant #gnosis #pali-dictionary
+
+* **Primary Translation:** **Final Knowledge / Liberating Gnosis**
+* **Literal Root Meaning:** *`Ā-` (thoroughly) + `ñā` (to know) — "complete, direct knowing"*
+* **Category / Domain:** `Liberation / Fruits of the Path`
+* **Doctrinal Definition:** The unmistakable, direct knowledge of final liberation attained by an Arahant (*"Destroyed is birth, the holy life has been lived..."*), and famously echoed in the title of Venerable **Aññā Koṇḍañña**, the first disciple to realize the Dhamma-eye.
+* **Canonical Sutta References:** *SN 56.11* (*Dhammacakkappavattana Sutta*); *MN 112* (*Chabbisodhana Sutta*); *Itivuttaka 53*.
+* **Vault Study Notes & Reports:** [[The Island - An Anthology of the Buddha's Teachings on Nibbana - Ajahn Pasanno & Ajahn Amaro]], [[Ajahn Sumedho Anthology Volume 1 - Peace is a Simple Step - Ajahn Sumedho]]
+* **Context from the Teachers:** Ajahn Sumedho and Ajahn Chah point to *aññā* as non-conceptual knowing—beyond intellectual belief—where doubt is permanently uprooted.
+* **Related Pāli Terms:** `Vijjā`, `Paññā`, `Arahant`, `Sotāpatti`, `Nibbāna`
+
+---
+
+### Appanā
+*(Skt: Arpaṇā)*
+Tags: #appana #samadhi #jhana #concentration #pali-dictionary
+
+* **Primary Translation:** **Absorption Concentration / Full Placement of Mind**
+* **Literal Root Meaning:** *Fixing, applying, or immersing the mind completely onto the meditation object*
+* **Category / Domain:** `Samādhi / Jhāna`
+* **Doctrinal Definition:** Full meditative absorption (*appanā-samādhi*) corresponding to the attainment of *jhāna*, where the five hindrances (*nīvaraṇa*) are completely subdued and the mind rests effortlessly and stably on a single object (such as *ānāpānasati* or *Buddho*). Distinguished from *upacāra-samādhi* (access concentration).
+* **Canonical Sutta References:** *Visuddhimagga* Ch. IV; *MN 111* (*Anupada Sutta*); *AN 5.28*.
+* **Vault Study Notes & Reports:** [[Seeking Buddho - Ajahn Anan]], [[Gold Wrapped in Rags - Ajahn Dick Silaratano]]
+* **Context from the Teachers:** Ajahn Anan and Ajahn Chah describe *appanā-samādhi* as empowering the mind with stillness and clarity so that *vipassanā* inquiry can cut cleanly through clinging.
+* **Related Pāli Terms:** `Upacāra`, `Samādhi`, `Jhāna`, `Ekaggatā`, `Nīvaraṇa`
+
 ## B
 
 ### Bhagavā
@@ -1071,6 +1132,22 @@ Tags: #buddho #meditation-mantra---thai-forest #pali-dictionary
 ---
 
 ---
+
+
+---
+
+### Bhava-taṇhā
+*(Skt: Bhava-tṛṣṇā)*
+Tags: #bhava-tanha #craving #becoming #four-noble-truths #pali-dictionary
+
+* **Primary Translation:** **Craving for Becoming / Desire to Be Someone or Something**
+* **Literal Root Meaning:** *`Bhava` (becoming/existence) + `taṇhā` (thirst/craving)*
+* **Category / Domain:** `Four Noble Truths / Dependent Origination`
+* **Doctrinal Definition:** The second of the three forms of craving (*kāma-taṇhā*, *bhava-taṇhā*, *vibhava-taṇhā*) identified in the Second Noble Truth. It manifests both as the subtle urge to become an "enlightened," "better," or permanent self, and as clinging to continued existence.
+* **Canonical Sutta References:** *SN 56.11* (*Dhammacakkappavattana Sutta*); *DN 22* (*Mahāsatipaṭṭhāna Sutta*); *Itivuttaka 58*.
+* **Vault Study Notes & Reports:** [[Don't Push - Just Use the Weight of Your Own Body - Ajahn Amaro]], [[Beginning Our Day Volume One - Abhayagiri Sangha]]
+* **Context from the Teachers:** Ajahn Amaro warns that even spiritual practice can be co-opted by *bhava-taṇhā*—trying to "fix" ourselves or become someone special—rather than resting in mindful awareness of things as they are.
+* **Related Pāli Terms:** `Taṇhā`, `Kāma-taṇhā`, `Vibhava-taṇhā`, `Bhava`, `Upādāna`
 
 ## C
 
@@ -1492,6 +1569,22 @@ Tags: #dvedhavitakka #vitakka #thought #mindfulness #mn19 #pali-dictionary
 * **Related Pāli Terms:** `Vitakka`, `Nekkhamma-vitakka`, `Kāma-vitakka`, `Vitakkasaṇṭhāna`, `Papañca`, `Sammā-saṅkappa`
 
 ---
+
+
+---
+
+### Desanā
+*(Skt: Deśanā)*
+Tags: #desana #dhamma-talk #teaching #pali-dictionary
+
+* **Primary Translation:** **Dhamma Discourse / Exposition / Instruction**
+* **Literal Root Meaning:** *Pointing out, showing, expounding (`disati`)*
+* **Category / Domain:** `Canonical Study & Teaching`
+* **Doctrinal Definition:** A formal or extemporaneous exposition of the Dhamma (*Dhamma-desanā*). In the Thai Forest tradition, *desanā* is offered spontaneously from direct contemplative experience to meet the immediate needs of the assembly.
+* **Canonical Sutta References:** *DN 16*; *SN 42.7* (*Desanā Sutta* — teaching Dhamma to different grades of listeners like three fields).
+* **Vault Study Notes & Reports:** [[Seeking Buddho - Ajahn Anan]], [[Ajahn Sumedho Anthology Volume 3 - Direct Realization - Ajahn Sumedho]]
+* **Context from the Teachers:** Ajahn Anan and Ajahn Sumedho emphasize listening to a *Dhamma-desanā* not merely intellectually, but as a live mirror for turning awareness inward.
+* **Related Pāli Terms:** `Dhamma`, `Sutta`, `Ovāda`, `Sutamaya-paññā`
 
 ## E
 
@@ -2091,6 +2184,67 @@ Tags: #kusala #ethics---psychology #pali-dictionary
 
 ---
 
+
+---
+
+### Kāma-taṇhā
+*(Skt: Kāma-tṛṣṇā)*
+Tags: #kama-tanha #craving #sensuality #four-noble-truths #pali-dictionary
+
+* **Primary Translation:** **Sensual Craving / Thirst for Sense Pleasures**
+* **Literal Root Meaning:** *`Kāma` (sensual desire/pleasure) + `taṇhā` (thirst)*
+* **Category / Domain:** `Four Noble Truths / Hindrances`
+* **Doctrinal Definition:** The first of the three forms of craving in the Second Noble Truth: the restless drive to seek satisfaction through pleasant sights, sounds, smells, tastes, and tactile sensations.
+* **Canonical Sutta References:** *SN 56.11*; *MN 13* (*Mahādukkhakkhandha Sutta*); *MN 75* (*Māgandiya Sutta*).
+* **Vault Study Notes & Reports:** [[Ajahn Sumedho Anthology Volume 1 - Peace is a Simple Step - Ajahn Sumedho]], [[Chanting Book Volume 1 - Morning and Evening Chanting and Reflections - Amaravati Sangha]]
+* **Context from the Teachers:** Ajahn Sumedho distinguishes natural sensory enjoyment from *kāma-taṇhā*—the compulsive hunger that looks to sense objects for lasting fulfillment they cannot provide.
+* **Related Pāli Terms:** `Taṇhā`, `Bhava-taṇhā`, `Kāmacchanda`, `Nekkhamma`
+
+---
+
+### Kataññutā
+*(Also: Kataññū-kataveditā)*
+Tags: #katannuta #gratitude #virtue #thai-forest #pali-dictionary
+
+* **Primary Translation:** **Gratitude / Knowing What Has Been Done (and Reciprocating)**
+* **Literal Root Meaning:** *`Kata` (done) + `ñū` (knowing) — "remembering kindness done by others"*
+* **Category / Domain:** `Sīla / Relational Virtue`
+* **Doctrinal Definition:** A foundational virtue praised by the Buddha as the mark of a person of integrity (*sappurisa*): recognizing the goodness and support received from parents, teachers, the Sangha, and all beings, and expressing it through *kataveditā* (reciprocating with care and Dhamma practice).
+* **Canonical Sutta References:** *AN 2.31–32* (*Kataññū Sutta*); *AN 4.73*; *Khuddakapāṭha 5* (*Maṅgala Sutta*).
+* **Vault Study Notes & Reports:** [[The Life and Teachings of Luang Por Liem Thitadhammo - Ajahn Liem]], [[Ajahn Sumedho Anthology Volume 5 - The Wheel of Truth - Ajahn Sumedho]]
+* **Context from the Teachers:** Ajahn Chah and Luang Por Liem highlight *kataññū-kataveditā* as the heartbeat of monastic community—keeping elders' teachings alive through sincere practice and mutual stewardship.
+* **Related Pāli Terms:** `Sappurisa`, `Mettā`, `Dāna`, `Sīla`, `Gārava`
+
+---
+
+### Kaṭhina
+*(Skt: Kaṭhina)*
+Tags: #kathina #vassa #dana #monastic-tradition #pali-dictionary
+
+* **Primary Translation:** **Annual Post-Vassa Robe Offering Ceremony**
+* **Literal Root Meaning:** *Wooden embroidery/stretching frame used to cut and sew monastic robes*
+* **Category / Domain:** `Vinaya / Sangha Community`
+* **Doctrinal Definition:** The annual Sangha ceremony held during the month following the three-month *Vassa* (Rains Retreat), when lay supporters offer *kaṭhina* cloth to the monastic community, renewing harmony between monastics and the lay Sangha.
+* **Canonical Sutta References:** *Vinaya Mahāvagga* Ch. VII (*Kaṭhinakkhandhaka*).
+* **Vault Study Notes & Reports:** [[Buddhist Rituals and Observances - Ajahn Sucitto & Ajahn Candasiri]], [[Ajahn Sumedho Anthology Volume 3 - Direct Realization - Ajahn Sumedho]]
+* **Context from the Teachers:** Abhayagiri and Amaravati celebrate *Kaṭhina* each autumn as a joyful expression of *dāna*, mutual dependence, and *anumodanā* (rejoicing in merit).
+* **Related Pāli Terms:** `Vassa`, `Dāna`, `Sangha`, `Vinaya`, `Anumodanā`
+
+---
+
+### Kuṭi
+*(Skt: Kuṭī)*
+Tags: #kuti #monastic-life #seclusion #thai-forest #pali-dictionary
+
+* **Primary Translation:** **Monastic Hut / Forest Dwelling**
+* **Literal Root Meaning:** *Small hut, cabin, or shelter*
+* **Category / Domain:** `Monastic Life / Seclusion`
+* **Doctrinal Definition:** A simple single-occupant hut in a forest monastery providing quiet physical seclusion (*kāya-viveka*) for meditation, study, and rest.
+* **Canonical Sutta References:** *Vinaya Suttavibhaṅga* (*Saṅghādisesa 6* — *Kuṭikāra*); *Thag 1.1* (*Subhūti* — "My hut is roofed, pleasant, free from wind").
+* **Vault Study Notes & Reports:** [[Forest Path (2nd ed.) - Monastic Sangha]], [[Gold Wrapped in Rags - Ajahn Dick Silaratano]]
+* **Context from the Teachers:** In Thai Forest monasteries like Wat Pah Pong and Abhayagiri, sweeping around one's *kuṭi* and keeping it clean and orderly is treated as direct daily mindfulness training.
+* **Related Pāli Terms:** `Viveka`, `Vihāra`, `Tudong`, `Santuṭṭhi`
+
 ## L
 
 ### Lobha
@@ -2377,6 +2531,22 @@ Tags: #mukhasatti #speech-ethics #defilement #kalaha #pali-dictionary
 
 ---
 
+
+---
+
+### Māra
+*(Skt: Māra)*
+Tags: #mara #hindrances #delusion #awakening #pali-dictionary
+
+* **Primary Translation:** **The Tempter / Personification of Delusion, Craving, and Death**
+* **Literal Root Meaning:** *Causing death or killing (`māreti`) — that which kills wholesome aspiration and binds beings to saṃsāra*
+* **Category / Domain:** `Psychology / Defilements`
+* **Doctrinal Definition:** Represents both the mythological deity who challenged the Bodhisatta under the Bodhi tree and the psychological forces of greed, hatred, delusion, fear, and doubt that pull the mind away from awakening. Commentaries classify five *Māras*: *kilesa-māra* (defilements), *khandha-māra* (the five aggregates), *abhisaṅkhāra-māra* (kamma-formations), *maccu-māra* (death), and *devaputta-māra*.
+* **Canonical Sutta References:** *SN 4* (*Māra-saṃyutta*); *Sn 3.2* (*Padhāna Sutta* — Māra's Ten Armies); *MN 26* (*Ariyapariyesanā Sutta*).
+* **Vault Study Notes & Reports:** [[Ajahn Sumedho Anthology Volume 1 - Peace is a Simple Step - Ajahn Sumedho]], [[Ajahn Sumedho Anthology Volume 5 - The Wheel of Truth - Ajahn Sumedho]]
+* **Context from the Teachers:** Ajahn Sumedho famously teaches *"inviting Māra to tea"*—recognizing fear, doubt, or obsessive self-criticism clearly without fighting or obeying them, so Māra loses power and departs.
+* **Related Pāli Terms:** `Kilesa`, `Nīvaraṇa`, `Avijjā`, `Taṇhā`, `Dukkha`
+
 ## N
 
 ### Na Ca So, Na Ca Añño
@@ -2534,6 +2704,37 @@ Tags: #n-vara-a #meditation-obstacles #pali-dictionary
 
 ---
 
+
+---
+
+### Nāma
+*(Paired with Rūpa: Nāma-rūpa)*
+Tags: #nama #nama-rupa #khandhas #dependent-origination #pali-dictionary
+
+* **Primary Translation:** **Mentality / Name / Mental Phenomena**
+* **Literal Root Meaning:** *Bending toward (`namati`) an object — the non-physical, knowing/reactive factors of experience*
+* **Category / Domain:** `Dependent Origination / Five Aggregates`
+* **Doctrinal Definition:** In *nāma-rūpa* (mentality-materiality), *nāma* encompasses the four non-material *khandhas*—feeling (*vedanā*), perception (*saññā*), mental formations (*saṅkhāra*), and consciousness (*viññāṇa*), or specifically *vedanā, saññā, cetanā, phassa, manasikāra* in Dependent Origination (*SN 12.2*)—contrasted with physical materiality (*rūpa*).
+* **Canonical Sutta References:** *SN 12.2* (*Vibhaṅga Sutta*); *DN 15* (*Mahānidāna Sutta*); *MN 9* (*Sammādiṭṭhi Sutta*).
+* **Vault Study Notes & Reports:** [[Bodhinyana - Ajahn Chah]], [[The Collected Teachings of Ajahn Chah - Ajahn Chah]]
+* **Context from the Teachers:** Ajahn Chah points out that observing *nāma* and *rūpa* arising and ceasing together reveals that there is no permanent "person" inside—only natural conditioned processes.
+* **Related Pāli Terms:** `Rūpa`, `Khandha`, `Paṭiccasamuppāda`, `Viññāṇa`, `Saṅkhāra`
+
+---
+
+### Nikāya
+*(Skt: Nikāya)*
+Tags: #nikaya #pali-canon #sangha #lineage #pali-dictionary
+
+* **Primary Translation:** **Collection (of Suttas) / Monastic Fraternity or Lineage**
+* **Literal Root Meaning:** *Group, assemblage, division, or body of texts/monastics*
+* **Category / Domain:** `Canonical Structure / Sangha`
+* **Doctrinal Definition:** Used in two primary senses: (1) the five canonical collections of the *Sutta Piṭaka* (*Dīgha*, *Majjhima*, *Saṃyutta*, *Aṅguttara*, and *Khuddaka Nikāya*); and (2) a monastic ordination lineage or fraternity (such as the Thai *Mahānikāya* or *Dhammayuttika Nikāya*).
+* **Canonical Sutta References:** *Sutta Piṭaka* classification; *Vinaya Cūḷavagga* Ch. XI.
+* **Vault Study Notes & Reports:** [[Theravada Buddhism in a Nutshell - Ajahn Amaro]], [[Beginning Our Day Volume One - Abhayagiri Sangha]]
+* **Context from the Teachers:** Abhayagiri and Wat Pah Nanachat emphasize studying the four major *Nikāyas* directly alongside living *Vinaya* practice.
+* **Related Pāli Terms:** `Sutta`, `Tipiṭaka`, `Vinaya`, `Sangha`
+
 ## O
 
 ### Obhāsa
@@ -2565,6 +2766,22 @@ Tags: #ot-thon #patient-endurance #khanti #thai-forest-tradition #ascetic-discip
 ---
 
 ---
+
+
+---
+
+### Ovāda
+*(Skt: Avavāda)*
+Tags: #ovada #monastic-training #admonition #vinaya #pali-dictionary
+
+* **Primary Translation:** **Admonition / Spiritual Exhortation / Guidance**
+* **Literal Root Meaning:** *Speaking to, instructing, advising (`ovadati`)*
+* **Category / Domain:** `Monastic Training / Vinaya`
+* **Doctrinal Definition:** Compassionate instruction or moral exhortation given by a preceptor or senior teacher to monastics and lay practitioners. Most famously embodied in the *Ovāda-pāṭimokkha* (the Buddha's concise summary of the Dhamma: *"Ceasing from all evil, cultivating the wholesome, purifying one's mind"*).
+* **Canonical Sutta References:** *Dhp 183–185* (*Ovāda-pāṭimokkha*); *DN 14* (*Mahāpadāna Sutta*); *AN 3.128*.
+* **Vault Study Notes & Reports:** [[Ajahn Sumedho Anthology Volume 5 - The Wheel of Truth - Ajahn Sumedho]], [[Forest Path (2nd ed.) - Monastic Sangha]]
+* **Context from the Teachers:** Ajahn Chah's evening *ovāda* talks at Wat Pah Pong trained disciples to receive correction without defensiveness, treating feedback as a direct mirror for *citta* purification.
+* **Related Pāli Terms:** `Pāṭimokkha`, `Khanti`, `Kalyāṇamitta`, `Desanā`
 
 ## P
 
@@ -2909,6 +3126,97 @@ Tags: #puthujjana #worldling #conditioned-perception #vipallasa #pali-dictionary
 ---
 
 ---
+
+
+---
+
+### Paccattaṃ
+*(Phrase: Paccattaṃ veditabbo viññūhi)*
+Tags: #paccattam #dhamma-recollection #direct-experience #pali-dictionary
+
+* **Primary Translation:** **To Be Realized Individually / Experienced Within Oneself**
+* **Literal Root Meaning:** *`Pati` (each) + `atta` (self/person) — "individually, each for oneself"*
+* **Category / Domain:** `Six Qualities of the Dhamma (Dhammānussati)`
+* **Doctrinal Definition:** The sixth classical quality of the Dhamma: *paccattaṃ veditabbo viññūhi* — "to be directly realized by the wise, each for themselves." Liberation cannot be borrowed second-hand; it must be verified in one's own heart.
+* **Canonical Sutta References:** *DN 16*; *SN 11.3* (*Dhajagga Sutta*); *AN 3.70*.
+* **Vault Study Notes & Reports:** [[Chanting Book Volume 1 - Morning and Evening Chanting and Reflections - Amaravati Sangha]], [[The Island - An Anthology of the Buddha's Teachings on Nibbana - Ajahn Pasanno & Ajahn Amaro]]
+* **Context from the Teachers:** Frequently chanted in Morning *Pūjā* and emphasized by Ācariya Mun and Ajahn Chah to remind practitioners to verify every teaching in immediate experience.
+* **Related Pāli Terms:** `Sanditthiko`, `Akāliko`, `Ehipassiko`, `Opanayiko`, `Paccavekkhaṇā`
+
+---
+
+### Parinibbāna
+*(Skt: Parinirvāṇa)*
+Tags: #parinibbana #nibbana #liberation #pali-dictionary
+
+* **Primary Translation:** **Final / Complete Unbinding (Passing of a Buddha or Arahant)**
+* **Literal Root Meaning:** *`Pari-` (complete/all-around) + `nibbāna` (unbinding/extinguishing)*
+* **Category / Domain:** `Liberation / Ultimate Goal`
+* **Doctrinal Definition:** The complete unbinding of the five aggregates (*khandha-parinibbāna*) at the physical death of an Arahant or Buddha, with no further rebirth (*anupādisesa-nibbānadhātu*). Also used in *kilesa-parinibbāna* to mean the complete extinguishing of defilements while alive.
+* **Canonical Sutta References:** *DN 16* (*Mahāparinibbāna Sutta*); *Ud 8.1–4*; *Itivuttaka 44*.
+* **Vault Study Notes & Reports:** [[Chanting Book Volume 2 - Suttas, Parittas and Funeral Chanting - Amaravati Sangha]], [[Theravada Buddhism in a Nutshell - Ajahn Amaro]]
+* **Context from the Teachers:** Ajahn Amaro and Ajahn Ñāṇiko note that *parinibbāna* is neither annihilation nor eternalist survival, but the cessation of conditioned fabrication (*saṅkhāra*).
+* **Related Pāli Terms:** `Nibbāna`, `Anupādisesa`, `Arahant`, `Saṅkhāra`
+
+---
+
+### Pāṭimokkha
+*(Skt: Prātimokṣa)*
+Tags: #patimokkha #vinaya #uposatha #monastic-code #pali-dictionary
+
+* **Primary Translation:** **The Monastic Code of Fundamental Training Rules**
+* **Literal Root Meaning:** *That which frees or binds toward liberation (`paṭi-` + `mokkha`)*
+* **Category / Domain:** `Vinaya / Monastic Discipline`
+* **Doctrinal Definition:** The core code of 227 training precepts for *bhikkhus* (311 for *bhikkhunīs*), recited in Pāli from memory every fortnight on the full-moon and new-moon *Uposatha* days when at least four fully ordained monastics are present.
+* **Canonical Sutta References:** *Vinaya Suttavibhaṅga*; *MN 107* (*Gaṇakamoggallāna Sutta*); *AN 3.85*.
+* **Vault Study Notes & Reports:** [[Chanting Book Volume 1 - Morning and Evening Chanting and Reflections - Amaravati Sangha]], [[Buddhist Rituals and Observances - Ajahn Sucitto & Ajahn Candasiri]]
+* **Context from the Teachers:** Ajahn Chah described the *Pāṭimokkha* and *Vinaya* as the protective fence around a garden—preserving harmony in the Sangha and exposing subtle defilements before they grow.
+* **Related Pāli Terms:** `Vinaya`, `Sīla`, `Uposatha`, `Sangha`, `Ovāda`
+
+---
+
+### Paṭipadā
+*(Skt: Pratipad)*
+Tags: #patipada #middle-way #path #practice #pali-dictionary
+
+* **Primary Translation:** **The Path of Practice / Mode of Progress / Way**
+* **Literal Root Meaning:** *Stepping onto, entering upon, way of proceeding (`paṭipajjati`)*
+* **Category / Domain:** `The Path / Practice`
+* **Doctrinal Definition:** The practical course of training leading to the ending of suffering—most famously the *Majjhimā Paṭipadā* (the Middle Way of the Noble Eightfold Path, avoiding sensual indulgence and self-mortification). Also refers to the four modes of practice (*AN 4.162*: painful/pleasant × slow/swift direct knowing).
+* **Canonical Sutta References:** *SN 56.11* (*Majjhimā Paṭipadā*); *AN 4.162* (*Vitthāra Sutta*).
+* **Vault Study Notes & Reports:** [[The Collected Teachings of Ajahn Chah - Ajahn Chah]], [[Gold Wrapped in Rags - Ajahn Dick Silaratano]]
+* **Context from the Teachers:** Ajahn Chah and Ajaan Jia Cundo remind practitioners that *paṭipadā* is lived moment by moment in how we meet pleasure and pain without leaning forward or pulling back.
+* **Related Pāli Terms:** `Magga`, `Paṭipatti`, `Majjhimā Paṭipadā`, `Aṭṭhaṅgika-magga`
+
+---
+
+### Paṭipatti
+*(Skt: Pratipatti)*
+Tags: #patipatti #practice #pariyatti #pativedha #pali-dictionary
+
+* **Primary Translation:** **Lived Practice / Direct Implementation of the Teaching**
+* **Literal Root Meaning:** *Way of walking, practicing, undertaking (`paṭipajjati`)*
+* **Category / Domain:** `Threefold Division of the Sāsana`
+* **Doctrinal Definition:** The middle pillar of the Buddha's dispensation—between *pariyatti* (study of the scriptures) and *paṭivedha* (direct realization/penetration). Without *paṭipatti* (ethical restraint, meditation, and mindfulness in daily life), study remains theoretical.
+* **Canonical Sutta References:** *AN 5.73*; *Dhp 19–20* (contrasting one who recites much without practicing vs. one who practices in accordance with the Dhamma).
+* **Vault Study Notes & Reports:** [[Following the Footsteps of the Enlightened Ones - Ajahn Liem]], [[Ajahn Sumedho Anthology Volume 1 - Peace is a Simple Step - Ajahn Sumedho]]
+* **Context from the Teachers:** Luang Por Liem and Ajahn Sumedho repeatedly stress that *pariyatti* only bears fruit when brought into *paṭipatti*—testing the Dhamma in one's own body and heart.
+* **Related Pāli Terms:** `Pariyatti`, `Paṭivedha`, `Paṭipadā`, `Sīla`, `Bhāvanā`
+
+---
+
+### Pūjā
+*(Skt: Pūjā)*
+Tags: #puja #chanting #devotion #offering #pali-dictionary
+
+* **Primary Translation:** **Honor / Reverential Offering / Devotional Chanting**
+* **Literal Root Meaning:** *Honoring, venerating, making an offering (`pūjeti`)*
+* **Category / Domain:** `Devotional Practice / Liturgy`
+* **Doctrinal Definition:** Expressions of reverence toward the Triple Gem, traditionally divided into *āmisa-pūjā* (material offerings such as flowers, incense, candles, and requisites) and *paṭipatti-pūjā* (the supreme offering of sincere Dhamma practice). In monasteries, Morning and Evening *Pūjā* anchor the community daily.
+* **Canonical Sutta References:** *DN 16* (*Mahāparinibbāna Sutta* — honoring the Tathāgata through *paṭipatti-pūjā*); *Dhp 195–196*.
+* **Vault Study Notes & Reports:** [[Chanting Book Volume 1 - Morning and Evening Chanting and Reflections - Amaravati Sangha]], [[Buddhist Rituals and Observances - Ajahn Sucitto & Ajahn Candasiri]]
+* **Context from the Teachers:** Ajahn Sucitto explains *pūjā* as a skillful container that channels *saddhā* (confidence) and clears the heart before silent sitting.
+* **Related Pāli Terms:** `Añjali`, `Saddhā`, `Dāna`, `Paṭipatti`, `Tiratana`
 
 ## R
 
@@ -3650,6 +3958,112 @@ Tags: #sukha #core-experience---jh-na-factor #pali-dictionary
 
 ---
 
+
+---
+
+### Sabhāva
+*(Skt: Svabhāva)*
+Tags: #sabhava #natural-law #dhamma #thai-forest #pali-dictionary
+
+* **Primary Translation:** **Intrinsic Nature / Natural Condition / Way Things Are**
+* **Literal Root Meaning:** *`Sa` (own) + `bhāva` (state/condition) — "the natural character or conditioned nature of phenomena"*
+* **Category / Domain:** `Wisdom / Conditionality`
+* **Doctrinal Definition:** In Theravāda and Thai Forest usage (*sabhāva-dhamma*), refers to the actual, observable characteristics of phenomena as they arise and pass according to natural law (*dhamma-niyāma*)—distinct from conceptual labels or personal stories projected onto them.
+* **Canonical Sutta References:** *SN 12.20* (*Paccaya Sutta* — *dhammatā*); *Visuddhimagga* (definitions of *sabhāva-lakkhaṇa* and *sāmañña-lakkhaṇa*).
+* **Vault Study Notes & Reports:** [[Seeking Buddho - Ajahn Anan]], [[Ajahn Sumedho Anthology Volume 3 - Direct Realization - Ajahn Sumedho]]
+* **Context from the Teachers:** Ajahn Chah and Ajahn Sumedho use *sabhāva* (Thai: *saphāwa*) to point directly to raw conditioned experience—*"it's just its nature to change"*—helping us stop taking phenomena personally.
+* **Related Pāli Terms:** `Dhammatā`, `Tathatā`, `Anicca`, `Idappaccayatā`
+
+---
+
+### Sāmaṇera
+*(Skt: Śrāmaṇera)*
+Tags: #samanera #novice #monastic-training #vinaya #pali-dictionary
+
+* **Primary Translation:** **Novice Monk / Ten-Precept Renunciant**
+* **Literal Root Meaning:** *Little `samaṇa` (contemplative/renunciant)*
+* **Category / Domain:** `Monastic Training / Vinaya`
+* **Doctrinal Definition:** A monastic novice who has received *pabbajjā* ("going forth"), wears the ochre robes, and trains under the Ten Precepts (*dasa-sīla*) and 75 *sekhiya* training rules before full *upasampadā* (*bhikkhu*) ordination (minimum age 20). Female novice: *sāmaṇerī*.
+* **Canonical Sutta References:** *Vinaya Mahāvagga* Ch. I (*Rāhula's ordination*); *Khuddakapāṭha 2* (*Dasasikkhāpada*).
+* **Vault Study Notes & Reports:** [[Like a River - The Life of a Boy Named Todd - Ajahn Pasanno]], [[Forest Path (2nd ed.) - Monastic Sangha]]
+* **Context from the Teachers:** In *Like a River*, Ajahn Pasanno reflects on nine-year-old *Sāmaṇera Piyasīlo* (Todd) embracing novice training with remarkable clarity, warmth, and mindfulness.
+* **Related Pāli Terms:** `Anagārika`, `Bhikkhu`, `Pabbajjā`, `Upasampadā`, `Sīla`
+
+---
+
+### Sammā-diṭṭhi
+*(Skt: Samyag-dṛṣṭi)*
+Tags: #samma-ditthi #right-view #eightfold-path #pali-dictionary
+
+* **Primary Translation:** **Right View / Wise Perspective**
+* **Literal Root Meaning:** *`Sammā` (complete/harmonious/right) + `diṭṭhi` (view/seeing)*
+* **Category / Domain:** `Noble Eightfold Path / Wisdom`
+* **Doctrinal Definition:** The first factor and forerunner of the Noble Eightfold Path. Mundane Right View (*lokiya*) understands kamma and its fruit; Supramundane Right View (*lokuttara*) directly sees the Four Noble Truths and the Three Characteristics (*anicca, dukkha, anattā*).
+* **Canonical Sutta References:** *MN 9* (*Sammādiṭṭhi Sutta*); *MN 117* (*Mahācattārīsaka Sutta*); *SN 45.8*.
+* **Vault Study Notes & Reports:** [[Ajahn Sumedho Anthology Volume 1 - Peace is a Simple Step - Ajahn Sumedho]], [[Ajahn Sumedho Anthology Volume 5 - The Wheel of Truth - Ajahn Sumedho]]
+* **Context from the Teachers:** Ajahn Sumedho frames *sammā-diṭṭhi* not as rigid ideological dogma, but as learning to see experience clearly through the lens of suffering and its cessation.
+* **Related Pāli Terms:** `Diṭṭhi`, `Sakkāya-diṭṭhi`, `Paññā`, `Aṭṭhaṅgika-magga`, `Yoniso manasikāra`
+
+---
+
+### Sāsana
+*(Skt: Śāsana)*
+Tags: #sasana #dispensation #buddhism #sangha #pali-dictionary
+
+* **Primary Translation:** **The Dispensation / Living Teaching & Practice of the Buddha**
+* **Literal Root Meaning:** *Instruction, message, dispensation (`sāsati`)*
+* **Category / Domain:** `Sangha / Tradition`
+* **Doctrinal Definition:** The entire living heritage of the Buddha's teachings (*Buddha-sāsana*), traditionally comprising study (*pariyatti*), practice (*paṭipatti*), and realization (*paṭivedha*) upheld by the fourfold assembly of *bhikkhus*, *bhikkhunīs*, *upāsakas*, and *upāsikās*.
+* **Canonical Sutta References:** *Dhp 183*; *AN 5.154*; *Vinaya Cūḷavagga*.
+* **Vault Study Notes & Reports:** [[The Collected Teachings of Ajahn Chah - Ajahn Chah]], [[Acariya Mun Bhuridatta Thera - Ajaan Maha Boowa]]
+* **Context from the Teachers:** Ajahn Chah and Ācariya Mun emphasize that the *sāsana* lives not in books or monuments, but in human hearts practicing *sīla, samādhi,* and *paññā*.
+* **Related Pāli Terms:** `Dhamma`, `Paṭipatti`, `Sangha`, `Nikāya`
+
+---
+
+### Sāvaka
+*(Skt: Śrāvaka)*
+Tags: #savaka #disciple #noble-sangha #pali-dictionary
+
+* **Primary Translation:** **Disciple / Hearer (of the Buddha)**
+* **Literal Root Meaning:** *One who listens attentively (`suṇāti`)*
+* **Category / Domain:** `Sangha / Awakening`
+* **Doctrinal Definition:** A follower of the Buddha, and especially an *ariya-sāvaka* (noble disciple) who has heard the Dhamma, practiced it, and entered the stream of awakening (the four pairs / eight types of *Ariya-puggalas* from Stream-Enterer to Arahant).
+* **Canonical Sutta References:** *AN 4.180*; *SN 55* (*Sotāpatti-saṃyutta*); *Itivuttaka 100*.
+* **Vault Study Notes & Reports:** [[Chanting Book Volume 1 - Morning and Evening Chanting and Reflections - Amaravati Sangha]], [[Forest Path (2nd ed.) - Monastic Sangha]]
+* **Context from the Teachers:** Recollected daily in the *Saṅghānussati* chant (*"Supaṭipanno Bhagavato sāvakasaṅgho..."*), reminding practitioners that the path is walkable by ordinary human beings.
+* **Related Pāli Terms:** `Sangha`, `Sotāpatti`, `Arahant`, `Kalyāṇamitta`
+
+---
+
+### Sotāpatti
+*(Person: Sotāpanna)*
+Tags: #sotapatti #stream-entry #awakening #three-fetters #pali-dictionary
+
+* **Primary Translation:** **Stream-Entry / Entering the Stream to Nibbāna**
+* **Literal Root Meaning:** *`Sota` (stream) + `āpatti` (entering/attaining)*
+* **Category / Domain:** `Four Stages of Awakening`
+* **Doctrinal Definition:** The first stage of awakening (*sotāpanna*, "stream-enterer"), attained upon the arising of the spotless Dhamma-eye (*"Whatever is subject to origination is all subject to cessation"*). Permanently uproots the first three fetters: personality view (*sakkāya-diṭṭhi*), clinging to rites and observances (*sīlabbata-parāmāsa*), and wavering doubt (*vicikicchā*), guaranteeing full awakening within at most seven lifetimes.
+* **Canonical Sutta References:** *SN 55* (*Sotāpatti-saṃyutta*); *SN 56.11*; *MN 22* (*Alagaddūpama Sutta*).
+* **Vault Study Notes & Reports:** [[The Island - An Anthology of the Buddha's Teachings on Nibbana - Ajahn Pasanno & Ajahn Amaro]], [[Ajahn Nyaniko - 2026 - What Falls Away at Stream Entry]]
+* **Context from the Teachers:** Ajahn Ñāṇiko and Ajahn Pasanno emphasize that the three fetters fall away not by attacking them directly, but through deep insight into impermanence (*anicca*).
+* **Related Pāli Terms:** `Sakkāya-diṭṭhi`, `Sīlabbata-parāmāsa`, `Vicikicchā`, `Aññā`, `Nibbāna`
+
+---
+
+### Suññatā
+*(Skt: Śūnyatā)*
+Tags: #sunnata #emptiness #anatta #nibbana #pali-dictionary
+
+* **Primary Translation:** **Emptiness / Voidness (of Self)**
+* **Literal Root Meaning:** *Empty, hollow, void (`suñña`)*
+* **Category / Domain:** `Wisdom / Ultimate Reality`
+* **Doctrinal Definition:** In the Pāli Canon, *suññatā* means that all conditioned phenomena—and the world of the six sense bases—are empty of a permanent, independent self or anything belonging to a self (*suññaṃ idaṃ attena vā attaniyena vā*, *SN 35.85*). It also describes *suññatā-vihāra*, the meditative dwelling in emptiness free from mental proliferation.
+* **Canonical Sutta References:** *MN 121* (*Cūḷasuññata Sutta*); *MN 122* (*Mahāsuññata Sutta*); *SN 35.85* (*Suñña Sutta*); *Dhp 92–93*.
+* **Vault Study Notes & Reports:** [[The Island - An Anthology of the Buddha's Teachings on Nibbana - Ajahn Pasanno & Ajahn Amaro]], [[Ajahn Sumedho Anthology Volume 3 - Direct Realization - Ajahn Sumedho]]
+* **Context from the Teachers:** Ajahn Sumedho and Buddhadāsa Bhikkhu highlight *suññatā* as the direct antidote to ego-grasping—not bleak nothingness, but open, luminous freedom from "me and mine."
+* **Related Pāli Terms:** `Anattā`, `Nibbāna`, `Animitta`, `Appaṇihita`, `Papañca`
+
 ## T
 
 ### Tadaṅga-Pahāna
@@ -4159,6 +4573,22 @@ Tags: #uttarimanussadhamma #jhana #vinaya #superhuman-states #mn-31 #mn-65 #pali
 
 ---
 
+
+---
+
+### Upacāra
+*(Full: Upacāra-samādhi)*
+Tags: #upacara #samadhi #concentration #access-concentration #pali-dictionary
+
+* **Primary Translation:** **Access Concentration / Neighborhood Stillness**
+* **Literal Root Meaning:** *Approaching, drawing near to (`upa-` + `carati`) — "the neighborhood of absorption"*
+* **Category / Domain:** `Samādhi / Meditation`
+* **Doctrinal Definition:** The steady, clear state of concentration just prior to full *jhāna* absorption (*appanā-samādhi*), in which the five hindrances are suppressed and the mind remains unified around its meditation object while still retaining enough flexibility to investigate *nāma-rūpa* and the Three Characteristics.
+* **Canonical Sutta References:** *Visuddhimagga* Ch. III–IV; *AN 4.170* (*Yuganaddha Sutta* — insight & serenity yoked together).
+* **Vault Study Notes & Reports:** [[Seeking Buddho - Ajahn Anan]], [[The Collected Teachings of Ajahn Chah - Ajahn Chah]]
+* **Context from the Teachers:** Ajahn Chah and Ajahn Anan describe *upacāra-samādhi* as the fertile, calm middle ground ideal for *vipassanā* contemplation—neither scattered nor locked in rigid absorption.
+* **Related Pāli Terms:** `Appanā`, `Samādhi`, `Jhāna`, `Vipassanā`, `Nīvaraṇa`
+
 ## V
 
 ### Vāritta & Cāritta
@@ -4509,6 +4939,37 @@ Tags: #vy-p-da #five-hindrances---ten-unwholesome-courses #pali-dictionary
 
 ---
 
+
+---
+
+### Vijjā
+*(Skt: Vidyā)*
+Tags: #vijja #wisdom #clear-knowing #pali-dictionary
+
+* **Primary Translation:** **Clear Knowing / True Knowledge / Liberating Wisdom**
+* **Literal Root Meaning:** *Seeing, knowing, insight (`vid`)*
+* **Category / Domain:** `Wisdom / Awakening`
+* **Doctrinal Definition:** Direct, transformative insight into the Four Noble Truths and Dependent Origination that permanently dispels ignorance (*avijjā*). Often paired with *caraṇa* (ethical conduct: *vijjā-caraṇa-sampanno*, "accomplished in clear knowing and good conduct") and enumerated as the Three Knowledges (*tevijjā*) of awakening.
+* **Canonical Sutta References:** *MN 4* (*Bhayabherava Sutta* — Three Knowledges); *MN 36* (*Mahāsaccaka Sutta*); *SN 45.1* (*Avijjā Sutta*).
+* **Vault Study Notes & Reports:** [[Ajahn Sumedho Anthology Volume 1 - Peace is a Simple Step - Ajahn Sumedho]], [[Chanting Book Volume 1 - Morning and Evening Chanting and Reflections - Amaravati Sangha]]
+* **Context from the Teachers:** Ajahn Sumedho contrasts *vijjā* (direct present-moment knowing) with mere academic information—when *vijjā* arises, *avijjā* vanishes like darkness when a lamp is lit.
+* **Related Pāli Terms:** `Avijjā`, `Paññā`, `Aññā`, `Ñāṇa`, `Caraṇa`
+
+---
+
+### Vīmaṃsā
+*(Skt: Mīmāṃsā)*
+Tags: #vimamsa #investigation #iddhipada #wisdom #pali-dictionary
+
+* **Primary Translation:** **Investigation / Discernment / Testing Inquiry**
+* **Literal Root Meaning:** *Desiring to think through, examining, testing (`maṃsati`)*
+* **Category / Domain:** `Four Bases of Spiritual Power (Iddhipāda)`
+* **Doctrinal Definition:** The fourth of the four *Iddhipādas* (Bases of Spiritual Power: *chanda, viriya, citta, vīmaṃsā*). Wise, experimental investigation of one's own mind, causes and effects, and the Dhamma—not blind acceptance, nor cynical doubt.
+* **Canonical Sutta References:** *SN 51.11* (*Pubba Sutta*); *SN 51.20* (*Vibhaṅga Sutta*); *MN 47* (*Vīmaṃsaka Sutta* — "The Inquirer").
+* **Vault Study Notes & Reports:** [[Forest Path (2nd ed.) - Monastic Sangha]], [[The Island - An Anthology of the Buddha's Teachings on Nibbana - Ajahn Pasanno & Ajahn Amaro]]
+* **Context from the Teachers:** Ajahn Chah encouraged disciples to use *vīmaṃsā* like a craftsman testing tools—investigating how suffering arises and ceases in real time.
+* **Related Pāli Terms:** `Iddhipāda`, `Dhammavicaya`, `Paññā`, `Yoniso manasikāra`
+
 ## Y
 
 ### Yathābhūta
@@ -4716,3 +5177,19 @@ Tags: #asavakkhaye-nana #asavakkhaya #arahant #liberation #transcendent-dependen
 * **Related Pāli Terms:** `Āsava`, `Vimutti`, `Arahant`, `Nibbāna`, `Vijjā`
 
 ---
+
+---
+
+### Ācariya
+*(Skt: Ācārya; Thai: Ajahn)*
+Tags: #acariya #ajahn #teacher #spiritual-friendship #pali-dictionary
+
+* **Primary Translation:** **Teacher / Preceptor / Spiritual Mentor**
+* **Literal Root Meaning:** *One whose conduct is worthy of emulation (`ācāra`)*
+* **Category / Domain:** `Vinaya / Lineage & Mentorship`
+* **Doctrinal Definition:** A senior monastic teacher (*ācariya*) who guides junior monastics and lay students in *Vinaya*, *Dhamma*, and meditation (distinct from *upajjhāya*, the ordaining preceptor). In Thailand, *ācariya* is colloquially pronounced **Ajahn** (e.g., *Ācariya Mun*, *Ajahn Chah*).
+* **Canonical Sutta References:** *Vinaya Mahāvagga* Ch. I (*Ācariyavatta* — duties between teacher and pupil); *AN 5.159*.
+* **Vault Study Notes & Reports:** [[Acariya Mun Bhuridatta Thera - Ajaan Maha Boowa]], [[The Collected Teachings of Ajahn Chah - Ajahn Chah]]
+* **Context from the Teachers:** Throughout the Thai Forest lineage, the bond between *ācariya* and disciple is rooted in *kalyāṇa-mittatā* (spiritual friendship), direct example, and mutual care.
+* **Related Pāli Terms:** `Ajahn`, `Upajjhāya`, `Kalyāṇamitta`, `Ovāda`
+

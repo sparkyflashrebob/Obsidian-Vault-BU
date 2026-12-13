@@ -1,5 +1,5 @@
 ---
-title: "Master Mind Map — Core Buddhist Principles (The 9 Pillars)"
+title: "Master Mind Map — Core Buddhist Principles (The 10 Pillars)"
 type: master-mind-map
 tags:
   - buddhism
@@ -40,6 +40,10 @@ tags:
   - ten-fetters
   - samyojana
   - stages-of-awakening
+  - right-striving
+  - sammappadhana
+  - samma-vayama
+  - viriya
 Created: 2026-10-30
 Companion Notes:
   - "[[_Master Mind Map - Buddhist Teachings and Principles]]"
@@ -48,10 +52,10 @@ Companion Notes:
   - "[[_Pali Core Doctrinal Lists & Formulas]]"
   - "[[The Architecture of Stress and Suffering]]"
 Status: Active Master Architecture
-comments: "Comprehensive sub-master mind map breaking down the 9 Core Buddhist Principles: The 3 Universal Truths, Four Noble Truths, Eightfold Path, Precepts & Vinaya, The 3 Poisons, Karma, Meditation, Brahmavihāras, and The 10 Fetters."
+comments: "Comprehensive sub-master mind map breaking down the 10 Core Buddhist Principles: The 3 Universal Truths, Four Noble Truths, Eightfold Path, Precepts & Vinaya, The 3 Poisons, Karma, Meditation, Brahmavihāras, The 10 Fetters, and Right Striving."
 ---
 
-# ☸️ Master Mind Map: Core Buddhist Principles (The 9 Pillars)
+# ☸️ Master Mind Map: Core Buddhist Principles (The 10 Pillars)
 
 > *"Just as the footprints of all animals are encompassed by the footprint of the elephant... even so, all wholesome dhammas are encompassed by these fundamental teachings of liberation."*  
 > — ***Mahāhatthipadopama Sutta*** (Majjhima Nikāya 28)
@@ -64,7 +68,7 @@ comments: "Comprehensive sub-master mind map breaking down the 9 Core Buddhist P
 
 ---
 
-## 🗂️ The 9 Foundational Pillars Navigation
+## 🗂️ The 10 Foundational Pillars Navigation
 
 | # | Core Principle | Pāli Formulation | Contemplative Focus & Duty | Direct Link |
 | :-: | :--- | :--- | :--- | :--- |
@@ -77,6 +81,7 @@ comments: "Comprehensive sub-master mind map breaking down the 9 Core Buddhist P
 | **7** | **Meditation** | *Bhāvanā & Samādhi* | *Samatha* (Stillness) & *Vipassanā* (Insight); 4 Foundations of Mindfulness (*Satipaṭṭhāna*); 4 Jhānas. | [[#7 Meditation Bhāvanā & Samādhi]] |
 | **8** | **The Brahmavihāras** | *Cattāro Brahmavihārā* | The 4 boundless hearts: *Mettā* (Friendliness), *Karuṇā* (Compassion), *Muditā* (Joy), *Upekkhā* (Equanimity). | [[#8 The Brahmavihāras Cattāro Brahmavihārā]] |
 | **9** | **The 10 Fetters** | *Dasa Saṃyojanāni* | The progressive severing of mental bonds across the 4 stages of awakening (*Sotāpanna* to *Arahant*). | [[#9 The 10 Fetters Dasa Saṃyojanāni]] |
+| **10** | **Right Striving** | *Sammappadhāna / Sammā-vāyāma* | The Four Great Strivings: preventing and abandoning unwholesome states; cultivating and sustaining wholesome ones. | [[#10 Right Striving Sammappadhāna Sammā-vāyāma]] |
 
 ---
 
@@ -179,6 +184,20 @@ comments: "Comprehensive sub-master mind map breaking down the 9 Core Buddhist P
     9. *Uddhacca* (Subtle restlessness)
     10. *Avijjā* (Fundamental ignorance)
     * **Arahantship**: Fully destroys 6–10, realizing unshakeable liberation (*Akuppā Cetovimutti*).
+
+---
+
+## 10. Right Striving (*Sammappadhāna* / *Sammā-vāyāma*)
+* **Canonical Foundation**: AN 4.13 (*Padhāna Sutta*), AN 4.14 (*Saṃvara Sutta*), SN 45.8 (*Maggavibhaṅga Sutta*), AN 6.55 (*Soṇa Sutta* — The Lute Simile).
+* **Pāli Dictionary Reference**: [[Pali to English Dictionary#Sammappadhāna|Sammappadhāna (Four Great Strivings)]]
+* **The Four Great Strivings (*Cattāri Sammappadhānāni*)**:
+  | Striving Mode | Pāli Term | Contemplative Application |
+  | :--- | :--- | :--- |
+  | **1. Restraint / Guarding** | *Saṃvara-padhāna* | Preventing unarisen unwholesome states by guarding the sense doors when difficult impressions enter our senses. |
+  | **2. Abandoning** | *Pahāna-padhāna* | Gently letting go of arisen greed, ill-will, or storytelling rather than feeding the Second Arrow. |
+  | **3. Cultivating** | *Bhāvanā-padhāna* | Arousing unarisen wholesome states—mindfulness, calm, investigation, energy, joy, stillness, and equanimity. |
+  | **4. Sustaining** | *Anurakkhaṇa-padhāna* | Protecting and stabilizing arisen wholesome states so steadiness and peace can mature. |
+* **Balanced Energy (*Soṇa Sutta*, AN 6.55)**: Right Striving tunes energy (*vīriya*) like the strings of a lute—avoiding both overly tight, grim willpower (*accāraddha-vīriya*) and overly loose slackness (*atilīna-vīriya*), freeing up vital energy to meet life in a grounded, skillful way.
 
 ---
 

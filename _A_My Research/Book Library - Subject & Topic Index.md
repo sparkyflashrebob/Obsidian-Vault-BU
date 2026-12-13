@@ -3,7 +3,7 @@ title: "Book Library — Subject & Topic Index"
 type: "subject-library-index"
 total_consolidated_titles_scanned: 1956
 total_thematically_indexed_titles: 1238
-date_updated: 2026-11-30
+date_updated: 2026-12-12
 tags:
   - index
   - subject-index
@@ -791,7 +791,7 @@ Connect your **46 Teacher Audio Master Indexes** in `_A_My Research/_My Teachers
 ---
 
 ## 5. Thai Forest Lineage
-*Total Indexed Titles: 224 | Cross-Reference: [[_Master Mind Map - Living Lineages and Practice]] • [[Abhayagiri Monastic Retreats Master Index]]*
+*Total Indexed Titles: 224 + 41 Abhayagiri 2026-12 Book Reports | Cross-Reference: [[_Master Mind Map - Living Lineages and Practice]] • [[Abhayagiri Monastic Retreats Master Index]] • [[00 - Abhayagiri Books Master Index]]*
 
 | Title | Author | Format | Category | Link |
 | :--- | :--- | :---: | :--- | :---: |
@@ -1020,6 +1020,53 @@ Connect your **46 Teacher Audio Master Indexes** in `_A_My Research/_My Teachers
 | Recollections of Ajahn Chah - Various Authors | Various Authors | `EPUB` | `Buddhism` | [Open EPUB](<file:///G:/Google%20Drive%20%28260611%29/Library%20%28Books%20and%20Articles%29/Books%20EPUB/Buddhism/Various%20Authors/Recollections%20of%20Ajahn%20Chah%20-%20Various%20Authors.epub>) |
 | The Dhamma Teaching of Acariya - Veneralbe Acariya Maha Boowa Na | Veneralbe Acariya Maha Boowa Na | `PDF` | `Mindfulness` | [Open PDF](<file:///G:/Google%20Drive%20%28260611%29/Library%20%28Books%20and%20Articles%29/Books%20PDF/Mindfulness/Veneralbe%20Acariya%20Maha%20Boowa%20Na/The%20Dhamma%20Teaching%20of%20Acariya%20-%20Veneralbe%20Acariya%20Maha%20Boowa%20Na.pdf>) |
 
+
+### Abhayagiri Library Additions (2026-12) — 41 Teacher Book Reports
+*Book reports stored under `_A_My Research\_My Teachers\[Teacher Name]\Book Reports\` • Master list: [[00 - Abhayagiri Books Master Index]]*
+
+| Title | Author | Summary Focus | Report |
+| :--- | :--- | :--- | :--- |
+| **From Heart and Hand** | Ajahn Jayasāro | Dec 2017 Panyaprateep calligraphy/quote volume (164 plates) & Three-Fold Training mission | [[From Heart and Hand - Ajahn Jayasaro\|View Report]] |
+| **From Heart and Hand Vol. II** | Ajahn Jayasāro | Sept 2019 Panyaprateep volume (166 plates) & *sīla-samādhi-paññā* educational mission | [[From Heart and Hand Vol. II - Ajahn Jayasaro\|View Report]] |
+| **From Heart and Hand Vol. III** | Ajahn Jayasāro | Nov 2022 Panyaprateep volume (259 plates) & preserved topical index | [[From Heart and Hand Vol. III - Ajahn Jayasaro\|View Report]] |
+| **Chanting Book Volume 2 — Suttas, Parittas and Funeral Chanting** | Amaravati Sangha | 2024 Amaravati liturgy: Three Cardinal Suttas, 26 *paritta* chants, *paṃsukūla* & 29-term glossary | [[Chanting Book Volume 2 - Suttas, Parittas and Funeral Chanting - Amaravati Sangha\|View Report]] |
+| **Buddhist Rituals and Observances (2017)** | Ajahn Sucitto & Ajahn Candasiri | Cultivating *saddhā* via Buddha *rūpas*, *mudrās*, shrines, *stūpas*, bowing, & festivals | [[Buddhist Rituals and Observances - Ajahn Sucitto & Ajahn Candasiri\|View Report]] |
+| **Buddhist Rituals & Observances (2000)** | Ajahn Sucitto | Earlier Amaravati guide to symbolism, etiquette, domestic rites, & festivals | [[Buddhist Rituals & Observances - Ajahn Sucitto\|View Report]] |
+| **A Day in the Life of Abhayagiri** | Abhayagiri Sangha | Illustrated tour of daily monastic rhythm, alms reliance, & communal training | [[A Day in the Life of Abhayagiri - Abhayagiri Sangha\|View Report]] |
+| **The Dhamma and the Real World 2016** | Ajahn Pasanno & Ajahn Amaro | Applying Forest Dhamma to family, youth, Mekong conservation, & San Quentin pastoral care | [[The Dhamma and the Real World 2016 - Ajahn Pasanno & Ajahn Amaro\|View Report]] |
+| **Seen in Their True Light** | Ajahn Jayasāro | Verse-style contemplations from Three Refuges & Four Noble Truths to *anattā* & *Nibbāna* | [[Seen in Their True Light - Ajahn Jayasaro\|View Report]] |
+| **Mindfulness, Precepts and Crashing in the Same Car** | Ajahn Jayasāro | Bangkok talk on *sīla* as a grid for detecting *cetanā* & steady *kammaṭṭhāna* practice | [[Mindfulness, Precepts and Crashing in the Same Car - Ajahn Jayasaro\|View Report]] |
+| **When Everything is Said** | Ajahn Abhinando | Bilingual German/English contemplative poetry on silence, vulnerability, & resting at home | [[When Everything is Said - Ajahn Abhinando\|View Report]] |
+| **Following the Footsteps of the Enlightened Ones** | Ajahn Liem | Contrasting book-learning with lived renunciation, seclusion, & radiant example | [[Following the Footsteps of the Enlightened Ones - Ajahn Liem\|View Report]] |
+| **Viriya: Energy / Effort / Persistence** | Ajahn Pasanno | 2005 Winter Retreat CD booklet index (26 sutta readings/commentaries) & bio | [[Viriya - Energy, Effort, Persistence - Ajahn Pasanno\|View Report]] |
+| **The Power of Faith** | Ajahn Ñāṇadhammo | How *saddhā* ignites *viriya*, *sati-sampajañña*, *samādhi*, & *paññā* | [[The Power of Faith - Ajahn Nyanadhammo\|View Report]] |
+| **Theravāda Buddhism in a Nutshell** | Ajahn Amaro | 1997 Angela Center overview of Theravāda history, Pāli Canon, & *Nibbāna* here and now | [[Theravada Buddhism in a Nutshell - Ajahn Amaro\|View Report]] |
+| **Practice Without Stopping** | Ajahn Piak | Advice to Wat Pah Nanachat monastics on forest fear, overthinking, & perseverance | [[Practice Without Stopping - Ajahn Piak\|View Report]] |
+| **Khandhāvimuttisāmaṅgīdhamma** | Ācariya Mun Bhūridatto | Poetic dialogue on disentangling pure *citta* from *saññā*, *saṅkhārā*, & subtle *samudaya* | [[Khandhavimuttisamangidhamma - Ajahn Mun\|View Report]] |
+| **Abhayagiri: What's in a Name?** | Ajahn Amaro | Origins of "Fearless Mountain" via Master Hsüan Hua, Anurādhapura, & *bhikkhunī* lineage | [[Abhayagiri - What's in a Name - Ajahn Amaro\|View Report]] |
+| **Twain Shall Meet** | Ajahn Jayasāro | Historical account of Ajahn Sumedho & early Western disciples under Ajahn Chah | [[Twain Shall Meet - Ajahn Jayasaro\|View Report]] |
+| **Phra Videsabuddhiguṇa (Thai / English)** | Ajahn Amaro | 2015 commemorative talks on equanimity, releasing *papañca*, & *mettā* as foundation | [[Phra Videsabuddhiguna (Thai - English) - Ajahn Amaro\|View Report]] |
+| **Who by Water** | Ronna Kabatznick | 2004 Indian Ocean tsunami trauma care through *maraṇānussati*, *upekkhā*, & reflections on mortality | [[Who by Water - Ronna Kabatznick\|View Report]] |
+| **Chanting Book Volume 1 — Morning and Evening Chanting and Reflections** | Amaravati Sangha | Ajahn Chah Forest Sangha liturgy: Pāli/English *Pūjā*, 28 reflections, precepts, & 34-term glossary | [[Chanting Book Volume 1 - Morning and Evening Chanting and Reflections - Amaravati Sangha\|View Report]] |
+| **Don't Push: Just Use the Weight of Your Own Body** | Ajahn Amaro | True compassion (*karuṇā*) without compulsive fixing, numbness, or *bhava-taṇhā* | [[Don't Push - Just Use the Weight of Your Own Body - Ajahn Amaro\|View Report]] |
+| **Beginning Our Day Volume One** | Abhayagiri Sangha | 112 morning reflections (2002–2013) on daily work, *santuṭṭhi*, non-contention, & *papañca* | [[Beginning Our Day Volume One - Abhayagiri Sangha\|View Report]] |
+| **Beginning Our Day Volume Two** | Abhayagiri Sangha | 113 morning reflections (2005–2013) on avoiding the second arrow, right speech, & impermanence | [[Beginning Our Day Volume Two - Abhayagiri Sangha\|View Report]] |
+| **Simple Teachings on Higher Truths** | Ajahn Anan | 61-chapter anthology from everyday discontent through *sīla*, *samādhi*, & *paññā* to letting go | [[Simple Teachings on Higher Truths - Ajahn Anan\|View Report]] |
+| **Like a River — The Life of a Boy Named Todd** | Ajahn Pasanno | Memorial collection honoring 9-year-old novice *Sāmaṇera Piyasīlo* on body contemplation & *kalyāṇamitta* | [[Like a River - The Life of a Boy Named Todd - Ajahn Pasanno\|View Report]] |
+| **Seeking Buddho** | Ajahn Anan | Four *desanās* on *Buddho* meditation, *jhāna*, *asubha*, & Ajahn Anan's 1981–1984 breakthroughs | [[Seeking Buddho - Ajahn Anan\|View Report]] |
+| **Bodhiñāṇa** | Ajahn Chah | Eight discourses & Q&A (1976–1979) on training the heart, all-posture mindfulness, & non-clinging | [[Bodhinyana - Ajahn Chah\|View Report]] |
+| **Gifts He Left Behind: The Dhamma Legacy of Phra Ajaan Dune Atulo** | Abhayagiri Sangha | Direct pointers turning attention from external visions straight to "the mind seeing the mind" | [[Gifts He Left Behind - The Dhamma Legacy of Phra Ajaan Dune Atulo - Abhayagiri Sangha\|View Report]] |
+| **The Life and Teachings of Luang Por Liem Ṭhitadhammo** | Ajahn Liem | Bilingual 80th-birthday bio & teachings on "Resonance Without a Sound," work as meditation, & *kataññū* | [[The Life and Teachings of Luang Por Liem Thitadhammo - Ajahn Liem\|View Report]] |
+| **Gold Wrapped in Rags** | Ajahn Dick Sīlaratano | Uncompromising *dhutaṅga* training, body contemplation, & awakening of Ajaan Jia Cundo (1916–2004) | [[Gold Wrapped in Rags - Ajahn Dick Silaratano\|View Report]] |
+| **The Autobiography and Dhamma Teachings of Ajahn Dtun** | Ajahn Dtun | Spiritual journal under Ajahn Chah, *asubha*/element contemplation, & dismantling *avijjā* | [[The Autobiography and Dhamma Teachings of Ajahn Dtun - Ajahn Dtun\|View Report]] |
+| **The Island: An Anthology of the Buddha's Teachings on Nibbāna** | Ajahn Pasanno & Ajahn Amaro | 20-chapter anthology on *Nibbāna*, *anattā*, *atammayatā*, non-proliferation, & *sotāpatti* | [[The Island - An Anthology of the Buddha's Teachings on Nibbana - Ajahn Pasanno & Ajahn Amaro\|View Report]] |
+| **Forest Path (2nd ed.)** | Monastic Sangha | Wat Pah Nanachat talks, forest ecology, novice journals, & lay testimonies on *sīla*, *saddhā*, & *tudong* | [[Forest Path (2nd ed.) - Monastic Sangha\|View Report]] |
+| **Ajahn Sumedho Anthology Volume 1 — Peace is a Simple Step** | Ajahn Sumedho | Early Cittaviveka, Wat Pah Nanachat & Amaravati teachings on *Vinaya*, *ānāpānasati*, & Four Noble Truths | [[Ajahn Sumedho Anthology Volume 1 - Peace is a Simple Step - Ajahn Sumedho\|View Report]] |
+| **Ajahn Sumedho Anthology Volume 3 — Direct Realization** | Ajahn Sumedho | Direct knowing (*tathatā*), *anattā*, *brahmavihāras*, *paṭiccasamuppāda*, & *the sound of silence* | [[Ajahn Sumedho Anthology Volume 3 - Direct Realization - Ajahn Sumedho\|View Report]] |
+| **Ajahn Sumedho Anthology Volume 5 — The Wheel of Truth** | Ajahn Sumedho | Refuge & gratitude, *mettā* & shadow integration, effortless awareness, & 2005 Jack Kornfield dialogue | [[Ajahn Sumedho Anthology Volume 5 - The Wheel of Truth - Ajahn Sumedho\|View Report]] |
+| **The Collected Teachings of Ajahn Chah** | Ajahn Chah | Comprehensive 60-talk compilation on daily practice, *ānāpānasati*, *Vinaya*, & seeing *anicca* | [[The Collected Teachings of Ajahn Chah - Ajahn Chah\|View Report]] |
+| **Ācariya Mun Bhūridatta Thera** | Ajaan Mahā Boowa | Classic 529-page spiritual biography of Ācariya Mun across all 7 chapters & Appendices I–II | [[Acariya Mun Bhuridatta Thera - Ajaan Maha Boowa\|View Report]] |
+| **Mississippi Pilgrimage** | Ajahn Jotipālo | 2005 *tudong* journal from New Orleans toward Thunder Bay on *anicca*, *dāna*, & equanimity | [[Mississippi Pilgrimage - Ajahn Jotipalo\|View Report]] |
 ---
 
 ## 6. Recovery, Addiction & Emotional Sobriety
