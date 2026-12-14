@@ -2,10 +2,14 @@
 tags:
 - abhayagiri-assisted-listening
 - abhayagiri-buddhist-monastery
+- abhayagiri-monastery
 - ajahn-chanda-damo
+- ajahn-chandadhammo
+- ajahn-naniko
 - ajahn-nyaniko
 - alexis-oberlander
 - andrea-axtell
+- andrea-mcguire
 - andy-mcguire
 - antigravity
 - arco
@@ -15,24 +19,40 @@ tags:
 - bee-nlm-report
 - bee-reports
 - blood-pressure
+- blood-pressure-monitoring
+- book-passage
+- club-outreach
 - college-of-marin
+- community-outreach
 - corte-madera-town-center
+- custom-flood-watch-app
 - daily-notes
 - daily-operations
+- denise
+- digital-archive-cleanup
+- downtown-san-francisco
+- dr-jill-heckman
+- escom
 - escom-club
+- escom-journal
 - escom-winter-meeting
 - firefly
 - flood-app
 - flood-app-verification
 - flood-watch
+- flood-watch-app
 - formula-1
 - gary
+- giving-tree-eops
 - gloria
 - google-home
 - haley-pacific
 - harvey-abernathy
 - holiday-party
 - human-worth-beyond-status
+- identity
+- identity-and-status
+- jake
 - jake-lumber
 - krisp-daily-summary
 - larkspur-plaza
@@ -43,27 +63,43 @@ tags:
 - let-s-glow-sf
 - lets-glow-sf
 - living-mindfully
+- living-mindfully-club
 - logging
+- luann-mullen
 - luanne-mullen
 - marin-mindful-recovery
 - matthew-howard
+- meditation-practice
+- michael
 - mike-bauer
 - mike-stax
+- mindfulness
 - north-oakland-senior-center
 - obsidian
 - occupancy-sensor
 - olive
+- peer-support
 - pete-mccloskey
+- point-reyes
 - ro-khanna
+- self-compassion
 - smart-home-automation
+- smart-home-setup
 - social-anxiety
+- somatic-regulation
 - somatic-thermoregulation
+- status-pressure
 - supporting-a-friend
+- thich-nhat-hanh
 - tide-monitoring
 - transitory-thoughts
 - vault-cleanup
+- vicks-inhaler
+- west-marin
 - wet-app
 - whole-foods
+- will
+- wispr-dictation
 - wispr-flow
 - wiz-a19
 - workflow
@@ -91,25 +127,26 @@ tags:
 ## 📌 Executive & Core Topics Overview
 
 ### Core Topics
-- **ESCOM Winter Membership Meeting & Holiday Party**: Attended the College of Marin ESCOM holiday gathering in Room 200 with Andrea, presenting the **Living Mindfully** Thursday club, connecting with new emeritus member **Haley Pacific**, and discussing ESCOM outreach and community-TV possibilities with **Leonard Weingard**.
-- **Supporting a Friend & Transitory Thoughts**: Checked in with a struggling friend facing illness, a breakup, and worry over his mother Gloria, offering practical mindfulness guidance on staying grounded in sensory reality (petting his dog) rather than biting the hook of worry.
-- **Human Worth Beyond Job Titles**: Talked candidly with Andrea about social anxiety, retirement transitions, and releasing embarrassment over past roles like dispatching, affirming that inner character matters far more than societal status.
-- **Vault Cleanup, Flood App Verification & Smart-Home Automation**: Organized Bayside/Marin Mindful Recovery archives via Wispr Flow in Antigravity until hitting the AI quota limit, verified the custom flood app's accuracy during morning high tide, emailed Abhayagiri regarding assisted listening, and mounted the bedroom occupancy sensor.
+- **ESCOM Winter Membership Meeting & Club Outreach**: Attended the Emeritus Students College of Marin (ESCOM) Winter Membership Meeting and Holiday Party in Room 200 at the Kentfield campus with Andrea, where Andy promoted his hybrid *Living Mindfully* club (Thursdays at 2:00 PM), networked with new member Haley Pacific and ESCOM leadership, and explored launching a local-access mindfulness/ESCOM community TV program.
+- **Peer Support & Working with Transitory Thoughts**: Supported a struggling friend dealing with physical illness, a breakup, and worry over his mother Gloria by offering grounded mindfulness guidance—distinguishing present-moment reality (such as petting a dog) from transitory thoughts and emotions.
+- **Identity, Status Pressure & Self-Compassion**: Reflected with Andrea on social anxiety, career labeling (her past work as a dispatcher), and cultural or familial expectations around status, affirming that a person's worth lies in who they are and how they care for others rather than their job title.
+- **Abhayagiri Assisted-Listening Outreach**: Sent an email to Abhayagiri Buddhist Monastery (`guestmonk@abhayagiri.org`) for Ajahn Naniko and Ajahn Chandadhammo offering to help procure and install an assisted-listening system for both the Dhamma Hall and portable outreach use.
+- **Digital Archive Cleanup & Smart Home Setup**: Organized Google Drive and Obsidian vault archives (Marin Mindful Recovery, Bayside Marin, 703 PDFs, 211 EPUBs, removing SFK files and empty Google Slides), verified the custom flood-watch app against local tide conditions, and installed a smart occupancy sensor at home.
 
 ### Entities & Terms
-- **People**: Andy McGuire, Andrea Axtell, Mike Bauer, Leonard Weingard, Luanne Mullen, Gary, Alexis Oberlander, Larry Tolbert, Harvey Abernathy, Mike Stax, Matthew Howard, Jake Lumber, Haley Pacific, Ajahn Nyaniko, Ajahn Chanda Damo, Gloria, Olive, Ro Khanna, Pete McCloskey, Leon Panetta, Barbara Lee
-- **Places & Organizations**: College of Marin (Room 200), ESCOM Club, Living Mindfully, Abhayagiri Buddhist Monastery, Larkspur Plaza, Whole Foods, Arco, Corte Madera Town Center, Marin Mindful Recovery, Bayside Marin, North Oakland Senior Center
-- **Concepts & Tech**: Antigravity, Wispr Flow, Flood App, WET App, Google Home, Wiz A19, Occupancy Sensor, Assisted-Listening System, *The Firefly*, *Let's Glow SF*, Formula 1 (Abu Dhabi)
+- **People**: Andy McGuire, Andrea McGuire ("Sweetie Pie"), Haley Pacific, Leonard Weingard, Luann Mullen, Gary, Alexis Oberlander, Larry Tolbert, Denise (ESCOM Journal editor), Will (ESCOM Club Coordinator), Harvey Abernathy, Michael (Opera & Beyond), Matthew Howard, Jake, Olive, Gloria, Ajahn Naniko, Ajahn Chandadhammo, Dr. Jill Heckman, Ro Khanna, Barbara Lee, Pete McCloskey, Leon Panetta, Thich Nhat Hanh
+- **Places & Organizations**: College of Marin (Kentfield & IVC campuses), ESCOM (Emeritus Students College of Marin), Abhayagiri Buddhist Monastery, Corte Madera Town Center, Book Passage, West Marin, Point Reyes, Downtown San Francisco (Ferry Building, Union Square, Salesforce Tower, 101 California, Pacific Exchange, Hobart Building), California 17th Congressional District
+- **Concepts & Initiatives**: Living Mindfully Club, ESCOM Journal, *Firefly* (1952 Illinois micro-fiction), Giving Tree / EOPS, Assisted-Listening System, Marin Mindful Recovery, Bayside Marin, Let's Glow SF, Custom Flood-Watch App
 
 ### Key Actions
-- Verified the custom neighborhood flood app against morning high tide (`~9:08 AM` local), confirming Larkspur Plaza was clear despite the WET alert.
-- Processed Marin Mindful Recovery archives (`703` PDFs, `211` EPUBs) and deleted empty/unopenable Google Slides and `.sfk` files via Wispr Flow (`10:16 AM - 11:53 AM`).
-- Emailed Abhayagiri Monastery (`12:55 PM`) proposing an assisted-listening system for the Dhamma Hall and portable use via Ajahn Nyaniko and Ajahn Chanda Damo.
-- Presented Living Mindfully at the ESCOM Winter Membership Meeting and added new contact **Haley Pacific** to the ESCOM club notification list.
-- Picked up groceries at Whole Foods and mounted the bedroom occupancy sensor on the bookshelf near the Buddha statue in the evening.
+- Sent an email to Abhayagiri Buddhist Monastery (`guestmonk@abhayagiri.org`) at 12:55 PM proposing an assisted-listening system for the Dhamma Hall and portable use.
+- Added Haley Pacific (`haleypacific@gmail.com`) to the `ESCOM` Google Contacts label for *Living Mindfully* club notifications and introduced her to ESCOM leadership.
+- Directed Antigravity/Wispr workflows to merge Marin Mindful Recovery backups, file Bayside Marin admin materials, index 703 PDFs and 211 EPUBs, and delete obsolete `.sfk` files and broken Google Slides.
+- Verified the custom flood-watch/tide app against physical street conditions, confirming the road was clear despite another app reporting flooding.
+- Mounted a smart occupancy sensor in the living area near the bookshelf/Buddha statue and noted lighting schedule resets to fix.
 
 ### Keywords
-escom-winter-meeting, living-mindfully, college-of-marin, haley-pacific, leonard-weingard, abhayagiri-assisted-listening, marin-mindful-recovery, flood-app-verification, larkspur-plaza-flood, occupancy-sensor, smart-home-automation, transitory-thoughts, human-worth-beyond-status, social-anxiety, somatic-thermoregulation, blood-pressure, mike-bauer, lets-glow-sf, ro-khanna, wispr-flow
+ESCOM, Living Mindfully, College of Marin, Abhayagiri Buddhist Monastery, assisted listening system, Andrea McGuire, Haley Pacific, Leonard Weingard, Luann Mullen, Alexis Oberlander, Larry Tolbert, mindfulness, transitory thoughts, social anxiety, status pressure, peer support, Marin Mindful Recovery, Bayside Marin, Wispr Flow, flood watch app, occupancy sensor, Let's Glow SF, blood pressure, Vicks inhaler, Ro Khanna
 
 ---
 
@@ -283,130 +320,112 @@ escom-winter-meeting, living-mindfully, college-of-marin, haley-pacific, leonard
 ---
 
 ## 💡 Key Points, Subjects and Themes
-*(Note: Wearable audio device timestamps logged roughly 11 hours behind local Pacific Standard Time across the morning and afternoon sessions; events below are ordered chronologically by actual local PST using Wispr Flow `10:16 AM–11:53 AM` timestamps, the `12:14 PM` Antigravity quota event, the `12:55 PM` sent email, and the `12:00 PM–2:30 PM` ESCOM schedule.)*
 
 ### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **[08:37 AM - 09:25 AM] Morning Cold Care, Calendar Check & Flood App Verification**: Managed sinus drainage with Nasalcort and Vicks, sorted out an auto-scheduled December 11 eye exam at Corte Madera Town Center, confirmed Larkspur Plaza was clear on the custom flood app despite the WET alert, and spoke with Leonard on the phone about the 1:00 PM ESCOM event.
-- **[09:28 AM - 10:30 AM] Coaching a Friend & Vault Archive Cleanup**: Supported a distressed friend worried about his mom Gloria by teaching him to anchor in present sensory experience rather than biting the hook of worry, while dictating Marin Mindful Recovery file cleanups in Antigravity and eating fruit with Andrea.
-- **[10:32 AM - 11:53 AM] Health Check, Worth Beyond Job Titles & 11:00 AM Appointment Prep**: Discussed nighttime overheating, blood pressure readings, and thyroid/statin timing with Andrea, affirmed that human worth transcends job status like dispatching, met or coordinated around the 11:00 AM Mike Bauer appointment, and wrapped up Wispr vault cleanups.
+- **Morning Home & Sinus Routine**: Discussed dream catchers and the Guanyin corner, managed sinus drainage and a headache with Nasacort and Vicks inhalers, and planned breakfast.
+- **Calendar, Tide App & Peer Support**: Discovered an auto-rescheduled 9:00 AM Corte Madera eye exam, verified the custom flood-watch app against actual street levels, and coached a distressed friend on separating thoughts from present reality.
+- **Health, Social Anxiety & Drive Cleanup**: Reviewed blood pressure readings (134) and statin/vitamin timing, unpacked Andrea's feelings about dispatcher stigma and status pressure, and issued Wispr archive-cleanup instructions.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **[12:10 PM - 12:56 PM] Antigravity Quota Limit, Gas Station Closure & Abhayagiri Email**: Hit the weekly Antigravity bandwidth limit, drove to College of Marin with Andrea (finding their usual gas station boarded up for remodeling), and dictated a 12:55 PM email to Abhayagiri proposing an assisted-listening system.
-- **[12:57 PM - 02:18 PM] ESCOM Winter Membership Meeting & Living Mindfully Pitch**: Attended the ESCOM holiday gathering in Room 200 featuring Luanne Mullen, Alexis Oberlander, Leonard Weingard, Larry Tolbert's *"The Firefly"*, and club leaders; introduced Living Mindfully Thursdays and connected afterward with Haley Pacific and Leonard.
-- **[02:22 PM - 02:35 PM] Drive Home, Service Brainstorming & Whole Foods Stop**: Discussed creative senior-service models (such as Olive's massage laundry solution and walking/movement clubs) and picked up green beans and groceries at Whole Foods.
+- **Transit & Abhayagiri Email**: Drove with Andrea to College of Marin (noting the neighborhood gas station remained boarded up for remodeling) and emailed Abhayagiri Monastery about an assisted-listening system.
+- **ESCOM Winter Membership Meeting**: Attended presentations from Luann Mullen, Alexis Oberlander, Leonard Weingard, Denise, Larry Tolbert, and club leaders, and pitched the *Living Mindfully* Thursday club.
+- **Networking & Community Ideas**: Connected with Haley Pacific and introduced Andrea to Leonard, explored a local-access ESCOM mindfulness TV show, and discussed Olive's senior-center massage model on the way home.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
-- **[04:53 PM - 05:30 PM] Meditation Pacing, SF Holiday Lights & Smart-Home Setup**: Debriefed group meditation pacing and sound reactivity with Andrea, browsed *Let's Glow SF* and San Francisco holiday events, noted Nvidia supply-chain news, and configured the bedroom occupancy sensor and living-room light schedules.
-- **[05:40 PM - 07:35 PM] Evening Streaming Shows, CA-17 Politics & Saturday Prep**: Watched sci-fi and thriller streaming episodes (including a Formula 1/Abu Dhabi subplot and a medical/church thriller), discussed Ro Khanna's CA-17 congressional district history, and planned Saturday morning's logistics for Will Meecham's Mindful Muscle & Bone Mini-Retreat.
-- **[08:04 PM - 08:10 PM] Mounting the Occupancy Sensor & Quiet Evening**: Placed the sticky bedroom occupancy sensor on the bookshelf near the Buddha statue so waking movement triggers lighting unobtrusively before settling into quiet evening hours.
+- **Meditation Debrief & SF Holiday Events**: Debriefed sitting meditation pacing and retreat sound distractions with Andrea, and browsed San Francisco's *Let's Glow SF* opening night and GoCar tours.
+- **Smart Home Sensor & Media**: Positioned a new occupancy sensor in the living area, noted lighting schedule resets, watched evening television, and discussed California's 17th Congressional District and next-day retreat logistics.
+
+---
 
 ## 👥 Group Gatherings & Multi-Participant Key Points
 
-### Morning & Evening Conversations with Andrea Axtell (Morning, Late Afternoon & Evening)
-- **Synopsis**: Throughout the day at home and in the car, Andy and Andrea navigated cold symptoms, medical routines, social anxiety around status, ESCOM community outreach, and evening smart-home setup and streaming relaxation.
-- **Participant Key Points**:
-  - **Andy McGuire**: Shared his insight on self-regulating body heat at night, encouraged Andrea not to internalize status judgments from acquaintances regarding her past work as a dispatcher, brainstormed how Andrea might offer Jin Shin Jyutsu / community outreach services, and reflected on not making meditation sounds a hindrance.
-  - **Andrea Axtell**: Shared candidly about feeling occasional social anxiety and pride wounds tied to family and acquaintance expectations around careers, prepared fruit breakfast and evening meals, offered practical feedback on mounting the bedroom occupancy sensor unobtrusively, and explored *Let's Glow SF* holiday outings together.
+### ESCOM Winter Membership Meeting & Holiday Party (College of Marin, Kentfield – Room 200)
+- **Leadership & Attendance**: Attendance nearly doubled compared to the prior year. Retiring/interim leadership (Gary) and incoming/returning president **Luann Mullen** recognized council members including **Larry Tolbert**, **Lois**, and **Leonard Weingard**, and emphasized connection ("you always get back much more than you give").
+- **College of Marin Partnership**: New Director of Community Education **Alexis Oberlander** (seven weeks into her role) introduced herself and invited community collaboration from her office in Building 9 at the IVC campus.
+- **Countywide Outreach**: **Leonard Weingard** highlighted outreach across Marin and West Marin (Point Reyes, San Geronimo/Health & Human Services Center, libraries), technology workshops, EOPS *Giving Tree* holiday support for underserved student families, and *Time* magazine naming College of Marin a top community college.
+- **ESCOM Journal & Literary Arts**: Editor **Denise** invited member submissions (memoirs, poetry, photography) and noted that contributors using ChatGPT will be competing against heartfelt, human-created work. **Larry Tolbert** shared Spring 2027 Curriculum Committee updates (including 50%-discounted classes and Book Passage author events) and read his nostalgic 1952 Illinois micro-fiction, *"Firefly."*
+- **Club Showcase & Living Mindfully**: **Will** highlighted ESCOM's 20–24 clubs (quoting Thich Nhat Hanh) and invited leaders to speak—including **Michael** (*Opera & Beyond*), **Matthew Howard** (*Write On*), **Jake** (*Arlene's Science Club*, *Law School*, *Inquiring Minds*, *Current Events*), **Harvey Abernathy** (*Digital Camera Club* slideshow), and **Andy McGuire**, who invited members to *Living Mindfully* (Thursdays at 2:00 PM, hybrid).
+- **Post-Meeting Connections**: Andy added **Haley Pacific** (`haleypacific@gmail.com`), a recent College of Marin art graduate transitioning to Emeritus status, to his ESCOM notification list, introduced her to leadership, and floated a local-access TV show concept featuring ESCOM clubs and mindfulness.
 
-### ESCOM Winter Membership Meeting & Holiday Party (12:30 PM - 2:18 PM local / 01:30 AM - 03:18 AM device clock)
-- **Synopsis**: College of Marin's Emeritus Students College of Marin (ESCOM) held its winter membership meeting and holiday party in the new building's Room 200, drawing roughly twice the previous year's attendance alongside Zoom participants to hear leadership updates, literary readings, and club spotlights.
-- **Participant Key Points**:
-  - **Gary & Luanne Mullen**: Coordinated the holiday party, recognized outgoing leadership, introduced council members (including Larry Tolbert, Lois, and Leonard Weingard), celebrated long-tenured ESCOM members (up to 25+ years and a 102-year-old past honoree), and invited members to ask *"What's next?"* and volunteer.
-  - **Alexis Oberlander & Leonard Weingard**: Alexis introduced herself seven weeks into her role as Director of Community Education (Building 9 at IVC); Leonard detailed Marin-wide outreach (commission on aging, West Marin hubs in Point Reyes and Bolinas, Marin County TV spots reaching 70,000+ homes, and EOPS Giving Tree support).
-  - **ESCOM Journal Editor, Larry Tolbert, Club Coordinator, Mike Stax, Matthew Howard, Jake Lumber & Harvey Abernathy**: Discussed the literary journal's non-AI human creativity policy and memoirs; Larry outlined the Curriculum Committee's 50%-discounted catalog courses and read his micro-fiction *"The Firefly"*; and club leaders pitched Opera & Beyond, Playwrights, Arlene's Science Club, Everybody's Law School, Inquiring Minds, Current Events, and the Digital Camera Club finale.
-  - **Andy McGuire**: Spoke to the assembly at ~1:50 PM (`02:50 AM` device clock) introducing the **Living Mindfully** Thursday 2:00 PM hybrid club, sharing his retirement transition and invitation to explore blind spots and life challenges in community; afterward, signed up **Haley Pacific** (`haleypacific@gmail.com`) and introduced **Andrea** to **Leonard**, floating an ESCOM public-access TV showcase leveraging his broadcast/AV engineering background.
-
-### Phone & Text Support with a Struggling Friend (~09:28 AM - 10:30 AM local / 10:28 PM - 11:27 PM prior-day device clock)
-- **Synopsis**: Andy checked in with a friend who had woken up unwell after a fight with his ex-girlfriend and amid anxiety about his mother Gloria's health, guiding him through practical mindfulness tools in real time.
-- **Participant Key Points**:
-  - **Andy McGuire**: Encouraged him to notice the concrete sensory reality of petting his dog rather than treating anxious stories about his mother as present-moment fact, explaining that thoughts and feelings are transitory clouds that only gain power when we "bite the hook" and feed the cycle.
-  - **Friend**: Thanked Andy for the perspective—noting he had never tried separating feelings from the situation and was willing to try anything—and asked how to practice not letting feelings overwhelm him.
+---
 
 ## 📋 Detailed Subject Matter
 
 ### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **08:37 AM - 09:25 AM | Cold Remedies, Calendar Mystery & Flood App Verification**: Waking with a headache, throat drainage, and laundry/dreamcatcher banter with Andrea (`09:37 PM–09:50 PM` prior-day device clock), Andy took Nasalcort and looked for extra Vicks inhalers to keep in his pocket and car ("the Boy Scout in me"), noting a 24% bulk discount. Checking his calendar and morning briefing (`09:52 PM–09:59 PM` device clock), he puzzled over a "Catherine" placeholder and an auto-added Corte Madera Town Center appointment before realizing it was an eye-exam confirmation reminder for December 11 (`9:00 AM` with Kathleen Hum, OD). Stepping outside around `9:08 AM` (`10:08 PM` device clock) during peak high tide, he verified that Larkspur Plaza remained clear just as his custom flood app's neighborhood-mitigation toggle predicted—unlike the WET app's flooded warning—and connected by phone with **Leonard** regarding the ESCOM gathering (`10:21 PM` device clock) and plans to pitch guest speakers via an author-series format.
-- **09:28 AM - 10:30 AM | Supporting a Distressed Friend & Vault Archive Cleanups**: Between `9:28 AM` and `10:27 AM` (`10:28 PM–11:27 PM` prior-day device clock), Andy texted and spoke with a friend reeling from illness, an argument with an ex-girlfriend, and worry over his mother Gloria, counseling him to anchor in petting his dog, direct loving compassion toward himself and his mother, and avoid "biting the hook" of anxious thoughts. In parallel, Andy used Wispr Flow in Antigravity (`10:16 AM–10:21 AM` local; `11:18 PM` device clock) to route Bayside admin files into his personal folder, file `703` unique PDFs and `211` EPUBs into the library, and fold old Marin Mindful Recovery Drive backups into the vault. Around `10:23 AM` (`11:23 PM` device clock), feeling jittery with a headache, he joined Andrea for breakfast with cantaloupe and pineapple while reflecting on how emotional discernment unfolds unevenly and how acknowledging difficult thoughts immediately diminishes their charge.
-- **10:32 AM - 11:53 AM | Physical Self-Regulation, Status Conditioning & Antigravity Tasks**: Sharing morning coffee banter (`10:32 AM–10:51 AM` local; `11:32 PM–11:51 PM` device clock), Andy explained how he cools his "thermonuclear reactor body" at night by uncovering a leg or arm and keeping his head uncovered, checked his blood-pressure context (`134` vs evolving age/pharmacist standards) and recent normal liver panels after spacing vitamins away from his statin and levothyroxine (`11:38 PM–11:39 PM` device clock). He reassured Andrea when she expressed lingering embarrassment about having worked as a dispatcher around status-conscious acquaintances, emphasizing that societal status pressure is a global delusion and that *"who you are, the person, not what you do for a living—that's the Dharma."* Following his 11:00 AM window (including his scheduled Mike Bauer appointment), Andy returned to Antigravity Wispr dictations (`10:56 AM–11:53 AM` local; `11:58 PM` & `12:39 AM` device clock) to process spiritual-teacher audio transcripts into gold-standard reports, mark `.sfk` files and two empty Google Slides for deletion, archive Bayside Marin recordings to WD Cloud Drive, and request neuroscience integration in his teaching notes.
+- **07:30 AM - 08:15 AM | Home Decor, Sinus Care & Breakfast Prep**: Andy and Andrea admired their dream catchers and the lit Guanyin statue corner (kept from the previous owners). Experiencing a headache, sore throat, and sinus drainage, Andy used Nasacort and a Vicks inhaler, checked his supply (noting a 24% bulk discount), and prepared breakfast with eggs, trail mix, cantaloupe, and pineapple.
+- **08:15 AM - 08:50 AM | Calendar Check & Flood-Watch App Verification**: Andy noticed an unfamiliar, auto-rescheduled 9:00 AM appointment at Corte Madera Town Center and realized it was an eye exam from an older plan. He then checked his custom flood-watch/tide app against the street outside, confirming the road was clear even though another "wet app" inaccurately reported flooding.
+- **08:50 AM - 09:40 AM | Peer Support on Transitory Thoughts & Feelings**: Andy checked in on a friend struggling with illness, a conflict with his ex-girlfriend, and worry about his mother Gloria's health. Andy encouraged him to anchor in present-moment sensory reality (such as petting his dog) and view thoughts and emotions as passing clouds that only gain power when we "bite the hook" and take action on them.
+- **09:40 AM - 10:15 AM | Thermoregulation, Blood Pressure & Medication Timing**: Andy discussed waking up warm at night ("my thermonuclear reactor body") and cooling down by sticking a foot out or removing slippers. He noted a recent blood pressure reading of 134, shared that his last four blood panels were great after separating vitamin timing from his statin, levothyroxine, and GERD medications, and questioned overly rigid micromanagement of textbook thresholds.
+- **10:15 AM - 11:15 AM | Social Anxiety, Career Labeling & Societal Expectations**: Andy and Andrea discussed social anxiety ahead of the ESCOM gathering and unpacked lingering embarrassment she felt about her former work as a dispatcher when compared with status-focused acquaintances. Andy affirmed that external judgments are the other person's problem, noting that life's detours (including vision quests and healing work) shape who we become and that human worth is defined by who we are rather than job titles.
+- **11:15 AM - 12:00 PM | Google Drive Cleanup & AI Bandwidth Limits**: Via Wispr Flow and Antigravity, Andy directed that Bayside Marin admin files go to his personal folder, 703 unique PDFs and 211 EPUBs be added to the library, Marin Mindful Recovery backups be merged with duplicates removed, obsolete `.sfk` files and two broken Google Slides be deleted, and spiritual teacher audio files be processed into Gold Standard reports. He also noticed he had hit his AI bandwidth limit and considered overage options before leaving for ESCOM.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **12:10 PM - 12:56 PM | Antigravity Quota Cap, Gas Station Closure & Abhayagiri Assisted-Listening Email**: At `12:10 PM–12:14 PM` (`01:10 AM` device clock), Andy hit Antigravity's weekly AI bandwidth limit while wrapping up Drive cleanups and looked up overage costs before heading out early with Andrea (`01:17 AM` device clock) for College of Marin. En route (`01:19 AM–01:25 AM` device clock), they watched flocks of birds circling wildly in the wind, discovered their usual gas station boarded up for convenience-store remodeling (planning an Arco stop on Saturday), and parked outside the new Campus Building (`Room 200`). While waiting for the formal program (`12:55 PM` local; `01:55 AM` device clock), Andy dictated and sent an email to `guestmonk@abhayagiri.org` asking them to forward a proposal to **Ajahn Nyaniko** and **Ajahn Chanda Damo** for an assisted-listening system in the Dhamma Hall and portable use—inspired by seeing speakers struggle with handheld microphones on retreat.
-- **12:57 PM - 02:18 PM | ESCOM Winter Membership Meeting & Living Mindfully Club Pitch**: Inside Room 200 (`01:29 AM–03:18 AM` device clock), Andy helped move extra chairs, realized he had spoken with **Leonard** (not Larry) earlier, and mingled over coffee and cookies before Luanne Mullen, Alexis Oberlander, Leonard Weingard, the Journal Editor, and Larry Tolbert presented ESCOM updates, 50%-discounted catalog courses, and Tolbert's 1952 Illinois family story *"The Firefly"*. During the club-leader showcase (`~1:50 PM` local; `02:50 AM` device clock), Andy stepped up to introduce **Living Mindfully** (Thursdays at 2:00 PM hybrid), inviting retirees and seniors to bring their questions, blind spots, and lived experience into community and to join his notification email list so nobody arrives to an empty room when he is on retreat. Afterward (`03:08 AM–03:17 AM` device clock), he met recent Marin art graduate **Haley Pacific** (`haleypacific@gmail.com`), added her directly to his `ESCOM` Google Contacts label, introduced Andrea to Leonard, and proposed hosting a local public-access TV showcase highlighting ESCOM clubs using his broadcast/AV engineering background.
-- **02:22 PM - 02:35 PM | Community Service Models & Whole Foods Errand**: Driving home (`03:22 AM–03:34 AM` device clock), Andy shared a story about masseuse **Olive** at the North Oakland Senior Center to spark ideas for how Andrea could structure accessible community offerings, suggested expanding ESCOM with walking, hiking, or movement clubs, and stopped at Whole Foods to pick up green beans and groceries.
+- **12:05 PM - 12:45 PM | Drive to Kentfield & Neighborhood Observations**: Andy and Andrea drove to College of Marin, noticing the neighborhood gas station remained boarded up and closed during electrical/remodeling work for a new convenience store, meaning Andy would need to use Arco over the weekend. They navigated to Room 200 in the new building, signed in, and grabbed coffee, cookies, and pizza while helping set out extra chairs.
+- **12:55 PM - 01:05 PM | Abhayagiri Assisted-Listening System Email**: While waiting for the meeting to begin and reflecting on how awkward speakers had been with handheld microphones on a recent retreat, Andy composed and sent an email to `guestmonk@abhayagiri.org` for Ajahn Naniko and Ajahn Chandadhammo offering to discuss procuring and installing an assisted-listening system for the Dhamma Hall and portable outreach.
+- **01:05 PM - 02:30 PM | ESCOM Winter Membership Meeting & Club Showcase**: Gary and Luann Mullen opened the meeting, followed by Alexis Oberlander (Community Education), Leonard Weingard (countywide outreach and *Giving Tree*), Denise (*ESCOM Journal* and ChatGPT policy), and Larry Tolbert (Curriculum Committee and his 1952 Illinois story *"Firefly"*). Club leaders then introduced their groups, and Andy spoke about *Living Mindfully* (Thursdays at 2:00 PM, hybrid) before Harvey Abernathy closed with the Digital Camera Club's 6.5-minute slideshow.
+- **02:30 PM - 03:35 PM | Post-Meeting Networking & Walk Back**: Andy connected with Haley Pacific (`haleypacific@gmail.com`), added her to his ESCOM contact list, and introduced Andrea to Leonard. He also discussed pitching a local-access TV show featuring ESCOM clubs using his broadcast/AV engineering background. On the way back, Andy and Andrea discussed Olive's senior-center massage story (having clients bring their own sheets instead of raising rates), ideas for walking or movement clubs, and Whole Foods green beans.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
-- **04:53 PM - 05:30 PM | Meditation Pacing Debrief, SF Holiday Lights & Smart-Home Setup**: Back home (`05:53 AM–06:29 AM` device clock), Andy and Andrea joked about his long guided meditation introductions versus simply starting a timer, and he reflected on his retreat insight that *"the sound has nothing to do with me—I'm the one reaching out to the sound."* They browsed San Francisco holiday offerings—including *Let's Glow SF* (opening December 4 through December 13 with animated projections on the Ferry Building, 101 California, and Salesforce Tower), Union Square ice skating, the Dickens Fair, and GoCar tours. Andy also noted a news headline linking an Nvidia partner to the Chinese military, opened his new bedroom **occupancy sensor** box, troubleshot smart-home living room light schedules that had reset, and checked a slow-moving 15-day weather watch radar.
-- **05:40 PM - 07:35 PM | Evening TV Viewing, Congressional History & Saturday Logistics**: Over dinner and evening downtime (`06:40 AM–08:31 AM` device clock), Andy and Andrea watched streaming shows featuring hive-mind/sci-fi imagery, a Formula 1/Abu Dhabi subplot, and a tense hospital/psychosis thriller. Around `7:18 PM` (`08:18 AM` device clock), Andy looked up California's 17th Congressional District representative **Ro Khanna** and past local representatives including Pete McCloskey, Leon Panetta, and Oakland's Barbara Lee. At `7:31 PM` (`08:31 AM` device clock), they worked backward on Saturday morning (`Dec 5`) timing to leave around 8:15 AM and reach College of Marin Center for Student Success Room 145 before the 10:00 AM **Mindful Muscle & Bone Mini-Retreat**.
-- **08:04 PM - 08:10 PM | Mounting the Bedroom Occupancy Sensor & Quiet Evening**: Between `8:04 PM` and `8:07 PM` (`09:04 AM–09:07 AM` device clock), Andy tested placement angles on the bookshelf beside the Buddha statue and stuck the white occupancy sensor at a height that detects entering the room and getting out of bed without glaring visually, before observing quiet evening hours.
+- **05:50 PM - 06:10 PM | Meditation Pacing & Retreat Distractions**: Andy and Andrea debriefed sitting meditation together, noting how guided breath cues can conflict with a person's natural breathing rhythm and how nearby sounds (like another person's breathing or movement on retreat) only become a hindrance if the mind reaches out to resist them.
+- **06:04 PM - 06:25 PM | San Francisco Holiday Events & News**: Andy looked up local holiday events—including *Let's Glow SF* opening night (Dec 4–13 light projections across the Ferry Building, 101 California, Pacific Exchange, Hobart Building, and Salesforce Tower), Union Square ice skating, the Dickens Fair, and GoCar GPS tours—and briefly noted news about an NVIDIA partner linked to the Chinese military and the movie *Ray Gun*.
+- **06:25 PM - 09:10 PM | Smart Home Occupancy Sensor & Evening Media**: Andy noticed his living room lighting schedules were mixed up, mounted a new battery-powered occupancy sensor near the bookshelf and Buddha statue to detect room entry, and watched an evening thriller/sci-fi series with Andrea while discussing California's 17th Congressional District (Ro Khanna, Pete McCloskey, Leon Panetta) and planning an 8:15 AM departure for the next day's Mindful Muscle / mini-retreat.
+
+---
 
 ## 🗣️ Personal Monologues & Direct Thoughts
-- **Acknowledging Unwelcome Thoughts Without Fighting Them (`~10:25 AM` local / `11:25 PM` prior-day device clock)**: Reflecting aloud after coaching his friend, Andy noted that even with meditation training, discernment unfolds unevenly across life domains—and that simply acknowledging difficult thoughts (*"because when you acknowledge what's happening, you actually take some of the power away from them"*) keeps emotion from tricking us into reactive spirals.
-- **Somatic Self-Regulation at Night (`~10:35 AM` local / `11:35 PM` prior-day device clock)**: Andy observed that waking up during the night often comes from overheating ("my thermonuclear reactor body"), and sticking an arm or foot out from under the covers helps his body self-regulate temperature without extra worry.
-- **Not Replicating Stress Over Sound in Meditation (`~4:58 PM` local / `05:58 AM` device clock)**: Remembering sitting right beside heavy breathers during retreat, Andy reflected that irritation only arises when we turn external sounds into a hindrance, reminding himself that *"the sound has nothing to do with me—I'm the one reaching out to the sound."*
+- **On Separating Thoughts from Present Reality**: Andy reflected aloud while messaging his struggling friend that humans carry both a blessing and a curse in our ability to think about what is not present right now. He noted that even with training, discernment unfolds unevenly, and acknowledging a thought without "biting the hook" takes away much of its power.
+- **On Career Labeling & Human Worth**: Speaking with Andrea about social status and her past work as a dispatcher, Andy expressed frustration at societal expectations that reduce people to their job titles—pointing out that without his unconventional path, he would never have encountered vision quests, storytelling, or healing work.
+- **On Community Service & Filling Gaps**: Inspired by a video saying "nobody has to be unemployed" if you look for what a community lacks, Andy reflected on how ESCOM clubs (like walking, hiking, or mindfulness) are rare, free, agenda-free spaces where people can simply gather and be of service.
+
+---
 
 ## 🧘 Spiritual and Societal Insights
+- **Thoughts as Passing Clouds**: When we are caught in worry or emotional pain, we often mistake mental stories for present-moment reality. By gently noticing what is actually happening in our senses—like the warmth of petting a dog—we can let thoughts and feelings pass like clouds without adding a second layer of suffering onto them.
+- **Meeting Hindrances Without Resistance**: In group meditation or daily life, external sounds—someone breathing loudly beside us, or a cue that doesn't match our natural rhythm—do not disturb us on their own. It is our own reaching out and resisting that turns a neutral sensation into a hindrance.
+- **Who We Are vs. What We Do**: Our culture frequently measures human value by prestigious credentials and job titles, yet the deeper truth is that we are living human beings first. Caring for our families, our pets, and our communities—and growing through whatever work life places in front of us—matters far more than external status.
 
-### 1. Not Biting the Hook of Transitory Thoughts and Worry
-- **Core Observation**: When someone we care about is unwell or hurting, our minds naturally spin stories about what might happen next; yet we can distinguish what is actually happening in our hands right now from what exists only as mental projection. As Andy shared with his distressed friend, staying in touch with something concrete and tender—like the feel of petting a dog—anchors us without denying that we care.
-- **Systemic / Psychological Context**: Human beings carry the blessing and curse of thinking vividly about events that are not occurring in the immediate moment. Once we treat every passing feeling or anxious forecast as reality and "bite the hook," a secondary cycle of distress (dukkha) builds on top of the original difficulty.
-- **Practical Application**: We can let thoughts and feelings pass like clouds across the sky, soften around the physical sensation of caring, and ask gently: *"What is actually happening right here in this moment?"*
-
-### 2. Human Dignity Beyond Career Labels and Status
-- **Core Observation**: In our conversation with Andrea around lingering embarrassment over past work as a dispatcher, we noticed how heavily society measures human worth by credentials, titles, and prestige—and how liberating it is to remember that *"who you are, the person, not what you do for a living—that's the Dharma."*
-- **Systemic / Psychological Context**: Across cultures and generations, status anxiety pressures children and adults alike into narrowing their lives to chase external approval, leaving capable, caring people feeling unnecessarily small when their path looks unconventional.
-- **Practical Application**: Whenever internalized status judgment surfaces, we can pause, notice the story without believing it, and honor the lived skills, resilience, and kindness that make a person whole.
-
-### 3. Finding Purpose in Community Service Without Agenda
-- **Core Observation**: At the ESCOM winter gathering, seeing retirees, artists, writers, and lifelong learners show up simply to connect—without sales pitches or commercial agendas—highlighted how vital free, welcoming third spaces are as we grow older.
-- **Systemic / Psychological Context**: Modern life increasingly monetizes attention and isolates elders, making genuine community spaces where people are noticed when they show up—and missed when they are absent—both rare and healing.
-- **Practical Application**: Showing up consistently, welcoming newcomers like Haley Pacific by name, and keeping communication clear and reliable helps turn lonely rooms into shared sanctuaries of mutual support.
+---
 
 ## 💬 Quoted Expressions & Catchy Phrases
+- **[10:28:00 PM] Andy** *(on supporting a worried friend)*: *"The thoughts about your mother are not your mother, and any worry that you add on top of it isn't going to really change anything."*
+- **[11:11:14 PM] Andy** *(explaining emotional impermanence)*: *"Try to watch them as clouds passing through your day, thoughts, feelings, all of that. Humans have this ability and this, it's a blessing and a curse to think about things that are not present in the moment."*
+- **[11:18:07 PM] Andy** *(on breaking rumination cycles)*: *"Once you bite the hook you create a vicious cycle. Break the cycle by noticing what is actually going on and not believing in them as being more than they are."*
+- **[11:48:52 PM] Andy** *(reassuring Andrea on career identity)*: *"It's the person that you are that's more important. Not what you do... That's the Dharma."*
+- **[02:50:14 AM] Andy** *(introducing Living Mindfully at ESCOM)*: *"I encourage you all that if you're interested in either learning about mindfulness or learning how to apply it or just being in community with others talking about life... I invite you to join our meeting."*
+- **[05:58:10 AM] Andy** *(on retreat sound distractions)*: *"The sound has nothing to do with me. I'm the one that's reaching out to the sound."*
 
-### Attributed Quotes
-- **[10:28 PM prior-day device clock / ~9:28 AM local] Andy McGuire** *(texting/counseling a worried friend)*: *"Try to reflect how this exact moment is without the thoughts or the emotions, like how you feel when you're petting your dog... Thoughts are just thoughts and not reality unless you take action on them."*
-- **[11:11 PM prior-day device clock / ~10:11 AM local] Andy McGuire** *(explaining emotional non-identification to his friend)*: *"Try to watch them as clouds passing through your day—thoughts, feelings, all of that... Once you bite the hook you create a vicious cycle."*
-- **[11:48 PM prior-day device clock / ~10:48 AM local] Andy McGuire** *(affirming Andrea beyond job titles)*: *"It's the person that you are that's more important, not what you do for a living. That's the Dharma."*
-- **[02:51 AM device clock / ~1:51 PM local] Andy McGuire** *(pitching Living Mindfully at the ESCOM Winter Membership Meeting)*: *"I encourage you all that if you're interested in either learning about mindfulness or learning how to apply it or just being in community with others talking about life... and how we might be looking at our blind spots or our biases or our difficulties."*
-- **[05:58 AM device clock / ~4:58 PM local] Andy McGuire** *(to Andrea on sitting next to noisy breathers on retreat)*: *"The sound has nothing to do with me. I'm the one that's reaching out to the sound."*
-
-### Catchy Phrases & Reflections
-- *"My thermonuclear reactor body."* — Andy's humorous description of waking up overheated and cooling down with an uncovered arm or foot (`[11:32 PM]` prior-day device clock).
-- *"You can't just take and not believe every single thought."* — On developing discernment gradually rather than all at once (`[11:26 PM]` prior-day device clock).
-- *"The Boy Scout in me."* — Andy's explanation for keeping backup Vicks inhalers accessible in both his pocket and car (`[12:15 AM]` / `[09:48 PM]` device clock).
-
-### Notable Names & Terms
-- **Haley Pacific** — Recent College of Marin art graduate transitioning into ESCOM who connected with Andy after his presentation to join the Thursday Living Mindfully group.
-- **Leonard Weingard** — ESCOM outreach leader who described Marin County TV outreach, West Marin library partnerships, and the EOPS Giving Tree scholarship drive.
-- **Larry Tolbert** — ESCOM Curriculum Committee chair and poet who shared his 1952 Illinois micro-fiction *"The Firefly"*.
-- **Alexis Oberlander** — Newly appointed Director of Community Education at College of Marin (seven weeks in role).
-- **Luanne Mullen** — Past/incoming ESCOM President hosting the Winter Membership Meeting.
+---
 
 ## 📚 Stories & Case Examples Shared
-- **Olive's Senior Massage Sheet Solution (`~2:22 PM` local / `03:22 AM` device clock)**: Driving home with Andrea, Andy shared how **Olive**, a masseuse serving limited-income elders at the North Oakland Senior Center for $25/hour, hit resistance when asking to raise rates to cover laundry—so she solved it creatively by asking clients to bring their own sheets, offering Andrea a practical model for sustainable community service.
-- **Larry Tolbert's *"The Firefly"* (`~1:31 PM` local / `02:31 AM` device clock)**: At the ESCOM gathering, Larry Tolbert read his 1952 Illinois family-reunion memory of cousins catching fireflies under a twilight sky while adults talked by the smokehouse, capturing childhood wonder as a single firefly rose skyward toward heaven.
-- **Neighborhood Drainage Mitigation Tested at High Tide (`~9:08 AM` local / `10:08 PM` prior-day device clock)**: Andy walked outside during peak morning tide to visually verify that Larkspur Plaza was clear—confirming his custom flood app's mitigation toggle outperformed the WET app's standing flood alert.
+- **Olive's Senior-Center Massage Work**: Andy recounted how Olive offered $25/hour massages to low-income seniors at the North Oakland Senior Center; when she needed to cover laundry costs for sheets and clients resisted a rate hike, she simply asked clients to bring their own sheets—a creative, low-barrier way to serve a community need.
+- **Larry Tolbert's *"Firefly"* (1952 Illinois)**: At the ESCOM meeting, Larry read his micro-fiction recalling a 1952 family gathering in rural Illinois—grandparents, aunts, uncles, cousins playing softball, Cardinals radio broadcasts, hand-cranked peach ice cream, and a nearly seven-year-old child watching a firefly rise into the night sky.
+- **ESCOM 102-Year-Old Member & Clinic Outreach**: Luann Mullen shared a story of a longtime ESCOM member who had been involved for 57 years and celebrated his 102nd birthday, while Leonard Weingard shared how casually mentioning ESCOM during a routine doctor's checkup and a hospital procedure led to brochure requests and new connections.
+
+---
 
 ## 🧠 Physical & Mental Challenges
-
 | Category | Description |
 | :--- | :--- |
-| **Physical / Sensory** | Woke with a morning headache, sinus drainage, and sore throat managed with Nasalcort and Vicks inhalers (`~8:44 AM` local), plus jitteriness until eating breakfast (`~10:23 AM` local) and ongoing nighttime overheating (`~10:35 AM` discussion). |
-| **Cognitive / Technical** | Experienced morning brain fog while sorting out an unexpected Corte Madera Town Center calendar alert (`~8:52 AM` local), hit the weekly Antigravity AI bandwidth limit (`~12:14 PM` local), and untangled reset smart-home light schedules (`~5:24 PM` local). |
-| **Emotional / Relational** | Held space for a friend in acute distress over a breakup and his mother Gloria's health (`~9:28 AM` local), and helped Andrea process lingering pride/status hurt around past dispatching work (`~10:45 AM` local). |
+| **Sinus & Throat Congestion** | Andy experienced a headache, sore throat, and sinus drainage in the morning, managing symptoms with Nasacort and Vicks inhalers. |
+| **Nighttime Thermoregulation** | Described waking up overly warm ("thermonuclear reactor body") and needing to uncover feet or arms to cool down. |
+| **Blood Pressure & Medication Timing** | Noted a 134 blood pressure reading and discussed separating vitamin intake from his statin, levothyroxine, and GERD medications after earlier absorption issues. |
+| **Morning Brain Fog** | Briefly noted feeling foggy and needing to speak aloud to stay focused while organizing files. |
+| **Social Anxiety & Status Stigma** | Andy and Andrea discussed social anxiety around group gatherings and lingering self-consciousness over career labeling and societal expectations. |
+
+---
 
 ## 📻 Miscellaneous Media & References Encountered
-
-### Film, Video & TV Shows
-- **Evening Streaming Thrillers & Sci-Fi (`~5:40 PM - 7:05 PM` local / `06:40 AM - 08:05 AM` device clock)**: Watched episodes with Andrea featuring hive/jar sci-fi scenes, a Formula 1 Abu Dhabi prisoner subplot, and a tense psychiatric-ward / iodine / church drama (*"Doctor Arnav"*).
-- **Holiday Event Previews (`~5:04 PM` local / `06:04 AM` device clock)**: Viewed promotional clips and photos of *Let's Glow SF* architectural light projections (Dec 4–13) and *GoCar* tours.
-
-### Music & Audio
-- *No standalone music tracks or albums cataloged from Andy's speech today.*
-
-### News & Current Events
-- **Nvidia Partner & Chinese Military Link (`~5:14 PM` local / `06:14 AM` device clock)**: Andy noted a news report about an Nvidia partner linked to the Chinese military while checking afternoon headlines.
-- **California 17th Congressional District History (`~7:18 PM` local / `08:18 AM` device clock)**: Discussed Rep. **Ro Khanna** (CA-17: Milpitas, Sunnyvale, Cupertino) and historical regional representatives **Pete McCloskey**, **Leon Panetta**, and **Barbara Lee** (Oakland).
-- **Larkspur Plaza High Tide Verification (`~9:08 AM` local / `10:08 PM` prior-day device clock)**: Verified real-world water levels in Larkspur Plaza following the morning flood watch and neighborhood drainage improvements.
+- **Film / TV Shows**:
+  - *Let's Glow SF* (San Francisco downtown holiday light projection festival, Dec 4–13).
+  - *Ray Gun* (film mentioned in passing).
+  - *Evening Thriller / Sci-Fi Series* (watched together in the evening featuring Abu Dhabi F1 practice, a character in a jar, iodine/meds, and Dr. Arnav).
+  - *Formula 1 (Abu Dhabi)* (referenced during evening viewing).
+- **Music / Audio**:
+  - *ESCOM Digital Camera Club Slideshow* (6.5-minute photo and music presentation by Harvey Abernathy).
+  - *Opera & Beyond* (ESCOM club screening operas with English subtitles and composer discussions, e.g., Mozart).
+- **News & Current Events**:
+  - *NVIDIA Partner & Chinese Military* (news headline briefly noted in the evening).
+  - *College of Marin Recognition* (*Time* magazine naming College of Marin one of the top community colleges in the country).
+  - *California 17th Congressional District* (discussed representatives Ro Khanna, Pete McCloskey, and Leon Panetta).
 
 *Report automatically generated on 2026-12-05 02:25:10*

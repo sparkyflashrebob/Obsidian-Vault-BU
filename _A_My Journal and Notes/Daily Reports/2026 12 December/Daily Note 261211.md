@@ -3,69 +3,142 @@ tags:
 - acupressure
 - afternoon-tea
 - ai-assisted-writing
+- ai-cyberattacks
 - andrea-axtell
+- andrea-mcguire
 - andy-mcguire
 - anicca
+- antigravity
+- antigravity-editing
+- applegate
+- ayya-anandabodhi
+- ayya-santacitta
+- bayside-bay-club
 - bee-nlm-report
 - bee-reports
 - berkeley-senior-center
 - blood-pressure
+- blood-pressure-management
 - book-introduction
+- book-revision
 - book-writing
+- brad-smith
+- brian
 - caffeine-management
 - caffeine-reduction
+- caffeine-spike
 - cathy
+- chris
+- chuck-schumer
 - college-of-marin
+- community-facilitation
+- community-storytelling
 - corsair-rm850x
 - corsair-rm850x-psu
+- current-events
 - dahiya-doctrine
 - daily-notes
 - daily-operations
 - debbie
+- denise
 - diarization
+- elisa
 - escom
 - escom-club
+- family-history
+- faster-whisper
+- faster-whisper-whisperx
 - flood-watch
-- grania
+- fly
+- gadi-eisenkot
+- gemini-diarization
+- gemini-live
+- gold-standard-reports
+- graunya
 - hardware-planning
+- health
 - health-reflections
+- helen-jennings
+- hemet
+- irish-heritage
 - irish-soda-bread
+- jan
+- joshua
+- june-lake
 - kaiser-navigation
+- kaiser-permanente
+- kaiser-weight-loss
+- kensington
+- kira
+- kneecap
 - krisp-daily-summary
 - larkspur
+- larkspur-plaza-drive
+- living-mindfully
 - local-ai
 - local-ai-transcription
 - logging
 - london
 - london-blitz
 - mandy
+- mark-shalloe
+- media
 - memoir-writing
 - mindful-householder
+- mono-lake
+- moth
 - mount-madonna
+- nana
+- north-oakland-senior-center
 - northern-ireland
+- northwest-london
 - obsidian
+- odell
+- olive
 - olive-ollie
 - olive-visit
 - paul
+- petaluma
 - port-townsend
 - quest-and-council
+- resident-evil
+- retreat-reflections
+- rise-of-the-lycans
+- sakkaya-ditthi
 - sakyadhita
+- san-rafael
+- sandy
+- shelly
+- shorsha
 - sobriety-lineage
+- somatic-awareness
+- somatic-mindfulness
+- spirit-rock
 - spirit-walk
 - starla
 - storytelling
+- storytelling-club
 - tai-chi
+- technology
 - tide-monitoring
+- tom
 - tom-jennings
+- trager-bodywork
+- underworld-evolution
+- underworld-series
 - vision-quest
+- vivalon
+- wes-moore
 - whisperx
+- whisperx-gpu
 - will
+- wispr-flow
 - workflow
 - workflow-logging
 ---
 # Daily Report - Friday, December 11, 2026
 📅 **Date**: Friday, December 11, 2026 (2026-12-11)
-👥 **Attendees**: Andrea (Wife), Andy + [⚠️ Unrecognized Frequent Speaker (Review needed)](http://localhost:8765/?session=2026-12-11%2009_15_57&date=2026-12-11)
+👥 **Attendees**: Andy, Andrea (Wife), Olive
 🎙️ **Primary Data Source**: **Linearity High-Fidelity Audio Recorder (PRIMARY) & Plaud NotePin (SECONDARY)**
 📊 **Linearity Sessions Processed (PRIMARY)**: **1**
 📊 **Plaud Sessions Processed (SECONDARY)**: **6**
@@ -89,24 +162,25 @@ tags:
 ## 📌 Executive & Core Topics Overview
 
 ### Core Topics
-- **Book Introduction & AI-Assisted Writing Dialogue**: Morning editorial collaboration with Antigravity and candid conversation with Andrea regarding Revision 15 of *The Mindful Householder* introduction, balancing AI-assisted drafting with authentic personal voice and line-by-line review.
-- **Vision Quest & Health Reflections**: Recording a key personal memoir insight about letting go of a backpack to squeeze through a narrow rock passage on a first vision quest, alongside reviewing morning/evening blood pressure readings (135–145) and caffeine's short-term impact.
-- **Afternoon Tea & Storytelling Visit with Olive**: Hosting 85-year-old friend Olive ("Ollie") with homemade Irish soda bread and herbal tea, sharing rich stories of her childhood during the London Blitz and post-war Northern Ireland, ESCOM storytelling club plans at College of Marin, memoir writing, acupressure/massage practice, and reflections on *Dhamma*, *anicca* (impermanence), and family history.
-- **Local AI Transcription & Hardware Planning**: Exploring Gemini transcription models, 8-speaker diarization, and upgrading to a dedicated GPU/PSU setup (Corsair RM850x) for local WhisperX processing.
+- **Book Writing & AI-Assisted Editing (*The Mindful Householder*)**: Revising Revision 15 of the book's introduction using Wispr Flow and Antigravity, incorporating Andrea's PDF feedback, navigating a candid disagreement over AI assistance ("like glasses if I were blind"), and adding a Vision Quest rock-opening metaphor on letting go of baggage.
+- **Health, Blood Pressure & Kaiser Navigation**: Tracking elevated morning/evening blood pressure readings (135–145 mmHg), researching caffeine's 30-minute spike and potential Losartan adjustment, and navigating Kaiser weight-loss/GLP-1 eligibility hurdles.
+- **Afternoon Visit with Olive (Graunya's Mother)**: Hosting 85-year-old Olive (born 1941 in Northern Ireland during the London Blitz) for homemade Irish soda bread and herbal tea, spanning WWII London rationing, Irish civil rights, 20 years of bodywork at North Oakland Senior Center, silent retreats, and multi-generational storytelling.
+- **Somatic Mindfulness & Community Facilitation**: Reflecting on the shift from pre-sobriety physical numbness to somatic awareness in Dharma practice, alongside Andy's Thursday *Living Mindfully* ESCOM club at College of Marin and Andrea's inspiration to launch an ESCOM storytelling club.
+- **Technology, Media & Current Events**: Evaluating Gemini transcription/diarization vs. local WhisperX/GPU upgrades, watching *Underworld: Evolution* and *Underworld: Rise of the Lycans*, and reacting to news on Israeli politics (Gadi Eisenkot), Bay Area cold weather, Chuck Schumer, and AI-driven cyberattacks on food/critical infrastructure.
 
 ### Entities & Terms
-- **People**: Andy McGuire, Andrea Axtell (Wife), Olive / "Ollie" (Guest, 85-year-old storyteller & retired acupressurist), Starla, Grania, Tom Jennings (Olive's childhood neighbor in London), Debbie, Paul, Cathy, Will & Mandy.
-- **Concepts & Practices**: *The Mindful Householder* (book introduction, Revision 15), *Quest and Council* (*Spirit Walk*, Mono Lake vision quest), *ESCOM* (College of Marin storytelling club), *Sakyadhita*, *Anicca* (impermanence), *Faster-Whisper* / *WhisperX* diarization, *Corsair RM850x* PSU, blood pressure & caffeine management, *Dahiya Doctrine*, AI-driven labor/economic transition.
-- **Places**: Larkspur (Larkspur Plaza Dr, Bayside Club), College of Marin, Northern Ireland (County Down), London (post-Blitz Victorian flats), Berkeley Senior Center, Mount Madonna, Port Townsend.
+- **People**: Andy McGuire ("Aundee"), Andrea McGuire ("Andi"), Olive, Graunya, Shorsha (Joe), Joshua, Kira, Elisa, Starla, Odell (Audell), Brian, Chris, Denise, Mark Shalloe, Ayya Anandabodhi, Ayya Santacitta, Will (ESCOM), Sandy (ukulele teacher), Tom & Helen Jennings, Jan, Nana (great-grandmother), Shelly, Gadi Eisenkot, Chuck Schumer, Brad Smith (Microsoft), Wes Moore.
+- **Places & Organizations**: Larkspur Plaza Drive, Bayside/Bay Club, College of Marin (Kentfield/Novato), Vivalon, Spirit Rock, Applegate (Jesuit Retreat Center), Mount Madonna, Mono Lake, June Lake, Port Townsend, San Rafael, Kensington, North Oakland Senior Center, Petaluma, Northern Ireland (County Down, Belfast), Northwest London, Hemet, Kaiser Permanente, ESCOM, *The Fly*, *The Moth*.
+- **Concepts & Practices**: *Sakkāya-diṭṭhi* (identity view / conventional labels), *The Mindful Householder*, Quest and Council, Spirit Walk, Vision Quest, *Trager* / *Jin Shin* / Acupressure, Wispr Flow, Antigravity, Faster-Whisper / WhisperX, Gemini Live, Dahiya Doctrine, *Underworld: Evolution*, *Underworld: Rise of the Lycans*, *Kneecap*, *Resident Evil*.
 
 ### Key Actions
-- Reviewed and applied line-by-line revisions to *The Mindful Householder* introduction (`Introduction_Draft`) and shared the overview/introduction with Starla.
-- Evaluated local GPU/PSU upgrade options (Corsair RM850x) and Gemini vs. local WhisperX diarization for 8-speaker audio transcription.
-- Hosted Olive for afternoon tea and soda bread, exchanging storytelling, memoir, and *Quest and Council* experiences.
-- Committed to monitoring blood pressure twice daily and reducing morning coffee intake to observe caffeine effects.
+- **Book & Writing**: Reviewed and applied PDF comments to *The Mindful Householder* introduction (Revision 15); sent the updated overview and introduction to Starla for feedback; logged the Vision Quest backpack/rock-opening story for a later chapter.
+- **Health**: Monitored blood pressure twice daily; committed to cutting back morning coffee (limited to one cup) to test caffeine impact before potential Losartan increase.
+- **Vault & Tech**: Requested Gold Standard reports for three new talks in the Obsidian vault; evaluated local GPU/WhisperX vs. Gemini 8-speaker diarization and third Samsung display setup.
+- **Community & Hosting**: Hosted Olive for tea and soda bread; promised to email Olive the *Living Mindfully* ESCOM Zoom/in-person link and car-stereo upgrade info; applied live enzyme cleaner to household drain.
 
 ### Keywords
-the-mindful-householder, book-writing, ai-assisted-writing, vision-quest, quest-and-council, spirit-walk, olive-visit, storytelling, escom-club, college-of-marin, memoir-writing, irish-soda-bread, london-blitz, northern-ireland, blood-pressure, caffeine-reduction, whisperx, diarization, corsair-rm850x, local-ai, anicca, sakyadhita, acupressure, larkspur
+the mindful householder, wispr flow, antigravity editing, blood pressure management, caffeine spike, kaiser weight loss, olive, graunya, london blitz, northern ireland, irish soda bread, storytelling club, escom, living mindfully, college of marin, quest and council, spirit walk, vision quest, somatic awareness, sakkaya-ditthi, ayya anandabodhi, spirit rock, trager bodywork, whisperx gpu, gemini diarization, underworld evolution, rise of the lycans, ai cyberattacks, gadi eisenkot
 
 ---
 
@@ -203,107 +277,93 @@ the-mindful-householder, book-writing, ai-assisted-writing, vision-quest, quest-
 ## 💡 Key Points, Subjects and Themes
 
 ### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **[9:05 AM – 10:08 AM] Morning Routine, Israeli Politics & AI Economic Transition**: Settled into the morning routine, discussed Gadi Eisenkot's background and the Dahiya Doctrine, and reflected with Andrea on AI-driven economic disruption and universal basic income.
-- **[10:08 AM – 11:21 AM] Book Introduction Review & Candid Dialogue with Andrea**: Collaborated via Wispr Flow on Revision 15 of *The Mindful Householder* introduction, navigated a candid disagreement with Andrea about AI-assisted writing, and recorded a vision quest backpack metaphor and blood pressure/caffeine observations.
+- **09:05 AM - 09:30 AM**: Morning coffee routine, recorder setup, political news on Trump's "Board of Peace" and Gadi Eisenkot, and an AI/electricity historical analogy video.
+- **09:30 AM - 10:30 AM**: Revising *The Mindful Householder* introduction (Revision 15) with Antigravity and navigating a candid discussion with Andrea over AI editing and PDF feedback.
+- **10:54 AM - 11:18 AM**: Recording the Vision Quest rock-opening/backpack story on letting go of baggage and refining book language around non-judgmental presence.
+- **11:20 AM - 11:51 AM**: Checking Stage 1/2 hypertension readings (135–145), researching caffeine's 30-minute spike, and brief household check-in with Andrea.
+- **11:58 AM - 12:35 PM**: Sending book overview to Starla, requesting Gold Standard reports for three new talks, and evaluating Gemini diarization vs. local GPU/WhisperX upgrades.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **[12:00 PM – 12:42 PM] Book Summary Delivery & Transcription Hardware Planning**: Checked *The Mindful Householder* outline (`v2`), queued three talks for Gold Standard reporting, and evaluated Gemini transcription models vs. a dedicated local GPU/WhisperX setup (Corsair RM850x).
-- **[12:43 PM – 2:46 PM] Afternoon Visit with Olive — Soda Bread, Blitz Memories & Storytelling**: Guided Olive to parking on Larkspur Plaza Drive, shared homemade soda bread and herbal tea, and engaged in a wide-ranging conversation covering her London Blitz/Northern Ireland childhood, ESCOM storytelling club, memoir writing, acupressure, *Quest and Council*, and *anicca*.
-- **[3:09 PM – 4:45 PM] Hardware Research & Abhayagiri Verification**: Researched Corsair RM850x PSU compatibility and verified Abhayagiri entries before winding down into late afternoon.
+- **12:43 PM - 02:55 PM**: Hosting 85-year-old Olive (Graunya's mother) for Irish soda bread and tea, covering retreats, Quest & Council, ESCOM storytelling, WWII London, Northern Ireland, bodywork, and somatic awareness.
+- **02:55 PM - 03:27 PM**: Post-visit debrief with Andrea about Olive and Graunya, household drain maintenance, and checking third Samsung monitor/GPU specs.
+- **04:25 PM - 05:00 PM**: Dinner (chicken, honey mustard, garlic fries) and starting *Underworld: Evolution* on Prime Video.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
-- **[5:01 PM – 6:35 PM] Evening Dinner & Smart Home Check**: Shared dinner with Andrea (soups, pasta, veggies), laughed about the afternoon storytelling session with Olive, and noted the office smart light needed troubleshooting.
-- **[6:35 PM – 8:00 PM] Evening Film & News Viewing**: Watched *Underworld: Evolution* and caught evening weather and news segments on TV before resting for the night.
+- **05:00 PM - 06:24 PM**: Watching *Underworld: Evolution* and *Underworld: Rise of the Lycans* with Andrea, bantering about *Resident Evil* and testing smart office lights.
+- **06:24 PM - 08:01 PM**: Listening to Bay Area Cold Weather Advisory (low 30s), Chuck Schumer/Lutnick political news, Microsoft's Brad Smith on AI cyberattacks, and watching *"God and AGI walk into a bar"*.
 
 ---
 
 ## 👥 Group Gatherings & Multi-Participant Key Points
 
-#### Morning Dialogue on Politics, AI & Book Writing (Andy & Andrea | ~9:05 AM – 10:55 AM)
-* **Meeting Synopsis**: Domestic morning conversation covering Israeli leadership (Gadi Eisenkot), historical parallels between electricity adoption and AI economic upheaval, and a candid, emotionally honest discussion about Andrea's PDF review of *The Mindful Householder* introduction.
-* **Key Points by Participant**:
-  * **Andy**: Reflected on how technological revolutions (like electricity replacing central building motors with station-level motors) take years to restructure infrastructure, predicted white-collar and delivery job displacement requiring universal income, and explained that he uses AI as an accessibility and typing aid ("like glasses") while owning every word and revision of his book.
-  * **Andrea**: Shared honest feedback on abrupt transitions in the final section of the introduction, clarified how she had added PDF comments on her laptop, and affirmed that while communication felt uncomfortable in the moment, working through the friction openly was healthy.
-
-#### Afternoon Tea & Storytelling Visit (Andy, Andrea & Olive | 12:43 PM – 2:46 PM)
-* **Meeting Synopsis**: Warm two-hour afternoon visit with 85-year-old friend Olive ("Ollie"), who brought homemade Irish soda bread and shared deeply personal stories spanning wartime Britain, Northern Ireland, career transitions, and launching a senior storytelling club.
-* **Key Points by Participant**:
-  * **Olive ("Ollie")**: Recounted spending her first four years in Northern Ireland during the London Blitz before returning to a bombed-out Victorian flat in London in 1945 (one egg a week, shared staircases, neighbor Tom Jennings); described writing memoirs at Berkeley Senior Center, planning an ESCOM storytelling club at College of Marin, practicing acupressure/massage for 20 years after studying in her 50s, and choosing to stop four daily medications at age 85 with her doctor's candid blessing.
-  * **Andy**: Guided Olive around Larkspur Plaza's high-tide flood pumps and parking, shared about *Quest and Council* and *Spirit Walk*, connected over Irish heritage (anglicizing *Saoirse*/*Gráinne*), demonstrated Wispr voice dictation as an alternative to slow typing, and reflected on how Dharma awareness has deepened his sensitivity to life's impermanence.
-  * **Andrea**: Welcomed Olive with herbal tea, warmed the soda bread, shared retreat stories (getting a zafu from Grania and sitting behind Debbie for group photos), and connected warmly over Al-Anon/recovery lineage and Mount Madonna memories.
+- **Afternoon Tea & Storytelling with Olive (12:43 PM – 02:55 PM | Andy, Andrea, Olive)**:
+  - **Hosting & Flood Infrastructure**: Andy met Olive on Larkspur Plaza Drive, guided her parking, and pointed out the new flood-control barriers and two street pumps holding back high tide near the Bayside/Bay Club.
+  - **Retreat & Practice Reflections**: Olive brought homemade Irish soda bread; they compared notes on bringing reusable mugs, Paul taking group photos, Andy shifting to a chair/Zen stool for 45+ minute sits due to tailbone/back pain, Ayya Anandabodhi stepping back from Applegate retreats (with a June Spirit Rock retreat ahead), and Mount Madonna's noisy corporate yard.
+  - **Quest & Council vs. Cold-Water Plunges**: Andy and Andrea shared about their annual Mono Lake Vision Quest and New Year's half-day Spirit Walk, laughing about Denise's habit of plunging into freezing ocean water and June Lake.
+  - **Storytelling, Legacy & ESCOM**: Inspired by *The Fly* in Marin, *The Moth*, and her Berkeley Senior Center memoir/reading-aloud classes (10 videoed stories for her grandchildren), Olive encouraged Andrea's idea to launch an ESCOM storytelling club alongside Andy's Thursday 2:00 PM *Living Mindfully* club at College of Marin.
+  - **Historical & Personal Threads**: Olive recounted her 1941 birth in Northern Ireland during the London Blitz, living in open-staircase Victorian flats in Northwest London, sharing coal with Tom Jennings' family, rationing until 1950, Oliver Cromwell's "Connacht or Hell," and starting her 20-year massage/Trager career at age 60.
 
 ---
 
 ## 📋 Detailed Subject Matter
 
 ### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **9:05 AM - 9:45 AM | Morning Routine, Israeli Leadership & AI Economic Upheaval**: Discovered an article on *Trump's Board of Peace* while looking for a coffee cup, leading to a discussion with Andrea on Gadi Eisenkot (former IDF Chief of Staff, formulator of the *Dahiya Doctrine*, and opponent of a two-state solution). Transitioned into reflections on AI capital inflows, data centers, and how past industrial shifts (such as factories moving from single central motors and pulleys to distributed station motors) suggest an eventual economic trough followed by restructuring and potential universal income as delivery and white-collar roles automate.
-- **9:45 AM - 10:55 AM | *The Mindful Householder* Revision 15 & Honest Dialogue with Andrea**: Worked through Revision 15 of the book introduction using Wispr Flow (`10:08 AM – 10:28 AM`), applying specific edits (changing *"torn"* to *"conflicted inside"*, refining bullets on destructive relationship behavior, and removing *"for the most part at the time"*). When Andrea noted abrupt transitions in the closing section and expressed skepticism about AI involvement, Andy clarified that he was feeding his own daily reports and journals and directing every line-by-line edit—comparing AI assistance to wearing glasses—before both paused the circular tension, discovered Andrea's comments were embedded in the PDF, and affirmed their mutual care and healthy communication.
-- **10:55 AM - 11:45 AM | Vision Quest Metaphor, Secular Language & Blood Pressure Check**: Recorded a key memoir note at `11:07 AM` about his first vision quest, where letting go of his backpack allowed him to squeeze through a narrow rock opening and discover the true trail before retrieving his pack. Noted at `11:14 AM`–`11:18 AM` the importance of secular language (*"I do not believe in an all-knowing presence that is judging me"*). Reviewed morning/evening blood pressure readings (135–145 range), learned that clinical thresholds tightened below 140 and caffeine spikes pressure within 30 minutes, and considered cutting back morning coffee alongside checking his losartan regimen. Sent the updated *Mindful Householder* overview and introduction to Starla for feedback.
+- **09:05 AM - 09:30 AM | Morning Routine, Geopolitics & AI Economic Analogies**: Andy set up his recorders during his morning coffee routine, noting mild memory slips ("cut the rug") and fruit-sticker jokes; he reviewed news on Trump's "Board of Peace" and Israel's Gadi Eisenkot (noting his role in formulating the Dahiya Doctrine and opposition to a two-state solution), reflected on political shifts from the Tea Party to MAGA, and watched a video comparing AI adoption to early factory electrification (motors and pulleys needing full architectural redesign before productivity gains, predicting white-collar/delivery job disruption and universal wage pressures).
+- **09:30 AM - 10:30 AM | *The Mindful Householder* Revision 15 & Relationship Check-In**: Using Wispr Flow and Antigravity, Andy worked through Revision 15 of the book introduction (updating phrases like *"conflicted inside"*, *"behavior became unhinged"*, and *"over those last few years"*); he and Andrea had a candid disagreement over her PDF comments and his use of AI for drafting/editing, with Andy defending AI as an assistive tool (*"like glasses if I were blind"*) and both pausing when the conversation went in circles before reconciling warmly (*"I don't like it, but it is very healthy"*).
+- **10:54 AM - 11:18 AM | Vision Quest Metaphor & Language Precision**: Andy dictated revisions to the *"cleaning up my side of the street"* section and captured a core memory from his first Vision Quest—leaving his backpack behind to squeeze through a narrow rock opening that turned out to be the true path, then retrieving his pack—as a metaphor for letting go of baggage; he also refined his prose to state clearly, *"I do not believe in an all-knowing presence that is judging me."*
+- **11:20 AM - 11:51 AM | Blood Pressure Monitoring & Morning Check-In**: Andy reviewed his new blood pressure readings (135–145 mmHg), researched why guidelines tightened from the old <140 threshold, and learned caffeine spikes BP within 30 minutes, prompting him to cut back to one cup of coffee today before considering a Losartan increase; he briefly checked in with Andrea about forest trip timing, mild shoulder soreness, and placing a pan over a cooling stove burner.
+- **11:58 AM - 12:35 PM | Book Outreach & Transcription Hardware Planning**: Andy messaged Starla with the updated overview and introduction of *The Mindful Householder* (noting Andrea's feedback), requested Gold Standard reports for three new talks in his Obsidian vault, and asked about Gemini Live / 8-speaker diarization versus upgrading to a local small-form-factor GPU PC or outboard GPU for WhisperX while keeping Home Assistant on his laptop.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **12:00 PM - 12:42 PM | Book Summary Check & Local Transcription Architecture**: Verified the `v2` book summary and outline in Antigravity, queued three new talks for Gold Standard Vault reports, and evaluated Google's new Gemini transcription models vs. upgrading his local setup with a dedicated small-form-factor PC or GPU/WhisperX pipeline capable of 8-speaker diarization.
-- **12:43 PM - 1:25 PM | Welcoming Olive, Larkspur Tide Pumps & Blitz Childhood**: Met Olive on Larkspur Plaza Drive, guided her past the high-tide flood-control pumps near the Bayside Club, and welcomed her inside with homemade Irish soda bread and herbal tea. Exchanged laughs over Andy's flat "coasters" and apple stickers before Olive shared her parents' story of fleeing the 1940 London Blitz to Northern Ireland and returning in 1945 to a cold-water Victorian flat with shared hallways, weekly egg rations, and her mother's Irish adaptation of the Gingerbread Man fable.
-- **1:25 PM - 2:15 PM | ESCOM Storytelling Club, Memoir Writing & Acupressure Career**: Olive described starting a peer-led ESCOM storytelling club at College of Marin (inspired by Engar Mora and her Berkeley Senior Center memoir classes) and recounted how she pivoted in her 50s to study acupressure and Chinese medicine in Los Angeles, working nearly 20 years as a massage therapist until the pandemic. She also shared her experience in Al-Anon and her decision at age 85 to discontinue four daily medications with her cardiologist's candid support (*"Ollie, you're 85 years old, you can do whatever you want"*).
-- **2:15 PM - 2:46 PM | Irish Heritage, *Anicca*, Dictation & *Sakyadhita***: Discussed historical Catholic/Protestant divides in County Down and Belfast, how *everything changes and nothing is permanent* (reflecting on modern Ireland's social evolution), and how Whisper dictation frees writers with hand or typing strain. Shared connections around *Sakyadhita*, Mount Madonna, and Anglicized Irish names (*Saoirse*, *Gráinne*).
-- **3:09 PM - 4:45 PM | PSU Hardware Check & Abhayagiri Verification**: Checked Corsair RM850x 850W PSU compatibility for his MSI PC in Antigravity and verified 192 English/Thai entries on Abhayagiri before transitioning to late afternoon downtime.
+- **12:43 PM - 02:55 PM | Visit with Olive (Tea, Soda Bread, Retreats & Life Stories)**: Andy welcomed Olive on Larkspur Plaza Drive, guided her parking, and hosted her with Andrea over mint tea and homemade Irish soda bread; they discussed silent retreats (sitting on chairs, Ayya Anandabodhi, Spirit Rock vs. Applegate), Quest & Council / Spirit Walk, Olive's post-war London childhood and Northern Ireland roots, her 20-year bodywork career at North Oakland Senior Center and recent 5-month medication-free stretch at age 85, Andy's Kaiser GLP-1/blood pressure hurdles, his DNA test surprise (no Irish blood), Wispr Flow dictation, and Andy's journey from pre-sobriety physical numbness to somatic awareness.
+- **02:55 PM - 03:27 PM | Post-Visit Debrief, Household Chores & Display Specs**: Andy and Andrea shared warm reflections on Olive (*"my new mom"*) and Graunya's circle (including Brian and Chris); Andy located live enzyme cleaner for the drain, tested voice-controlled office lighting, and verified whether his third Samsung display could run at higher resolution on UHD Graphics 630.
+- **04:25 PM - 05:00 PM | Dinner & *Underworld: Evolution* Setup**: Andy and Andrea shared chicken with honey mustard/ranch and garlic fries while queuing up *Underworld: Evolution* on Prime Video, laughing over its 17% Rotten Tomatoes critic score vs. 72% Popcornmeter audience score.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
-- **5:01 PM - 6:35 PM | Dinner, Storytelling Debrief & Office Light**: Enjoyed dinner with Andrea (soups, pasta, and veggies), chuckled over how naturally Olive's visit turned into a rich storytelling exchange, and noted that while the new smart-home setup worked well, the office light still needed fixing.
-- **6:35 PM - 8:00 PM | Evening Film & News Broadcasts**: Watched *Underworld: Evolution* together and caught evening weather and news broadcasts before winding down for the evening.
+- **05:00 PM - 06:24 PM | Movie Night (*Underworld* Series) & Smart Home Tweaks**: Andy and Andrea watched *Underworld: Evolution* and transitioned into the prequel *Underworld: Rise of the Lycans*, trading movie trivia (comparing action sequences to the *Resident Evil* laser hallway) and checking that the outdoor/office smart lights were functioning properly as temperatures dropped.
+- **06:24 PM - 08:01 PM | Weather Forecast, Political News & AI Cyberattack Warnings**: The evening concluded with Bay Area Cold Weather Advisory updates (low 30s inland, American vs. European rain models), political commentary on Chuck Schumer and Trump administration cabinet news, and a segment featuring Microsoft's Brad Smith warning of AI-accelerated cyberattacks disrupting European and Australian grocery supply chains—which Andy felt warranted strict prosecution—followed by a lighthearted watch of *"God and AGI walk into a bar."*
 
 ---
 
 ## 🗣️ Personal Monologues & Direct Thoughts
 
-- **Letting Go of Baggage on the First Vision Quest (~11:07 AM)**: Reflected on a formative wilderness memory for *The Mindful Householder*: unable to find the way forward with his pack on, he set the backpack down, squeezed through a narrow rock opening, and discovered it was the true path before going back for his gear—a somatic lesson that letting go of what we carry opens the way forward.
-- **Owning the Creative Voice Alongside AI (~10:35 AM – 10:50 AM)**: Articulated clearly that using AI for typing, organizing daily reports, and refining drafts is no different from using corrective glasses—the lived experiences, line-by-line editorial choices, and responsibility for the book remain wholly his own.
-- **Secular Language & Non-Judgmental Awareness (~11:14 AM – 11:18 AM)**: Noted directly in Obsidian that language shapes how we hold practice, affirming: *"I do not believe in an all-knowing presence that is judging me."*
-- **Blood Pressure & Morning Coffee Habit (~11:37 AM)**: Examined his 135–145 blood pressure readings with curiosity rather than panic, recognizing how medical thresholds have shifted and considering letting go of morning coffee to see how his body responds.
-
----
-
-## 📓 Personal Voice Journal Entries
-Today's contemplative voice reflections have been transcribed, curated, and indexed into the permanent **Personal Voice Journal Archive**:
-- **Monthly Compendium**: [[Personal Voice Journal 2026-12 December#📅 Friday, December 11, 2026 (2026-12-11)|Personal Voice Journal 2026-12 December]]
-- **Master Subject Index**: [[Personal Voice Journal Master Subject Index|Personal Voice Journal Master Subject Index]]
-- **Preserved Spoken Reflections (3)**:
-  - **[[Personal Voice Journal 2026-12 December#REFL-01|REFL-01]]**: *Personal Voice Reflection* (1:01 PM)
-  - **[[Personal Voice Journal 2026-12 December#REFL-02|REFL-02]]**: *Personal Voice Reflection* (1:47 PM)
-  - **[[Personal Voice Journal 2026-12 December#REFL-03|REFL-03]]**: *Personal Voice Reflection* (2:58 PM)
+- **On AI as Assistive Technology for Writing (09:30 AM – 10:15 AM)**: Andy reflected on why he uses Antigravity and Wispr Flow to organize years of daily reports and journals into *The Mindful Householder*, comparing it to wearing glasses when visually impaired—he owns the ideas, edits the language line by line, and uses the tool so the sheer volume of material does not become overwhelming.
+- **On Somatic Awakening & Analytical Habits (02:11 PM – 02:16 PM)**: Speaking with Olive and Andrea, Andy observed how his analytical mind naturally gravitates toward seated meditation over modalities like *Jin Shin*, yet his Dharma practice has increasingly highlighted the necessity of feeling the body—contrasting his pre-sobriety years of ignoring back pain with Advil until a Buddhist therapist helped him notice pulses in his stomach, awakening a continuous somatic awareness he now seeks to balance.
+- **On Labels and *Sakkāya-diṭṭhi* (02:37 PM – 02:40 PM)**: Jokingly inventing the spelling *"Aundee"* (A-W-N-D-E-E) because Andrea was called *"Andi"* first, Andy noted how arbitrary names and identities are—referencing *Sakkāya-diṭṭhi* (identity view) and how labels are merely useful conventions rather than who we truly are.
+- **On Infrastructure Cyberattacks (07:58 PM)**: Reacting to reports of AI-enabled cyberattacks taking down grocery store freezers and food supply chains, Andy expressed firm concern that perpetrators putting lives at risk should be prosecuted and made examples of.
 
 ---
 
 ## 🧘 Spiritual and Societal Insights
 
-- **Core Observation — Letting Go to See the Path**: In Andy's vision quest memory, the physical act of setting down a heavy backpack to pass through a tight rock cleft mirrors how we move through creative and relational impasses: when we loosen our grip on accumulated mental baggage, the next step becomes visible.
-- **Systemic & Psychological Context — Honest Friction & Accessibility**: In collaborating on *The Mindful Householder*, both Andy and Andrea noticed how easy it is for unspoken assumptions—about AI tools or editorial tone—to create circular tension. Stepping back, clarifying intent without defensiveness, and honoring each other's perspective turned discomfort into genuine connection.
-- **Practical Application — Storytelling as Living Impermanence (*Anicca*)**: Olive's stories of wartime London, Northern Ireland, and starting a new storytelling club at 85 remind us that every era, hardship, and identity shifts over time. Holding a loose, welcoming container for people to share their lived stories builds community across generations without needing rigid structure.
+- **Letting Go of What Blocks the Path**: In his Vision Quest recollection, Andy noticed how we sometimes stand before a narrow opening in life—a tight rock passage or a difficult transition—unable to see the way forward because of the weight we are carrying. When we set down our pack, step through unencumbered, and only then reach back for what we actually need, we discover that the path was there all along.
+- **Labels as Conventions, Not Identity**: Whether through Irish-to-American name shifts (*Shorsha* to *Joe*, *Ambrose* to *Albert*) or playful banter over *"Andi"* and *"Aundee,"* we can notice how lightly names sit on top of living experience. Recognizing that labels are conventions frees us from taking our roles, histories, or even our self-criticism too rigidly.
+- **Listening to the Body Before It Screams**: Many of us spend years living primarily in our analytical heads, only noticing the body when pain forces our attention. Somatic mindfulness invites a gentler relationship—feeling the tightness, pulses, and energy in our stomach or shoulders in real time so we can respond with care rather than waiting for burnout.
+- **Stories Carried Across Generations**: Watching a family story travel from a mother to her son and grandchildren—and noticing how religious and cultural narratives evolve over centuries—reminds us that every teaching we receive is shaped by human hands and hearts. Holding our stories with curiosity, and remembering that nothing is permanent, keeps both our practice and our communities alive.
 
 ---
 
 ## 💬 Quoted Expressions & Catchy Phrases
 
-### Attributed Quotes
-- **Andy** *(11:07 AM, solo voice note for book)*: *"Learning to let go of the baggage we carry can help us to move forward, to see in a direction that we want to go."*
-- **Andy** *(~10:42 AM, to Andrea about AI-assisted writing)*: *"Imagine I was having the glasses and I was blind and the AI was telling me, look left, there's the apples there right next to your hand. You wouldn't look down on me if I used it for that."*
-- **Andrea** *(~10:50 AM, to Andy after resolving their disagreement)*: *"I don't like it, but it is very healthy... we have to work through those things and this is part of that."*
-- **Olive** *(1:27 PM, to Andy & Andrea on starting the ESCOM storytelling club)*: *"I basically just want to hold a loose container for people to show up and see their own stories."*
-- **Olive** *(2:15 PM, reflecting on Ireland's transformation)*: *"Talking about changing, things always changing, nothing permanent."*
-
-### Catchy Phrases & Notable Names
-- **"Loose container"** — Olive's guiding philosophy for facilitating her ESCOM storytelling circle without rigid rules.
-- **"Handy-dandy flat coasters"** — Andy's running joke with Andrea about preferring flat paper/fruit-sticker coasters over tall ones that tip coffee mugs.
-- **Notable Names**: Olive ("Ollie"), *The Mindful Householder*, *Spirit Walk*, *Quest and Council*, *ESCOM*, *Sakyadhita*, *Dahiya Doctrine*, *Corsair RM850x*.
+- **[11:06:52 AM] Andy**: *"Learning to let go of the baggage we carry can help us to move forward to see in a direction that we want to go."* (Dictating the takeaway from his first Vision Quest rock-opening story for *The Mindful Householder*.)
+- **[11:14:37 AM] Andy**: *"I do not believe in an all-knowing presence that is judging me. I realize that language is important."* (Refining his personal voice and phrasing in Obsidian for the book.)
+- **[10:14:42 AM / shifted 01:14:42 AM] Andy**: *"I don't like it, but it is very healthy... communication is really difficult."* (De-escalating and reconciling with Andrea after a tense disagreement over book edits.)
+- **[10:11:08 AM / shifted 01:11:08 AM] Andy**: *"Imagine I was having the glasses and I was blind and the AI was telling me, look left, there's the apples there right next to your hand. You wouldn't look down on me if I used it for that."* (Explaining his use of AI as an assistive writing aid.)
+- **[1:29:39 PM] Olive**: *"I now realize that I was telling my boys they didn't have to believe anything they read or heard."* (Sharing the closing realization from her multi-generational dinosaur-extinction story.)
+- **[1:30:07 PM] Andy**: *"It's Dharma. You know, sometimes it takes a lifetime to get to what the message is."* (Responding to Olive's realization about her storytelling.)
+- **[1:45:23 PM] Olive**: *"There are certain conditions that come with stages of life. And they're normal. They're all really normal. They're not necessarily problems, and we make them problems."* (Reflecting on aging in her 80s and living day to day.)
+- **[2:39:46 PM] Andy**: *"These labels just mean nothing. They're just conventions, but they're not who you are."* (Connecting name-swapping stories to *Sakkāya-diṭṭhi*.)
 
 ---
 
 ## 📚 Stories & Case Examples Shared
 
-- **The Vision Quest Rock Passage (Andy)**: During his first vision quest, Andy reached a narrow rock opening he couldn't pass while wearing his backpack. Setting the pack aside allowed him to squeeze through, confirm it was the right trail, and then retrieve his gear—captured as a future chapter illustration on releasing emotional baggage.
-- **The Blitz, One Egg a Week & the Irish Gingerbread Man (Olive)**: Olive shared vivid childhood memories of being evacuated to Northern Ireland during the 1940 London Blitz, returning in 1945 to a bombed-out Victorian flat with cold water, shared stairs, and strict rationing (one egg per week), where her mother told the Gingerbread Man story with an Irish twist.
-- **Mid-Life Pivot to Acupressure & 20-Year Practice (Olive)**: After studying acupressure and Chinese medicine as a hobby in her 50s, Olive earned her credentials in Los Angeles and worked nearly two decades as a massage therapist until the pandemic.
-- **High-Tide Flood Pumps on Larkspur Plaza (Andy)**: While guiding Olive to street parking, Andy pointed out the newly installed flood-prevention barriers and dual water pumps keeping the street dry during king/high tides near the Bayside Club.
+1. **The Vision Quest Narrow Rock Passage (Andy, 11:06 AM)**: On his first Vision Quest, Andy could not locate the spot where he had left his water the day before because the way ahead appeared blocked by a narrow rock opening. Only after taking off his heavy backpack and squeezing through did he realize it was the true trail—allowing him to go back, retrieve his pack, and draw a lasting lesson about releasing baggage to see clearly.
+2. **Post-War London Victorian Flats & Coal Sharing (Olive, 1:06 PM – 1:12 PM)**: Born in Northern Ireland in 1941 during the London Blitz evacuation, Olive returned in 1945 to a bombed-out Northwest London where families lived communally in open-staircase cold-water Victorian flats (one knock for ground, two for middle, three for attic). Her mother—a dressmaker who remained tight-lipped about the past—quietly shared coal buckets and sewed dresses for their neighbor Tom Jennings' three children while Tom was hospitalized with war-related spinal trouble, all under rationing of one egg a week until 1950.
+3. **The Three-Generation Dinosaur Extinction Story (Olive, 1:26 PM – 1:30 PM)**: When her young sons came home from school in LA asking how dinosaurs went extinct, Olive playfully invented a story and stood by it even when the teacher disagreed. Decades later in Kensington, she heard her 10- and 14-year-old grandchildren retelling her exact story—prompting her to gather written versions from three generations and realize she had been teaching her boys to think critically rather than accept everything passively.
+4. **Irish Soda Bread & the Gingerbread Man (Olive, 1:13 PM)**: Olive's mother recited the *Gingerbread Man* story entirely from memory with an Irish twist—turning the gingerbread into Irish soda bread rolling past a "road full of diggers" and a "road full of scholars" before meeting the fox at the river.
+5. **Starting a Second Career at 60 (Olive, 1:55 PM – 2:00 PM)**: Bored with office work in her 50s, Olive turned her hobby of acupressure and Chinese medicine into massage school in LA, completing 100 free practice bodies. After retiring at 60 and moving to the Bay Area to be near her grandchildren, she stepped into a vacant massage role at North Oakland Senior Center and practiced Swedish, lymphatic, and Trager bodywork there for nearly 20 years until the pandemic.
+6. **The Pre-Sobriety Awakening to Body Sensations (Andy, 2:13 PM – 2:15 PM)**: Before sobriety and meditation, Andy ignored his back pain with Advil and only noticed his body when it "screamed" at him. Working with a Buddhist therapist who guided him to feel pulses in his stomach—and later experiencing a sudden somatic opening at a large meeting—awakened an ongoing bodily awareness he continues to integrate with his analytical mind.
 
 ---
 
@@ -311,25 +371,32 @@ Today's contemplative voice reflections have been transcribed, curated, and inde
 
 | Category | Description |
 | :--- | :--- |
-| **Cardiovascular / Blood Pressure** | Morning/evening blood pressure readings hovering in the 135–145 range; evaluating twice-daily tracking, losartan dosage, and cutting morning coffee due to caffeine's 30-minute spike. |
-| **Musculoskeletal / Sitting Comfort** | Andy noted back and tailbone discomfort from a worn chair and metal frame on longer sits, deciding to use a chair for 45-minute+ retreat sittings; Andrea noted ongoing shoulder recovery. |
-| **Editorial & Relational Friction** | Initial frustration and circular misunderstanding with Andrea over Revision 15 edits and AI usage, resolved cleanly through pausing and locating her PDF comments. |
-| **Smart Home Minor Issue** | Office smart light remained unresponsive on the new setup despite other lights working properly. |
+| **Cardiovascular / Blood Pressure** | Andy tracked elevated readings (135–145 mmHg) under tighter hypertension guidelines, researching caffeine's 30-minute spike, cutting back to one cup of coffee, and anticipating a possible Losartan adjustment. |
+| **Weight Management & Healthcare Navigation** | Andy expressed frustration with Kaiser Permanente's strict prerequisites for weight-loss/GLP-1 programs, noting the catch-22 of needing to lower his blood pressure before receiving weight-loss medication that would itself lower blood pressure. |
+| **Musculoskeletal / Back & Shoulder** | Andy noted ongoing back and tailbone discomfort during 45+ minute retreat sits (deciding to switch to a chair) and mild shoulder soreness; Andrea also mentioned her recovering shoulder from lifting a massage table. |
+| **Memory & Cognitive Load** | Andy jokingly noted minor memory slips (*"what happens when you have memory loss"* when forgetting his coffee cup) and feeling easily overwhelmed organizing large book/vault projects without AI/dictation support. |
+| **Interpersonal & Creative Friction** | Andy and Andrea worked through a brief, tense disagreement over book revisions and AI usage, pausing intentionally when going in circles before reconciling. |
+| **Aging & Medical Transitions (Olive)** | Olive shared her July hospitalization for fluid on the lungs, an adverse medication reaction, and her deliberate choice—with her cardiologist's acknowledgment at age 85—to remain off four daily heart/BP/statin medications for nearly five months. |
 
 ---
 
 ## 📻 Miscellaneous Media & References Encountered
 
-### Film, Video & TV Shows
-- ***Underworld: Evolution* (2006)**: Watched during the evening (`~4:45 PM – 7:47 PM`); background dialogue featured Selene, Marcus, Viktor, Kraven, Lucian, William, and Corvinus lore.
-- ***Resident Evil***: Briefly referenced in evening conversation (`6:13 PM`) regarding the underground tunnel scene in the first film.
-- **AI & Industrial Transition Video**: Referenced in morning conversation (`~9:22 AM`) comparing modern AI capital rushes to historical electricity adoption.
+### Film & TV Shows
+- ***Underworld: Evolution* (2006)** & ***Underworld: Rise of the Lycans* (2009)**: Watched on Amazon Prime Video with Andrea in the late afternoon and evening (noting *Evolution*'s 17% Rotten Tomatoes critic score vs. 72% Popcornmeter score).
+- ***Resident Evil* (2002)**: Referenced by Andy during movie banter when comparing action scenes to the first film's basement laser-tunnel sequence.
+- ***Kneecap* (2024)**: Recommended by Andy as a pseudo-documentary about the radical Gaelic-rap punk band from Northern Ireland.
+- ***"God and AGI walk into a bar"**: Short AI-themed video/sketch watched around 8:00 PM.
 
 ### Music & Audio
-- *(None specifically discussed beyond Olive's mention of local ukulele/music groups and Cafe Rivaderci storytelling/music nights.)*
+- ***"Get Off Your Ass and Jam"*** (Funkadelic): Quoted playfully by Andrea during evening movie watching.
+- **Live Storytelling Events (*The Moth* & *The Fly*)**: Discussed by Olive, Andrea, and Andy as community spoken-word venues.
 
-### News & Current Events (Discussed in Audio)
-- **Israeli Leadership & Gaza**: Andy and Andrea discussed an article on *Trump's Board of Peace* and Gadi Eisenkot's military background, including his formulation of the *Dahiya Doctrine* and opposition to a two-state solution (`~9:14 AM`).
-- **State AI Cyberattack & Senate News (TV Background)**: Evening news segments (`6:27 PM – 8:00 PM`) covered weather forecasts, Senate/minimum-wage commentary involving Chuck Schumer, and Governor Wes Moore declaring a state of emergency after a suspected AI-assisted cyberattack on state unemployment systems.
+### News & Current Events
+- **Geopolitics & Middle East**: Andy read and commented on Trump's "Board of Peace" and former IDF Chief of Staff Gadi Eisenkot (noting the Dahiya Doctrine and opposition to a two-state solution).
+- **Economic & AI Transition Video**: Morning video comparing AI's slow structural rollout to early factory electrification (motors and pulleys) and predicting job displacement / universal basic wage needs.
+- **U.S. Politics**: Evening commentary/clips on Chuck Schumer (minimum wage, Big Tech antitrust) and reporting on Commerce Secretary Howard Lutnick / Trump administration donor access.
+- **Bay Area Weather**: Evening Cold Weather Advisory forecast (low 30s in North Bay/inland East Bay; American vs. European rain models for next week).
+- **AI Cyberattacks on Infrastructure**: Evening interview with Microsoft's Brad Smith discussing Maryland Gov. Wes Moore's emergency declaration, 20x software patching, and cyberattacks disrupting grocery supply chains in Europe and Australia.
 
 *Report automatically generated on 2026-12-12 04:27:40*

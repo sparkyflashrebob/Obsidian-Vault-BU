@@ -1,44 +1,99 @@
 ---
 tags:
+- ama-validated-cuff
 - andrea-mcguire
+- andy-mcguire
 - antigravity
 - bee-nlm-report
 - bee-reports
+- billy
+- blood-pressure
 - blood-pressure-monitoring
+- book-introduction
+- chrome
 - cloud-watcher
 - cloudflare-dns
+- comcast-xfinity
+- council-for-pat
+- council-history
+- coyote-teaching
 - daily-notes
 - daily-operations
+- daily-routine
+- deborah
+- dream-reflection
+- elisa
+- fandango
 - flood-watch
+- four-directions
+- frankie
 - gaza-documentary
+- gaza-war-documentary
+- google-drive-sheets
 - google-voice
+- guardian
+- health-monitoring
 - home-assistant
+- home-automation
+- insight-timer
+- jack
+- joanne
+- julia
 - kaiser
 - kaiser-navigation
+- kaiser-permanente
+- kevin
+- krisp
 - krisp-daily-summary
+- lavender-ai
+- lisa
 - living-mindfully
 - logging
 - mark-shalloe
+- mary-oliver
 - mediamonkey
 - medication-routine
+- meditation
 - metta
+- metta-practice
 - morning-meditation
 - neck-pain
 - obsidian
+- obsidian-notes
 - omron
+- pain-resilience
 - pali-chanting
+- pat
+- pc-optimization
 - pc-performance
+- plaud
+- plaud-ingestion
+- powertoys
+- prime
 - psychology-today
 - quest-and-council
+- retreat-logistics
 - roaming-elk
+- ronald-mcguire
+- rumi
+- sabbe-sankhara-anicca
+- samsung-magician
+- social-media
+- social-media-relapse
+- somatic-meditation
 - somatic-mindfulness
 - spirit-walk
+- st-francis-prayer
 - tai-chi
 - target
 - tide-monitoring
+- ua-connect
 - underworld
+- way-of-council
 - wind-on-the-mountain
 - windows-11
+- windows-11-cleanup
+- windows-11-optimization
 - wispr-flow
 - workflow
 - workflow-logging
@@ -68,10 +123,30 @@ tags:
 ---
 
 ## 📌 Executive & Core Topics Overview
-- **Core Topics**: #somatic-mindfulness #psychology-today #blood-pressure-monitoring #spirit-walk #quest-and-council #home-assistant #pc-performance #medication-routine
-- **Entities & Terms**: #andrea-mcguire #roaming-elk #cloud-watcher #kaiser #omron #target #goodfellow #home-assistant #mediamonkey #cloudflare-dns #wispr-flow #plaud #underworld #pat-memorial
-- **Key Actions**: #morning-meditation #blood-pressure-check #pharmacist-email #jacket-exchange #google-voice-setup #motion-sensor-fix #pc-optimization #password-update
-- **Keywords**: #daily-notes #living-mindfully #pali-chanting #metta #gaza-documentary #dense-fog-advisory #sleep-routine #antigravity
+
+### Core Topics
+- **Somatic Meditation & Pain Resilience**: Post-meditation reflections on sitting with bodily sensations (itching, head tension, neck pain, right-hand tingling) as a witness rather than running away, emphasizing quality of presence over duration.
+- **Health Monitoring & Daily Routine**: Researching and purchasing an AMA-validated Bluetooth/Wi-Fi blood pressure cuff at Target for Kaiser Permanente (recording an improved 130/74 reading, pulse 61), emailing the pharmacist, and anchoring morning/evening medication adherence to a strict routine.
+- **Council History & Retreat Logistics**: Reviewing an October 2021 *Council for Pat* transcription (facilitated by Andrea, hosted by Elisa, with Mark Shalloe / Roaming Elk and Andy / Cloud Watcher) and coordinating shared room rates ($90–$180 multi-bed options) and Google Drive/Sheets sharing for an upcoming group trip.
+- **Psychology Today, Social Media & Book Introduction**: Examining a *Psychology Today* study on teenagers' social media posts and relapse, reflecting on pronoun use and finger-pointing vs. "looking at one's side of the street" in a recent conversation with his daughter, and weaving these themes into a book introduction.
+- **Windows 11 PC Optimization & Home Automation**: Auditing startup apps and background memory usage (Chrome, Obsidian, Wispr Flow, Krisp, PowerToys, MediaMonkey, Samsung Magician, UA Connect), testing bedroom motion-sensor lighting timeouts, checking Cloudflare DNS, and noting Plaud ingestion gaps.
+- **Gaza War Documentary & Late-Night Dream Reflection**: Processing *The Guardian*'s documentary on Gaza (the "Lavender" and "Where's Daddy?" targeting systems) in the morning, and reflecting late at night on a dream about responding to Julia and wrestling with the endless cycle of revenge and grief.
+
+### Entities & Terms
+- **People & Community**: Andy McGuire (Cloud Watcher / Wind on the Mountain), Andrea McGuire, Mark Shalloe (Roaming Elk), Elisa, Pat (elder), Deborah, Kevin, Frankie, Joanne, Billy, Jack, Lisa, Julia, Ronald McGuire.
+- **Organizations, Platforms & Tools**: Kaiser Permanente, Target (Goodfellow), Insight Timer, Wispr Flow, Obsidian, Antigravity, Google Drive / Sheets, Chrome, Windows 11, PowerToys (FancyZones), MediaMonkey, Home Assistant, UA Connect, Samsung Magician, Krisp, Plaud, Omron (Series 5, 7, 10), Cloudflare DNS, Comcast Xfinity, Fandango, Prime, *The Guardian*, *Psychology Today*.
+- **Texts, Prayers & Concepts**: Four Directions, St. Francis Prayer, Rumi, Mary Oliver (*Cottage of Darkness*), Coyote Teaching, *The Way of Council*, *Mettā* (Loving-Kindness), *Sabbe saṅkhārā aniccā* (mental formations / impermanence), AMA-validated blood pressure cuff.
+
+### Key Actions
+- Purchased an AMA-validated blood pressure monitor at Target, recorded a 130/74 reading (61 bpm), and emailed the result to his Kaiser pharmacist.
+- Shared a room-rate Google Sheet and walked through PDF/Google Drive sharing steps for upcoming group lodging.
+- Reset/synced his Google account password (`g.co/recover`) while troubleshooting Fandango/Prime movie purchases.
+- Dictated research notes on a *Psychology Today* article and daughter conversation insights for his *Psychology Today* references and book introduction.
+- Audited Windows 11 startup apps, Chrome background settings, MediaMonkey server usage, DNS settings, and power/sleep timers; flagged unprocessed Plaud sessions.
+- Adjusted bedroom motion-sensor light automation (timeout from 5 minutes to 1–2 minutes; sunset trigger from 30 to 45 minutes before sunset).
+
+### Keywords
+meditation, neck pain, blood pressure, kaiser permanente, omron, target, council for pat, roaming elk, cloud watcher, mary oliver, mettā, gaza documentary, lavender ai, psychology today, social media relapse, book introduction, sabbe sankhara anicca, windows 11 optimization, wispr flow, obsidian, mediamonkey, home assistant, cloudflare dns, plaud, underworld, medication routine, dream reflection
 
 ---
 
@@ -183,145 +258,105 @@ tags:
 ---
 
 ## 💡 Key Points, Subjects and Themes
+
 ### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **7:11 AM - 7:25 AM | Dream Reflection & Gaza War Dialogue**: Woke up at 7:11 AM reflecting on a dream about responding to Julia regarding the Israel-Gaza conflict, wrestling with the endless loop of violence and revenge, and agreeing with Andrea that there is no excuse or justification for atrocities on either side.
-- **8:03 AM - 8:08 AM | Morning Meditation & Somatic Resilience**: Completed a nearly 30-minute Insight Timer sit, working gently with an intense 3–5 minute itch, left-side head tension, pronounced neck pain, and right-hand tingling by staying present as a witness rather than running away, affirming that quality matters more than duration.
-- **8:38 AM - 9:06 AM | Jacket Exchange & Google Voice Testing**: Contacted a vendor via phone and email to exchange a navy Norway jacket (ordered Small, needing 2XL, PayPal transaction `8DJ42144ES574730C`), and tested a new Google Voice number with playful "Sugar Daddy" calls and texts.
-- **9:32 AM - 9:43 AM | AMA-Validated Blood Pressure Cuff Research**: Researched Bluetooth/Wi-Fi arm blood pressure monitors validated by the AMA for Kaiser and compatible with Google Health and Samsung Health, comparing Omron 5, 7, and 10 series and soft D-ring versus pre-formed ComFit cuffs.
-- **10:48 AM - 11:39 AM | Social Security & Spirit Walk Room Rates**: Checked whether locking an SSN with E-Verify affects existing Social Security benefits, and reviewed Spirit Walk room-rate messages from Kevin Jensen Unger and Andrea Axtell regarding $50/night shared rooms.
+- **12:21 AM – 12:24 AM**: Post-meditation somatic check-in on Insight Timer, witnessing an intense itch, head tension, and neck pain with resilience.
+- **12:24 AM – 04:08 AM**: Early-morning jacket size exchange call, Google Voice test calls, AMA-validated Omron blood pressure cuff research, and brief Target/book dictations.
+- **07:15 AM – 08:04 AM**: Morning *mettā* recitation followed by watching and discussing *The Guardian*'s Gaza documentary ("Lavender" and "Where's Daddy?" systems).
+- **08:04 AM – 08:23 AM**: Target pickup errand, improved 130/74 blood pressure reading emailed to Kaiser, skipping Tai Chi, and group trip room-rate spreadsheet coordination.
+- **08:23 AM – 09:13 AM**: Morning chat on sports and films, reviewing the 2021 *Council for Pat* transcript, weather/water-catcher talk, and testing bedroom motion-light automation.
+- **09:48 AM – 12:00 PM**: Resetting his Google password while reflecting on morning medication memory, and watching/commenting on the *Underworld* film series.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **12:16 PM - 12:57 PM | *Psychology Today* Analysis & Book Introduction**: Analyzed a *Psychology Today* article on teen social media posts and relapse, questioning how social media shapes mental health and pronoun use, connecting "looking at your own side of the street" (from recent talks with his daughter) to his book introduction, and asking Antigravity about linking threads for Spirit Walk.
-- **2:00 PM - 2:53 PM | Target Errand, Blood Pressure & Pāli Reflections**: Connected his Samsung Galaxy S24 to Roku for Bluetooth headphones, listened to SomaFM, picked up an AMA-validated blood pressure cuff and three pairs of thermal underwear at Target (saving $16 in delivery fees), and recited Pāli reflections (*Sabbe saṅkhārā aniccā*, *Sabbe dhammā anattā*) alongside *Mettā* aspirations.
-- **3:26 PM - 4:08 PM | Gaza Documentary, Pharmacist Update & Spirit Walk Sheet**: Shared lighthearted banter with Andrea, discussed *The Guardian*'s free Gaza documentary detailing the *Lavender* and *Where's Daddy* targeting systems, emailed his pharmacist an improved blood pressure reading (130/74, pulse 61, down from 148/85), skipped Tai Chi, and helped Andrea share the Spirit Walk room-rate spreadsheet ($50–$180 options) via Google Drive.
-- **4:38 PM - 5:01 PM | Quest & Council Planning, Weather & Bedroom Sensor**: Reviewed the Quest & Council attendee list (9 confirmed) and the transcribed *Bixley Twitcher Council for Pat* memorial report (Four Directions, St. Francis Prayer, Rumi, Mary Oliver, Coyote Teaching), noted the Coastal Flood Advisory and reservoir levels, practiced pelvic floor exercises, and discovered the bedroom motion sensor had fallen onto the floor.
+- **12:01 PM – 12:13 PM**: Browsing new movie releases, describing his strict morning/bedtime medication routine, and sharing a creative AI video.
+- **12:35 PM – 12:57 PM**: Wispr dictations analyzing a *Psychology Today* social media study, pronoun use, and "looking at your side of the street" for his book introduction.
+- **01:04 PM – 02:27 PM**: Deep-dive Windows 11 performance audit, startup app cleanup, MediaMonkey server vs. Home Assistant audio, Cloudflare DNS check, and noting unprocessed Plaud files.
+- **02:47 PM – 02:53 PM**: Direct Obsidian notes on Buddhist terms for passwords, encouraging investigation, leading inwards, mental formations, and *Sabbe saṅkhārā aniccā*.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
-- **5:15 PM - 5:48 PM | Home Assistant Automation & Google Passkey**: Adjusted the bedroom motion-light automation to 45 minutes before sunset through sunrise, browsed Fandango for the *Underworld* 5-movie collection, updated his Google password and passkey PIN, and noted concern about occasionally skipping morning medications.
-- **6:06 PM - 7:56 PM | *Underworld* Movie Night & Medication Routine**: Watched *Underworld* with Andrea, reviewed upcoming film trailers (*Spider-Man: Brand New Day*, *Model Citizen*, *The Uprising*, *Josephine*), caught the Bay Area dense fog advisory and Epstein files news, and committed to a strict morning/evening routine (bathroom, meds, make bed / breather) to prevent missed doses.
-- **8:54 PM - 10:13 PM | Windows 11 PC Optimization & Plaud Troubleshooting**: Worked with Antigravity to audit startup apps and memory usage (Chrome background apps, Open WebUI, Wispr Flow, Krisp, Slack, LoopCloud, Artcraft, Stream Deck, PowerToys, MediaMonkey server), checked Windows 11 sleep settings and Cloudflare DNS, and investigated why Plaud sessions were not processing.
+- **10:25 PM – 10:38 PM**: Wispr queries on Windows 11 sleep/screensaver settings after an update and auto-deleting cloud files older than 30 days.
+- **11:28 PM – 11:40 PM**: Late-night reflection on a dream about responding to Julia regarding the Gaza war, cycles of revenge, and overall pleasantness despite neck pain.
 
 ---
 
 ## 👥 Group Gatherings & Multi-Participant Key Points
-#### Morning Conversation with Andrea (7:23 AM - 7:25 AM)
-* **Meeting Synopsis**: Brief morning exchange processing a dream about the Israel-Gaza war and responding to Julia.
-* **Key Points by Participant**:
-  * **Andy**: Reflected on wrestling with an endless loop of war imagery and stated there is no excuse or justification for atrocities on either side, only revenge.
-  * **Andrea**: Agreed concisely ("There's no excuse" / "It is").
-
-#### Afternoon Domestic & Council Planning with Andrea (3:26 PM - 5:01 PM)
-* **Meeting Synopsis**: Wide-ranging afternoon catch-up covering the Target errand, blood pressure improvements, the Gaza documentary, Spirit Walk lodging, and Quest & Council logistics.
-* **Key Points by Participant**:
-  * **Andy**: Shared his 130/74 blood pressure reading emailed to his pharmacist, walked Andrea through saving and sharing the Spirit Walk room-rate spreadsheet in Google Drive, reviewed the 9 confirmed Quest & Council attendees and the *Council for Pat* memorial transcript, and noted the fallen bedroom motion sensor.
-  * **Andrea**: Bantered playfully ("I am not a freshman"), discussed the documentary and Spirit Walk room options, and helped coordinate the Quest & Council guest list.
-
-#### Evening Movie & Routine Check-In with Andrea (6:06 PM - 7:56 PM)
-* **Meeting Synopsis**: Relaxed evening watching *Underworld*, browsing upcoming movies, and discussing daily medication habits.
-* **Key Points by Participant**:
-  * **Andy**: Discussed *Underworld* lore and cast, previewed upcoming films, and outlined a step-by-step morning and bedtime routine so medications are never skipped.
-  * **Andrea**: Commented on older practical werewolf suits/latex effects and checked on his water/medication setup.
+- **Group Lodging & Spreadsheet Coordination (08:14 AM – 08:23 AM)**: Reviewed room rates ($90, $120 for 2-bed, $180 for 5-bed) for Kevin, Deborah, and the group, aiming for ~$30–$60 per person, and walked through sharing the Google Sheet and PDF via Google Drive with view/comment access.
+- **Club / Gathering Headcount & *Council for Pat* Review (08:53 AM – 09:03 AM)**: Confirmed 9 attendees (including Lisa and Frankie) for an upcoming gathering, and revisited the October 2, 2021 *Council for Pat* transcript (facilitated by Andrea, hosted by Elisa, with Andy / Cloud Watcher, Mark Shalloe / Roaming Elk, Frankie, Joanne, Billy, Kevin, Jack, and Deborah).
 
 ---
 
-## 📖 Detailed Subject Matter
+## 📋 Detailed Subject Matter
+
 ### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **7:11 AM - 7:25 AM | Dream & War Reflection**: Processed a dream about replying to Julia on the Israel-Gaza conflict, noting how the mind loops endlessly on casualty counts and images, and affirming with Andrea that neither side's atrocities can be justified.
-- **8:03 AM - 8:08 AM | Insight Timer Meditation & Neck Pain**: Practiced nearly 30 minutes of seated meditation, observing an intense 3–5 minute itch pass, left-sided head tension, and pronounced neck pain with right-hand tingling; used arm-raising to release tension and practiced being a resilient, non-avoidant witness.
-- **8:38 AM - 9:06 AM | Retail Return & Google Voice Setup**: Left detailed callback and PayPal transaction info (`8DJ42144ES574730C`) for a navy Norway jacket exchange (Small to 2XL), and tested a new Google Voice number with humorous calls and texts.
-- **9:32 AM - 11:39 AM | Health Gear, SSN & Retreat Lodging**: Compared AMA-validated Omron 5, 7, and 10 series blood pressure cuffs for Kaiser/Samsung Health sync, queried E-Verify SSN locking rules while on Social Security, and checked $50/night shared-room messages from Kevin Jensen Unger and Andrea Axtell.
+- **12:21 AM - 12:24 AM | Post-Meditation Somatic Reflection**: Recorded an Insight Timer journal reflection after a ~30-minute sit; noted starting wide and letting sensations fall away, sitting through a 3–5 minute intense itch, sneezing and diminishing left-side head tension, and pronounced neck pain with right-hand tingling; emphasized being a resilient witness without running away and prioritizing quality over length.
+- **12:24 AM - 02:01 AM | Jacket Exchange, Google Voice & Blood Pressure Cuff Research**: Left a follow-up message to exchange a wrong-sized navy Norway jacket (Small to 2XL, PayPal ID `8DJ42144ES574730C`), tested a new Google Voice number with playful "Sugar Daddy" calls, and researched AMA-validated Bluetooth/Wi-Fi arm blood pressure monitors (comparing Omron 5, 7, and 10 series and soft D-ring vs. ComFit cuffs) for Kaiser compatibility with Google Health and Samsung Health.
+- **02:53 AM - 04:08 AM | Phone Setup, SSN Lock & Early Dictations**: Discussed picking up calls on phone vs. computer with free voicemail, asked about locking an SSN with E-Verify while receiving Social Security benefits, completed a Target checkout interaction, and dictated early notes on mental health relapse studies and a book introduction.
+- **07:15 AM - 08:04 AM | Morning *Mettā* & Gaza Documentary Reaction**: Recited loving-kindness phrases (*"freedom from hostility, freedom from ill will, and freedom from anxiety"*) before watching *The Guardian*'s free documentary on Gaza; expressed shock and sorrow over the "Lavender" data-gathering system and "Where's Daddy?" targeting protocol used to strike family homes.
+- **08:04 AM - 08:14 AM | Target Errand, Blood Pressure Update & Tai Chi**: Returned from Target with the new blood pressure cuff (no thermal underwear in stock; joked about misreading "Goodfellow" as "Goodhead"), measured 130/74 with a 61 pulse (down from ~148/85 or 150), and emailed his Kaiser pharmacist; noted having a good morning meditation, skipping Tai Chi, and saving $16 via kiosk pickup.
+- **08:14 AM - 08:23 AM | Group Trip Room Rates & Google Drive Sharing**: Reviewed multi-bed room options ($120 for 2 beds, $180 for 5 beds, $90 rooms) to keep per-person costs around $30–$60 for Kevin and Deborah; gave step-by-step instructions to save a PDF to Google Drive from Chrome and share the spreadsheet with view/comment permissions.
+- **08:23 AM - 08:53 AM | Morning Conversation, Sports & Movie Chat**: Discussed cooking eggs and avocado, praised Brock Purdy for MVP, reviewed upcoming NBA matchups (Nuggets, Cavaliers, Grizzlies, Pacers, Raptors, Bucks), criticized the Athletics' $1.75B Las Vegas ballpark owner, and chatted about time-loop and animated films.
+- **08:53 AM - 09:03 AM | Gathering Headcount & *Council for Pat* Archive**: Confirmed 9 people (including Lisa and Frankie) for an upcoming club gathering, and reviewed the October 2, 2021 *Council for Pat* report (facilitated by Andrea, hosted by Elisa), noting participants (Cloud Watcher / Wind on the Mountain, Mark Shalloe / Roaming Elk, Frankie, Joanne, Billy, Kevin, Jack, Deborah) and readings (Four Directions, St. Francis prayer, Rumi, Mary Oliver's *Cottage of Darkness*, Coyote teaching, *The Way of Council*).
+- **09:06 AM - 09:13 AM | Weather, Water Catchers & Bedroom Light Automation**: Noted a Coastal Flood Advisory, 20% rain chance, and upcoming high tide on the 20th; brainstormed atmospheric water catchers/dehumidifiers and car condensation; mentioned doing Kegels and saving room for "pre-dinner dinner" cookies; tested a bedroom motion-sensor light that had fallen off the wall, tuning its off-delay from 5 minutes to 1–2 minutes and its active window to 45 minutes before sunset.
+- **09:48 AM - 12:00 PM | Google Password Recovery & *Underworld* Marathon**: Browsed movie bundles (*Sisu*, *Blade*, *Underworld* 5-movie collection), reset and synced his Google password via `g.co/recover` with a PIN while reflecting on worries about forgetting morning meds, and watched *Underworld*, commenting on the cast and lore.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **12:16 PM - 12:57 PM | *Psychology Today* Critique & Book Intro**: Examined a *Psychology Today* piece on teen social media relapse detection, noting it overlooks how posting affects users and pronoun shifts; connected "looking at your own side of the street" from talks with his daughter to his book introduction, and explored linking Antigravity threads for Spirit Walk.
-- **2:00 PM - 2:53 PM | Target Run, Roku Audio & Pāli Chanting**: Paired his Samsung Galaxy S24 with Roku for Bluetooth headphones, picked up an AMA-validated blood pressure cuff and three pairs of thermal underwear at Target (avoiding $16 delivery fees), and chanted Pāli impermanence and *Mettā* reflections.
-- **3:26 PM - 4:08 PM | Gaza Documentary, Pharmacist Email & Drive Sharing**: Discussed *The Guardian*'s documentary on *Lavender* and *Where's Daddy* AI targeting in Gaza, emailed his pharmacist his new 130/74 (pulse 61) blood pressure reading, skipped Tai Chi, and guided Andrea through saving and sharing the Spirit Walk room-rate spreadsheet on Google Drive.
-- **4:38 PM - 5:01 PM | Quest & Council Review & Home Sensor**: Confirmed 9 attendees for the upcoming gathering, reviewed the *Bixley Twitcher Council for Pat* memorial report (Four Directions, St. Francis Prayer, Rumi, Mary Oliver's *Cottage of Darkness*, Coyote Teaching, *Cloud Watcher* / *Wind on the Mountain*, Mark Shalloe / *Roaming Elk*), discussed the Coastal Flood Advisory and dehumidifier water capture, and found the bedroom motion sensor on the floor at 5:01 PM.
+- **12:01 PM - 12:13 PM | Movie Watchlist, Med Routine & AI Video**: Listed movies to watch (*Spider-Man: Brand New Day*, *The End of Oak Street*, *Hope*, *Mutiny*, *Colony*, *Model Citizen*, *The Uprising*), briefly noted Trump/Epstein news, detailed his strict morning/bedtime routine (*"pee, take my medicine, make the bed"* / reverse with his breather) to prevent missed doses, and shared a YouTube video on creative AI workflows.
+- **12:35 PM - 12:57 PM | *Psychology Today* Study & Book Introduction**: Dictated prompts to create a *Psychology Today* report linked to Obsidian, questioning whether studying teenagers' social media posts for relapse overlooks social media's impact on image and connection and how general populations would fare; connected his recent conversation with his daughter ("look at her side of the street") to mental wellness vs. finger-pointing for his book introduction.
+- **01:04 PM - 02:27 PM | Windows 11 Performance Audit & Media Server Setup**: Diagnosed PC slowdowns across Chrome apps, Obsidian, Open WebUI, Gemini app, Wispr Flow, Google Drive, Krisp, Loopcloud, Artcraft, Stream Deck, Nectar Link, UA Connect, PowerToys (FancyZones), and Samsung Magician; evaluated running MediaMonkey server for home music vs. Home Assistant, missed Bing daily wallpapers, checked Cloudflare vs. Comcast Xfinity DNS, and flagged that Plaud sessions were still not processing.
+- **02:47 PM - 02:53 PM | Direct Obsidian Dhamma Notes**: Dictated five concise Obsidian notes: *"Buddhist words for passwords"*, *"Encouraging investigation"*, *"Leading inwards"*, *"Mental formations"*, and *"Sabbe saṅkhārā aniccā"*.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
-- **5:15 PM - 5:48 PM | Home Assistant & Security Updates**: Updated the bedroom motion-light window to 45 minutes before sunset through sunrise, looked up the *Underworld* 5-movie bundle on Fandango, reset his Google password and passkey PIN, and noted worry over occasionally forgetting morning pills.
-- **6:06 PM - 7:56 PM | *Underworld* Screening, News & Routine Design**: Watched *Underworld* with Andrea, browsed upcoming releases (*Spider-Man: Brand New Day*, *Model Citizen*, *The Uprising*, *Josephine*), noted the Bay Area dense fog advisory and Epstein files coverage, and designed an anchored morning/evening medication routine.
-- **8:54 PM - 10:13 PM | PC Performance Audit & Plaud Pipeline**: Audited Windows 11 startup apps and background memory (Chrome apps, Open WebUI, Wispr Flow, Krisp, Slack, LoopCloud, Artcraft, Stream Deck, PowerToys, MediaMonkey), reviewed power/sleep settings and Cloudflare DNS, and flagged that Plaud sessions were not processing.
+- **10:25 PM - 10:38 PM | Windows 11 Power Settings & Cloud Retention**: Asked whether a recent Windows 11 update altered screensaver/sleep timers and expressed a desire to automatically delete cloud items older than one month.
+- **11:28 PM - 11:40 PM | Late-Night Gaza Dream Reflection & Neck Pain**: Reflected on a dream about sending Julia pictures and music from the Gaza war, noticing how the mind wrestles with counting and ordering casualties on both sides (Israelis and Palestinians); recognized there is no excuse for Hamas's actions or for endless cycles of revenge, and closed noting an overall pleasant experience despite persistent neck pain at the end.
 
 ---
 
 ## 🗣️ Personal Monologues & Direct Thoughts
-#### Morning Meditation & Somatic Witnessing (8:03 AM - 8:08 AM)
-> **[08:03:50 AM] Andy**: Still, this was a very pleasant experience, even at the very end with the neck having problems. Starting out wide and staying with things, what ends up happening is things start falling away and you go deeper—allowing the waves of an intense three-to-five-minute itch to come and go, settling down into the body, and noticing left-side head tension and pronounced neck pain with some tingling in my right hand. Raising my arms released some tension for a moment before the pain returned, so the work is not to harm myself, but to be resilient and allow some growth there—meaning being present for myself, allowing myself to be the witness, and not running away. That attitude felt very encouraging today, even just short of thirty minutes. It's not about length; it's about quality.
-
-#### *Psychology Today*, Social Media & "Your Side of the Street" (12:16 PM - 12:56 PM)
-> **[12:16:01 PM] Andy**: I want a detailed report about this *Psychology Today* article for my references, noting anything that connects to my Obsidian vault. Am I reading this right—they study what people with mental illness post, not what posting does to them, nor do they talk about social media's influence on image and connection? It is interesting they use posts by teenagers to determine whether they have relapsed, and I wonder what they would find in the general population, or what the effect of pronoun use is. In recent discussions with my daughter, I tried to point her back to herself to look at her side of the street. I find that people who are not mentally well point fingers at others, like they are caught in a story—something to keep in mind as I write the introduction to the book we are exploring.
-
-#### Pāli Impermanence & *Mettā* Recitation (2:49 PM)
-> **[02:49:18 PM] Andy**: Leading inwards, mental formations: *Sabbe saṅkhārā aniccā*—all conditions are transient; mental formations are impermanent. *Sabbe dhammā anattā*—there is no self in the created or the uncreated. May I abide in well-being, in freedom from affliction, in freedom from hostility, in freedom from ill will, in freedom from anxiety, and may I maintain well-being in myself. May everyone abide in well-being, in freedom from hostility, in freedom from ill will, and in freedom from anxiety, and may they maintain well-being in themselves.
-
-#### Anchoring Morning & Evening Medication Routines (7:55 PM - 7:56 PM)
-> **[07:55:32 PM] Andy**: I have to be in a routine: get up, use the bathroom, take my medicine, and make the bed—the pills and water are right there when I turn around. And when I go to bed, it is the exact reverse: bathroom, take my medicine, put my breather on, and go to bed. It is really easy if I stay with it, but if I break my routine in any way, I forget.
+- **Sitting with Discomfort (12:21 AM – 12:24 AM)**: Andy reflected on staying present through a 3–5 minute intense itch, head tension, and strong neck pain during meditation—viewing resilience not as harming himself, but as being a steady, non-escaping witness for his own healing.
+- **Medication & Memory Routine (09:56 AM & 12:11 PM)**: Noting anxiety around forgetting morning medications and password recall, Andy described anchoring his doses to a fixed physical sequence (*"get up, pee, take my medicine, go make the bed"*) so he doesn't slip up.
+- **Mental Wellness & "Side of the Street" (12:45 PM – 12:56 PM)**: While analyzing a *Psychology Today* article, Andy questioned whether tracking teenagers' posts misses what social media itself does to young people, and observed that people who are unwell tend to point fingers and get caught in a story rather than looking at their own side of the street.
+- **Dreaming of War & Endless Loops (11:28 PM – 11:40 PM)**: Reflecting on a dream about Julia and the war in Gaza, Andy noticed his mind trying to tally casualties and order images, concluding that neither side's horrors justify endless revenge.
 
 ---
 
 ## 🧘 Spiritual and Societal Insights
-- **Witnessing Pain Without Avoidance**:
-  - **Core Observation:** Staying present with intense physical sensations—an itch, head tension, and neck pain—without running away transforms discomfort into resilience and somatic growth.
-  - **Systemic / Psychological Context:** Allowing sensory waves to rise and pass reduces reactivity and reinforces that practice quality is independent of sit duration.
-  - **Practical Application:** Maintaining a gentle, non-harming witness stance during seated meditation, adjusting posture mindfully when needed.
-- **Looking at Your Own Side of the Street**:
-  - **Core Observation:** Pointing back to one's own side of the street counters the tendency to get caught in blame-oriented stories.
-  - **Systemic / Psychological Context:** Connects 12-step accountability with mindful self-inquiry and the critique of how social media research overlooks the relational impact of posting.
-  - **Practical Application:** Weaving this distinction between story-blame and self-responsibility into the book introduction.
-- **Moral Weight of Automated Warfare**:
-  - **Core Observation:** Learning about automated targeting systems (*Lavender* and *Where's Daddy*) in Gaza underscored the human cost of surveillance-driven strikes on family homes.
-  - **Systemic / Psychological Context:** Echoes the morning's reflection on cycles of revenge and the equal value of human life.
-  - **Practical Application:** Holding grief and ethical clarity without descending into dehumanization.
+- **Witnessing Without Running Away**: When physical pain or an intense itch arises in stillness, we don't have to force it away or abandon ourselves. Simply remaining present as the witness allows discomfort to crest and shift on its own—reminding us that a 30-minute sit is measured by the quality of our presence, not the clock.
+- **Turning Back to Our Own Side of the Street**: It is easy to get caught in stories and point fingers when we are hurting or unsettled. Gentle reminders—both for ourselves and in conversations with loved ones—help us notice when we are lost in blame and invite us back to our own side of the street, where *sabbe saṅkhārā aniccā* (all conditioned formations are impermanent) can be seen directly.
+- **Holding Grief Without Fueling Revenge**: Bearing witness to distant suffering—whether through a documentary or a late-night dream—can stir anger and a mental impulse to keep score. We can acknowledge the horror on all sides without letting the mind lock into an endless loop of retaliation, returning instead to the morning wish of *mettā*: may everyone abide in well-being, freedom from hostility, and freedom from anxiety.
 
 ---
 
 ## 💬 Quoted Expressions & Catchy Phrases
-### Quotes
-- **[8:06:42 AM] Andy**: *"It's not about length; it's about quality."*
-- **[12:55:05 PM] Andy**: *"I find that people who are not mentally well point the fingers at others, like they're caught in a story."*
-- **[7:23:46 AM] Andy**: *"There's no justifying on either case, but revenge."*
-
-### Catchy Phrases & Key Sayings
-- *"Look at her side of the street"* — Referring to personal accountability over blaming others.
-- *"Goodfellow"* — Target's in-house men's apparel brand (misheard initially as "Good Head").
-
-### Notable Names Mentioned
-* **Andrea McGuire** — *Context:* Wife; discussed the morning dream, *Underworld*, Spirit Walk logistics, and Quest & Council attendees.
-* **Julia** — *Context:* Subject of Andy's morning dream regarding responding about the Israel-Gaza war.
-* **Kevin Jensen Unger & Andrea Axtell** — *Context:* Discussed $50/night shared room rates for Spirit Walk.
-* **Will Meecham** — *Context:* Referenced regarding daylong meditation retreat listings.
-* **Pat (Memorial Council)** — *Context:* Beloved elder honored in the transcribed *Bixley Twitcher Council for Pat* report.
-* **Mark Shalloe (Roaming Elk)** — *Context:* Referenced in the *Council for Pat* memorial report alongside Andy (*Cloud Watcher* / *Wind on the Mountain*).
-* **Rumi & Mary Oliver** — *Context:* Poets read during the *Council for Pat* gathering (including Mary Oliver's *Cottage of Darkness*).
+- **[12:23:25 AM] Andy**: *"It's not about length, it's about quality."* — Reflecting on a ~30-minute meditation sit with intense neck pain and itching.
+- **[07:15:52 AM] Andy**: *"May everyone abide in well-being, and freedom from hostility, and freedom from ill will, and freedom from anxiety and may they maintain well-being in themselves."* — Morning *mettā* recitation.
+- **[09:56:37 AM] Andy**: *"I was just reflecting on losing my memory or using my whatever."* — While troubleshooting his Google password and worrying about forgetting morning meds.
+- **[12:11:46 PM] Andy**: *"I just have to pee, take my medicine, go make the bed."* — Explaining the daily habit loop that keeps his medication on track.
+- **[12:55:05 PM] Andy**: *"I find that people who are not mentally well point the fingers at others, like they are caught in a story."* — Dictating thoughts on mental wellness and his daughter for his book introduction.
+- **[11:40:02 PM] Andy**: *"There's no justifying on either case, but revenge."* — Reflecting on a late-night dream about the war in Gaza.
 
 ---
 
 ## 📚 Stories & Case Examples Shared
-- **The Fallen Bedroom Motion Sensor (5:01 PM)**: When the bedroom light failed to trigger upon entry at 5:01 PM, Andy discovered the motion sensor had fallen onto the floor, prompting a Home Assistant automation check and adjustment to 45 minutes before sunset.
-- **Target Pickup vs. Delivery Math (3:53 PM)**: Andy opted to pick up his $65 blood pressure cuff in person at Target rather than pay $90 with tax and delivery, saving $16 while discovering Target's *Goodfellow* men's line and picking up thermal underwear.
+- **The 2021 *Council for Pat* Archive (08:57 AM – 09:03 AM)**: Andy revisited a transcribed Zoom/house council held on October 2, 2021, at Elisa's house shortly after elder Pat passed away, recalling how Andrea facilitated, Mark Shalloe (Roaming Elk) and others shared, and readings from St. Francis, Rumi, Mary Oliver (*Cottage of Darkness*), and Coyote teachings were woven together.
+- **Target Pickup & "Goodfellow" Misreading (08:08 AM – 08:13 AM)**: Andy recounted paying online for a blood pressure cuff to save $16 in delivery fees, scanning his code at the Target kiosk, and briefly misreading Target's "Goodfellow" men's clothing label as "Goodhead" while looking for thermal underwear.
+- **Daughter Conversation & *Psychology Today* (12:53 PM – 12:55 PM)**: While reviewing an article on teenager social media relapse, Andy drew on a recent conversation where he encouraged his daughter to look at her own side of the street rather than pointing fingers.
 
 ---
 
 ## 🧠 Physical & Mental Challenges
 | Category | Description |
 | :--- | :--- |
-| **Physical / Sensory** | Pronounced neck pain, left-side head tension, and right-hand tingling during morning meditation; blood pressure tracking (improved to 130/74, pulse 61); cold 56°F weather without thermal underwear. |
-| **Mental / Emotional** | Processing heavy war/dream imagery, concern over occasionally forgetting morning medications, and navigating technical friction with Windows 11 performance and Plaud session ingestion. |
+| **Neck Pain & Right-Hand Tingling** | Pronounced neck pain during early-morning meditation (12:21 AM) with related tingling in the right hand; temporarily eased by raising arms, though pain persisted at the end of the day (11:40 PM). |
+| **Head Tension & Itching** | Intense 3–5 minute itch and left-side head tension during meditation, partially relieved after sneezing. |
+| **Blood Pressure Management** | Tracking home readings for Kaiser Permanente; improved to 130/74 (pulse 61) with a newly purchased AMA-validated cuff compared to prior ~148/85–150 readings. |
+| **Memory & Medication Anxiety** | Expressed worry about forgetting morning medications and passwords, mitigated by anchoring doses to a strict morning/bedtime routine. |
+| **Emotional Grief & Anger (Gaza)** | Experienced shock watching *The Guardian*'s Gaza documentary in the morning and wrestled with anger and casualty-counting in a late-night dream about Julia. |
 
 ---
 
 ## 📻 Miscellaneous Media & References Encountered
-### Music & Audio
-- **SomaFM** — Ambient/electronic radio stream played in the afternoon.
-- **Insight Timer** — Meditation timer app used for the morning sit.
-
-### Film, Video & TV Shows
-- ***Underworld* (2003)** — Watched with Andrea in the evening; discussed actors Scott Speedman, Michael Sheen, Bill Nighy, Shane Brolly, Sophia Myles, Wentworth Miller, and Erwin Leder, plus the Fandango 5-movie bundle.
-- **The Guardian Gaza Documentary** — Free documentary covering the *Lavender* and *Where's Daddy* targeting systems.
-- **Trailers & Watchlist**: *Violent Night*, *Jumanji: Open World*, *Harry Potter* (TV series), *Josephine*, *Spider-Man: Brand New Day*, *The End of Oak Street*, *Model Citizen*, and *The Uprising* (Andrew Garfield).
-
-### News & Current Events
-- **Bay Area Weather**: Coastal Flood Advisory and Central Valley / North Bay dense fog advisory (Marin, Rohnert Park, Santa Rosa, Sonoma, Vallejo).
-- **National News**: Federal Reserve interest rate decision, Epstein files transparency coverage, and Oakland/Las Vegas Athletics $1.75B ballpark news.
+- **Film / TV Shows**: *Underworld* (5-movie collection: *Underworld*, *Evolution*, *Rise of the Lycans*, *Awakening*, *Blood Wars*), *Sisu*, *Blade*, *Spider-Man: Brand New Day*, *Odyssey*, *The End of Oak Street*, *Hope* (Korean monster film), *Mutiny* (Jason Statham), *Colony*, *Model Citizen*, *The Uprising* (Andrew Garfield), *Prison Break*, *Train to Busan*, *Harry Potter* TV series, and *The Guardian*'s Gaza documentary.
+- **Music / Audio**: Insight Timer meditation journaling; MediaMonkey home music server discussions; dream reference to sending music from the Gaza war.
+- **News & Current Events**: *The Guardian* report/documentary on Gaza ("Lavender" AI and "Where's Daddy?"); *Psychology Today* article on social media posts and mental health relapse; brief mention of Donald Trump / Epstein files in Times Square; Athletics' $1.75B Las Vegas ballpark; Brock Purdy MVP chatter and NBA schedule (Nuggets, Cavaliers, Grizzlies, Pacers, Raptors, Bucks).
 
 *Report automatically generated on 2026-12-10 10:05:33*

@@ -1,46 +1,128 @@
 ---
 tags:
+- 12-step-recovery
+- 12-step-surrender
 - 49ers
+- 5150-psychiatric-hold
+- 630-sansome-street
+- a-a-lava-flow
+- ada-accessibility
+- ada-requirements
+- ai-hallucinations
+- anapanasati
+- andrea-mcguire
+- andy
 - asmr
+- assisted-listening-system
 - aurora-water-filter
+- bakersfield
 - bayside-club
 - bee-nlm-report
 - bee-reports
+- blade-runner
 - blade-runner-2099
+- bob
 - bodhisattva
+- body-scanning
 - book-introduction
+- book-writing
+- brahmaviharas
 - buddha-mudras
+- camarillo
+- carol-burnett
 - cleaning-my-side-of-the-street
+- community
+- conditionality
 - corte-madera-creek
 - daily-notes
 - daily-operations
+- david-tyree
+- dhamma
+- dharma-practice
+- digestive-health
 - dilley-detention
 - dominican-club
+- early-recovery
+- early-recovery-memoir
+- eli-manning
 - evening-media
+- everyday-care
+- everyday-mindfulness
+- family
+- family-connections
+- float-preparation
 - flood-gauge-setup
 - flood-monitoring
 - flood-watch
+- fresno
+- george-clinton
+- grocery-shopping
+- grocery-store-mindfulness
+- harvey-korman
 - home-assistant
 - hypersensitivity
+- ice-detention
 - iceland-volcano
 - introduction-draft
+- jhana
+- karma-and-attention
+- katie
 - krisp-daily-summary
+- living-mindfully
 - logging
+- los-angeles-pierce-college
 - matter-server
+- memoir
+- memoir-drafting
 - memoir-writing
 - meross-ms605
+- miriam-tahmasebi
 - miriam-tomasebi
 - modern-karma
+- mount-baldy
 - mudras
+- navd88
 - neighbor-service
+- nfl-49ers-vs-giants
+- noaa-tide-levels
 - obsidian
 - olive
+- patience-in-traffic
+- physical-health
+- quote-curation
+- reboot
 - reboot-float
+- recovery
 - recovery-memoir
+- recovery-origins
 - recovery-story
+- rep-christian-menefee
+- rep-joaquin-castro
+- retirement-planning
+- richmond-bay
+- ryan-maguire
+- sakkaya-ditthi
+- sensory-deprivation-float
+- skin-irritation
+- smart-home
+- smart-home-automation
 - smart-home-matter
+- sobriety
+- sobriety-gratitude
+- sobriety-lineage
+- social-reflections
+- somatic-awareness
+- somatic-mindfulness
+- st-helena-hospital
+- surrender
+- theravada-buddhism
 - tide-monitoring
+- tom-brady
+- voice-journaling
+- volcanic-lava-asmr
 - walk
+- whole-foods
+- will
 - workflow
 - workflow-logging
 ---
@@ -63,24 +145,27 @@ tags:
 ---
 
 ## 📌 Executive & Core Topics Overview
+
 ### Core Topics
-- **Book Introduction & Recovery Memoir**: Drafted and refined `Introduction_Draft.md`, framing his divorce without incriminating Katie ("clean up my side of the street by taking myself out of the situation"), his 40th birthday crisis, his youngest daughter calling 911 ("who has always been a bodhisattva"), the 5150 hold, the Dominican Club, and the skylight room where his meditation and "the tingling" began.
-- **Modern Karma & Buddha Mudrās**: Researched the Buddha's mudrās (including earth-witness *bhūmisparśa*) and articulated a modern definition of karma as *what we pay attention to*—either ending greed, hatred, and delusion or reinforcing unskillful habits.
-- **Smart Home Matter & Flood Gauge Setup**: Installed the Matter Server Supervisor in Home Assistant, paired the Meross MS605 occupancy/luminance sensor (`binary_sensor.ms605_occupancy_2`), configured a 9:30 PM sleep-mode light rule, and calibrated the Corte Madera Creek Ross flood gauge.
-- **Neighbor Service, Walk & Evening Media**: Helped a neighbor retrieve an item from a car and advised on heat/ice, walked outdoors with Andrea, coordinated coffee with Olive, and watched *Connect* (Dilley detention report) and *Blade Runner 2099*.
+- **Memoir & Book Drafting (Introduction & Recovery Origins)**: Revising the opening chapters of Andy's book, detailing his 40th birthday crisis, escalating substance use, a month of homelessness sleeping in a TV truck cab, the suicide attempt on his porch where his youngest daughter called 911, a 3-day 5150 hold, entering recovery, sober living, meeting his sponsor at the Dominican Club, and moving into a room above a breakfast restaurant before finding the skylight apartment where his meditation practice and 26-year tingling began.
+- **Recovery, Dhamma & Somatic Mindfulness**: Exploring the bridge between 12-Step recovery principles (Honesty, Openness, Willingness, surrender) and Theravada Buddhism (renunciation, conditionality, *Ānāpānasati*, Goenka body scanning, *Sakkāya-diṭṭhi*, and karma as what we pay attention to).
+- **Smart Home & Flood Monitoring Automation**: Troubleshooting and configuring the Meross MS605 mmWave presence/illuminance sensor with Google Home and Home Assistant Matter Server, testing bedroom sleep-mode automations, organizing lighting entities, and comparing NOAA Richmond Bay / Station 9414874 tide levels and Corte Madera Creek Ross stage data.
+- **Physical Health, Float Preparation & Everyday Care**: Managing digestive fluctuations (constipation/diarrhea), skin irritation (jock itch and chafing), weight gain (+3 lbs), and preparing for a sensory deprivation float at Reboot with Ryan.
+- **Family, Community & Social Reflections**: Coordinating with Ryan (visitor form, float session, celebrating her sobriety), planning a coffee meet-and-greet with Olive and Andrea, assisting a neighbor with injury care (ice vs. heat), reviewing financial/retirement outlook for April, and reflecting on current events (ICE detention transfers, ADA accessibility, and California news).
 
 ### Entities & Terms
-- Introduction_Draft.md, Katie, Ryan McGuire, Andrea McGuire, Olive, Bayside Club, Dominican Club, Meross MS605, Home Assistant, Matter Server, Corte Madera Creek, NOAA 941-4874, 49ers, NY Giants, Aurora Water Filter, Reboot Float, Dilley Immigration Center, Miriam Tomasebi, Blade Runner 2099, Hunter Schafer
+- **People**: Andy, Ryan Maguire, Andrea McGuire, Olive, Katie, Bob, Will, Miriam Tahmasebi, Rep. Joaquin Castro, Rep. Christian Menefee, Tom Brady, Eli Manning, David Tyree, Carol Burnett, Harvey Korman, George Clinton (Funkadelic).
+- **Places & Organizations**: St. Helena Hospital, Dominican Club, Whole Foods, Reboot (float spa), Bayside Club, Los Angeles Pierce College, Dilley Immigration Processing Center, 630 Sansome Street (San Francisco), Fresno, Bakersfield, Camarillo, Mount Baldy, Corte Madera Creek (Ross), Richmond Bay (NOAA Station 9414874).
+- **Concepts & Terms**: *Ānāpānasati*, *Sakkāya-diṭṭhi*, *Brahmavihāras*, *Jhāna*, Theravada Buddhism, 12-Step Recovery (HOW — Honest, Open, Willing), Surrender, Conditionality, 5150 Psychiatric Hold, Matter Server, Meross MS605, Home Assistant, NAVD88, Assisted Listening System (ALS), ADA Requirements, ASMR, *A'a* Lava Flow.
 
 ### Key Actions
-- Drafted and revised `Introduction_Draft.md` and updated the Master Stories & Insights Index
-- Drove to meet/pick up Ryan (`9:55 AM` ETA) and signed digital privacy/visitor form
-- Configured Matter Server Supervisor and Meross MS605 occupancy sensor in Home Assistant
-- Calibrated Corte Madera Creek Ross gauge and NOAA Richmond Bay NAVD88 water levels
-- Texted Olive to coordinate a coffee meet-and-greet with Andrea
+- **Revised Book Introduction & Quote Indexes**: Worked through the Master Index for mentoring teachings and quotes (crossing out non-quotable items), updated the Master Stories and Insights Index, and refined the book's opening narrative around his 40th birthday, surrender, and early recovery while softening language around his ex-wife.
+- **Configured Meross MS605 & Home Assistant**: Installed the Matter Server in Home Assistant, paired the Meross MS605 sensor, tested bedroom occupancy timeouts with his wife, and planned sunset-to-sunrise and 9:30 PM sleep-mode automations.
+- **Verified Flood & Tide Telemetry**: Checked Home Assistant flood dashboard tiles against NOAA Station 9414874 (3.46 ft vs. 4.05 ft NAVD88) and fixed the Corte Madera Creek Ross stage tile.
+- **Coordinated Social & Health Plans**: Texted Olive regarding a Thursday/Friday coffee meetup with Andrea, arranged logistics for tomorrow's float at Reboot with Ryan, helped a neighbor retrieve an item and advised on ice/heat therapy, and picked up groceries at Whole Foods.
 
 ### Keywords
-introduction-draft, memoir-writing, recovery-story, bodhisattva, cleaning-my-side-of-the-street, dominican-club, mudras, modern-karma, meross-ms605, home-assistant, matter-server, flood-monitoring, corte-madera-creek, 49ers, neighbor-service, olive, bayside-club, aurora-water-filter, reboot-float, dilley-detention, miriam-tomasebi, blade-runner-2099, asmr, iceland-volcano, hypersensitivity
+memoir drafting, early recovery, 12-step surrender, Theravada Buddhism, karma and attention, Ānāpānasati, body scanning, Sakkāya-diṭṭhi, Meross MS605, Matter Server, Home Assistant, flood monitoring, NOAA tide levels, sensory deprivation float, skin irritation, digestive health, Ryan Maguire, Olive, Andrea McGuire, grocery store mindfulness, patience in traffic, retirement planning, ADA accessibility, ICE detention, volcanic lava ASMR, Blade Runner, NFL 49ers vs Giants, AI hallucinations, quote curation, sobriety
 
 ---
 
@@ -182,117 +267,138 @@ introduction-draft, memoir-writing, recovery-story, bodhisattva, cleaning-my-sid
 ---
 
 ## 💡 Key Points, Subjects and Themes
+
 ### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **6:30 AM - 10:15 AM | Early Drive to Ryan & Neighbor Check-In**: Woke early, noticed high tide water levels while driving to meet Ryan (`9:55 AM` ETA, signing a digital privacy form on his phone), and helped a neighbor with a back injury retrieve an item from a car while advising on ice, heat, and lidocaine patches.
-- **9:35 AM - 11:38 AM | Book Introduction, Mudrās & Modern Karma**: Researched Buddha mudrās, defined karma as what we pay attention to, reviewed the Master Mentoring/Quotes Index, and dictated/revised `Introduction_Draft.md` covering his rocky marriage, 40th birthday crisis, 911 call, sober house, Dominican Club, and skylight meditation room.
+- **12:03 AM – 12:25 AM**: Driving observations on automatic judgment of appearances and coordinating a digital visitor form with Ryan.
+- **01:03 AM – 01:54 AM**: Late-night reflection on Buddha mudras, karma as attention, quote curation, and drafting the book's 40th-birthday suicide and early recovery narrative.
+- **04:11 AM – 06:08 AM**: Continued voice journaling on mudras, wholesome vs. unskillful karma, and refining the sober-house and skylight-apartment chapters.
+- **06:46 AM – 07:41 AM**: Watching the second half of the 49ers vs. New York Giants game and reflecting on past Giants Super Bowl runs.
+- **08:19 AM – 09:51 AM**: Grocery shopping, reflections on Dhamma teachings vs. clinging to words, book intro edits, and helping a neighbor with injury care.
+- **09:52 AM – 11:44 AM**: Pairing the Meross MS605 sensor with Matter/Home Assistant, walking with his wife while discussing health, Olive's texts, ADA/ALS advocacy, and dinner prep.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **12:30 PM - 3:15 PM | 49ers Game, Groceries & Memoir Revisions**: Watched the second half of the 49ers vs. Giants game, shopped for bananas, kombucha, apples, oatmeal, and Gold Bond powder, and continued refining `Introduction_Draft.md` and the Master Stories Index.
-- **3:20 PM - 4:53 PM | Meross MS605 Matter Setup & Walk with Andrea**: Paired the Meross MS605 sensor via Matter in Home Assistant (`binary_sensor.ms605_occupancy_2`), calibrated the Corte Madera Creek flood gauge, tested bedroom lights with Andrea, and walked outdoors while texting Olive about coffee.
+- **12:00 PM – 12:18 PM**: Watching ASMR and Iceland volcanic eruption videos with his wife and reminiscing about 1980s surround-sound demos.
+- **12:23 PM – 12:41 PM**: Discussing current events (Mt. Baldy tragedy, SoCal levee breach, forest renaming, ICE detention transfers), Christmas gift plans, and Aurora water filters.
+- **12:47 PM – 12:57 PM**: Preparing for tomorrow's float at Reboot with Ryan, reflecting on time moving quickly, and checking AI bandwidth usage.
+- **01:42 PM – 02:57 PM**: Watching *Blade Runner* (noting *Euphoria* actress Hunter Schafer and *3 Body Problem*) and briefly discussing April financial/retirement re-evaluation.
+- **02:57 PM – 04:00 PM**: Testing bedroom occupancy automations with his wife and reconciling Home Assistant flood/tide station readings.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
-- **5:07 PM - 6:20 PM | Dinner, Iceland Lava Footage & Float Prep**: Prepped rice and coleslaw salad, watched ASMR and Iceland volcanic eruption footage with Andrea, discussed Christmas Eve plans, the Aurora stainless-steel water filter, and tomorrow's Reboot float with Ryan.
-- **6:24 PM - 7:15 PM | *Connect* Special Report & *Blade Runner 2099***: Watched Jacob Soboroff's *Connect* report on Miriam Tomasebi at the Dilley family detention center and *Blade Runner 2099* (Hunter Schafer) with Andrea.
+- **05:07 PM – 09:22 PM**: Evening overlap/continuation of dinner prep, volcanic ASMR videos, news discussions, *Blade Runner* viewing, and bedroom Matter sensor automation tests.
+- **11:27 PM – 11:49 PM**: Deep solo voice journal on Ryan's sobriety, 12-Step HOW vs. Buddhist renunciation, Goenka body-scan faith, and patience at a crowded grocery store.
+- **11:51 PM – 11:53 PM**: Organizing living room Christmas tree lights and removing an unused TeleLink entity in Home Assistant.
 
 ---
 
 ## 👥 Group Gatherings & Multi-Participant Key Points
-#### Sensor Testing & Afternoon Walk with Andrea (4:08 PM - 4:53 PM)
-* **Meeting Synopsis**: Collaborative smart-home testing in the bedroom followed by an outdoor neighborhood walk and check-in.
-* **Key Points by Participant**:
-  * **Andy**: Guided Andrea through walking in and out of the bedroom to verify the Meross MS605 occupancy trigger, recapped his day (49ers game, book introduction progress, AI bandwidth returning), shared texts from Olive about meeting for coffee, and reflected on ADA hearing-aid accessibility.
-  * **Andrea**: Tested the bedroom sensor, discussed her shoulder injury in relation to meeting Olive, and shared thoughts on community seniors and accessibility.
 
-#### Evening Dinner, Volcano Footage & TV with Andrea (5:07 PM - 7:15 PM)
-* **Meeting Synopsis**: Relaxed Sunday evening cooking dinner, watching Iceland lava-tube videos and ASMR, and viewing news and sci-fi together.
-* **Key Points by Participant**:
-  * **Andy**: Prepared coleslaw and rice, shared ASMR and Iceland eruption footage, discussed switching from Brita to an Aurora stainless-steel/glass filter, reviewed tomorrow's Reboot float lighting/sound options for Ryan, and commented on *Connect* and *Blade Runner 2099*.
-  * **Andrea**: Discussed Christmas Eve at Andy's dad's (restaurant gift certificates), commented on the volcanic *a'a* lava flows, and watched *Blade Runner 2099* together.
+- **Phone Call with Ryan Maguire (12:22 AM – 12:25 AM)**:
+  - Coordinated Andy's arrival (9:55 ETA) and clarified a digital privacy/visitor form that could be signed on his phone upon pulling up rather than printed.
+- **Neighbor Assistance (09:45 AM – 09:51 AM)**:
+  - Helped a neighbor locate an item on the back-seat floor of a car and discussed recovery care for an injury (recommending heat for long-term circulation alongside Advil and a lidocaine patch, while noting initial injuries call for ice).
+- **Walk, Errands & Smart-Home Testing with Wife (09:52 AM – 04:00 PM)**:
+  - Collaborated on testing the Meross MS605 presence and illuminance sensor in the bedroom (walking in/out, toggling lights, testing 5-minute auto-off while reading in bed).
+  - Discussed Olive's texts about meeting for coffee on Thursday or Friday (noting Andrea's shoulder injury and schedule), Olive swimming at Bayside Club, and photos from the Indigenous walk.
+  - Shared a meal (fish, rice, coleslaw with carrots and Garden Ranch) while watching Iceland volcano/ASMR clips and *Blade Runner*, and checked in on retirement finances ahead of an April review.
 
 ---
 
 ## 📋 Detailed Subject Matter
+
 ### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **6:30 AM - 10:15 AM | Drive to Ryan & Neighbor Service**: Left early (`~6:30 AM`), observed high tide water levels, signed a digital privacy/visitor form on his phone upon arriving at `9:55 AM` to meet Ryan, and later helped a neighbor with an injured back retrieve an item from the back seat of a car, recommending ice for initial injury, heat for circulation, Advil, and lidocaine patches.
-- **9:35 AM - 11:38 AM | *Introduction_Draft.md*, Mudrās & Karma**: Worked with Antigravity AI and Wispr Flow to research Buddha mudrās (*bhūmisparśa* earth-witness), define modern karma as *what we pay attention to* (greed/hatred/delusion vs. wisdom/compassion/*Brahmavihāras*), review the Master Mentoring/Quotes Index, and revise `Introduction_Draft.md`—choosing non-incriminating, honest language about his ex-wife ("clean up my side of the street by taking myself out of the situation"), detailing his 40th birthday homelessness/truck-cab sleeping, swallowing pills, his youngest daughter calling 911 ("who has always been a bodhisattva"), the 3-day 5150 hold, meeting his sponsor at the Dominican Club, living above a breakfast diner run by a post-Grateful Dead cook, and moving to a skylight room where his meditation and tingling began.
+- **12:03 AM - 12:25 AM | Driving Observations & Call with Ryan**: Andy questioned whether he still needed the Harmony Hub given a Samsung Wi-Fi USB device, dictated an "on my way" message to Ryan, and reflected while driving on how the mind instinctively judges people by appearance and contrasts neglected freeway areas with maintained ones. He also recalled past discomfort around Katie's sexual openness, then spoke with Ryan by phone to confirm his 9:55 arrival and agree to sign the digital visitor privacy form once parked.
+- **01:03 AM - 01:54 AM | Mudras, Karma & Memoir Introduction Drafting**: Andy noted he had AI bandwidth restored and had gained three pounds back after the retreat. He outlined plans to document the Buddha's mudras and frame a modern view of karma centered on what we pay attention to—distinguishing wholesome actions that end greed, hatred, and delusion from unskillful habits. He also reviewed his Master Index of mentoring quotes and drafted the opening of his book: describing his 40th birthday crisis, escalating substance use, a month of homelessness sleeping in a TV truck cab, returning to his marriage as an "agreement with the devil," swallowing pills, sobbing on the porch while his youngest daughter called 911, entering a sober house, meeting his sponsor at the Dominican Club, and living above a breakfast restaurant before moving to a skylight room where his meditation and 26-year tingling began.
+- **04:11 AM - 06:08 AM | Continued Voice Journal & Book Refinement**: Andy revisited his notes on Buddha mudras and karma, reflecting on how watching difficult shows or disheartening news affects the mind ("I don't know all about it, I just know of it"). He continued refining his memoir draft to soften descriptions of his ex-wife without losing honesty, emphasizing the need to "clean up my side of the street" by stepping out of an impossible dynamic.
+- **06:46 AM - 07:41 AM | 49ers vs. Giants Game & Earth-Witness Mudra**: Andy watched the second half of the San Francisco 49ers vs. New York Giants NFL game with Tom Brady on commentary, briefly reminiscing about the Giants' Super Bowl 42 and 46 wins over the Patriots (Eli Manning, David Tyree). Afterward, he noted the earth-witness mudra (calling the earth to witness the Buddha's enlightenment) before heading out to shop.
+- **08:19 AM - 09:51 AM | Whole Foods Trip, Dhamma Pointers & Neighbor Help**: At the store, Andy picked up bananas, water, kombucha, and Granny Smith apples. Driving and reflecting afterward, he noted heightened sensory sensitivity and physical irritation (groin/jock itch and chafing), and articulated how his book transitions from recovery to Theravada Buddhism—emphasizing that words are merely pointers and that modern society keeps us trapped in our heads rather than grounded in present being. He refined the hospital/5150 details of his memoir, honored his youngest daughter as a "bodhisattva" for calling 911, and then assisted a neighbor with retrieving an item from a car and advising on ice vs. heat, Advil, and lidocaine patches.
+- **09:52 AM - 11:44 AM | Meross MS605 Setup, Walk with Wife & Olive Updates**: Andy troubleshot pairing the Meross MS605 presence sensor with Google Home (struggling with the QR code and 11-digit code) before installing the official Matter Server in Home Assistant and testing bedroom occupancy with his wife. On a walk together, he updated her on his digestive issues (constipation followed by diarrhea), skin irritation (using Gold Bond powder and planning Vaseline before tomorrow's float with Ryan), +3 lbs weight gain, AI quote curation (reviewing recordings from Bob, a man from Maine, and a difficult client from LA), and sleeping 9.5 hours until 9:30 AM. They also discussed Olive's texts about a Thursday/Friday coffee meetup with Andrea (who has a shoulder injury), Andy's inquiry about an Assisted Listening System for Will's class and Trump's rollback of ADA requirements, loud speakerphone users in public, and dinner plans (fish, white rice, coleslaw mix with carrots and Garden Ranch).
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **12:30 PM - 3:15 PM | 49ers vs. Giants, Groceries & Book Framing**: Watched the second half of the 49ers vs. New York Giants game (49ers 10-1 going 11-1, Tom Brady commentary), bought bananas, kombucha, apples, oatmeal, and Gold Bond medicated powder, reflected on skin hypersensitivity and gaining 3 lbs, and updated `Introduction_Draft.md` to clarify how recovery transitions into Theravada Buddhist teachings.
-- **3:20 PM - 4:53 PM | Meross MS605 Matter Setup, Flood Gauge & Walk**: Troubleshooted adding the Meross MS605 sensor to Google Home and Home Assistant via the Matter Server Supervisor (`binary_sensor.ms605_occupancy_2`, `light.wiz_rgbw_tunable_2640e0`), configured a post-9:30 PM sleep-mode automation, calibrated the Corte Madera Creek Ross gauge and NOAA Richmond Bay NAVD88 vs. station `941-4874`, tested the sensor with Andrea, and walked outside while texting Olive (who swims at Bayside Club) to set up coffee on a Thursday or Friday.
+- **12:00 PM - 12:18 PM | Volcanic Eruptions & ASMR Viewing**: Andy and his wife watched Iceland volcanic eruption compilations and ASMR videos, marveling at the lava tubes, *a'a* flow, and sulfur dioxide plumes. Andy recalled experiencing early surround-sound whispering demos at an InfoComm trade show booth in the 1980s.
+- **12:23 PM - 12:41 PM | News, ICE Detention Transfers & Water Filters**: Over a meal, they discussed flu deaths among seniors, a tragic Mount Baldy accident where a father fell 500 feet trying to save his 14-year-old son (Andy reflected on how shock keeps someone in present time during a fall compared to surviving unrescued), a Camarillo levee breach killing ranch animals, and reports of Trump renaming a Southern California National Forest after John Wayne. Andy shared a Gemini search he ran earlier showing where ICE takes detainees from Sonoma and Marin Counties (processed at 630 Sansome St. in San Francisco before transfer to Bakersfield/Fresno), recalled Carol Burnett's *Dallas* spoof *Fresno*, and discussed Christmas restaurant gift certificates for his dad and upgrading to an Aurora 16/18-stage stainless steel/glass water filter for PFAS removal.
+- **12:47 PM - 12:57 PM | Reboot Float Prep & Bandwidth Check**: Andy looked forward to tomorrow's float at Reboot with Ryan, noting he would remind her she can leave the pod lid open and lights off, while preferring total silence or natural rain/cricket sounds. He reflected on how fast time feels ("days are like blurs"), noted he transfers audio before midnight for overnight processing, and checked his AI usage (56% of his 5-hour limit, 87% weekly remaining) after generating 200 Bayside reports.
+- **01:42 PM - 02:57 PM | *Blade Runner* Viewing & April Financial Check-In**: While watching *Blade Runner* with his wife (remarking on *Euphoria* actress Hunter Schafer's activism repealing the North Carolina bathroom bill and checking *3 Body Problem*'s release date), Andy briefly discussed finances—noting he is at 360, took a conservative approach to ride out the economy, and will re-evaluate in April after a full year based on taxes, acknowledging he might have to return to work if the economy does not improve.
+- **02:57 PM - 04:00 PM | Bedroom Sensor Automations & Flood Dashboard**: Andy and his wife ran repeated tests on the Meross MS605 in the bedroom, discovering the 5-minute auto-off timed out while she was still reading in bed. He explored setting up sunset-to-sunrise triggers and a 9:30 PM "sleep mode" flag when the light is turned off manually, asked about Home Assistant voice mode and wireless energy monitoring, and compared Home Assistant's flood dashboard (Richmond Bay NAVD88 at 4.05 ft vs. NOAA Station 9414874 at 3.46 ft) while fixing the Corte Madera Creek Ross stage tile.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
-- **5:07 PM - 6:20 PM | Dinner, Iceland Eruptions & Float Prep**: Made white rice and coleslaw with garden ranch, watched ASMR and Iceland lava-tube eruption videos with Andrea, discussed Christmas Eve plans at his dad's, compared the Aurora stainless-steel/glass water filter with Brita, and planned tomorrow's Reboot float with Ryan (keeping lights slightly open if she feels claustrophobic, preferring silence over piped-in music).
-- **6:24 PM - 7:15 PM | *Connect* Special Report & *Blade Runner 2099***: Watched *Connect*'s report on LA Pierce College professor Miriam Tomasebi's 240-day detention with her son at Dilley, followed by *Blade Runner 2099* (noting Hunter Schafer's role and activism, Empathy Box, and Tyrell memory themes).
+- **05:07 PM - 09:22 PM | Evening Continuation of Home & Media Activities**: Recordings captured overlapping segments of dinner preparation, volcanic ASMR videos, news commentary (including an MS Now *Connect* segment on Miriam Tahmasebi's detention at Dilley), *Blade Runner* commentary, and bedroom Matter sensor troubleshooting.
+- **11:27 PM - 11:49 PM | Solo Voice Journal on Sobriety, Recovery & Mindfulness**: Andy reflected warmly on a photo of Ryan, noting how healthy people look when sober and hoping she stays encouraged despite inner difficulties. He explored the bridge between 12-Step recovery (Honest, Open, Willing; hitting bottom and surrendering the "belligerent idea that you know") and Buddhism (renouncing harm, touching the causes of suffering, and earning faith through direct meditation experiences like Goenka body scanning and *Ānāpānasati*). He shared a detailed story of practicing patience at a crowded grocery store and parking lot the day before, and outlined his two-book plan (Book 1: memoir/recovery; Book 2: ego and *Sakkāya-diṭṭhi*) while noting that AI assistants hallucinate fill-ins that require careful correction.
+- **11:51 PM - 11:53 PM | Home Assistant Lights Cleanup**: Andy reviewed the Home Assistant Lights overview tab—organizing five living room Christmas tree lights/sockets, bedroom, dining room, salt lamp, shrine, and office entities—and tried to remove an unneeded TeleLink device entry.
 
 ---
 
 ## 🗣️ Personal Monologues & Direct Thoughts
-#### On Cleaning Up One's Own Side of the Street (11:09 AM)
-> **[11:09:47 AM] Andy**: It became very clear to me that I needed to clean up my side of the street by taking myself out of the situation, because otherwise, when you're in a relationship, that becomes the issue that needs to be dealt with. So it wasn't about me cleaning up my side of the street, but *us* cleaning up our side of the street, which at that point was impossible.
 
-#### On Surrender, Theravada Wisdom & Words as Pointers (9:33 AM - 9:38 AM)
-> **[08:54:00 AM] Andy**: Doctrinal offerings are really wisdom passed down from the Buddha for the intention of bringing happiness and ending suffering, while also providing insight into human nature and society. Words are just pointers and not to be held onto—especially in our modern society where we tend to live too much in our heads, in the past or future, instead of on the ground in our actual being. Luckily, my youngest daughter, who had always been a bodhisattva, called 911. On that porch, I learned to surrender.
+- **Automatic Judgment While Driving (12:17 AM – 12:18 AM)**: Andy observed his own mind reacting differently to younger vs. older drivers and maintained vs. neglected freeway corridors, calling out how perception and judgment fuse together purely from surface appearances.
+- **Memoir Integrity & Softening Language (01:26 AM / 05:43 AM & 09:33 AM)**: Andy wrestled with how to write honestly about his divorce and suicide attempt without vindictively incriminating his ex-wife, concluding that stepping out of the relationship was the only way to stop mutual finger-pointing and clean up his own side of the street.
+- **Karma as Attention (04:11 AM – 04:51 AM)**: Andy framed karma in practical, modern terms as *what we pay attention to*—recognizing that wholesome teachings, frames of mind, and the *Brahmavihāras* move us toward freedom and well-being, even when we frequently slip into unskillful habits.
+- **Words as Pointers (08:54 AM)**: Reflecting on how his book moves from recovery into Theravada Buddhism, Andy emphasized that doctrinal terms should never become things we cling to; language only points toward living presence, whereas modern society keeps us overly stuck in our heads.
+- **Wisdom Without Action & Long-Term Practice (11:36 PM – 11:38 PM)**: Andy expressed frustration at marketing mindfulness while still carrying deep-seated habits, noting that having wisdom without yet living it fully is not necessarily hypocrisy—it is simply the reality of long-term practice, where self-judgment ("shoulds") only adds another obstacle.
+- **Faith Born of Direct Experience (11:39 PM – 11:42 PM)**: Andy contrasted the "blind faith of desperation" at the start of recovery with the grounded faith that grows through *Ānāpānasati* and Goenka body scanning—seeing firsthand that whatever we place our attention on grows stronger.
 
 ---
 
 ## 🧘 Spiritual and Societal Insights
-- **Honesty Without Blame in Memoir Writing**:
-  - **Core Observation:** Revising the book's introduction revealed that we can tell the unvarnished truth of a painful marriage and bottom without attacking or incriminating another person—simply by owning our own departure and surrender.
-  - **Systemic / Psychological Context:** Stepping out of finger-pointing breaks the mutual blame loop and keeps the focus on personal accountability and healing.
-  - **Practical Application:** Maintaining compassionate, non-incriminating framing as `Introduction_Draft.md` moves into Chapter 1.
-- **Attention as Modern Karma**:
-  - **Core Observation:** Framing karma as *what we pay attention to* makes an ancient teaching immediately practical: every moment of attention either feeds greed, hatred, and delusion or nourishes wisdom, compassion, and equanimity.
-  - **Systemic / Psychological Context:** Noticing how discouraging news or stressful media affects our state of mind allows us to choose skillful balance rather than passive saturation.
-  - **Practical Application:** Curating daily attention intentionally while staying informed without drowning in reactivity.
+
+- **Words as Pointers Rather Than Possessions**: When we encounter Dhamma teachings or recovery principles, it is easy to get caught up in trying to master every technical term. Yet language is only a pointer. When we hold too tightly to words or concepts, we can miss the actual lived experience they are pointing toward—staying up in our heads instead of resting on the ground of our being.
+- **Surrender vs. the "Belligerent Idea That We Know"**: In both 12-Step recovery and Buddhist practice, genuine openness often arrives when we stop insisting that we already have everything figured out. When we hit a point where our usual strategies no longer work, surrender is not defeat; it is the willingness to let go of old stories and open to a different way of living.
+- **Whatever We Put Our Attention On Grows Stronger**: Whether in formal body-scanning meditation or in the middle of a crowded grocery store, our attention acts like nourishment. When we focus on irritation, physical pain, or someone else's carelessness, those contractions intensify. When we notice the reaction in real time and gently widen our awareness, we give ourselves room to choose patience and care instead.
+- **Imperfection on the Path**: Holding wisdom while still struggling with deep-seated habits is a normal part of being human. Rather than turning that gap into self-criticism or "shoulds," we can recognize it as the very terrain of long-term practice—leaning on supportive community (*kalyāṇa-mittatā*) and taking one honest step at a time.
 
 ---
 
 ## 💬 Quoted Expressions & Catchy Phrases
-### Quotes
-- **[09:38:24 AM] Andy**: *"On that porch, I learned to surrender."*
-- **[08:54:00 AM] Andy**: *"Words are just pointers and not to be held onto."*
-- **[06:16:21 PM] Andy**: *"I was having a reflection that time is moving so fast—the days are like blurs now for me."*
 
-### Catchy Phrases & Key Sayings
-- *"Cleaning up my side of the street"* — Taking personal responsibility by stepping out of an unworkable dynamic.
-- *"Youngest daughter, who had always been a bodhisattva"* — Honoring his daughter's 911 call that saved his life.
-
-### Notable Names Mentioned
-* **Andrea McGuire** — *Context:* Wife; tested bedroom sensors, walked together, and discussed Olive, Christmas, and *Blade Runner 2099*.
-* **Ryan McGuire** — *Context:* Daughter; met in the morning (`9:55 AM` ETA) and planned Monday's Reboot float.
-* **Olive** — *Context:* Friend/acquaintance who swims at Bayside Club; texted about meeting for coffee with Andrea.
-* **Miriam Tomasebi** — *Context:* LA Pierce College professor featured in *Connect*'s special report on the Dilley family detention center.
-* **Hunter Schafer** — *Context:* Actress and activist in *Blade Runner 2099* (previously *Euphoria*).
+- **[01:26:19 AM] Andy**: *"So it wasn't about me cleaning up my side of the street, but us cleaning up our side of the street, which at that point would be impossible."* — *(Discussing why he had to leave his marriage in order to focus on his own recovery.)*
+- **[08:54:00 AM] Andy**: *"Language, words are just pointers and not to be held onto... it's our human nature, especially in our modern society for us to be too much in our heads and not on the ground in our actual being."* — *(Reflecting on how his book transitions from recovery into Theravada teachings.)*
+- **[09:38:24 AM] Andy**: *"Luckily, my youngest daughter, who had always been a bodhisattva, called 911... There was my surrender point. On that porch, I learned to surrender."* — *(Recalling the night of his 40th birthday suicide attempt when paramedics arrived.)*
+- **[12:28:52 PM] Andy**: *"I don't think trees do care."* — *(Commenting with his wife on political controversies over renaming national forests.)*
+- **[12:51:03 PM] Andy**: *"Time is moving so fast for me—like days are like blurs now for me."* — *(Reflecting over dinner on how quickly days pass and late-night audio transfers.)*
+- **[11:36:42 PM] Andy**: *"Wisdom without action is a fallacy."* — *(Exploring the tension between knowing Dhamma principles and living them out in daily habits.)*
+- **[11:42:16 PM] Andy**: *"Any time you put your attention on something, you can test it now... all of a sudden, that thing becomes stronger. So the question is, what are you putting your attention on?"* — *(Connecting Goenka body-scan practice to everyday mental habits.)*
 
 ---
 
 ## 📚 Stories & Case Examples Shared
-- **The Dingy Room Above the Grateful Dead Breakfast Diner (11:30 AM)**: While revising his memoir, Andy recalled his early recovery room with a caved-in closet and a ceiling air pipe above a home-style diner run by a cook who used to feed post-Grateful Dead concert crowds, where Andy would call up from breakfast to wake his daughters—before moving to a skylight room where his meditation and tingling began.
-- **Helping the Neighbor with Back Pain (9:47 AM)**: Assisted a neighbor with an injured back by retrieving an item from the floor of her car's back seat and sharing practical guidance on ice, heat, Advil, and lidocaine patches.
+
+1. **The 40th Birthday Crisis, Homelessness & Porch Surrender (01:39 AM – 01:54 AM / 05:48 AM – 06:08 AM)**:
+   - Andy recounted leaving his marriage six months before his 40th birthday, his substance use exploding, losing an apartment, and sleeping for a month in the cab that pulled TV trucks at his job. After using savings to move closer to his kids and making what felt like an "agreement with the devil" to reunite, he felt completely alone on his 40th birthday, swallowed pills, and sat sobbing on the back and front porches while his youngest daughter called 911—leading to a stomach pump, a 3-day 5150 hold, and his entry into recovery.
+2. **Sober House, the Dominican Club & the Skylight Apartment (01:44 AM – 01:49 AM / 05:51 AM – 06:04 AM)**:
+   - After being turned away by several sober houses because he worked evenings, one accepted him on the condition he attend house meetings. He socialized with recovery peers on Friday mornings at the Dominican Club—where he met his sponsor—and later lived in a dingy room above a home-style breakfast diner whose owner used to cook for post-Grateful Dead concert crowds and whose daughters worked alongside him. Andy would return from meetings, eat downstairs, and call up to his visiting daughters to wake them for breakfast. Months later, he moved into a brighter room with a skylight and full kitchen, where his meditation practice took root and his 26-year tingling began.
+3. **Grocery Store Claustrophobia & Parking Lot Patience (11:43 PM – 11:46 PM)**:
+   - Andy described visiting a packed grocery store the previous day where shoppers blocked aisles on their phones, triggering an unusual wave of claustrophobia. He cut his shopping short, noticed a new checker who didn't tape his berry containers, and then waited five minutes in his car as two neighboring cars and steady streams of pedestrians blocked his exit—using the whole sequence to observe how his patience shifted depending on who was in front of him.
 
 ---
 
 ## 🧠 Physical & Mental Challenges
+
 | Category | Description |
 | :--- | :--- |
-| **Physical / Sensory** | Hypersensitivity, groin/skin irritation managed with Gold Bond medicated powder, and 3 lbs weight gain; neighbor's back injury and Andrea's shoulder injury discussed. |
-| **Mental / Emotional** | Emotional weight of revisiting his 40th-birthday crisis, 911 call, and 5150 hold while writing `Introduction_Draft.md`; frustration during Matter/Google Home sensor pairing before resolving it. |
+| **Digestive Fluctuations** | Experienced two constipated bowel movements followed by diarrhea-like urgency during the morning, after eating prunes, oatmeal, and an apple to flush his system. |
+| **Skin Irritation & Chafing** | Dealt with aggravated jock itch in the groin area and sweaty irritation/chafing in the butt crack (possibly from wearing thermals), treating with antifungal cream, Gold Bond medicated powder, and planning Vaseline protection before tomorrow's float. |
+| **Weight Gain** | Noted gaining 3 pounds back post-retreat due to reduced exercise and holding water/waste. |
+| **Sensory Hypersensitivity & Claustrophobia** | Reported heightened sensitivity during the morning and recalled an unusual bout of claustrophobia in a crowded grocery store the previous day. |
+| **Writing & AI Workflow Frustration** | Felt frustrated by the tediousness of curating old mentoring quotes and correcting AI-hallucinated details in his memoir drafts. |
 
 ---
 
 ## 📻 Miscellaneous Media & References Encountered
-### Music & Audio
-- **ASMR & Ambient Soundscapes** — Watched ASMR videos (including Reiki/ASMR and *Goddess Boys*) and discussed surround-sound memories from an 1980s InfoComm booth.
 
-### Film, Video & TV Shows
-- **NFL: San Francisco 49ers vs. New York Giants** — Watched the second half (Tom Brady commentary, 49ers improving toward 11-1).
-- **Iceland Volcanic Eruption & Lava Tube Compilations** — Watched YouTube footage of *a'a* lava flows and sulfur dioxide plumes with Andrea.
-- ***Blade Runner 2099*** — Watched with Andrea (Hunter Schafer, Empathy Box, Tyrell memories).
-- ***Connect* with Jacob Soboroff (MS Now)** — Special report on Dilley Immigration Processing Center and Miriam Tomasebi.
-
-### News & Current Events
-- **Mount Baldy / Mount Bowden Trail Fatality**: Discussed news of a father who fell 500 feet trying to save his 14-year-old son.
-- **SoCal Levee Breach & National Forest Renaming**: Noted news of a Southern California ranch levee breach and the San Bernardino National Forest renaming controversy.
-- **ICE Detention Transfers**: Researched via Gemini where Sonoma/Marin detainees are processed (630 Sansome St., SF, then Central Valley facilities).
+- **Film & TV Shows**:
+  - *49ers vs. New York Giants* (NFL broadcast, second half watched; Tom Brady commentary, plus Andy's recall of Super Bowls 42 & 46).
+  - *Blade Runner* (watched with his wife; discussed replicants, Nexus 1, and *Euphoria* actress Hunter Schafer).
+  - *Fresno* (Carol Burnett & Harvey Korman's 1980s spoof of *Dallas*, recalled by Andy).
+  - *3 Body Problem* (Netflix; Andy checked whether the new season/episodes were coming out on the 11th).
+  - *Connect* on MS Now (playing in the background; coverage of Miriam Tahmasebi's detention at Dilley).
+- **Music & Audio**:
+  - ASMR & Iceland volcanic eruption / lava flow compilation videos (watched with his wife).
+  - 1980s InfoComm surround-sound whispering booth demo (recalled by Andy).
+  - George Clinton / Funkadelic (*"where the funk starts"*, *"Funky Fingers"*).
+- **News & Current Events (from Andy's speech)**:
+  - Mount Baldy tragedy (father falling 500 feet trying to save his 14-year-old son).
+  - Camarillo, SoCal levee breach flooding a ranch and killing animals.
+  - Reports of Trump renaming a Southern California National Forest after John Wayne and rolling back ADA accessibility requirements.
+  - Senior flu deaths and vaccination notes.
+  - ICE detention transfer pipeline from Sonoma/Marin Counties through 630 Sansome St. (San Francisco) to Central Valley facilities (Bakersfield/Fresno).
 
 *Report automatically generated on 2026-12-10 10:29:52*

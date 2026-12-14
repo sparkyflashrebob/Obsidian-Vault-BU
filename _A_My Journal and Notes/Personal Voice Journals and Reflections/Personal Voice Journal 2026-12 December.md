@@ -671,3 +671,33 @@ tags:
 > - **[3:53:06 PM] Andy**: I had really good meditation this morning. Well it was interesting going out to Parzil. I felt like I was in enemy territory. Well I know you've ordered from them though. You haven't? I was going to order. Yeah how does it feel being in there? I thought it was going to be like eight bucks. Then I thought it was going to be sixteen. I'm like you know.
 
 ---
+
+
+## 📅 Saturday, December 12, 2026 (2026-12-12)
+- **Date**: 2026-12-12
+- **Entries Recorded**: 2
+- **Last Updated**: 2026-12-13 03:30:11 PDT
+
+### 📌 Subject Index & Summary
+- **[DHAMMA-01] Mindfulness, Creativity & Mental Proliferation** (11:53 AM) — #mindfulness #creativity
+- **[BOOK-02] Book Writing, Dharma & Teachings** (3:02 PM) — #mindfulness #dharma #book-writing #living-mindfully
+
+### 🎙️ Verbatim Voice Journals & Reflections
+
+#### 1️⃣ [DHAMMA-01] Mindfulness, Creativity & Mental Proliferation
+- **Time**: 11:53 AM | **Topic Code**: `DHAMMA-01`
+- **Tags**: #mindfulness #creativity
+- **Full Verbatim Journal Entry**:
+> - **[11:53:21 AM] Andy**: of these on this day at least. The first thing I say when I turn on all the recorders is I try to set what the day and time is so that this could be an aid for syncing all of the recordings together. Can you expand on the 10-09-34 AM on December 1st so that I have a little bit of context before I say it's very helpful? I understand the gist of the note there is does mindfulness stifle creativity? And I believe it does as I respond here. On December 1st I'm not sure why we start with the first reflection where I'm talking about syncing up all the recorders and I'd like the system to learn my daily reports
+
+---
+
+#### 2️⃣ [BOOK-02] Book Writing, Dharma & Teachings
+- **Time**: 3:02 PM | **Topic Code**: `BOOK-02`
+- **Tags**: #mindfulness #dharma #book-writing #living-mindfully
+- **Full Verbatim Journal Entry**:
+> - **[3:02:14 PM] Andy**: Living Mindfully meetings have stopped occurring and are archives at this point, but I'd like to leave the folders separate. Living Mindfully Eskom Club and Living Mindfully Book are active folders within the Flash Reebob Obsidian vault. Move forward with number two. I would like to leave anything in the Flash Reebob Obsidian and actually all of the Obsidian Master folders. as they are for now and treat them separately. We can talk about consolidating them separately
+- **[3:14:42 PM] Andy**: You could also move them as suggested. You can move the Therapeutic Touch and Venus ebook into Health and Wellness. The Trauma Files into Trauma Mental Health and Well-Being folder. Miss Audio can be moved as suggested. Move the Writing and Stories as suggested. For the tech scripts and meetings I'd like to inspect the meeting reports but otherwise go with suggestions. I'd like to look at the daily notes as a separate concern after we deal with this. you check the 0.1 Dharma Talks and Podcasts to see if these MP3s for these talks are included already in the also check.
+
+---
+

@@ -3,6 +3,7 @@ tags:
 - abhayagiri
 - abhayagiri-buddhist-monastery
 - abhayagiri-retreat
+- ajahn-anikko
 - ajahn-aniko
 - ajahn-pasanno
 - akaliko
@@ -13,12 +14,18 @@ tags:
 - andy-mcguire
 - anicca
 - antigravity-automation
+- arlo
 - bee-nlm-report
 - bee-reports
 - bernie
+- blade-runner
+- bode
+- bodhisattva
 - body-conditioner
 - bruce-campbell
+- buddha-gift-parable
 - capri
+- catherine-liu
 - catherine-lou
 - college-of-marin
 - college-of-marin-escom
@@ -27,29 +34,47 @@ tags:
 - crescent-city
 - daily-notes
 - daily-operations
+- dark-winds
 - dave
+- dawn-of-the-dead
+- dhamma-practice
 - dukkha
 - dukkha-dukkha
 - duncan
+- early-retirement
 - ekaggata
+- emotional-triggers
+- emotions-vs-moods
 - escom
 - escom-club
 - escom-living-mindfully
 - eureka
 - evening-media
+- evil-dead
 - family-boundaries
+- family-conflict
+- fifth-element
 - first-and-second-arrows
 - five-aggregates
 - flood-app-calibration
+- flood-mitigation
 - flood-watch
+- flood-watch-mitigation
+- get-smart
 - google-home
+- google-home-automation
 - google-nest
 - govee
 - guest-house
+- hal
+- healthcare
+- holiday-planning
 - holly
 - household-safety
 - hunter-biden
+- ib-horlyck
 - insight-berkeley-group
+- interstellar
 - jack
 - jill
 - julia
@@ -60,43 +85,65 @@ tags:
 - keith
 - kevin
 - kiera
+- kira
 - krisp-daily-summary
 - larkspur-plaza
+- larry
 - leonard
+- living-mindfully
 - living-mindfully-club
 - logging
+- mara
+- matter
 - mawlana-jalal-ad-din-rumi
 - medi-cal
 - medicare
+- meditation-facilitation
 - michelle-yeoh
 - middle-way
 - napa
+- non-retaliation
 - obsidian
 - pali-study
+- pali-terminology
 - patrick
 - quantum-encryption
+- reconciliation
 - recovery
+- recovery-wisdom
 - renunciation
+- retirement
 - right-speech
 - rumi
 - rumi-guest-house
+- rumi-the-guest-house
 - ryan
 - sagapala
+- self-justification
+- shared-experiences
 - smart-home
 - smart-home-automation
 - sobriety
 - sobriety-lineage
+- sobriety-support
 - social-security
 - societal-reflections
 - somatic-awareness
+- somatic-mindfulness
+- south-africa
 - stephen
+- steven
 - support
 - thomas-massie
 - tide-monitoring
 - tony
+- train-to-busan
 - vallejo
 - will
+- wispr-dictation
+- wispr-flow
 - wiz
+- wiz-a19
 - wiz-lighting
 - workflow
 - workflow-logging
@@ -123,25 +170,27 @@ tags:
 ## 📌 Executive & Core Topics Overview
 
 ### Core Topics
-- **Family Conflict Processing, Right Speech & Support**: Sitting with sadness, pride, and anger after being disinvited from a grandson's wrestling match due to Julia's lingering resentment over earlier discussions around Ryan and Capri; receiving grounded counsel from neighbor Patrick and wife Andrea, plus heartfelt support from Katie and Kiera.
-- **Living Mindfully ESCOM Club Meeting**: Traveling to College of Marin, meeting former ESCOM vice president Leonard ("Larry") regarding club promotion and Friday's campus gathering, and facilitating the December 3 Zoom session with Andrea centered on Rumi's *"The Guest House"* and somatic breath-conditioner meditation.
-- **Abhayagiri Retreat Integration & Pāli Study**: Reflecting with Andrea on Pāli terms (*akāliko*, *ekaggatā*), the *"Salutation to the Triple Gem"* chant across the five aggregates (*anicca*, *dukkha*, *anattā*), asking Jill about trauma-sensitive meditation, and standing behind Ajahn Pasanno and the monks during morning blessings.
-- **Flood App Calibration & Smart Home Automation**: Updating the local flood monitoring app with a mitigation toggle after neighborhood drainage improvements, sending morning Flood Alert emails, and integrating Google Nest occupancy sensing, Wiz A19 bulbs, smart plugs, and a temperature sensor into Google Home.
-- **Societal Reflections & Evening Media**: Discussing institutional greed, workplace security training, and quantum encryption risks before unwinding with Andrea over dinner, sci-fi/replicant series (*Michelle Yeoh*), and a submarine nuclear-crisis thriller.
+- **Family Conflict, Emotional Triggers & Right Speech**: Navigating an unexpected exclusion by his daughter-in-law Julia from grandson Arlo's wrestling match due to lingering resentment over a past disagreement regarding daughter Ryan's rehab and granddaughter visitation; processing anger, pride, and self-justification with neighbor Patrick, ex-wife Katie, and daughter Kira while committing to non-retaliatory right speech.
+- **Living Mindfully ESCOM Club Facilitation**: Meeting former ESCOM vice chair Larry/Leonard to discuss club marketing and low attendance, followed by facilitating the afternoon Living Mindfully session with his wife using Rumi's *The Guest House* and a 20-minute somatic body-and-breath meditation.
+- **Somatic Awareness, Emotions vs. Moods & Dhamma Practice**: Exploring the distinction between acute emotions and chronic moods (*dukkha*), welcoming difficult states as passing guests, and reflecting on recent Abhayagiri retreat teachings (Ajahn Pasanno, Ajahn Anikko, *ekaggatā*, *akāliko*, *Salute to the Triple Gem*, and the Buddha's parable of the unaccepted gift).
+- **Smart Home Automation & Flood Mitigation**: Updating flood watch mitigation toggles after local work (following the 6:40 AM 7.2 ft flood watch), configuring Google Nest/Google Home bedroom occupancy lighting with Wiz A19 bulbs, adding smart plugs and temperature sensors, and discussing Wi-Fi-triggered arrival lighting.
+- **Retirement, Healthcare & Holiday Planning**: Discussing early retirement feasibility, Social Security reductions (62 vs. 67), Kaiser Permanente vs. Medi-Cal/Medicare at 65, and shifting Christmas from physical gifts (such as travel backpacks) to shared experiences like candlelight concerts.
 
 ### Entities & Terms
-- **People**: Andy McGuire, Andrea Axtell, Katie, Kiera, Ryan, Capri, Duncan, Julia, Patrick, Leonard ("Larry"), Will, Ajahn Pasanno, Ajahn Aniko, Jill, Kevin, Tony, Jack, Dave, Keith, Bernie, Stephen, Holly, Catherine Lou, Michelle Yeoh, Bruce Campbell, Mawlānā Jalāl ad-Dīn Rūmī, Thomas Massie, Hunter Biden.
-- **Places & Organizations**: College of Marin (Elizabeth Deedy Hall Rm 111), ESCOM Club, Living Mindfully Club, Abhayagiri Buddhist Monastery, Sagapala, Insight Berkeley Group, Larkspur Plaza, Corte Madera Creek, American Canyon, Napa, Vallejo, Crescent City, Eureka, Kaiser Permanente, Medi-Cal, Medicare, Social Security, Google Home / Google Nest, Wiz, Govee.
-- **Concepts & Practices**: Right Speech, First and Second Arrows, *dukkha-dukkha*, *anicca*, *dukkha*, *anattā*, five aggregates (*khandha*), *kāyasaṅkhāra* (body conditioner), *akāliko*, *ekaggatā*, somatic awareness, Middle Way, renunciation, *The Guest House*, Buddha's parable of the unaccepted gift, sobriety, amends, quantum encryption.
+- **People**: Andy McGuire, Julia, Duncan, Arlo, Bode, Ryan, Kira (Keira), Katie, Patrick, Larry (Leonard), Will, Jack, Tony, Keith, Bernie, Steven, Dave, Hal, Ib Horlyck, Catherine Liu, Ajahn Pasanno, Ajahn Anikko, Kevin, Rumi (Mawlānā Jalāl al-Dīn Rūmī)
+- **Places & Organizations**: ESCOM Club, Living Mindfully, Kaiser Permanente, Medi-Cal, Medicare, Social Security, Abhayagiri, Sagapala, American Canyon (between Napa and Vallejo), Crescent City, Eureka, South Africa
+- **Concepts & Pāli Terms**: *Dukkha*, *Anattā* (not-self), *Ekaggatā* (one-pointedness), *Akāliko* (timeless/apparent here and now), *Bodhisattva*, *Māra*, Right Speech (*Sammā-Vācā*), Middle Way, Somatic Awareness, Emotions vs. Moods, Reconciliation, Quantum Encryption
+- **Systems & Media**: Google Nest, Google Home, Wiz A19, Govee, Matter, Wispr Flow, *The Guest House* (Rumi), *Dark Winds*, *Blade Runner*, *Interstellar*, *Train to Busan*, *Dawn of the Dead*, *The Evil Dead*, *Get Smart*, *The Fifth Element*
 
 ### Key Actions
-- Sent 3 "Flood Alert" emails (8:00 AM) and 1 reply regarding the "Living Mindfully Club Meeting Invite" (7:30 AM), alongside updating the local flood app with a mitigation-in-place toggle.
-- Configured and tested Google Nest / Google Home bedroom light occupancy automation (Wiz A19 bulbs), smart plugs (shrine and Christmas tree), and a kitchen temperature sensor via Wispr Flow and Antigravity.
-- Spoke with neighbor Patrick and exchanged supportive messages via Katie and Kiera, choosing to pause before replying to Julia until able to apologize authentically without self-justification.
-- Met Leonard ("Larry") at College of Marin and facilitated the Living Mindfully ESCOM Club session (2:00 PM–3:04 PM) featuring Rumi's *"The Guest House"* and a 20-minute somatic meditation.
+- Updated flood mitigation tracking and emailed 3 contacts regarding the "Flood Alert" (8:00 AM) and 1 contact regarding the "Living Mindfully Club Meeting Invite" (7:30 AM).
+- Troubleshooted Google Home / Google Nest bedroom occupancy automation and Wiz A19 Matter integration via Wispr Flow dictations.
+- Coordinated with Katie and Kira regarding family boundaries and support around the conflict with Julia and Duncan.
+- Facilitated the ESCOM Living Mindfully Club meeting (2:00 PM), connected with Larry/Leonard on club promotion, and planned follow-up with Will about the ESCOM social gathering and upcoming class.
+- Installed a living room temperature sensor and configured smart plugs on the home network.
 
 ### Keywords
-right speech, family boundaries, living mindfully club, escom, college of marin, rumi, the guest house, somatic awareness, body conditioner, dukkha, anicca, anatta, abhayagiri, ajahn pasanno, ajahn aniko, flood watch, smart home automation, google nest, recovery, sobriety, katie, kiera, ryan, julia, andrea axtell, patrick, renunciation, middle way
+family conflict, right speech, emotional triggers, somatic mindfulness, living mindfully, escom club, rumi the guest house, emotions vs moods, dukkha, abhayagiri retreat, pali terminology, flood watch mitigation, google home automation, wiz a19, early retirement, kaiser permanente, medi-cal, social security, sobriety support, reconciliation, self-justification, non-retaliation, holiday planning, shared experiences, buddha gift parable
 
 ---
 
@@ -327,135 +376,128 @@ right speech, family boundaries, living mindfully club, escom, college of marin,
 ---
 
 ## 💡 Key Points, Subjects and Themes
-*(Note: Wearable audio device timestamps logged roughly 9 hours 22 minutes behind local Pacific Standard Time; sessions below are organized chronologically by actual local time using Andy's spoken `10:00 AM` and `2:16 PM` clock checks, Wispr Flow's `11:11 AM–11:23 AM` timestamps, Google Calendar events, and Antigravity session logs.)*
 
 ### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **[06:40 AM - 08:40 AM] Flood Alert, API Audit & Morning Meditation**: Tracked the 7.2-foot Flood Watch and sent Flood Alert emails, audited Gemini API usage in Antigravity, and sat with sadness and pride around the Julia/Duncan conflict while cheered by photos from Katie.
-- **[08:45 AM - 09:40 AM] Neighbor Patrick's Counsel & Flood App Mitigation**: Discussed the family conflict with neighbor Patrick (hearing his Thanksgiving story and sharing the Buddha's unaccepted-gift parable), updated the flood app with a mitigation toggle, and debriefed with Andrea before her 10:00 AM call.
-- **[10:18 AM - 11:00 AM] Emotions vs. Moods, Ryan & Retirement Planning**: Talked with Andrea about acute emotions versus chronic moods, selected Rumi's *"The Guest House"* for ESCOM, voiced concern for Ryan in sober living, and reviewed Andrea's retirement/Kaiser/Medicare options.
-- **[11:11 AM - 11:28 AM] Bedroom Light Occupancy Automation**: Used Wispr Flow and Antigravity to inspect Wiz A19 bulbs, Matter/Govee devices, and Google Nest occupancy sensors for daytime-only bedroom lighting automation.
+- **Morning Coffee & Emotional Processing (`[10:40:26 PM] - [11:36:05 PM]`)**: Sat with sadness, pride, and anger over Julia's exclusion from Arlo's wrestling match, recalling the "hot coal" and Buddha's gift parables while updating flood mitigation data.
+- **Neighbor Patrick & Sobriety Support (`[12:02:06 AM] - [12:16:17 AM]`)**: Spoke with neighbor Patrick outdoors while photographing flood work; Patrick advised against self-justifying responses and shared his own Thanksgiving boundary experience.
+- **Emotions vs. Moods & Life Planning (`[12:56:39 AM] - [01:20:46 AM]`)**: Explored chronic moods versus acute emotions, *Māra* recognition, Christmas experience gifts, worries about daughter Ryan in sober living, and early retirement/Kaiser/Social Security math.
+- **Smart Home Lighting Dictations (`[11:11:35 AM] - [11:23:35 AM]` / `[01:49:53 AM] - [02:06:26 AM]`)**: Dictated Google Nest occupancy automation requirements for bedroom Wiz A19 lights, night-time sleep exclusions, and Matter discovery troubleshooting.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **[12:27 PM - 01:00 PM] Katie & Kiera's Support & Pre-Departure Prep**: Read Katie's supportive message affirming that she and Kiera stand with Andy regarding Julia's behavior, processed childhood fear of anger, and prepared to leave for College of Marin.
-- **[01:05 PM - 01:56 PM] Arrival at College of Marin & Meeting Leonard**: Met former ESCOM vice president Leonard ("Larry") in Deedy Hall Rm 111 to discuss club visibility and Friday's ESCOM social, practiced Rumi's name, and tested the room monitor and Zoom setup.
-- **[02:00 PM - 03:04 PM] Living Mindfully ESCOM Club Meeting**: Facilitated the Zoom session with Andrea, sharing a candid check-in on family conflict and renunciation, reading Rumi's *"The Guest House"*, guiding a 20-minute somatic meditation, and troubleshooting Zoom audio noise.
-- **[03:35 PM - 05:00 PM] Smart Home Setup, Dinner & Retreat Reflections**: Added smart plugs and a temperature sensor at home, coordinated December plans over an early turkey dinner, and reflected on Abhayagiri Pāli terms, Ajahn Pasanno, and the *"Salutation to the Triple Gem"* chant.
+- **Family Support from Katie & Kira (`[03:05:03 AM] - [03:41:40 AM]`)**: Received supportive messages from ex-wife Katie and daughter Kira standing up against Julia's behavior, bringing emotional relief before departing for the ESCOM Club.
+- **ESCOM Club Arrival & Marketing Chat (`[04:09:02 AM] - [04:14:15 AM]`)**: Met former ESCOM vice chair Larry/Leonard, discussed low club attendance, campus flyers, and a potential Will-backed class proposal, then practiced Rumi's name.
+- **Living Mindfully Club Meeting (`[04:34:33 AM] - [05:42:09 AM]`)**: Facilitated the December 3rd session with his wife—sharing his family check-in, reading Rumi's *The Guest House*, guiding a 20-minute somatic meditation, and reflecting on *dukkha*, reactivity, and reconciliation.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
-- **[05:01 PM - 05:14 PM] Societal Ethics, Security Training & Encryption**: Reflected with Andrea on institutional greed, workplace harassment/security training ("honeypots"), quantum encryption threats to finance, and local weather radar.
-- **[05:15 PM - 07:03 PM] Evening Sci-Fi & Submarine Thriller Viewing**: Watched a sci-fi android/replicant series featuring Michelle Yeoh and a submarine nuclear-crisis thriller ("Captain Campbell") with Andrea, and noted a 10:00 AM community gathering with Catherine Lou.
-- **[07:30 PM - 09:00 PM] Insight Berkeley Group & Quiet Evening**: Scheduled Insight Berkeley Group on Zoom; no wearable audio recorded after ~7:03 PM PST during quiet evening hours.
+- **Smart Home Sensors & Arrival Lighting (`[06:12:56 AM] - [06:37:55 AM]`)**: Set up smart plugs, placed a living room temperature sensor, and discussed automatic Wi-Fi-presence living room lighting after dark.
+- **Dinner, Family Calendar & Retreat Memories (`[07:06:56 AM] - [07:29:38 AM]`)**: Ate turkey, stuffing, and gravy while reviewing upcoming Saturday plans, Hal's birthday/anniversary, Abhayagiri retreat memories (*ekaggatā*, *akāliko*, *Salute to the Triple Gem*), and *Dark Winds*.
+- **Media, Current Events & Evening Viewing (`[07:32:14 AM] - [09:41:27 AM]`)**: Discussed workplace security training, quantum encryption, weather patterns, sci-fi androids/replicants, and watched a submarine nuclear standoff thriller and news clips before winding down.
+
+---
 
 ## 👥 Group Gatherings & Multi-Participant Key Points
 
-### Neighborhood Conversation with Patrick (Morning / ~11:28 PM–11:36 PM prior-day device clock)
-- **Synopsis**: While outside taking photos of neighborhood flood mitigation, Andy spoke candidly with his neighbor Patrick about carrying resentment and wanting to defend his feelings amid the family rift with Julia and Duncan.
-- **Participant Key Points**:
-  - **Andy McGuire**: Shared that he was willing to apologize for any unintended harm while still believing he had a right to express his feelings; shared the Buddha's parable of an unaccepted gift and reflected on what happens when "acid" spills onto someone else.
-  - **Patrick**: Advised Andy not to include self-justifying explanations when reaching out because justification only invites further conflict; shared his own Thanksgiving experience where an estranged niece hugged him and he stayed peaceful by not escalating engagement, affirming they were both doing inner spiritual work.
+### Living Mindfully ESCOM Club Meeting (`2:00 PM` / `[04:34:33 AM] - [05:42:09 AM]`)
+- **Participants**: Andy McGuire (facilitator) and his wife (attending in person; Zoom audio/video active for potential remote attendees, though none joined).
+- **Pre-Meeting Connection**: Andy met **Larry (Leonard)**, a former ESCOM Club vice president, who shared that ESCOM is hosting a social gathering the following day (12:00–2:00 PM in the new building, second floor) and offered perspective on campus promotion.
+- **Session Structure**:
+  1. **Check-In**: Andy shared openly about the pain of being disinvited from grandson Arlo's wrestling match, his morning meditation with the emotional trigger, and his ongoing inquiry into balancing honest expression with not causing harm.
+  2. **Reading**: Andy read Rumi's *The Guest House*, framing difficult emotions, physical aches, and loneliness as unexpected visitors deserving hospitality rather than resistance.
+  3. **Guided Somatic Meditation (~20 minutes)**: Andy intentionally wove in somatic awareness from his recent retreat—grounding in the room, feeling gravity on the chair and feet, scanning from crown to toes, and using the breath as the "body conditioner."
+  4. **Open Reflection**: Discussed greeting self-pity and anger with curiosity, the distinction between acute emotions and underlying *dukkha* (mood), avoiding "tit-for-tat" conflict, and models of truth and reconciliation (e.g., post-apartheid South Africa).
+  5. **Technical Note**: Andy's wife noted background fan/water-like noise in her earbuds during the sit because noise-canceling filters were off so the meditation bell could ring clearly; Andy offered to show her Zoom's receiver-side noise cancellation afterward.
 
-### Living Mindfully ESCOM Club Meeting with Andrea Axtell (Afternoon / 2:00 PM–3:04 PM local; 04:34 AM–05:42 AM device clock)
-- **Synopsis**: Andy hosted the December 3 College of Marin ESCOM Living Mindfully session from Elizabeth Deedy Hall Rm 111 on Zoom with Andrea attending remotely (no additional students dialed in; preceded by an in-person chat with former ESCOM VP Leonard/"Larry").
-- **Participant Key Points**:
-  - **Andy McGuire**: Opened with a vulnerable check-in on the wrestling match disinvitation, generational family angst, Katie and Kiera's backing, and examining busyness versus monastic renunciation and the Middle Way; read Rumi's *"The Guest House"*; guided a 20-minute somatic meditation emphasizing the breath as *body conditioner*; and led a reflection on greeting difficult emotions, *dukkha-dukkha*, marriage-counseling communication ("speak from you and not for others"), and South Africa's Truth and Reconciliation Commission.
-  - **Andrea Axtell**: Supported Andy through the check-in and discussion, offered practical insight comparing acute emotions to chronic moods and reminding Andy of relational therapy principles ("speak from you"), and noted background fan/water noise in her earbuds during the sit so Andy could guide her to Zoom's noise-cancellation setting.
-
-### Domestic & Evening Conversations with Andrea Axtell (Morning, Midday & Evening)
-- **Synopsis**: Throughout the day at home, Andy and Andrea navigated the evolving family dynamics alongside practical retirement, holiday, smart-home, and Dhamma conversations.
-- **Participant Key Points**:
-  - **Andy McGuire**: Shared Katie's text message, checked in on Ryan's sober-living situation in American Canyon, explored retirement timing and Kaiser/Medicare thresholds with Andrea, set up smart plugs and temperature sensors, and unpacked Pāli vocabulary and Abhayagiri chanting memories over dinner.
-  - **Andrea Axtell**: Encouraged Andy's emotional honesty and supported stepping back from toxic holiday friction if needed, shared perspective on Social Security and working toward age 65, engaged warmly with Andy's retreat stories, and relaxed together watching sci-fi and thriller series in the evening.
+---
 
 ## 📋 Detailed Subject Matter
 
+*(Note: Device recording timestamps reflect an offset relative to local Pacific Time; entries are organized chronologically by actual time of day.)*
+
 ### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **06:40 AM - 08:40 AM | Flood Alerts, Gemini API Check & Morning Meditation**: Following a 6:40 AM Flood Watch (`7.2ft`) and morning briefing noting Larkspur Plaza flooded at `6.48 ft`, Andy sent a reply on the Living Mindfully Club invite (7:30 AM) and emailed 3 recipients a Flood Alert (8:00 AM). In Antigravity (7:44 AM–8:03 AM), he investigated a spike of 34 Gemini API requests, verified `Daily Note 261202`, and ran system health/Docker checks. Around ~8:02 AM (`10:40 PM` device clock), he sat for a short morning meditation with coffee cooling nearby, feeling acute sadness, wounded pride, and anger over Julia's banishment following his earlier frustration about Ryan and Capri's visitation; he resolved to drop the "hot coal," avoid a "tit for tat" text, and wait until he could speak with Right Speech, before receiving cute photos from Katie that lifted his spirits.
-- **08:45 AM - 09:40 AM | Neighbor Patrick's Advice & Flood App Mitigation**: Outside photographing street drainage conditions (`11:28 PM` device clock), Andy spoke with neighbor Patrick, who advised against justifying his feelings and recounted peacefully navigating Thanksgiving around an estranged niece. Andy connected the moment to the Buddha's parable of an unaccepted gift (poison/acid belonging to the giver unless spilled onto another). Back inside (`11:36 PM–12:16 AM` device clock), he updated the flood app with a toggle for neighborhood mitigation (`9:14 AM–10:00 AM` Antigravity session), spoke with Andrea about seeking balanced recovery/spiritual sounding boards (considering Will, Jack, Dave, or Tony rather than reactive voices, while affirming solidity in sobriety), noted how returning from retreat often surfaces family tests ("not letting the rats in"), checked Google Photos syncing, and wished Andrea well on her 10:00 AM call.
-- **10:18 AM - 11:00 AM | Emotions vs. Moods, Ryan & Retirement Math**: After Andrea's 10:00 AM session (`12:56 AM–01:20 AM` device clock), Andy praised her leadership and revisited a teaching chart distinguishing acute, immediate **emotions** from chronic, longer-term **moods** and "surfing the waves," naming persistent sadness and anxiety directly (*"Māra, I know you. I see you"*). They coordinated evening/Saturday schedule ideas (Italian market, Will's class), chose experiential Christmas gifts (candlelight concerts) over extra travel luggage, and discussed Andy's concern for Ryan in sober living in American Canyon (wanting to invite her to a float session and lunch without adding emotional baggage). They also reviewed Andrea's retirement horizon—weighing Social Security reductions at 62 versus 67, Kaiser coverage costs versus Medicare at 65 and Medi-Cal—and Andy's plan to join a gym in January for regular workouts.
-- **11:11 AM - 11:28 AM | Bedroom Occupancy Lighting Automation**: Using 21 Wispr Flow dictations (`11:11 AM–11:23 AM`) and Antigravity (`11:14 AM–01:08 PM`), Andy explored configuring his Google Nest device's occupancy sensor to turn bedroom Wiz A19 lights on automatically during waking hours and off after five minutes of inactivity without triggering at night. He inspected device details in Google Home ("Sparky Dragon" home, Wiz A19, Matter/iBeacon entries, Govee wall switch) and tested Google Assistant voice controls for the office light and salt lamp.
+
+- **10:40 PM - 11:36 PM (Device) / Early Morning | Coffee, Morning Meditation & Flood Watch**: Andy began the morning drinking coffee and sitting in a brief meditation with heavy sadness, pride, and anger over his daughter-in-law Julia barring him from grandson Arlo's wrestling match due to a nine-month-old dispute regarding daughter Ryan's rehab and granddaughter visitation. He reflected on holding a "hot coal," recounted the Buddha's parable of the unaccepted gift (noting that if acid is spilled on someone else, it burns both parties), and updated local flood mitigation data following the 6:40 AM 7.2 ft flood watch.
+- **12:02 AM - 12:16 AM (Device) / Mid-Morning | Outdoor Talk with Patrick & Support Network Check**: While photographing flood mitigation work outside, Andy spoke with neighbor Patrick, who advised him not to send any self-justifying response because it only invites more conflict, sharing how he handled seeing his estranged niece at Thanksgiving without engaging. Andy affirmed his commitment to sobriety, noted he wanted to apologize only authentically with no strings attached, and weighed calling trusted friends (Will, Jack, or Dave) while viewing cute Google Photos of his grandbaby sent that morning.
+- **12:56 AM - 01:20 AM (Device) / Late Morning | Emotions vs. Moods, Family & Retirement Math**: Andy discussed the difference between acute emotions and longer-term moods, recognizing anxiety and sadness as *Māra* ("Marah, I know you, I see you"), and reviewed upcoming class plans with Will. He and his wife discussed shifting Christmas from physical gifts (passing on travel backpacks) to shared experiences like candlelight concerts, his worry about daughter Ryan in sober living in American Canyon and plans to invite her to a float/lunch, and early retirement realities—calculating a ~45% Social Security reduction at 62 versus 67, $1,000/month Kaiser costs, Medi-Cal risks, and Medicare eligibility at 65.
+- **11:11 AM - 11:23 AM (Wispr) / 01:49 AM - 02:06 AM (Device) | Smart Home Bedroom Lighting Automation**: Andy dictated detailed specifications to Antigravity for automating bedroom Wiz A19 lights using a Google Nest occupancy sensor—turning lights on upon entry, off after five minutes of inactivity, allowing temporary voice-command overrides, and disabling automation during sleeping hours. He inspected Google Home device settings ("Sparky Dragon" home), noted the absence of Tap/Matter app links for Wiz, spotted an iBeacon tracker, and tested voice commands on office and living room Govee/salt lamp devices.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **12:27 PM - 01:00 PM | Support from Katie & Kiera & Family History**: Andy read Andrea a long message from Katie (`03:27 AM` device clock) reporting that both she and Kiera were disturbed by Julia's ongoing hostility and intended to speak directly with Duncan and Julia, affirming that Andy deserved inclusion and had worked for years on self-improvement ("Kiera is more of a bodhisattva than we realize"). Feeling significantly lighter knowing he and Andrea were not alone in the family, Andy nonetheless held steady on pausing before reaching out to Julia so any apology would be sincere and free of strings, noting he was willing to step back from shared Christmas gatherings if needed. He also acknowledged that his intense somatic reaction to anger traced back to childhood fear around age four, then packed up 15 minutes before his 1:15 PM departure for College of Marin.
-- **01:05 PM - 01:56 PM | College of Marin Arrival & Chat with Leonard ("Larry")**: Arriving at Elizabeth Deedy Hall Rm 111 (`03:41 AM–04:14 AM` device clock), Andy found the room unlocked and met **Leonard ("Larry")**, a former ESCOM Club vice president involved in marketing. Leonard mentioned a Friday 12:00–2:00 PM ESCOM social gathering on the second floor of the new building, and they discussed the "chicken-and-egg" challenge of building attendance (currently Andrea plus one or two drop-ins), Andy's interest in proposing mindfulness classes as Will steps back from regular continuing education, and campus-wide flyer/author-series promotion. Before Zoom started, Andy practiced pronouncing Mawlānā Jalāl ad-Dīn Rūmī's name and tested the microphone, Zoom view settings, and the large wall-mounted monitor in the back of the room.
-- **02:00 PM - 03:04 PM | Living Mindfully ESCOM Club Meeting**: Andy formally opened the December 3 ESCOM Living Mindfully session with Andrea on Zoom (`04:34 AM–05:42 AM` device clock). During check-in, he spoke openly about the wrestling-match disinvitation, generational family trauma, morning meditation, Katie and Kiera's support, and his inquiry into whether busyness serves as avoidance—connecting it to monastic teachings on renunciation, not being bound by human concerns, and walking the Middle Way. He read Rumi's *"The Guest House"*, then at 2:16 PM led a 20-minute somatic awareness meditation incorporating recent retreat guidance: sensing room space, gravity on chair and feet, crown-to-toe relaxation, and breathing through tension using breath as the *body conditioner* while welcoming thoughts and sensations as passing guests. Afterward, they reflected on Rumi's two prompts, physical itches arising as the body relaxes, *dukkha-dukkha*, marriage-counseling "I" statements, and South Africa's post-apartheid Truth and Reconciliation Commission, before wrapping up with advice on Zoom's noise cancellation to filter out laptop fan echo.
-- **03:35 PM - 05:00 PM | Smart Home Plugs, Early Dinner & Abhayagiri Pāli Reflections**: Back home (`06:12 AM–07:25 AM` device clock; `03:56 PM–04:24 PM` Antigravity session), Andy added smart plugs for the shrine and Christmas tree into the Smart Home app, placed a networked temperature sensor in the kitchen, and asked Andrea whether she would appreciate Wi-Fi-presence lighting in the living room after dark. Over an early turkey, stuffing, and gravy dinner, they mapped out three busy December Saturdays (music/Italian market, Will's class, Christmas potluck without gifts), discussed Andrea's parents' late-November birthday/anniversary plans (Holly's Nov 28 birthday), and recalled someone's recurring post-Thanksgiving illness. Andy then shared vivid reflections from the Abhayagiri retreat: tracking Pāli terms (*akāliko* / apparent here and now, *ekaggatā* / one-pointedness, and a word from Ajahn Aniko's forest-nature talks), serving by opening the dining hall door (and Kevin from Sagapala inviting him to stand behind Ajahn Pasanno and the monks during the morning blessing), the reprinted Chanting Book, asking Jill to address trauma in meditation, and his love for the *"Salutation to the Triple Gem"* chant cycling through all five aggregates (*anicca*, *dukkha*, *anattā*).
+
+- **03:05 AM - 03:41 AM (Device) / Early Afternoon | Supportive Texts from Katie & Kira**: Andy read a message from his ex-wife Katie stating that both she and daughter Kira were disturbed by Julia's behavior, planned to speak with Duncan and Julia, and would no longer tolerate Julia's gossip or negativity. Feeling lighter and no longer alone in the family dynamic, Andy reflected on his own childhood roots of fear around anger, selected a Rumi poem for the afternoon meeting, and prepared to leave for ESCOM.
+- **04:09 AM - 04:14 AM (Device) / ~1:40 PM | ESCOM Club Arrival & Conversation with Larry**: Arriving at the ESCOM classroom, Andy met Larry (Leonard), a former ESCOM vice president, and shared that his Living Mindfully club had low attendance since launching in September/October, prompting him to hold off on inviting outside speakers until attendance grows. They discussed campus flyers, Will's retirement from continuing education mindfulness courses (which Andy plans to propose taking over), and an ESCOM social gathering the next day from 12:00 to 2:00 PM in the new building.
+- **04:34 AM - 05:42 AM (Device) / 2:00 PM - 3:05 PM | Living Mindfully ESCOM Club Session**: Andy tested the room monitor and microphone, welcomed his wife to the December 3rd session, and opened with a candid check-in on the family conflict and the monastic teaching of not being "bound" by worldly waves while examining his own busyness in retirement. He read Rumi's *The Guest House*, led a 20-minute somatic body-scan and breath-as-body-conditioner meditation, and closed with reflections on unexpected visitors, *dukkha*, avoiding tit-for-tat reactivity, and South Africa's post-apartheid reconciliation model before troubleshooting Zoom fan noise and packing up for home.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
-- **05:01 PM - 05:14 PM | Societal Reflections, Security Training & Encryption**: Continuing conversation with Andrea (`07:26 AM–07:48 AM` device clock), Andy wrestled with anger over institutional cruelty and financial incentives behind immigration enforcement (referencing *Dark Winds*), recounted past corporate sexual-harassment and security ("honeypot") training, and explained how advances in quantum decryption could threaten banking and Bitcoin security compared to historical Enigma encryption, before checking weather forecasts for Crescent City and Eureka and reviewing political commentary.
-- **05:15 PM - 07:03 PM | Sci-Fi Series, Submarine Thriller & Evening Wind-Down**: Andy and Andrea watched and commented on evening streaming programs (`07:51 AM–09:41 AM` device clock), including a Ridley Scott-style sci-fi series about androids/replicants featuring Michelle Yeoh and a *Game of Thrones* actor, briefly browsing *Interstellar*, *Train to Busan*, *Dawn of the Dead*, and *The Evil Dead* (Bruce Campbell), and getting engrossed in a submarine nuclear-crisis thriller ("Captain Campbell" and an Executive Officer debating Navy Regulation 10-8 over spoofed hostile contacts). They also noted an upcoming 10:00 AM community gathering with Catherine Lou and asked about a background video soundtrack.
-- **07:30 PM - 09:00 PM | Insight Berkeley Group & Quiet Evening**: Andy's calendar listed the **Insight Berkeley Group** Zoom gathering (7:30 PM–9:00 PM); no further wearable audio was recorded after ~7:03 PM PST, observing quiet evening hours.
+
+- **06:12 AM - 06:37 AM (Device) / Early Evening | Smart Plugs, Temperature Sensor & Arrival Lights**: Back home, Andy added smart plugs (including the shrine and Christmas plugs) to the smart home app and placed a networked temperature sensor in the living room/kitchen area to potentially trigger fans or outlets by temperature. He also proposed setting up Wi-Fi-based phone presence detection so the living room light automatically turns on when arriving home after dark.
+- **07:06 AM - 07:29 AM (Device) / Dinner | Meal, Holiday Schedule & Abhayagiri Retreat Reflections**: Over a dinner of turkey, stuffing, and gravy, Andy and his wife reviewed their next three Saturdays (Italian market, his class, and a Christmas potluck) and noted Hal's November 28 birthday and 40th anniversary plans. Andy then shared Abhayagiri retreat stories—opening the dining hall doors with Kevin (Sagapala) to stand behind the monks during blessings, Ajahn Anikko's nature observations, curiosity about Pāli terms (*akāliko*, *ekaggatā*), and his appreciation for the *Salute to the Triple Gem* chant covering *anattā*, impermanence, and *dukkha* across the five aggregates—before briefly commenting on border patrol corruption in *Dark Winds*.
+- **07:32 AM - 09:41 AM (Device) / Late Evening | Security Training, Quantum Encryption & TV/Movie Time**: Andy discussed annual workplace security and sexual harassment training, expressed concern over reports of quantum encryption vulnerabilities threatening banking and Bitcoin, and checked coastal weather around Crescent City and Eureka. The remainder of the evening was spent commenting on sci-fi android/replicant themes (*Blade Runner*, *The Fifth Element*, *Alien*-style off-world concepts), browsing streaming titles (*Interstellar*, *Train to Busan*, *Dawn of the Dead*, *The Evil Dead*), and watching a submarine nuclear standoff thriller and news clips (Hunter Biden, Catherine Liu on the schedule).
+
+---
 
 ## 🗣️ Personal Monologues & Direct Thoughts
-- **Sitting with Wounded Pride & "Dropping the Hot Coal" (`10:40 PM–11:18 PM` prior-day device clock / ~8:02 AM local)**: Beginning his morning coffee-and-meditation sit with heaviness over Julia's banishment, Andy noticed his mind oscillating between logic, pride, and wanting a "tit for tat" retort, reminding himself that holding resentment is holding a hot coal and committing to Right Speech rather than defensive retaliation.
-- **Childhood Roots of Anger & Authentic Apology (`03:37 AM` device clock / ~1:00 PM local)**: Even after Katie and Kiera's reassuring message lightened his heart, Andy noted honestly to himself and Andrea that getting so activated showed he still has inner work around anger rooted back to age four—and resolved to wait until he can offer Julia an apology with zero strings attached.
-- **Busyness vs. Monastic Renunciation (`04:48 AM` device clock / ~2:10 PM local)**: During his ESCOM club check-in, Andy questioned whether constant creative projects and productivity in retirement sometimes mask avoidance of simple presence, reflecting that genuine renunciation means engaging with life without being "bound by human concerns" or making unnecessary waves.
+
+- **Emotional Sobriety & Authentic Apology (`[12:04:20 AM] - [12:10:13 AM]`)**: Andy candidly examined his own pride and self-justification, recognizing that while he has a right to express feelings without harming others, he refuses to offer a hollow apology just to smooth things over—affirming that his sobriety remains solid regardless of family turbulence.
+- **Busyness vs. Renunciation in Retirement (`[04:47:43 AM] - [04:51:08 AM]`)**: Reflecting on his recent retreat, Andy questioned whether he sometimes uses creative projects and busyness to avoid simply being present with himself, framing the Middle Way as engaging with the world without becoming "bound" by it.
+- **Childhood Fear of Anger (`[03:37:21 AM]`)**: Andy noted with surprise how deeply the family conflict unsettled him despite years of inner work, tracing his fear of anger back to age four and recognizing the situation as a mirror showing where healing remains.
+- **Not Burdening Others (`[05:31:26 AM] - [05:34:00 AM]`)**: Andy reflected on the fine line between authentic honesty and "spewing" emotional reactions onto others, aspiring to meet unskillful behavior without putting up defensive "dukes" or escalating into tit-for-tat conflict.
+
+---
 
 ## 🧘 Spiritual and Societal Insights
 
-### 1. Dropping the Hot Coal & the Parable of the Unaccepted Gift
-- **Core Observation**: When we feel unfairly rejected or misjudged by family, we can pause between the immediate sting of hurt and our spoken response, recognizing that adding self-justifying counterattacks only intensifies the burn. As Andy reflected alongside neighbor Patrick and Andrea, we can separate taking responsibility for unintended harm from defending our right to feel.
-- **Systemic / Psychological Context**: Family conflicts often reactivate old childhood conditioning around anger, belonging, and being unheard, tempting us into "tit for tat" exchanges that spread distress across generations. In the Buddha's parable of the unaccepted gift, refusing to pick up hostility leaves the poison with its sender—yet if we spill reactive acid onto others in return, both sides get burned.
-- **Practical Application**: We can wait until our nervous system settles before replying, consult grounded friends, and aim to "clean up our own side of the street" with a sincere, strings-free apology for any harm caused while letting go of controlling how the other person receives it.
+- **Welcoming the Unexpected Visitor**: When difficult news or old family wounds enter our senses, our first reflex is often to tighten up, defend, or push the feeling away. Drawing on Rumi's *The Guest House*, we can notice how meeting anger, grief, or self-pity with gentle curiosity—rather than treating them as spiritual failures—allows the contraction to soften and reveal what needs our care.
+- **Acute Emotions vs. Underlying Moods (*Dukkha*)**: There is a helpful distinction between an immediate, intense emotion and the quieter, chronic underbelly of a mood. When we recognize both as passing conditions rather than permanent truths, we can pause before reacting, much like noticing *Māra* at the door and simply saying, *"I see you."*
+- **The Unaccepted Gift & Not Escalating Harm**: In the Buddha's teaching on the unaccepted gift, holding onto resentment is like gripping a hot coal—we are the ones who get burned. At the same time, if we spill that acid onto someone else, both parties hurt. Practicing right speech means stepping back until our emotions settle so we neither abandon our own integrity nor add fuel to another's fire.
+- **Somatic Grounding as an Anchor**: When the mind is spinning with stories, returning attention to gravity, the support of a chair, and the natural rhythm of breathing offers a direct physical anchor. As the body settles, the breath settles, and we regain the space to respond with steadiness rather than reflex.
 
-### 2. Welcoming Unexpected Visitors in the Guest House
-- **Core Observation**: Using Rumi's *"The Guest House"* as the anchor for the Living Mindfully session, we can meet grief, irritation, physical itches, and anxiety not as signs of spiritual failure, but as passing guests arriving with something to teach us.
-- **Systemic / Psychological Context**: In meditation and daily life, acute emotions flare intensely while chronic moods linger like an undercurrent of *dukkha-dukkha* (everyday existential stress). Trying to suppress thinking or push away unpleasant feelings adds extra strain, whereas somatic grounding—noticing gravity, relaxing from crown to toes, and letting breath act as the *kāyasaṅkhāra* (body conditioner)—creates room for experience to move naturally.
-- **Practical Application**: When an unexpected visitor knocks—whether physical discomfort on the cushion or a painful text message—we can notice the body breathing, greet the feeling with gentle curiosity, and remind ourselves that *"whatever is working you is your teacher."*
-
-### 3. Renunciation, Busyness, and the Middle Way in Retirement
-- **Core Observation**: Stepping away from full-time work does not automatically dissolve the mind's habit of keeping busy; we can notice when creative projects or helpfulness turn into subtle armor against sitting quietly with ourselves.
-- **Systemic / Psychological Context**: Classic monastic renunciation points not to cold withdrawal from loved ones, but to an inner non-binding freedom—moving through community, family, and service without clinging to outcomes or stirring unnecessary waves.
-- **Practical Application**: We can honor both engagement and stillness by asking honestly whether an action comes from grounded service or restless avoidance, letting the Middle Way guide how much we take on.
+---
 
 ## 💬 Quoted Expressions & Catchy Phrases
 
-### Attributed Quotes
-- **[11:18 PM prior-day device clock / ~8:40 AM local] Andy McGuire** *(solo morning meditation reflection)*: *"So I got the hot coal in my hand and from past experience with recovery and everything is it, I need to drop that."*
-- **[11:30 PM prior-day device clock / ~8:52 AM local] Andy McGuire** *(to neighbor Patrick, expanding on the Buddha's parable of the unaccepted gift)*: *"Well, what if I spilled the acid on somebody else? It burns me as well, but I've also burned them. So I have to deal with both."*
-- **[12:07 AM device clock / ~9:29 AM local] Andy McGuire** *(to Andrea, explaining why he is pausing before texting Julia)*: *"Because I don't want to respond to her in a way that I am not authentic with myself. I have to mean it. I want to mean it when I say I apologize with no strings attached."*
-- **[12:59 AM device clock / ~10:21 AM local] Andy McGuire** *(to Andrea, naming persistent sadness and anxiety)*: *"Māra, I know you. I see you."*
-- **[04:45 AM device clock / ~2:07 PM local] Andy McGuire** *(during ESCOM Living Mindfully check-in with Andrea)*: *"Mindfulness is not about trying to eliminate thinking. Thinking will stop when it's not necessary, naturally."*
-- **[05:30 AM device clock / ~2:52 PM local] Andy McGuire** *(reflecting with Andrea after reading Rumi's "The Guest House")*: *"Whatever's working you is your teacher."*
-- **[05:33 AM device clock / ~2:55 PM local] Andy McGuire** *(reflecting with Andrea on restraint in daily life)*: *"People can be unskillful and I don't necessarily have to put up a strong defensive barrier to things. I can let them be without compounding them."*
+- **`[12:07:16 AM]` — Andy** *(discussing why he is waiting before responding to Julia)*:
+  > "Because I don't want to respond to her in a way that I am not authentic with myself. I have to mean it. I want to mean it when I say I apologize with no strings attached."
+- **`[12:10:13 AM]` — Andy** *(affirming his recovery stability amid family conflict)*:
+  > "I'm not going to drink over this. I've got a certain amount of solidity with my program and all that."
+- **`[12:59:10 AM]` — Andy** *(on recognizing anxiety and sadness)*:
+  > "That's what I'm saying. Marah, I know you. I see you."
+- **`[04:45:34 AM]` — Andy** *(during ESCOM check-in on meditation and thought)*:
+  > "Mindfulness is not about trying to eliminate thinking. Thinking will stop when it's not necessary, naturally."
+- **`[04:50:27 AM]` — Andy** *(reflecting on the Middle Way and engagement)*:
+  > "Your presence is one where you're not bound by human concerns and you're acting in ways that doesn't make any kind of waves."
+- **`[05:30:41 AM]` — Andy** *(summarizing his takeaway from Rumi and the day's conflict)*:
+  > "Whatever's working you is your teacher."
+- **`[11:30:14 PM]` — Andy** *(adapting the Buddha's unaccepted-gift parable)*:
+  > "What if I spilled the acid on somebody else? It burns me as well, but I've also burned them. So I have to deal with both."
+- **`[11:34:28 PM]` — Andy** *(on letting go of the urge to defend himself)*:
+  > "I was able to get that apology out and clear my plate and now I can go on about my day. I don't have any attachments to the outcome."
 
-### Catchy Phrases & Reflections
-- *"Not letting the rats in."* — Andy's phrase for guarding inner steadiness when returning home from a silent retreat to household friction (`[12:11 AM]` device clock).
-- *"Surfing the waves."* — Metaphor from Andy's teaching chart for navigating acute emotions atop chronic background moods (`[12:58 AM]` device clock).
-- *"Speak from you and not for others."* — Relational therapy principle Andy and Andrea highlighted for de-escalating conflict (`[05:34 AM]` device clock).
-- *"Kiera is more of a bodhisattva than we realize."* — Andy's affectionate recognition of Kiera's quiet moral courage in supporting family healing (`[03:33 AM]` device clock).
-
-### Notable Names & Terms
-- **Living Mindfully ESCOM Club** — College of Marin senior/community mindfulness group Andy facilitates in Elizabeth Deedy Hall Rm 111 and on Zoom.
-- **Mawlānā Jalāl ad-Dīn Rūmī (*"The Guest House"*)** — 13th-century Persian Sufi poet whose poem anchored the December 3 club reading and meditation.
-- **Salutation to the Triple Gem (*Tiratanavandanā*)** — Abhayagiri chant Andy praised for walking through all five aggregates (*khandha*) with *anicca*, *dukkha*, and *anattā*.
+---
 
 ## 📚 Stories & Case Examples Shared
-- **Patrick's Thanksgiving Encounter with His Estranged Niece**: While talking outside about family resentment (`11:28 PM` device clock), neighbor Patrick shared that a niece who had declared she wanted nothing to do with him attended Thanksgiving and gave him a hug; rather than pressing the issue or justifying himself, Patrick stayed peaceful and refrained from engaging in conflict all day—offering Andy a real-world model of restraint.
-- **The Buddha's Parable of the Unaccepted Gift ("Spilling the Acid")**: Andy recounted to Patrick (`11:29 PM` device clock) the classical story in which critics sent a woman to falsely accuse the Buddha, and the Buddha asked who owns a brought gift of flowers or wine if the host declines it—extending the metaphor to anger as acid that burns both the holder and anyone it is spilled upon.
-- **Opening the Dining Hall Door at Abhayagiri**: Over dinner (`07:17 AM` device clock), Andy told Andrea how he regularly held the dining hall door open for retreatants, leading Kevin (the Sagapala driver) to invite him to stand behind Ajahn Pasanno and the monks while they chanted the morning blessing—a moment Andy described as deeply sweet.
-- **South Africa's Truth & Reconciliation Commission**: During the ESCOM club discussion (`05:35 AM` device clock), Andy compared post-WWII trials with post-apartheid South Africa's Truth and Reconciliation meetings, illustrating how allowing harmed people to be directly heard—without retaliatory execution or escalation—can foster healing.
+
+- **Patrick's Thanksgiving Boundary (`[12:05:39 AM]`)**: Neighbor Patrick shared that a niece who told him a year earlier she wanted nothing to do with him gave him a hug at Thanksgiving; Patrick chose not to engage or rehash the past for the rest of the day, illustrating quiet restraint.
+- **The Buddha's Parable of the Unaccepted Gift (`[11:28:32 PM] - [11:30:14 PM]`)**: Andy recounted the story of detractors challenging the Buddha and the Buddha asking who owns a gift (flowers or chocolate) if the host declines it—extending the metaphor to "spilling acid" when one reacts harshly.
+- **Abhayagiri Dining Hall Door & Monastic Blessings (`[07:17:05 AM] - [07:18:34 AM]`)**: Andy recalled opening the dining hall door for retreatants and being invited by Kevin (Sagapala) to hold the exit door, which placed him directly behind the monks during their blessing chant.
+- **South Africa's Truth & Reconciliation (`[05:35:46 AM] - [05:37:03 AM]`)**: During the ESCOM reflection, Andy cited post-apartheid reconciliation hearings—contrasting them with post-WWII trials—as an example of how being heard without immediate retaliation can foster healing.
+
+---
 
 ## 🧠 Physical & Mental Challenges
 
 | Category | Description |
-| :--- | :--- |
-| **Emotional / Relational** | Woke with a heavy heart, sadness, wounded pride, and anger after being disinvited from his grandson's wrestling match by Julia, alongside ongoing worry for daughter Ryan in sober living in American Canyon (`[10:40 PM–01:11 AM]` device clock). |
-| **Physical / Sensory** | Noted lingering appetite suppression earlier in the day from emotional stress (`[03:37 AM]` device clock), bodily itching as relaxation set in during the afternoon meditation (`[05:26 AM]` device clock), and Andrea's Zoom earbud disturbance from laptop fan noise (`[05:40 AM]` device clock). |
-| **Cognitive / Technical** | Navigated Gemini API usage spikes, Google Home/Matter discovery gaps for Wiz A19 bedroom occupancy automation, low ESCOM club turnout, and evening tiredness (`[08:56 AM]` device clock). |
+| --- | --- |
+| **Emotional & Relational** | Heavy sadness, hurt, pride, and resurfaced childhood fear around anger (tracing back to age four) triggered by being excluded from grandson Arlo's wrestling match and ongoing family estrangement with Julia and Duncan. |
+| **Worry & Caregiving** | Concern for daughter Ryan's stability in sober living in American Canyon ("floundering") and longing to maintain connection with grandchildren caught in family tension. |
+| **Physical & Somatic** | Physical sensation of sadness felt "in my eyes," appetite loss/delayed digestion when emotionally upset, physical itching at the start of meditation as the body began relaxing, and ongoing motivation challenges around solitary home workouts (planning to join a gym in January). |
+| **Financial & Healthcare Anxiety** | Weighing early retirement constraints, including the ~45% Social Security reduction at age 62, $1,000/month Kaiser premiums without employment, and Medi-Cal/Medicare timing at age 65. |
+| **Technical & Environmental** | 6:40 AM 7.2 ft flood watch requiring mitigation tracking updates; Zoom fan-noise interference in his wife's earbuds during meditation; Wiz A19 bulbs lacking Matter/Tap links in Google Home. |
+
+---
 
 ## 📻 Miscellaneous Media & References Encountered
 
-### Film, Video & TV Shows
-- **Sci-Fi Android / Replicant Series (`[07:51 AM - 08:36 AM]` device clock)**: Watched with Andrea a Ridley Scott-style off-world sci-fi series featuring Michelle Yeoh searching for her android husband ("M.A.O.L.") and a *Game of Thrones* actor ("Burke"), comparing its themes to *Blade Runner* replicants and *The Fifth Element*.
-- **Streaming Browsing (*Interstellar*, Horror & Heist Titles, `[08:57 AM - 09:03 AM]` device clock)**: Briefly discussed *Interstellar*, an unreleased heist film, *Train to Busan*, *Dawn of the Dead*, and *The Evil Dead* (Bruce Campbell) while browsing streaming menus.
-- **Submarine Nuclear-Crisis Thriller Series (`[09:03 AM - 09:41 AM]` device clock)**: Watched an episode featuring a U.S. ballistic missile submarine commander ("Captain Campbell") and Executive Officer confronting spoofed hostile sonar contacts and invoking U.S. Navy Regulation 10-8 over a nuclear launch key.
-- ***Dark Winds* & *Get Smart* (`[07:28 AM]`, `[07:32 AM]` device clock)**: Referenced *Dark Winds* when discussing border corruption and human trafficking, and joked about *Get Smart*'s automated hallway doors slamming when testing smart-home lights.
-
-### Music & Audio
-- **Background Video Song Queries (`[09:41 AM]` device clock)**: Andy asked his voice assistant three times to identify a song playing behind an evening video clip; no standalone music tracks were cataloged.
-
-### News & Current Events
-- **Larkspur Plaza Flooding & Local Mitigation (`[11:36 PM]` device clock & Morning Correspondence)**: Andy photographed local flood conditions, updated his flood app's mitigation toggle after neighborhood drainage improvements, and emailed 3 recipients a Flood Alert following the morning `6.48 ft` Larkspur Plaza flood notice.
-- **Crescent City / Eureka Storm Radar & Political Commentary (`[07:47 AM - 07:51 AM]`, `[09:41 AM]` device clock)**: Checked storm radar toward Crescent City and Eureka, encountered video commentary mentioning Thomas Massie and Hunter Biden, and discussed quantum decryption risks to banking and Bitcoin alongside historical Enigma encryption.
+- **Literature & Poetry**: Mawlānā Jalāl al-Dīn Rūmī's *The Guest House* (read aloud and reflected upon at the ESCOM Living Mindfully Club meeting).
+- **Film & TV Shows**: *Dark Winds* (discussed season plotline on border patrol corruption/trafficking); *Blade Runner* (replicants/androids); *The Fifth Element*; *Interstellar* ("great movie"); *Train to Busan*; *Dawn of the Dead*; *The Evil Dead* (Bruce Campbell); an untitled sci-fi series/film featuring Michelle Yeoh's character looking for her android husband and a *Game of Thrones* actor; a submarine nuclear-standoff thriller; and a passing reference to *Get Smart* (automated hallway doors).
+- **News & Current Events**: Reports on quantum encryption vulnerabilities affecting banking and Bitcoin; Hunter Biden offering to testify before congressional committees; coastal storm/weather forecasts around Crescent City and Eureka; and political commentary on future reckonings for major U.S. parties.
 
 *Report automatically generated on 2026-12-04 02:21:09*

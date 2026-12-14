@@ -1,45 +1,137 @@
 ---
 tags:
 - abhayagiri-retreat
+- adele
+- alex
+- amy-coney-barrett
+- andrea-mcguire
+- andy-mcguire
+- antigravity
+- aoc
 - aoc-brianna-joy-gray
+- ash
 - baby-gago
+- bassett
 - bee-nlm-report
 - bee-reports
+- bernie-sanders
+- blade-runner-black-lotus
+- blood-pressure
 - blood-pressure-monitoring
+- brett-kavanaugh
 - brian-colbert
+- brianna
+- brianna-joy-gray
+- chiropractic
 - chiropractic-care
+- chiropractic-research
+- chris
+- civic
 - daily-notes
 - daily-operations
+- delta-senior-advantage-plus
+- dhamma
+- docker-compose
+- donald-trump
+- duncan
+- e-verify
+- elena-kagan
+- elizabeth
+- family-dynamics
 - family-sobriety
 - fifth-precept
+- five-precepts
 - flood-watch
 - galaxy-watch-7
+- gemma-3
 - gemma-4-12b
+- golden-rule
 - google-health
+- google-photos
+- google-takeout
 - google-takeout-photos
+- google-voice
 - grandfatherhood
+- hakeem-jeffries
+- health-records
+- hydrogen-bandwidth
+- identity-and-entitlement
+- identity-reflections
+- insight-timer
+- iproven
+- iproven-bpm-2244sbt
 - iproven-medm
+- jake
+- jimmy-kimmel
+- john
+- julia
+- june
 - kaiser-medicare
 - kaiser-navigation
+- kaiser-permanente
+- katie
+- katie-halper
+- kevin
+- kobe-prentiss
 - krishnalaya
 - krisp-daily-summary
+- kubernetes
+- lane
 - letting-go-of-control
+- local-ai
 - local-ai-fallback
+- local-llm
 - logging
+- marin-community-foundation
+- marin-county
 - marin-ice-ordinance
+- master-cleanse
+- media-engagement
+- medicare
+- meditation
 - meditation-posture
+- meditation-retreat
+- medm-health
+- mike-munson
 - mission-dharma
+- neck-pain
 - obsidian
+- olive
 - ollama
+- ollama-fallback-workflow
+- omron
 - open-webui
+- patty
+- paypal
+- personal-reflection
+- photo
+- political
+- posture
 - relational-mindfulness
+- renpho
 - renpho-scale
+- ro-khanna
+- roger
+- ryan
 - samadhi
+- samsung-health
+- samsung-health-monitor
+- samsung-s24
+- sciatica
 - sobriety-lineage
 - somatic-awareness
+- somatic-resilience
+- sparky-shield
 - spirit-walk
+- stephen
+- stephen-curry
+- stephen-miller
+- supreme-court-shadow-docket
 - tide-monitoring
+- v-shaped-cushion
+- vault-organization
 - vicki-garfalo
+- wispr-flow
 - workflow
 - workflow-logging
 ---
@@ -69,27 +161,28 @@ tags:
 ## 📌 Executive & Core Topics Overview
 
 ### Core Topics
-- Local AI fallback workflows with Ollama, Open WebUI, and Gemma 4 12B when Gemini Hydrogen quota runs out
-- Somatic meditation posture, neck and sciatica tension, core strength, and settling into samadhi
-- Kaiser Medicare Advantage benefits, Marin Family Chiropractic (Vicki Garfalo), and blood pressure monitoring
-- Health device integration across iProven BPM-2244SBT, MedM Health, Renpho scale, Galaxy Watch 7, Samsung Health, and Google Health
-- Google Takeout photo organization (Abhayagiri Thanksgiving 2026 retreat, Yosemite 2011, Kiera & Gago, Andrea & Andy)
-- Relational mindfulness, family sobriety ripple effects, sensitivity, and letting go of control
-- Progressive political discourse (AOC vs. Brianna Joy Gray) and Marin County ICE-free ordinance
+- **Local AI & Ollama Fallback Workflow**: Configuring Ollama, Open WebUI, Docker Compose, and Gemma models (Gemma 3 / Gemma 4 12B) as a resilient local fallback when Hydrogen bandwidth runs out, while prioritizing the primary Antigravity pipeline for daily notes and heavy vault tasks.
+- **Health Records, Blood Pressure & Chiropractic Research**: Consolidating Kaiser Permanente documents (EOC, Summary of Benefits, Delta Senior Advantage Plus 2027), researching AMA-validated blood pressure monitors (iProven BPM-2244SBT, MedM Health, Omron 5/7/10 series), syncing Renpho scale data with Samsung Health and Google Health, emailing the doctor regarding elevated blood pressure readings (138/80–150/89), and exploring Marin Family Chiropractic (Vicki Garfalo) and ASH supplemental coverage for ongoing neck pain and sciatica.
+- **Meditation, Posture & Somatic Resilience**: Returning from a meditation retreat and working through neck pain, right-hand tingling, sciatica, and left-leaning posture on a V-shaped cushion; reflecting on breath as a body conditioner, *samādhi*, and staying present with physical discomfort rather than running away.
+- **Photo & Vault Organization**: Sorting Google Takeout photos by year and geolocation (retreat photos from November 21–29, 2026, Kira McGuire Gago, Andrea and Andy, flooding photos) and organizing Adele mentoring/friendship notes and CRISP reports in Obsidian.
+- **Family Dynamics, Sobriety Lineage & Identity Reflections**: Conversing with Andrea about generational shifts in entitlement, neurodivergence diagnoses, sensitivity, and naming (a Christmas card text from niece June/Lucille), alongside reflections on how family tragedies and Andy's sobriety rippled through the wider family (Roger, Katie, Chris, Patty, Alex, Jake, Brianna, Duncan, Julia).
+- **Civic, Political & Media Engagement**: Listening to and discussing Brianna Joy Gray's critique of AOC on Katie Halper's show, Marin County's draft ICE ordinance (Brian Colbert, Marin Community Foundation), Supreme Court emergency/shadow docket commentary, Golden State Warriors basketball (Curry and Bassett), and watching *Blade Runner: Black Lotus* Season 1.
 
 ### Entities & Terms
-- Andy McGuire, Andrea Axtell, Vicki Garfalo, Mike Munson, Elizabeth, June, Lucille, Duncan, Julia, Katie, Kiera, Gago, Ryan, Chris, Patty, Roger, Alex, Jake, Brianna, Kevin, Chalida Lee, Brian Colbert, Howie Cohn
-- Ollama, Open WebUI, Gemma 4 12B, Kaiser Medicare Advantage, ASH (American Specialty Health), iProven BPM-2244SBT, MedM Health, Renpho, Galaxy Watch 7, Samsung Health Monitor, Google Health, KTOP, Spirit Walk, Krishnalaya, Mission Dharma, Marin Community Foundation, Fifth Precept, Samadhi
+- **People**: Andy McGuire, Andrea McGuire, Adele, Vicki Garfalo (Marin Family Chiropractic), Olive, Elizabeth, Mike Munson (KTOP), Ryan, Stephen, Lane, Julia, Duncan, Katie, Chris, Patty, Roger, Alex, Jake, Brianna, June (Lucille), John, Kevin, Brian Colbert, Brianna Joy Gray, Katie Halper, AOC (Alexandria Ocasio-Cortez), Bernie Sanders, Hakeem Jeffries, Ro Khanna, Donald Trump, Stephen Miller, Jimmy Kimmel, Brett Kavanaugh, Amy Coney Barrett, Elena Kagan, Stephen Curry, Bassett, Kobe Prentiss.
+- **Tools, Devices & Platforms**: Ollama, Open WebUI, Docker Compose, Kubernetes, Gemma 3, Gemma 4 12B, Antigravity, Obsidian, Wispr Flow, Google Takeout, Google Photos, Google Health, Samsung Health, Samsung Health Monitor, Galaxy Watch 7, Samsung S24, iProven BPM-2244SBT, MedM Health, Omron (5/7/10 series), Renpho scale, Insight Timer, Sparky Shield, Google Voice, PayPal, E-Verify.
+- **Concepts & Institutions**: Kaiser Permanente, Delta Senior Advantage Plus, ASH (American Specialty Health), Medicare, Spirit Walk (*Krishna Laya Cost Calculator*), Marin Community Foundation, *samādhi*, Dhamma, Five Precepts, Golden Rule, *Blade Runner: Black Lotus* (Tyrell Corporation, Nexus, Cora), Master Cleanse (lemon cayenne juice fast).
 
 ### Key Actions
-- Configured Open WebUI system prompts, context window, and Ollama Gemma 4 12B as a local fallback workflow
-- Consolidated Kaiser EOC and Summary of Benefits documents and emailed primary care physician regarding 138/80–150/89 blood pressure readings and chiropractic referrals
-- Linked iProven blood pressure cuff (via MedM Health) and Renpho scale into Samsung Health and Google Health
-- Sorted and verified Google Takeout photos and 139 Chalida Lee Abhayagiri Thanksgiving 2026 retreat photos
-- Answered Kevin's inquiry regarding Spirit Walk / Krishnalaya room ($120/night), kitchen ($33), and food ($25) costs
+- Requested vault documentation on using Ollama/Open WebUI when Hydrogen bandwidth is depleted and cleaned up redundant local LLM models.
+- Consolidated Kaiser Permanente EOC, Summary of Benefits, and iProven/MedM/Renpho health exports into health records folders and emailed Kaiser physician regarding blood pressure readings (138/80–150/89).
+- Researched Marin Family Chiropractic rates ($260 initial / $90 follow-up) and AMA-validated Omron blood pressure cuffs.
+- Organized Google Takeout photos into year/location folders (November 2026 retreat, Gago, flooding, Andrea & Andy) and pulled Adele meeting notes into a dedicated mentoring folder.
+- Calculated Spirit Walk lodging and food estimates ($120/night room, $33 shared kitchen, ~$25–$35 food) via the *Krishna Laya Cost Calculator* and replied to Kevin.
+- Practiced evening meditation (~30 minutes, logged in Insight Timer), set up Google Voice ("sugar daddy" test call with Andrea), followed up on a PayPal clothing order (2XL exchange), and attempted to lock SSN via E-Verify.
 
 ### Keywords
-ollama, open-webui, gemma-4-12b, local-ai-fallback, meditation-posture, somatic-awareness, samadhi, fifth-precept, kaiser-medicare, chiropractic-care, vicki-garfalo, blood-pressure-monitoring, iproven-medm, renpho-scale, galaxy-watch-7, google-health, google-takeout-photos, abhayagiri-retreat, baby-gago, family-sobriety, relational-mindfulness, letting-go-of-control, spirit-walk, krishnalaya, marin-ice-ordinance, brian-colbert, aoc-brianna-joy-gray, mission-dharma
+ollama, open-webui, hydrogen-bandwidth, kaiser-permanente, blood-pressure, iproven, omron, renpho, samsung-health, google-health, chiropractic, neck-pain, sciatica, meditation-retreat, samadhi, v-shaped-cushion, google-takeout, spirit-walk, sobriety-lineage, family-dynamics, identity-and-entitlement, brianna-joy-gray, aoc, marin-ice-ordinance, supreme-court-shadow-docket, blade-runner-black-lotus, insight-timer, e-verify
 
 ---
 
@@ -210,126 +303,109 @@ ollama, open-webui, gemma-4-12b, local-ai-fallback, meditation-posture, somatic-
 ## 💡 Key Points, Subjects and Themes
 
 ### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **9:09 AM - 10:20 AM | Local AI Fallback & Journal Indexing**: Configured Ollama (`gemma4:12b`) and Open WebUI as an offline/quota-exhaustion backup for Antigravity, updated Docker Compose, and verified the Personal Voice Journal Master Subject Index.
-- **10:20 AM - 11:30 AM | Somatic Meditation & Andrea SDRT Notes**: Sat on the V-shaped cushion working gently with neck pain and left-leaning posture, reflected on breath as body conditioner and samadhi, and consolidated Andrea & Andy SDRT Krisp reports.
-- **11:30 AM - 12:00 PM | Neighborly Walk, Political Critique & Family Sobriety**: Walked with Andrea, chatted with a brisk-walking neighbor, discussed Oakland friend Mike Munson's move to Colombia, weighed Brianna Joy Gray's critique of AOC, and reflected with Andrea on family sobriety, June's Christmas card text, and letting go of control.
+- **Local AI & Ollama Backup Setup**: Configured Open WebUI, Docker Compose, and Gemma models as an offline/low-bandwidth fallback for Hydrogen.
+- **Meditation Posture & Somatic Work**: Reflected on post-retreat meditation, neck pain, sciatica, left-leaning posture on the V-shaped cushion, and core strength.
+- **Kaiser Benefits, Blood Pressure & Chiropractic Research**: Consolidated Kaiser EOC/benefits PDFs, synced iProven/MedM/Renpho health apps, emailed doctor on elevated BP, and researched Vicki Garfalo's chiropractic rates.
+- **Neighborhood Walk, Photo Sorting & Family Reflections**: Organized Google Takeout photos, chatted with neighbors on a cold walk, and discussed family sobriety, entitlement, and June/Lucille's Christmas card text with Andrea.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **12:05 PM - 1:15 PM | Kaiser Benefits, Blood Pressure & Chiropractic Research**: Audited Kaiser Medicare Advantage EOC and Summary of Benefits documents, emailed the doctor about 138/80–150/89 blood pressure readings prior to weight-loss medication, and researched Marin Family Chiropractic (Vicki Garfalo) and ASH coverage.
-- **1:47 PM - 3:18 PM | Health Device Integration (iProven, MedM, Renpho, Galaxy Watch 7)**: Connected the iProven BPM-2244SBT blood pressure cuff via MedM Health and the Renpho smart scale to Samsung Health Monitor and Google Health, reviewing historical weight logs down to 217 lb.
-- **3:21 PM - 4:52 PM | Google Takeout Photo Sorting & Living Room Audio**: Organized 1,146 photos by location and year (retreats, Baby Gago, flooding, Andrea & Andy), troubleshot the living room Sparky Shield amplifier input switch, and reviewed Marin County ICE ordinance updates.
+- **Spirit Walk Cost Planning**: Checked the *Krishna Laya Cost Calculator* spreadsheet and sent lodging/food cost estimates to Kevin.
+- **Political Commentary & Civic News**: Discussed Brianna Joy Gray's critique of AOC, Democratic Party co-optation, DHS/ICE private prison purchases, and Marin County's draft ICE ordinance.
+- **Health Tracking & Living Room AV Troubleshooting**: Logged resting mid-morning BP context, reviewed Renpho 2022 weight history (217 lbs), and adjusted Sparky Shield/receiver ARC settings.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
-- **5:34 PM - 5:37 PM | Spirit Walk / Krishnalaya Cost Inquiry**: Checked Google Drive for past Spirit Walk spreadsheets and replied to Kevin with last year's Krishnalaya room (~$120/night), shared kitchen ($33), and food (~$25) estimates.
-- **7:10 PM - 10:04 PM | Mission Dharma, Yosemite & Abhayagiri Photos**: Attended Howie Cohn's Mission Dharma group (7:30 PM), moved 50 Yosemite 2011 photos, and extracted and byte-verified 139 photos from Chalida Lee for the Abhayagiri Thanksgiving 2026 Retreat.
+- **Supreme Court, Sports & *Blade Runner: Black Lotus***: Watched Supreme Court shadow-docket testimony, Warriors basketball highlights (Curry/Bassett), and *Blade Runner: Black Lotus* Season 1 finale with Andrea.
+- **Evening Meditation & Presence with Pain**: Sat nearly 30 minutes despite intense neck pain and right-hand tingling, choosing presence over avoidance and logging reflections in Insight Timer.
+- **Late-Night Admin, Google Voice & AMA Cuffs**: Followed up on a PayPal 2XL shirt order, tested a new Google Voice number playfully with Andrea, compared AMA-validated Omron cuffs, and tested E-Verify SSN lock.
 
 ---
 
 ## 👥 Group Gatherings & Multi-Participant Key Points
-
-#### Morning & Midday Conversations with Andrea (Approx. 9:55 AM – 1:30 PM)
-* **Meeting Synopsis**: Warm domestic exchange over morning lattes, a brisk neighborhood walk, shared reflections on old friends, progressive politics, family relationships, and mutual growth in recovery.
-* **Key Points by Participant**:
-  * **Andy**: Shared lighthearted banter over making a latte after cooking fish, recounted his morning meditation posture and neck pain, discussed Mike Munson's retirement from KTOP/Oakland and move to Colombia, examined Brianna Joy Gray's critique of AOC and Democratic establishment co-optation, and reflected on how sobriety rippled through the extended family after years of hidden addiction.
-  * **Andrea**: Shared the text from her niece June regarding addressing their Christmas card "June and Lou" instead of "Lucille," engaged with Andy on generational sensitivity and identity, noted how having more than one sober person in the family created a kind of "morphic resonance," and joined Andy in greeting a brisk-walking neighbor during their walk.
-
-#### Neighborhood Walk Encounter (Approx. 10:50 AM – 10:56 AM)
-* **Meeting Synopsis**: Cheerful sidewalk check-in with a fast-walking neighbor ("motoring!") during Andy and Andrea's morning walk.
-* **Key Points by Participant**:
-  * **Andy & Andrea**: Teased the neighbor about her brisk pace ("Got new shoes?"), joked about Christmas cards and the 1960s song *"In the Year 2525"*, and wished her well as she headed uphill.
+- **Morning Walk & Neighborhood Banter with Andrea**: Andy and Andrea walked in the cold morning air, greeting a fast-moving neighbor ("motoring" in new shoes / scooter), joking about *"In the Year 2525"*, spotting baby ducks and crows near Patrick's balcony, and noting the closed post office.
+- **Family & Sobriety Conversation with Andrea**: Andy and Andrea reflected at length on generational differences in identity and entitlement (discussing Duncan, Julia, and niece June/Lucille's text about her name), neurodivergence labels versus communal connection, and how Andy's sobriety—alongside family losses (Chris and Patty)—helped catalyze sobriety across the extended family (Roger, Katie, Brianna, Alex, Jake).
+- **Evening Media Viewing & Domestic Rhythm with Andrea**: Andy and Andrea watched Supreme Court testimony, NBA highlights, and *Blade Runner: Black Lotus* together, discussed warm vs. cool room lighting (salt lamp vs. filtered lamps), and later shared playful banter testing Andy's new Google Voice number.
 
 ---
 
 ## 📋 Detailed Subject Matter
 
 ### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **9:09 AM - 10:20 AM | Local AI Fallback Configuration (Ollama & Open WebUI)**: Reviewed how to keep essential workflows running when Gemini Hydrogen quota runs out for multi-day windows. Updated Open WebUI via command line/Docker Compose, confirmed `gemma4:12b` as the active local model, adjusted context length sliders toward 16,384 tokens, reviewed system prompt overrides and knowledge-base performance (noting the full Flashrebob Obsidian vault previously bogged down Open WebUI), and verified the existence of `Personal Voice Journal Master Subject Index.md`.
-- **10:20 AM - 11:00 AM | Meditation Posture, Somatic Awareness & Andrea SDRT Consolidation**: Reflected on sitting on the V-shaped meditation cushion while working with neck discomfort, left-leaning posture asymmetry, and historical sciatica pressure. Considered core-strengthening and neck/back/hip exercises to support upright sitting without straining the sit bones, and noted using the breath as a "body conditioner" while recognizing that deeper *samadhi* settles in naturally when the body-mind quiets. Also consolidated Krisp reports and direct meeting notes for "Andrea & Andy SDRT," noting how that relationship evolved from mentoring into friendship.
-- **11:00 AM - 11:30 AM | Neighborhood Walk, Oakland Reflections & Fifth Precept Dialogue**: Walked outdoors in cool air with Andrea, observing crows near Patrick's balcony and baby ducks. Discussed Andrea's longtime Oakland friend Elizabeth and Andy's former KTOP hire and successor Mike Munson, who retired from the City of Oakland and moved to Colombia—noting how he realized he had not heard gunshots there and how deeply urban trauma affects nervous systems. Also drafted a thoughtful reply to an online Dharma discussion about whether intoxicants/marijuana aid enlightenment, affirming the Fifth Precept and observing that mind-altering states are "just another mind moment" while practicing as an atheist following the Dharma and Golden Rule.
-- **11:30 AM - 12:00 PM | Political Discourse (AOC & Brianna Joy Gray) and Family Relational Reflections**: Listened to and analyzed Brianna Joy Gray's critique of Alexandria Ocasio-Cortez on *Katie Halper's* show—weighing Gray's concerns about establishment co-optation, "Force the Vote," and Iron Dome votes against AOC's pragmatic coalition-building. Later, discussed June's text correcting "Lou" to "Lucille" on a Christmas card, exploring generational attitudes toward naming, identity, and neurodivergent labels alongside Andy's own history going by his middle name (rather than Ronald). Andy and Andrea reflected together on sensitivity ("three fingers pointing back at me"), letting go of control, and how Andy's sobriety—alongside family losses (Chris and Patty) and Roger's quiet sobriety—helped catalyze a wider reckoning with recovery across the family.
+- **07:00 AM - 09:30 AM | Kaiser Benefits, Blood Pressure & Health Data Consolidation**: Andy reviewed Kaiser Permanente health records, downloaded the Evidence of Coverage (EOC), Summary of Benefits, and Delta Senior Advantage Plus (2027) documents, and organized them alongside iProven BPM-2244SBT and MedM Health exports. He noted elevated blood pressure readings (138/80 to 150/89) that paused his non-GLP weight-loss medication eligibility and emailed his doctor for guidance. He also researched chiropractic coverage (Medicare, ASH plans, prior authorization) and Marin Family Chiropractic (Vicki Garfalo, $260 initial / $90 follow-up) due to ongoing neck pain, and worked on syncing his Renpho scale, Galaxy Watch 7, Samsung Health, and Google Health.
+- **09:16 AM - 10:20 AM | Local AI Pipeline, Ollama & Open WebUI Fallback**: Via Wispr Flow and voice notes, Andy worked through setting up a local fallback workflow for periods when Hydrogen bandwidth runs out (which previously caused three-day waits). He asked which tasks can wait (such as daily notes) versus what needs immediate local access, updated Open WebUI via PowerShell/Docker Compose, evaluated Gemma 4 12B, adjusted context sliders (16384), cleaned up redundant Ollama models, and checked on his Personal Voice Journal index and Adele mentoring notes.
+- **10:00 AM - 10:45 AM | Morning Latte, Photo Sorting & Friend Catch-ups**: While making a latte and joking with Andrea ("fish latte"), Andy sorted Google Takeout photos into year-and-location folders—grouping November 21–29, 2026 retreat photos, Kira McGuire Gago photos, flooding photos, and Andrea & Andy photos while excluding quote/illustration images. In conversation, he mentioned Elizabeth (a 50-year Oakland resident) and his former KTOP colleague and successor Mike Munson, who retired from Oakland and moved to Colombia, noting how unfamiliar it felt not to hear urban gunshots anymore.
+- **10:45 AM - 11:30 AM | Cold Morning Walk, Neighbor Encounters & Weight History**: Walking in chilly weather (noting the house felt cold even at 64–70°F and wanting a mask for cold air), Andy and Andrea greeted a neighbor cruising along, joked about a 1960s/70s peace song skipping through years ending in nine, and spotted baby ducks and noisy crows near Patrick's balcony. Andy also recalled reviewing old Renpho weight logs showing 217 lbs in 2022 and wondered if the date was skewed since he associated that low weight with an earlier Master Cleanse (lemon cayenne) fast.
+- **11:20 AM - 12:00 PM | Political Commentary, Dharma Precepts & Family Reflections**: Andy listened to and analyzed Brianna Joy Gray's criticism of AOC on Katie Halper's show (covering AOC's pivot toward the center, *Force the Vote*, Iron Dome, and corporate Democratic co-optation, contrasted with Hakeem Jeffries and Trump's rhetoric). He also drafted a reply on Buddhism and the Fifth Precept, expressing skepticism that marijuana aids enlightenment ("just another mind moment") while describing himself as an atheist following Dhamma and the Golden Rule. Closing the morning, he and Andrea had an in-depth talk about entitlement, Duncan and Julia, niece June/Lucille's sharp text over a Christmas card addressed "June and Lou," neurodivergence labels, sensitivity ("three fingers pointing back at me"), and the family's sobriety lineage.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **12:05 PM - 1:15 PM | Kaiser Medicare Advantage Audit, Blood Pressure & Chiropractic Options**: Reorganized Kaiser Medicare Advantage PDFs (`evidence-of-coverage-ncal.pdf` and Summary of Benefits), removed duplicates across the health folder, and emailed Andy's doctor regarding elevated blood pressure readings (138/80–144/80, and 150/89 mid-morning) that had delayed starting non-GLP weight-loss medication. Researched chiropractic coverage under Medicare and American Specialty Health (ASH) supplemental plans versus paying out-of-pocket to see family friend Vicki Garfalo at Marin Family Chiropractic ($260 initial visit, $90 follow-up), noting fixed-income budgeting. Also coordinated Thursday afternoon swimming logistics with Olive around a 2:00–3:30 PM College of Marin event.
-- **1:47 PM - 3:18 PM | Health Device & App Synchronization**: Connected the iProven BPM-2244SBT blood pressure cuff via the MedM Health app and exported readings (CSV/Excel/PDF), integrated MedM Health and the Renpho smart scale into Samsung Health Monitor (with Galaxy Watch 7) and Google Health, and reviewed historical scale logs showing an earlier weight of 217 lb during a Master Cleanse / juice fast around 2022. Confirmed current weight (234.2 lb in Google Health; 232.6 lb in Umani screenshot) and noted upcoming 2027 Delta Dental Senior Advantage PLUS upgrade.
-- **3:21 PM - 4:52 PM | Google Takeout Photo Organization, Living Room AV & Marin ICE Ordinance**: Scanned 1,146 2026 photos from Google Takeout, organizing retreat photos by year and location (without subfolders), separating Baby Gago photos under `Kiera McGuire / Gago`, isolating 134 flooding photos, and keeping non-geolocated quote/illustration images separate. Troubleshot the living room AV receiver switching off the Sparky Shield input during home automation (turning ARC off on the receiver). Reviewed Marin County Supervisor Brian Colbert's update on drafting an ICE-free county ordinance for early 2027, *San Francisco Chronicle* reporting on ICE operations in Alameda, Monterey, and Santa Clara counties, and tax-deductible year-end giving to the Marin Community Foundation.
+- **12:00 PM - 12:15 PM | Spirit Walk Cost Calculator & Kevin Reply**: Andy searched Google Drive for his Spirit Walk spreadsheet (*Krishna Laya Cost Calculator*) and replied to Kevin with last year's baseline estimates: roughly $120/night per room (depending on sharing), a $33 shared kitchen fee (split among six people), and ~$25–$35 for food.
+- **12:15 PM - 04:15 PM | Civic News, Marin ICE Ordinance & BP Context**: Andy noted news about DHS buying ICE jails from private prison companies and reviewed Marin County Supervisor Brian Colbert's update on a draft county ICE ordinance slated for early 2027, referencing San Francisco Chronicle reporting on Alameda, Monterey, and Santa Clara counties and support for the Marin Community Foundation. He also clarified for his medical follow-up that his mid-morning blood pressure readings were taken after eating while sitting at his computer.
+- **03:42 PM - 05:00 PM | Photo Folder Refinement & Living Room AV Troubleshooting**: Andy instructed Antigravity to include the November 21–29, 2026 photos by location and noticed his living room amplifier was switching off the Sparky Shield input during home automation routines, adjusting the receiver settings by turning ARC off.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
-- **5:34 PM - 5:37 PM | Spirit Walk / Krishnalaya Cost Inquiry**: Searched Google Drive for a Spirit Walk spreadsheet and replied to Kevin with approximate per-person costs from the previous year's six-person gathering (~$120/night for rooms depending on single/shared, $33 shared kitchen fee, and ~$25 for food).
-- **7:10 PM - 10:04 PM | Mission Dharma & Retreat Photo Archiving**: Attended Howie Cohn's Mission Dharma group (7:30 PM – 8:30 PM), moved 50 Yosemite 2011 photos into `G:\Photos\Hikes - Vacations - Out and About\Yosemite\2011`, and extracted and byte-verified all 139 photos from Chalida Lee for the Abhayagiri Thanksgiving 2026 Retreat.
+- **05:50 PM - 07:01 PM | Supreme Court Testimony, NBA Highlights & *Blade Runner: Black Lotus***: Andy and Andrea listened to Supreme Court testimony regarding public trust, ethics codes, prediction markets, and the emergency/shadow docket (noting Justices Elena Kagan, Brett Kavanaugh, and Amy Coney Barrett). They watched Golden State Warriors highlights (Stephen Curry's 47 points and a pick-and-roll finger roll by Bassett), adjusted the living room lamp color temperatures, and watched the *Blade Runner: Black Lotus* Season 1 finale together before Andy returned to photo organizing and system troubleshooting.
+- **10:38 PM - 10:56 PM | Evening Meditation & Presence with Neck Pain**: Andy sat for nearly 30 minutes of meditation, experiencing initial settling into the body followed by left-sided head tension, pronounced neck pain, and tingling in his right hand. Raising his arms temporarily eased the tension; rather than fleeing the pain, he stayed present for healing and logged his reflections into Insight Timer.
+- **10:57 PM - 11:30 PM | PayPal Order, Google Voice Banter, AMA Blood Pressure Cuffs & E-Verify**: Andy followed up on a PayPal order (transaction `42144S574730C`) requesting a 2XL exchange or refund, playfully tested his new Google Voice number by texting/calling Andrea as "sugar daddy," compared AMA-validated Omron 5, 7, and 10 series blood pressure cuffs for Kaiser compatibility, and checked whether locking his SSN via E-Verify could create unintended issues.
 
 ---
 
 ## 🗣️ Personal Monologues & Direct Thoughts
-
-- **Meditation Posture, Pain & Samadhi (Morning)**: Reflected candidly on sitting on the V-shaped cushion with new neck pain and a tendency to lean left—noticing the same habit in his office chair when propping up his right leg. Acknowledged lifelong challenges with core and muscle strength dating back to high school weightlifting, holding it gently ("I don't have a choice—be with whatever I can be with") while trusting that deeper *samadhi* arises naturally when the body-mind settles.
-- **The Fifth Precept & Secular Dharma (Morning)**: Articulated a grounded response on why intoxicants do not lead to awakening: *"The mind is very fickle and imagines that the mind would say that this would help it to do that, but in reality it's just another mind moment,"* affirming his path as an atheist practicing the Dharma and the Golden Rule.
-- **Self-Reflection on Sensitivity & Family Healing (Late Morning)**: Turning inward after frustrations around family communication and June's text, Andy observed that whenever he points a finger at someone else, *"I have three fingers pointing back at me,"* recognizing that disturbance is an invitation to examine his own reactivity and let go of control.
-
----
-
-## 📓 Personal Voice Journal Entries
-Today's contemplative voice reflections have been transcribed, curated, and indexed into the permanent **Personal Voice Journal Archive**:
-- **Monthly Compendium**: [[Personal Voice Journal 2026-12 December#📅 Tuesday, December 08, 2026 (2026-12-08)|Personal Voice Journal 2026-12 December]]
-- **Master Subject Index**: [[Personal Voice Journal Master Subject Index|Personal Voice Journal Master Subject Index]]
-- **Preserved Spoken Reflections (1)**:
-  - **[[Personal Voice Journal 2026-12 December#REFL-01|REFL-01]]**: *Personal Voice Reflection* (9:03 AM)
+- **Post-Retreat Meditation & Body Mechanics**: Andy reflected openly on returning from retreat with lingering neck pain, sciatica, and a habit of leaning left on his V-shaped cushion and office chair. He acknowledged lifelong core-strength challenges dating back to high school weightlifting, viewing them with acceptance: *"It's a lifelong thing... I don't have a choice—be with whatever I can be with."*
+- **Dharma, Atheism & the Fifth Precept**: Responding to a discussion on whether cannabis can aid enlightenment, Andy articulated his grounded view: *"I'm an atheist, but I follow Dhamma and most importantly I follow the Golden Rule. I believe that reincarnation is a possibility, not a certainty."* He noted that the mind is fickle and that using intoxicants to seek awakening is simply *"another mind moment."*
+- **Identity, Sensitivity & "Three Fingers Pointing Back"**: While unpacking his frustration over his niece June/Lucille's Christmas card text and modern identity/neurodivergence labels, Andy turned the lens inward, recalling a conversation with Ryan: when he points a finger at June, Julia, or Andrea, *"I have three fingers pointing back at me."* He emphasized anchoring not in shifting self-concepts or ego, but in the body, nature, and letting go of control.
+- **Evening Sit & Resilience**: After nearly 30 minutes of sitting with sharp neck pain and right-hand tingling, Andy encouraged himself: *"It's not about length, it's about quality,"* recognizing that staying present with discomfort rather than running away is itself a meaningful practice.
 
 ---
 
 ## 🧘 Spiritual and Societal Insights
-
-- **Core Observation**: Real-world peace and healing—whether in family systems, contemplative practice, or civic life—begin when we notice our own reactivity and release the urge to control others.
-- **Systemic / Psychological Context**: From generational differences around personal naming and identity to the quiet "morphic resonance" of sobriety in a family touched by addiction and loss, human beings carry invisible conditioning and nervous-system trauma (as seen in Mike Munson's relief leaving urban gunfire behind). Similarly, in political life, holding leaders like AOC accountable without cynicism requires balancing idealism with pragmatic compassion.
-- **Practical Application**: When our stomach is tight or knotted up over a text message, a physical ache, or political news, we can pause, notice the three fingers pointing back at ourselves, and meet the moment with steadiness—just as we meet neck pain on the cushion with patience rather than force.
+- **Staying Present with Somatic Discomfort**: When physical pain arises in meditation—such as tightness in the neck or tingling in the hand—the impulse to pull away or fix it immediately is natural. We can notice that even a shorter sit becomes deeply meaningful when we meet discomfort with patience and non-harming rather than avoidance.
+- **Anchoring Beyond Shifting Identities**: In a fast-moving digital culture, it is easy to cling tightly to labels, diagnoses, or rigid self-definitions as a way to feel secure. Yet those conceptual anchors are impermanent; we find steadier ground when we anchor in our bodies, in nature, and in genuine human connection rather than in fixed ideas about who we are.
+- **Self-Reflection Over Blame**: When friction arises with family members—whether over a misspelled name on a card or differing values—our own sensitivity often points to where we are still trying to hold on or control outcomes. Looking at our own side of the street with curiosity can turn everyday irritations into opportunities for wisdom and family healing.
+- **Sobriety as Quiet Ripple Effect**: Individual recovery rarely stays isolated; over time, one person's steady commitment to sobriety, especially amid shared family grief, can quietly shift what feels possible for an entire extended family.
 
 ---
 
 ## 💬 Quoted Expressions & Catchy Phrases
-
-### Attributed Quotes
-- **[01:42:54 AM] Andy**: *"I do feel better right now overall in the body, but I haven't been able to drop down into a deeper meditation yet from the retreat. There is a... when you're really settled down, you naturally fall in. I think that's what samadhi is when you fall into that."* *(Reflecting solo after morning meditation on the V-shaped cushion)*
-- **[11:30:37 AM] Andy**: *"The mind is very fickle and imagines that the mind would say that this would help it to do that, but in reality it's just another mind moment."* *(Drafting a Dharma reply on the Fifth Precept and intoxicants)*
-- **[11:50:16 AM] Andy**: *"I'm pointing the finger at June or Julia or you. And guess what? I have three fingers pointing back at me. And so, it's up to me whenever I'm disturbed to look at my side of things for growth and for wisdom and understanding."* *(In conversation with Andrea about family sensitivity and recovery)*
-- **[11:57:33 AM] Andy**: *"All my troubles happen because I'm trying to hold on—causes stress, suffering."* *(In conversation with Andrea on letting go of control)*
-
-### Catchy Phrases & Sayings
-- *"Morphic resonance"* (Andrea describing how multiple sober family members shifted the family system)
-- *"Got new shoes? You are motoring!"* (Playful sidewalk greeting to a brisk-walking neighbor)
-- *"Just another mind moment"* (Andy's distillation of drug-induced states vs. genuine awakening)
+- **[01:42:54 AM] Andy**: *"I do feel better right now overall in the body, but I haven't been able to drop down into a deeper meditation yet from the retreat."* *(Reflecting on post-retreat practice and settling into samādhi.)*
+- **[10:51:17 AM] Andy**: *"We were noticing you are motoring! You're going pretty good!"* *(Playfully greeting a fast-moving neighbor during the morning walk.)*
+- **[11:30:37 AM] Andy**: *"The mind is very fickle and imagine that the mind would say that this would help it to do that, but in reality it's just another mind moment."* *(Commenting on claims that marijuana helps reach enlightenment.)*
+- **[11:31:18 AM] Andy**: *"Yep, I'm an atheist, but I follow Dhamma and most importantly I follow the Golden Rule."* *(Sharing his personal spiritual orientation.)*
+- **[11:50:41 AM] Andy**: *"I'm pointing the finger at June or Julia or you. And guess what? I have three fingers pointing back at me."* *(Reflecting on personal sensitivity and self-examination with Andrea.)*
+- **[05:29:44 PM] Andy**: *"It's better to anchor in your body, anchor in permanence, anchor in nature, all these things you know, but not in this idea you have about yourself."* *(Discussing identity and impermanence with Andrea.)*
+- **[10:56:03 PM] Andy**: *"It's not about length, it's about quality."* *(Encouraging himself after a nearly 30-minute evening meditation with neck pain.)*
 
 ---
 
 ## 📚 Stories & Case Examples Shared
-
-- **Mike Munson's Move from Oakland to Colombia**: Andy recounted hiring Mike Munson at KTOP (who later succeeded him and retired from the City of Oakland) and learning that after moving to Colombia, Munson realized he had not heard any gunshots in years—highlighting how normalized urban trauma becomes until one steps outside it.
-- **Family Sobriety & Morphic Resonance**: Andy and Andrea traced how, before Andy got sober and before the tragic deaths of Katie's sister Chris and Patty, family drinking was ubiquitous and hidden; once Andy stood firmly in recovery alongside Roger's quiet example, sobriety began rippling through the wider family.
-- **The "June and Lou" Christmas Card Text**: Andrea shared receiving a terse "reminder" text from her niece June after addressing a card to "June and Lou" instead of "Lucille," sparking a nuanced conversation between Andy and Andrea about generational sensitivity, naming, and meeting slights with a thicker skin.
+- **Mike Munson & Leaving Oakland**: Andy shared with Andrea that Mike Munson—whom Andy hired at KTOP and who succeeded him there—retired from the City of Oakland and moved to Colombia a couple of years ago, remarking that he hadn't heard a single gunshot since moving and realizing how much ambient trauma urban life had carried.
+- **The "June and Lou" Christmas Card Text**: Andy recounted addressing a Christmas card to "June and Lou" as a playful nickname for his niece Lucille, only to receive a curt "reminder" text correcting him. This sparked a broader conversation with Andrea about generational expectations, naming, and personal sensitivity.
+- **Family Sobriety Lineage**: Andy traced how, before his own sobriety and the deaths of Chris and Patty (which orphaned Alex and Jake), heavy drinking was normalized at family events; over time, Roger's quiet earlier sobriety and Andy's steady recovery coincided with Katie getting sober and sobriety trickling down to younger relatives like Jake.
+- **2022 Weight Log Mystery**: Reviewing old Renpho scale data, Andy noticed a 217 lb entry dated 2022, which puzzled him because he remembered hitting that weight during an earlier Master Cleanse (lemon cayenne) fast before COVID.
 
 ---
 
 ## 🧠 Physical & Mental Challenges
-
 | Category | Description |
 | :--- | :--- |
-| **Neck Pain & Sitting Asymmetry** | Ongoing neck discomfort during meditation, accompanied by a tendency to lean left on the V-shaped cushion and prop up the right leg in the office chair; researching chiropractic care (Vicki Garfalo / ASH coverage) and targeted neck/back/hip exercises. |
-| **Blood Pressure Elevation** | Mid-morning readings between 138/80–144/80 and 150/89 delayed non-GLP weight-loss medication; emailed primary care physician and synced iProven BPM-2244SBT via MedM Health to Samsung/Google Health for longitudinal tracking. |
-| **Cold Air & Headaches** | Cold outdoor air during the morning walk triggered a mild headache, prompting a note to wear a mask for moisture retention in cold weather. |
-| **Relational Sensitivity & Control** | Noticing personal reactivity around family dynamics (Duncan & Julia, June's text) and practicing turning the finger back inward to release control. |
+| **Neck Pain & Right-Hand Tingling** | Ongoing neck pain since returning from retreat, intensifying during evening meditation alongside tingling in the right hand; briefly eased by raising arms. Andy researched Marin Family Chiropractic (Vicki Garfalo) and Kaiser/ASH prior authorization. |
+| **Sciatica & Cushioned Posture Imbalance** | Tendency to lean left on his V-shaped meditation cushion and prop up his right leg in his office chair, putting uneven pressure on his sit bones and aggravating sciatica. |
+| **Elevated Blood Pressure** | Readings between 138/80 and 150/89 prevented starting non-GLP weight-loss medication; Andy emailed his Kaiser doctor and researched AMA-validated Omron cuffs (5/7/10 series) and Samsung/Google Health syncing. |
+| **Cold Sensitivity & Airway Discomfort** | House felt cold even at 64–70°F (freezing feet, wearing shoes indoors), and cold outdoor air during the morning walk caused head discomfort, prompting Andy to note needing a mask to retain moisture. |
+| **Emotional Sensitivity & Family Friction** | Felt ruffled by niece June/Lucille's text and ongoing frustration over perceived entitlement with Duncan and Julia, prompting deliberate self-reflection on letting go of control. |
 
 ---
 
 ## 📻 Miscellaneous Media & References Encountered
-
-### Film, Video & TV Shows
-- ***Blade Runner* (Series / Season 1 & Season 2 News)**: Watched episodes featuring Tyrell, Pan Am background signage, and off-world themes; noted Season 2 approval.
-- **Volcanic Lava Tube Documentary**: Watched footage of molten rock flowing into and emerging from a lava tube.
-- **NBA Basketball (Golden State Warriors)**: Noted a highlight play where Stephen Curry (47 points) drew a double-team on a pick-and-roll and passed to Bassett for a finger roll.
-
-### Music & Audio
-- ***"In the Year 2525"* (Zager and Evans)**: Referenced during the neighborhood walk while joking about future years and 1960s peace/anti-war songs.
-
-### News & Current Events
-- **Marin County ICE-Free Ordinance**: Discussed Supervisor Brian Colbert's update on drafting a county ordinance for early 2027 and *San Francisco Chronicle* reporting on ICE disregarding county restrictions in Alameda, Monterey, and Santa Clara counties.
-- **AOC & Progressive Movement Critique**: Listened to Brianna Joy Gray on *Katie Halper's* show critiquing Alexandria Ocasio-Cortez's ideological shifts, "Force the Vote," and Iron Dome vote.
+- **Film / TV Shows**:
+  - *Blade Runner: Black Lotus* (Season 1 finale watched in the evening with Andrea; discussed Tyrell Corporation, Nexus replicants, Cora, and Season 2 renewal).
+  - *Jimmy Kimmel Live!* (referenced clip/monologue about Donald Trump at the Reagan Defense Forum).
+  - *ABC's This Week* (referenced AOC's interview discussed by Brianna Joy Gray).
+  - *Honey, I Shrunk the Kids* and *Austin Powers* (jokingly referenced in banter with Andrea).
+- **Music / Audio**:
+  - *In the Year 2525* (Zager & Evans—recalled during the walk as a 1960s/70s song skipping through centuries ending in "9" about the end of the world/peace).
+  - *The Katie Halper Show* (political commentary featuring Brianna Joy Gray on AOC and Ro Khanna).
+- **News, Sports & Current Events**:
+  - **Supreme Court Testimony**: Public trust, judicial code of conduct, prediction markets/insider trading risks, and the emergency/shadow docket (justices Elena Kagan, Brett Kavanaugh, Amy Coney Barrett).
+  - **Local & National Immigration News**: DHS purchasing ICE jails from private prison companies; Marin County Supervisor Brian Colbert's draft 2027 ICE ordinance and *San Francisco Chronicle* reporting on Alameda, Monterey, and Santa Clara counties.
+  - **Sports**: Golden State Warriors basketball (Stephen Curry's 47 points and a pick-and-roll finger roll by Bassett) and NFL wide receiver Kobe Prentiss's career/signing story.
 
 *Report automatically generated on 2026-12-10 00:35:39*

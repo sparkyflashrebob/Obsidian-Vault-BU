@@ -1,85 +1,152 @@
 ---
 tags:
+- 2026-12-07
+- 529-educational-fund
+- ai-assisted-drafting
 - ajahn-amaro
 - ajahn-sumedho
+- al-horford
 - alexandria-ocasio-cortez
 - american-canyon
+- american-canyon-vallejo
 - anapanasati
+- andrea
 - andrea-axtell
+- andy
 - andy-mcguire
 - anita
+- arlo
 - attention
+- audel
 - audel-salazar
 - baby-gago
 - bee-nlm-report
 - bee-reports
 - bill-burr
 - bodhi-day
+- book-writing
+- boundaries-duncan
+- brandin-podziemski
+- brandon-williams
 - capri
+- chino-hills
 - chuck-schumer
 - cloud-watch-computing
+- cloud-watcher
 - college-of-marin
+- compassionate-presence
+- conditionality
 - corte-madera-creek
+- crespi-carmelite-high-school
+- custody-advocacy
+- custody-visitation
 - daily-notes
 - daily-operations
 - daughter-ryan
+- de-anthony-melton
 - derek-may
+- detroit-techno
+- diana
+- dilley
 - dilley-dellen
 - donald-trump
 - draymond-green
 - duncan
+- duncan-and-julia
 - edwin
 - elizabeth
 - escom-club
 - family-boundaries
+- family-dynamics
 - float-session
 - flood-app
+- flood-monitoring
 - flood-watch
+- francisco
+- george
 - golden-state-warriors
 - google-home
 - grandfatherhood
+- greta-gerwig
 - highway-37
 - home-assistant
+- home-automation
+- honest-open-willing
 - honesty
 - honesty-openness-willingness
 - ice-legal-observer
+- immigration-detention
+- jalen-green
 - jamers
 - jamie-raskin
 - jocelyn
+- jodi
 - jody
 - jordan-poole
+- jose-marcos-cisaguida
 - juan-atkins
 - julia
+- kalyana-mittata
 - karma
 - katie
 - kiera
+- kira
 - krisp-daily-summary
 - larkspur
+- legal-observer
+- living-mindfully
 - logging
 - marananussati
 - memoir-writing
 - mindful-muscle-and-bones
 - model-500
+- moses-moody
 - ms-now
+- napa-river
 - neighborhood-check-in
 - new-orleans-pelicans
 - obsidian
+- outdoor-ed
 - patrick
+- petaluma-river
+- proactive-driving-assist
+- reboot-east-bay
 - reboot-float-spa
 - recovery
+- rep-jamie-raskin
+- rep-joaquin-castro
+- resentment
+- robert-eggers
+- ryan
 - ryan-mcguire
 - sakkaya-ditthi
+- salt-float
 - saturday-night-live
+- sdrt
+- sen-richard-blumenthal
+- smart-lighting
 - smokehouse
 - smokehouse-berkeley
+- smoothie-king-arena
+- sobriety
 - sobriety-lineage
+- sonny
+- sonoma-river
+- spiritual-friendship
 - stephen-curry
 - surrender
+- texas-ice-detention-center
 - tide-monitoring
+- toyota-corolla-cross
 - toyota-safety-sense
+- warriors-basketball
+- will
 - will-meecham
+- will-richard
+- willingness
 - workflow
 - workflow-logging
+- zion-williamson
 ---
 # Daily Report - Monday, December 07, 2026
 📅 **Date**: Monday, December 07, 2026 (2026-12-07)
@@ -102,26 +169,26 @@ tags:
 ## 📌 Executive & Core Topics Overview
 
 ### Core Topics
-- **Recovery, Honesty & Surrender Voice Reflections (Book Chapter 1)**: Recorded an extended morning reflection syncing devices and outlining themes for the opening chapter of his memoir/book—exploring **honesty**, **openness**, and **willingness** (HOPE) across both 12-Step recovery and Buddhist renunciation, the relationship between **karma** and where we place our attention, and correcting AI-drafted prose to keep the writing strictly grounded in truth.
-- **Home Assistant & Smart-Home Troubleshooting**: Configured Living Room Christmas tree lights vs. sockets in Home Assistant, investigated unassigned areas (dining room, salt lamp, shrine, office), checked Telink/Govee temperature sensors, and later diagnosed Shield device asterisks and living room/office thermostat readings.
-- **Float Session & Lunch with Daughter Ryan (Oakland / Berkeley)**: Drove to American Canyon to pick up his daughter **Ryan** (36) from her clean-and-sober house, drove to **Reboot Float Spa** on College Ave in Oakland for a 60-minute salt float (where the attendant forgot to set the timers), and shared burgers at **Smokehouse** while offering grounded, loving recovery and legal-visitation counsel regarding **Capri**, **Jamers**, and **Duncan & Julia**.
-- **Afternoon Walk with Andrea & Neighborhood Check-In**: Returned home to **Andrea** at 3:30 PM, walked along the Corte Madera Creek/bay path observing **avocets**, **swans**, tide levels (`7+ ft` / Creek `4+ ft`), and leaking sandbags, and discussed family dynamics, **Katie**'s support, **Anita**'s back injury, **Toyota Corolla Cross** phantom braking, and **529** contributions for the grandsons.
-- **Evening Peer Call with Audel Salazar (SDRT)**: Held a heartfelt evening video call with **Audel Salazar**, sharing updates on Ryan's visit, family tensions with Duncan and Julia, Saturday's **Mindful Muscle and Bones** daylong with **Will Meecham**, Friday's **ESCOM** holiday gathering, **Bodhi Day** (Dec 8), his book's introductory chapter, and Andrea's upcoming **ICE legal observer** training.
+- **Supporting Ryan in Recovery & Custody Advocacy**: Picking up daughter Ryan from her clean and sober house in American Canyon, sharing a salt float session at Reboot East Bay in Oakland and lunch at the Smokehouse, and encouraging her to pursue legal visitation rights for her daughter Capri while keeping her side of the street clean.
+- **Family Dynamics & Boundaries (Duncan, Julia, Kira & Katie)**: Navigating tension after Duncan and Julia excluded Andy from a grandson's wrestling event and restricted Ryan's contact with Capri; finding relief and solidarity through open conversations with Katie and Kira.
+- **Book Writing & AI-Assisted Drafting**: Outlining the introductory chapter of Andy's first book weaving together 26 years of 12-step recovery (honesty, openness, willingness, surrender) and Buddhist practice (conditionality, karma, *sakkāya-diṭṭhi*), while correcting AI-generated hallucinations to preserve factual honesty.
+- **Home Automation, Smart Lighting & Flood Monitoring**: Configuring Home Assistant lights, Christmas tree sockets, Telink temperature sensors, Govee units, and real-time Corte Madera Creek level monitoring, alongside checking Toyota Corolla Cross phantom braking settings.
+- **Spiritual Friendship & Community Outreach (SDRT with Audel)**: Evening meditation and catch-up with Audel, sharing family updates, Saturday's *Mindful Muscle and Bones* daylong, Friday's ESCOM club Christmas gathering, Andrea's ICE legal observer training, and memories of Outdoor Ed and early sales work.
 
 ### Entities & Terms
-- **People**: Andy McGuire, Andrea Axtell, Ryan McGuire, Capri, Kiera, Baby Gago, Katie, Duncan, Julia, Jamers (James), Audel Salazar, Jocelyn, Edwin, Will Meecham, Elizabeth, Anita, Jody, Patrick, Stephen Curry, Jordan Poole, Draymond Green, Juan Atkins, Derek May, Bill Burr, Donald Trump, Alexandria Ocasio-Cortez (AOC), Jamie Raskin, Chuck Schumer, Ajahn Amaro, Ajahn Sumedho
-- **Places & Organizations**: Reboot Float Spa (6239 College Ave, Oakland), Smokehouse (Berkeley), American Canyon (220 Golden Brook Ln), Larkspur, Corte Madera Creek, Highway 37, College of Marin, ESCOM Club, Dilley/Dellen (Texas), MS NOW, Golden State Warriors, New Orleans Pelicans
-- **Concepts & Tech**: Recovery (12-Step), Honesty-Openness-Willingness, Karma, *Sakkāya-diṭṭhi*, *Ānāpānasati*, *Maraṇānussati*, Bodhi Day, Home Assistant, Google Home, Flood App (Cloud Watch Computing), Toyota Safety Sense (TSS 3.0), *Model 500* (*Mind & Body*), *Saturday Night Live* (Midday News)
+- **People**: Andy (Cloud Watcher), Andrea, Ryan, Capri, Kira, Katie, Duncan, Julia, Arlo, Jamers, George, Audel, Will (ophthalmologist / *Mindful Muscle and Bones*), Anita (neighbor), Jodi, Patrick, Sonny, Diana, Francisco, Jocelyn, Edwin, Juan Atkins, Derek May, Ajahn Amaro, Ajahn Sumedho, Stephen Curry, Draymond Green, Zion Williamson, Jalen Green, Jordan Poole, De'Anthony Melton, Brandon Williams, Will Richard, Al Horford, Moses Moody, Brandin Podziemski, Jose Marcos Cisaguida, Sen. Richard Blumenthal, Rep. Joaquin Castro, Rep. Jamie Raskin, Bill Burr, Robert Eggers, Greta Gerwig.
+- **Places & Organizations**: Reboot East Bay (College Ave, Oakland), Smokehouse (Berkeley), American Canyon / Vallejo, Corte Madera Creek, Petaluma River, Napa River, Sonoma River, Highway 37, College of Marin (ESCOM Club), Dilley (Dellen), Texas ICE Detention Center, Smoothie King Arena, Crespi Carmelite High School, Chino Hills.
+- **Concepts & Terms**: *Ānāpānasati*, *Sakkāya-diṭṭhi*, *Maraṇānussati*, Bodhi Day, *Kalyāṇa-mittatā*, Honest-Open-Willing (HOW), Karma, Conditionality, Resentment, 529 Educational Fund, Home Assistant, Toyota Safety Sense (TSS 3.0), Proactive Driving Assist (PDA).
 
 ### Key Actions
-- Emailed 17 people the **Living Mindfully Club Meeting Invite** (9:03 AM).
-- Troubleshooted Home Assistant light/socket entities and Google Home salt lamp/thermostat controls.
-- Picked up **Ryan** in American Canyon, completed a salt float at **Reboot East Bay**, and had lunch at **Smokehouse**.
-- Researched **Toyota Corolla Cross** phantom braking (TSS 3.0) and anonymous SMS options via Gemini for Andrea.
-- Completed evening **SDRT** call with **Audel Salazar** (6:53 PM – 8:00 PM).
+- Sent "Living Mindfully Club Meeting Invite" email to 17 recipients at 9:03 AM.
+- Configured Home Assistant light entities, Christmas tree sockets, and creek level sensors, and researched Toyota Corolla Cross phantom braking and anonymous texting options via Gemini.
+- Picked up Ryan, completed a 60+ minute salt float session at Reboot East Bay, and had lunch together at the Smokehouse.
+- Monitored rising creek levels and local neighborhood flooding during the afternoon dog walk along Highway 37 / Corte Madera Creek.
+- Attended the 6:30 PM SDRT meditation and check-in session with Audel.
 
 ### Keywords
-recovery, honesty, surrender, karma, attention, daughter-ryan, capri, family-boundaries, reboot-float-spa, smokehouse-berkeley, home-assistant, flood-app, cloud-watch-computing, andrea-axtell, audel-salazar, mindful-muscle-and-bones, escom-club, bodhi-day, memoir-writing, sakkaya-ditthi, anapanasati, marananussati, golden-state-warriors, stephen-curry, ice-legal-observer
+recovery, sobriety, honesty, willingness, surrender, karma, conditionality, custody visitation, family boundaries, salt float, Reboot East Bay, Smokehouse, book writing, Home Assistant, flood monitoring, Corte Madera Creek, Toyota Corolla Cross, Warriors basketball, Stephen Curry, Model 500, Detroit techno, Audel, SDRT, Bodhi Day, ESCOM Club, Mindful Muscle and Bones, legal observer, immigration detention, Outdoor Ed, compassionate presence
 
 ---
 
@@ -295,138 +362,131 @@ recovery, honesty, surrender, karma, attention, daughter-ryan, capri, family-bou
 
 ## 💡 Key Points, Subjects and Themes
 
-*(Note: Wearable audio device timestamps logged roughly 4 hours 8 minutes behind local Pacific Standard Time; sessions below are ordered chronologically by actual local time using Andy's spoken `7:45 AM` recorder sync, `9:55 AM` ETA, `3:30 PM` arrival home, and scheduled calendar anchors.)*
-
 ### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **[07:45 AM - 08:25 AM] Morning Voice Journal on Recovery, Honesty & Book Chapter 1**: Synced recorders and reflected on Ryan's sobriety, honesty-openness-willingness, karma, *ānāpānasati*, and keeping AI-assisted book drafts truthful.
-- **[08:31 AM - 09:05 AM] Home Assistant Smart-Home Configuration & Club Invite**: Troubleshooted Christmas tree lights/sockets, Telink/Govee sensors, and phone tracking in Home Assistant, and emailed 17 people the Living Mindfully Club invite.
-- **[09:05 AM - 10:15 AM] Drive to American Canyon & Reflections on Perception**: Reflected on retreat friend Elizabeth, past relational unease, and signed Ryan's visitor DocuSign form before arriving at 220 Golden Brook Ln.
-- **[10:15 AM - 12:00 PM] Drive to Oakland & Float Session at Reboot East Bay**: Counseled Ryan on releasing Jamers, pursuing court-ordered visitation for Capri, and keeping her side of the street clean before a 60+ minute salt float where the attendant forgot to set the timers.
+- **07:45 AM – 09:05 AM**: Recorder sync, solo voice journaling on Ryan's sobriety, recovery principles (HOW), karma, and book writing, plus Home Assistant smart-light configuration and sending the Living Mindfully Club invite.
+- **09:05 AM – 11:00 AM**: Driving to pick up Ryan in American Canyon/Vallejo, navigating DocuSign visitor forms, and coaching her on emotional boundaries, self-honesty, and legal visitation rights for Capri.
+- **11:00 AM – 12:40 PM**: Pre-float orientation and couples-style salt float session at Reboot East Bay (College Ave, Oakland), including an unscheduled 15-minute extension when timers were missed and chatting with a pregnant Swedish woman.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **[12:15 PM - 02:45 PM] Lunch at Smokehouse & Return Drive to American Canyon**: Shared burgers and shakes at Smokehouse while discussing family boundaries with Duncan and Julia, self-esteem through esteemable acts, *Model 500* Detroit techno, and Ajahn Sumedho's advice ("don't make yourself a problem").
-- **[03:30 PM - 04:35 PM] Return Home, Creek Walk with Andrea & Car Tech Check**: Greeted Andrea, researched Toyota Corolla Cross phantom braking, walked along the high-tide path observing avocets and swans, and discussed family alignment with Katie and Kiera.
-- **[04:36 PM - 05:00 PM] Home Assistant Shield Diagnostics & Dinner Prep**: Investigated Shield/AVR asterisks in Home Assistant, watched *SNL* Midday News clips with Andrea, and discussed grocery/takeout variety and 529 contributions for the grandsons.
+- **12:40 PM – 02:30 PM**: Lunch at the Smokehouse in Berkeley (double cheeseburgers, fries, coffee shake) with deep recovery mentorship, followed by the drive back to American Canyon listening to Juan Atkins / Model 500 and discussing sober-house dynamics.
+- **03:20 PM – 04:35 PM**: Returning home, troubleshooting Toyota Corolla Cross phantom braking (TSS 3.0) and anonymous texting via Gemini, helping neighbor Anita, walking the dog, and checking rising Corte Madera Creek levels and avocets/swans along Highway 37.
+- **04:35 PM – 05:00 PM**: Reviewing news reports (San Antonio ICE shooting, Trump/Iran business scrutiny, AOC/Schumer, Jamie Raskin), watching a Steph Curry 3-point record breakdown video, and sharing lighthearted humor with Andrea.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
-- **[05:15 PM - 06:30 PM] Golden State Warriors vs. Pelicans Game**: Watched the Warriors game with Andrea, noting Stephen Curry's return, Draymond Green's defense, and managing phantom/neck pains.
-- **[06:53 PM - 08:00 PM] Evening SDRT Call with Audel Salazar**: Connected with Audel on Ryan's recovery visit, Duncan & Julia's estrangement, Will Meecham's Mindful Muscle and Bones daylong, ESCOM outreach, Bodhi Day, and his book's introductory chapter.
-- **[08:00 PM - 08:15 PM] Post-Call Warriors Finish & Thermostat Adjustment**: Celebrated Curry's 47-point Warriors victory, reflected on federal jurisdiction news, and adjusted home thermostats for warmth.
+- **05:01 PM – 06:30 PM**: Dinner planning with Andrea (Himalayan/Indian/Thai takeout), discussing 529 college fund contributions for the grandsons and long-term family real estate stewardship, watching an SNL *Midday News* sketch and upcoming movie trailers, and cheering on Steph Curry's 47-point return as the Warriors faced the Pelicans.
+- **06:30 PM – 08:01 PM**: Evening SDRT meditation and conversation with Audel covering family conflict around Ryan and Capri, Saturday's *Mindful Muscle and Bones* daylong, Friday's ESCOM talk, ICE detention conditions in Dilley, Texas, Andrea's legal observer training, the Outdoor Ed trip story, and Andy's book project.
+- **08:01 PM – 11:32 PM**: Celebrating the Warriors' win and Curry's 47 points, discussing federal jurisdiction vs. local resistance, and adjusting home thermostats before winding down for the night.
 
 ---
 
 ## 👥 Group Gatherings & Multi-Participant Key Points
-
-### Float Outing & Smokehouse Lunch with Daughter Ryan (10:00 AM – 2:45 PM)
-* **Synopsis**: Andy picked up his daughter Ryan in American Canyon, took her to Reboot Float Spa in Oakland, and treated her to lunch at Smokehouse in Berkeley for an extended heart-to-heart on sobriety, trauma recovery, and legal visitation rights for her daughter Capri.
-* **Key Points by Participant**:
-  * **Andy**: Emphasized self-honesty, keeping one's own side of the street clean, releasing resentment toward Jamers ("that's his poison, don't take it"), pursuing formal court-ordered visitation so Capri's time is protected regardless of Duncan and Julia's opinions, and building self-esteem through esteemable acts.
-  * **Ryan**: Expressed deep commitment to staying sober and leaving Jamers behind, frustration with group-house dynamics and lack of privacy in American Canyon, and determination to regain consistent time with Capri and potentially document her journey creatively.
-
-### Afternoon Walk & Evening Home Time with Andrea (3:30 PM – 6:30 PM)
-* **Synopsis**: Andy and Andrea walked along the creek/bay path, compared notes on family support from Katie and Kiera, and spent the late afternoon watching *SNL* clips and the Warriors game.
-* **Key Points by Participant**:
-  * **Andy**: Shared observations of avocets and swans on Highway 37, explained his Flood App and creek-level monitoring (`7+ ft` tide / `4+ ft` creek), and discussed reducing automatic 529 transfers to `$20/month` while keeping property/family support in mind.
-  * **Andrea**: Noted neck/hip discomfort, shared photos and neighborhood updates (including helping neighbor Anita), and discussed upcoming **ICE legal observer** training.
-
-### Evening SDRT Peer Call with Audel Salazar (6:53 PM – 8:00 PM)
-* **Synopsis**: Andy and Audel held their scheduled Google Meet check-in, balancing personal family updates, Dhamma practice, and creative writing feedback.
-* **Key Points by Participant**:
-  * **Andy**: Recounted Ryan's float/lunch visit, the family rift with Duncan and Julia over Capri and Duncan's birthday, Saturday's Mindful Muscle and Bones daylong, Friday's ESCOM holiday gathering, his early-20s encyclopedia-sales kitten rescue story, and his plan to send Audel the introductory chapter of his book for honest feedback.
-  * **Audel**: Shared updates on family TaeKwonDo, his 3-year doctorate program, and offered to read and give candid feedback on Andy's book draft.
+- **Float Session & Lunch with Ryan (10:00 AM – 2:30 PM)**:
+  - **Emotional & Legal Guidance**: Andy affirmed his love and support for Ryan while urging her not to take Jamers' "poison" or let Julia and Duncan's opinions dictate her future. He advised her to go to family court for formal visitation rights with Capri, document her sobriety and sober-house compliance, and apply for county/Medi-Cal resources.
+  - **Recovery Mentorship**: Andy emphasized keeping her own side of the street clean, avoiding resentments ("the number one reason for relapse"), and learning to forgive others—not to excuse their actions, but to free herself from carrying anger.
+  - **Sober House Realities**: Ryan shared frustrations about lack of privacy (three women per bedroom), missing house meetings, conflict over thermostat settings, and being threatened with discharge over a pillow. Andy urged her to use those conditions as motivation to rebuild and move forward.
+- **Afternoon & Evening with Andrea (3:30 PM – 6:30 PM & 8:00 PM+)**:
+  - **Practical & Family Alignment**: Discussed dinner variety (Himalayan/Indian/Thai vs. DJ's Chinese), reducing automatic 529 contributions to $20 per grandson, and how keeping family property (such as the house Andy left for Katie and the kids) provides a long-term anchor.
+  - **Shared Humor & Sports**: Watched SNL's *Midday News* and airline sketches, previewed upcoming films, and watched the Golden State Warriors vs. New Orleans Pelicans game together.
+- **Audel & Andy SDRT Session (6:30 PM – 8:01 PM)**:
+  - **Meditation & Bodhi Day**: Practiced a 20-minute silent meditation together over Zoom (noting Bodhi Day on December 8) and checked in on each other's week.
+  - **Family & Community Updates**: Andy recounted the pain of being disinvited from his grandson's wrestling event, finding solidarity with Kira and Katie, attending Will's *Mindful Muscle and Bones* daylong, speaking for one minute at the ESCOM Christmas gathering, and Andrea's upcoming ICE legal observer training.
+  - **Creative & Memoir Reflections**: Shared his approach to writing his book (balancing honesty about his suicide-attempt bottom without unfairly incriminating others) and exchanged stories about his Outdoor Ed school award and rescuing a kitten while selling encyclopedias door-to-door.
 
 ---
 
 ## 📋 Detailed Subject Matter
 
 ### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **07:45 AM - 08:25 AM | Morning Voice Journal on Recovery, Honesty & Book Chapter 1**: Synced his Linearity, Plaud, and Elasound recorders and reflected on how healthy and radiant **Ryan** looked sober in recent photos with **Capri**, **Kiera**, and **Baby Gago**. Outlined core themes for the opening chapter of his book: **honesty** as the foundation, **HOPE** (Honest, Open, Willing) bridging 12-Step surrender and Buddhist renunciation, **karma** as personal responsibility, and how whatever we place our attention on—as learned in Goenka *ānāpānasati* body scanning—grows stronger. Also noted his ongoing effort to correct AI-generated book drafts so they never fabricate or hallucinate details.
-- **08:31 AM - 09:05 AM | Home Assistant Configuration & Living Mindfully Invite**: Worked with Wispr Flow and Antigravity on **Home Assistant** device organization—resolving why Living Room Christmas tree lights were reverting to socket entities, checking unassigned rooms (dining room, salt lamp, shrine, office), reviewing Telink/Govee temperature sensors, and deciding between IB Tracker and Wi-Fi for phone presence. Sent out the **Living Mindfully Club Meeting Invite** email to 17 recipients at 9:03 AM.
-- **09:05 AM - 10:15 AM | Drive to American Canyon & Visitor Check-In**: Drove to American Canyon while reflecting on how getting to know **Elizabeth** from retreat transformed initial superficial judgments into genuine warmth, and how past relational oversharing can create unease even when well-intentioned. Signed Ryan's electronic DocuSign visitor form upon arriving at 220 Golden Brook Ln.
-- **10:15 AM - 12:00 PM | Drive to Oakland & Reboot Float Session**: Drove Ryan to **Reboot Float Spa** (6239 College Ave, Oakland), coaching her on practical float prep (wax earplugs before showering, Vaseline on cuts, lukewarm shower, holding the inner bar to settle the water). On the drive, counseled her to stop carrying Jamers's poison, recognize that legitimate rehabs should not house trauma survivors with their abusers, and file through family court for formal visitation rights with Capri. Inside Reboot, chatted warmly with a pregnant Swedish woman due in two days and spent over an hour in the pod after the attendant forgot to set both timers.
+- **07:45 AM - 08:30 AM | Voice Journaling on Recovery, Karma & Book Structure**: Syncing all recorders at 7:45 AM (03:37 AM Elasound clock), Andy reflected on how healthy and radiant Ryan looked sober in recent family photos with Capri, Kira, and Gago, noting how addiction distorts people's appearance and dulls awareness of their own smell. He outlined themes for his book's opening chapter—honesty, openness, willingness (HOW), surrender, conditionality, and karma—observing that wisdom without aligned action is not necessarily hypocrisy but the long-term work of inner transformation, and noting that *jhāna* and Goenka-style *ānāpānasati* body scanning demonstrate that wholesome mind states can be cultivated naturally without drugs. He also recounted feeling claustrophobic and impatient at a crowded grocery store and parking lot the day before, using it as a reminder to practice patience, and noted his ongoing effort to correct AI-generated hallucinations in his book drafts so everything remains truthful.
+- **08:31 AM - 09:05 AM | Home Assistant Configuration & Living Mindfully Invite**: Via Wispr Flow dictations in Antigravity, Andy worked through Home Assistant device management—configuring living room Christmas tree lights, resolving duplicate "Christmas socket" entities, checking unassigned rooms (dining room, salt lamp, shrine, office), questioning Telink temperature chips on Govee units, troubleshooting the iBeacon/IB tracker for his phone, and checking whether the Harmony Hub was still needed. At 9:03 AM, he sent an email to 17 recipients regarding the "Living Mindfully Club Meeting Invite."
+- **09:05 AM - 10:55 AM | Driving to American Canyon & Coaching Ryan**: On the drive to pick up Ryan (04:58 AM–06:40 AM Elasound clock), Andy sent a voice message to Ryan ("On my way"), reflected on how getting to know Elizabeth at retreat dissolved his initial surface judgments about her appearance, and recalled moments of unease in his past marriage with Katie. Upon picking Ryan up—after navigating a DocuSign visitor privacy form and spotting what looked like an unmarked police stakeout car outside—Andy had an extended, heartfelt conversation with her about family tensions with Duncan and Julia, healing from her traumatic relationship with Jamers, and separating her own karma from others' behavior. He urged her to stop taking Jamers' "poison," forgive him only so she can be free, keep her side of the street clean, and go to family court to establish formal legal visitation rights with Capri.
+- **11:00 AM - 12:40 PM | Salt Float Session at Reboot East Bay**: Arriving at Reboot East Bay on College Avenue in Oakland (06:41 AM–08:35 AM Elasound clock), Andy walked Ryan through his float routine—wax earplugs before showering, Vaseline on cuts, a neutral-temperature shower, holding the pod bars until the water settles, and hydrating beforehand. After playful banter outside with strangers who mistook him for someone else, Andy and Ryan entered their float pods. Because the attendant forgot to set the timers, both stayed in roughly 15 minutes past the hour; Andy exited on his own at 12:15 PM (extending his parking meter in time) and chatted warmly in the lobby with a pregnant Swedish woman due in two weeks, sharing that his daughter Kira had a seven-minute labor after arriving at the hospital.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **12:15 PM - 02:45 PM | Smokehouse Lunch & Return Drive to American Canyon**: Shared double cheeseburgers, fries, and a coffee shake outdoors at **Smokehouse** in Berkeley. Reviewed the family messages regarding **Duncan and Julia** (noting Katie and Kiera's alignment), encouraged Ryan to leverage county/Medi-Cal resources and build self-esteem through esteemable acts, and shared the rehab counselor's "googly-eyes" priority exercise ("put recovery first and you get to keep everything"). On the drive back, played **Model 500** (*Mind & Body*, Detroit techno) after checking **Juan Atkins**'s age/status via Gemini, showed Ryan his **Flood App** (*Cloud Watch Computing*) and **College of Marin** mindfulness work, and shared **Ajahn Sumedho**'s counsel to **Ajahn Amaro**: *"Don't make yourself a problem."*
-- **03:30 PM - 04:35 PM | Return Home, Creek Walk with Andrea & Car Tech Check**: Arrived home at 3:30 PM, looked up **Toyota Corolla Cross** phantom braking (Toyota Safety Sense 3.0 / PCS / PDA) and anonymous SMS options via Gemini for Andrea, and walked along the creek/bay path. Observed **avocets** and **swans**, noted the `7+ ft` tide and `4+ ft` Corte Madera Creek readout in his Flood App, spotted a leaking flood sandbag, and reflected on **Will Meecham**'s deep-breathing exercise that caused lightheadedness due to lung capacity limits.
-- **04:36 PM - 05:00 PM | Home Assistant Shield Diagnostics & Family Planning**: Checked three **Shield** devices showing asterisks in Home Assistant (identifying Pioneer AVR and TV control entities), watched *Saturday Night Live* Midday News sketches with Andrea, discussed rotating takeout variety (Himalayan/Thai) to save on dining out, and considered shifting boys' Christmas gifts to **529** educational fund contributions (`$20/month` automatic).
+- **12:40 PM - 02:35 PM | Smokehouse Lunch, Model 500 & Drop-Off in American Canyon**: Andy took Ryan to the Smokehouse in Berkeley for double cheeseburgers, fries, and a coffee shake (08:35 AM–10:35 AM Elasound clock). Over lunch, he shared the rehab "top 10 priorities with googly eyes" story—showing that putting recovery first lets you keep everything else—and encouraged Ryan to build self-esteem through esteemable acts and utilize California/Medi-Cal housing and legal resources. On the drive back north listening to Juan Atkins / Model 500's *Mind & Body* album, Andy recounted the story of Ajahn Amaro and Ajahn Sumedho ("Don't make yourself a problem"), mentioned Bill Burr's comedy bit, and listened as Ryan described the crowded, profit-driven conditions at her clean and sober house (three to a bedroom, one-ply toilet paper, no house meetings, and a dispute over thermostat settings). He left her with affectionate encouragement to stay focused, do good, and get through to Christmas.
+- **03:20 PM - 04:35 PM | Returning Home, Vehicle Tech, Creek Monitoring & Birding**: Back home in Marin (11:23 AM–12:25 PM shifted recorder clock / 3:20 PM–4:35 PM PST), Andy asked Gemini about sudden phantom braking in Andrea's 2024 Toyota Corolla Cross (Toyota Safety Sense 3.0 / Proactive Driving Assist false positives from shadows or metal plates) and how to send an anonymous text so a stranger asking Andrea for job advice wouldn't have her personal number. He helped neighbor Anita retrieve a cane from her car, walked the dog in the cold, and observed flooding and rising water levels along Corte Madera Creek (noting his Home Assistant app gave real-time creek and Richmond tide readouts, with warnings of another half-foot rise). While driving/walking near Highway 37, he spotted a flock of ~50 avocets with babies and many swans, and noted that during Will's deep-breathing exercise on Saturday he got lightheaded due to lost lung capacity and wisely sat down to return to normal breathing.
+- **04:35 PM - 05:00 PM | News Commentary, NBA Analytics & Home Tech**: Andy checked Home Assistant shield/receiver/TV errors and reacted strongly to news of an unarmed painter, Jose Marcos Cisaguida (Iseguirre), shot in the back by an ICE agent in San Antonio, as well as Sen. Richard Blumenthal's criticism of Trump family business ties and Rep. Jamie Raskin's remarks on the Supreme Court. He also watched a detailed NBA analytics video analyzing whether Anthony Edwards, Luka Dončić, or other young shooters could ever break Stephen Curry's 4,291 three-point record, and shared a laugh with Andrea over an SNL *Midday News* bit.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
-- **05:15 PM - 06:30 PM | Golden State Warriors Game & Somatic Pain Check**: Watched the Warriors vs. Pelicans game with Andrea, noting Stephen Curry's return and interactions with Jordan Poole, Draymond Green's fouls, and De'Anthony Melton / Brandon Williams's high-school matchup against Chino Hills. Noticed passing phantom/neck pains and treated them as transitory sensations.
-- **06:53 PM - 08:00 PM | Evening SDRT Call with Audel Salazar**: Connected with **Audel Salazar** over Google Meet (slightly delayed by family TaeKwonDo). Shared the full arc of Ryan's visit, the 6-month estrangement with Duncan and Julia, his attendance at **Will Meecham**'s Saturday *Mindful Muscle and Bones* daylong, his 1-minute pitch at Friday's **ESCOM** holiday gathering, **Bodhi Day** (Dec 8), and his progress drafting the introductory chapter of his recovery-and-Dhamma book. Also discussed **ICE** family separations in Dilley/Dellen, Texas, and Andrea's upcoming **legal observer** training.
-- **08:00 PM - 08:15 PM | Post-Call Warriors Win & Thermostat Adjustment**: Celebrated Steph Curry's 47-point Warriors win, briefly noted news clips on federal operations jurisdiction, and bumped the living room thermostat up from `67.8°F` (noting the office at `71°F` from the computer) before winding down for the evening.
+- **05:01 PM - 06:30 PM | Dinner Planning, Family Finances & Warriors vs. Pelicans**: Andy and Andrea discussed rotating takeout options (Himalayan, Indian, Thai, or DJ's Chinese) to add variety without spending $60 dining out, and Andy noted he had reduced his automatic 529 college fund deposits for his four grandsons from $100 to $20 each per month. They talked about Julia asking Katie to split Duncan's birthday dinner bill six ways and reflected on the long-term value of keeping property in the family (comparing the house Andy gave Katie in their divorce with Andrea's family home and Katie's grandmother's Piedmont house). They then watched SNL's *Midday News* and airline sketches, a preview of upcoming winter/2026 films (*Werewulf*, *Avengers: Doomsday*, *Artificial*, *Beekeeper 2*, *Narnia: The Magician's Nephew*, *Karoshi*, *The Exorcist: Martyrs*), and the Golden State Warriors vs. New Orleans Pelicans game, cheering Stephen Curry's return from an oblique injury alongside Draymond Green, Al Horford, Moses Moody, Brandin Podziemski, Will Richard, and De'Anthony Melton.
+- **06:30 PM - 08:01 PM | SDRT Meditation & Catch-Up with Audel**: Andy met with Audel for their 6:30 PM SDRT session, including a 20-minute silent meditation (noting Bodhi Day on December 8). Afterward, Andy opened up about the week's family drama—being disinvited from his grandson's wrestling competition after expressing anger over Duncan and Julia blocking Ryan from seeing Capri, and finding relief when Kira and Katie backed him up. He also shared updates on attending Will's *Mindful Muscle and Bones* daylong, giving a one-minute pitch at the ESCOM Christmas gathering, his heartbreak over a Honduran family separated at the Dilley, Texas ICE detention facility, and Andrea's upcoming ICE legal observer training. The two swapped stories about Andy's Outdoor Ed trip where a 250-pound sixth-grader named Francisco tackled him in a friendly bunkhouse melee (earning Andy a school recognition award), his door-to-door encyclopedia sales days when he rescued a stray kitten, and his ongoing work writing his recovery-and-Buddhism book.
+- **08:01 PM - 11:32 PM | Post-Game Celebration & Evening Wind-Down**: After signing off with Audel, Andy celebrated the Warriors winning and Stephen Curry scoring 47 points in his return, briefly discussed federal ICE claims of immunity from local jurisdiction and the role of community resistance, and nudged the home thermostat up to take off the evening chill.
 
 ---
 
 ## 🗣️ Personal Monologues & Direct Thoughts
-- **Honesty, Openness & Willingness in Recovery and Dhamma**: In his morning voice journal, Andy explored how "willingness" in 12-Step recovery parallels Buddhist renunciation—turning away from what causes harm—and noted that wisdom without aligned action feels hollow, yet we can meet our own unfinished growth without self-berating ("shoulds").
-- **Attention as Karma**: Reflected on Goenka *ānāpānasati* body scanning and everyday irritation (like feeling claustrophobic in a crowded grocery store and waiting five minutes to back out of a parking space): whatever we place our attention on grows stronger, making daily annoyances a practical training ground for patience.
-- **Truthfulness in Memoir Writing**: Emphasized his determination to keep AI-assisted book drafting strictly factual, removing any fabricated fill-ins so his story—including his 40th-birthday bottom—remains honest and grounded.
+- **Honesty, Openness & Willingness in Recovery and Dhamma** (`[04:01:06 AM]` Elasound / ~8:00 AM PST): Andy reflected on how "honesty, number one" is the recovery principle that hits him hardest, connecting AA/NA's *Honest, Open, Willing* (HOW) with Buddhist renunciation, surrender, conditionality, and karma—noting that wisdom without aligned action isn't always hypocrisy, but a sign of how deeply conditioned habits take time to unwind.
+- **Natural Mind States vs. Chemical Escapes** (`[04:09:48 AM]` Elasound): He observed that experiencing *jhāna* and Goenka-style *ānāpānasati* body scanning built genuine faith in the Dhamma because those states arise naturally through breath and attention rather than artificial substances—and posed the core question: *"What are you putting your attention on? Are they good things or are they bad things?"*
+- **Claustrophobia, Patience & Surface Judgments** (`[04:12:27 AM]` & `[05:04:49 AM]` Elasound): Andy candidly noted feeling unusually claustrophobic and impatient in a crowded grocery store and parking lot, as well as noticing his own instinctive surface judgments about strangers' appearances—contrasting that with how deeply he came to appreciate Elizabeth from his retreat once he actually had lunch and got to know her.
+- **Writing Honestly Without AI Hallucinations** (`[04:16:56 AM]` Elasound & `[07:51:18 PM]` PST): He expressed determination to correct AI-generated "fill-ins" in his book draft so that every story—including his suicide-attempt bottom—remains truthful without unfairly incriminating family members.
+- **Anger, Family Separation & Moral Distress** (`[07:09:09 PM]` PST): Andy acknowledged how carefully he walks the fine line around anger (remembering how self-directed anger once brought him to his bottom) while feeling deep, tearful grief over families—both his own and immigrant families in Dilley, Texas—being separated.
+
+---
+
+## 📓 Personal Voice Journal Entries
+Today's contemplative voice reflections have been transcribed, curated, and indexed into the permanent **Personal Voice Journal Archive**:
+- **Monthly Compendium**: [[Personal Voice Journal 2026-12 December#📅 Monday, December 07, 2026 (2026-12-07)|Personal Voice Journal 2026-12 December]]
+- **Master Subject Index**: [[Personal Voice Journal Master Subject Index|Personal Voice Journal Master Subject Index]]
+- **Preserved Spoken Reflections (3)**:
+  - **[[Personal Voice Journal 2026-12 December#REFL-04|REFL-04]]**: *Personal Voice Reflection* (12:56 PM)
+  - **[[Personal Voice Journal 2026-12 December#REFL-06|REFL-06]]**: *Personal Voice Reflection* (2:10 PM)
+  - **[[Personal Voice Journal 2026-12 December#REFL-07|REFL-07]]**: *Personal Voice Reflection* (4:02 PM)
 
 ---
 
 ## 🧘 Spiritual and Societal Insights
-- **Don't Make Yourself a Problem**
-  - **Core Observation:** Quoting **Ajahn Sumedho**'s advice to **Ajahn Amaro** before visiting his parents, Andy reminded Ryan—and himself—that when others act out of their own confusion or ego, we do not have to take on their poison or turn ourselves into a problem.
-  - **Systemic / Psychological Context:** In family and recovery dynamics, trying to control or rationalize another person's reactivity fuels resentment ("the number one reason for relapse").
-  - **Practical Application:** Keeping our own side of the street clean, setting clear boundaries (including legal visitation rights when needed), and returning to our own equanimity frees up energy for genuine healing.
-- **Family Separation & Compassionate Witnessing**
-  - **Core Observation:** Andy connected his personal pain around parent-child separation (seeing Ryan kept from Capri, and his own early recovery history) to the suffering of immigrant families separated in detention.
-  - **Systemic / Psychological Context:** Institutional and interpersonal systems alike can lose sight of basic human attachment when fear or control takes over.
-  - **Practical Application:** Channeling grief into constructive action—supporting Ryan's legal path, backing Andrea's **ICE legal observer** training, and staying rooted in *kalyāṇa-mittatā* (spiritual friendship) with peers like Audel.
+- **Keeping Our Side of the Street Clean**: Across his conversations with Ryan and his own morning reflections, Andy returned to a quiet, grounded truth: we cannot control other people's opinions, defensiveness, or choices, and trying to manage them only pulls us out of peace. When we notice ourselves getting hooked by resentment or wanting to point fingers, we can gently turn our attention back to our own actions, our own sobriety, and what is right in front of us.
+- **Forgiveness as Self-Liberation, Not Excusing Harm**: When hurt by betrayal or exclusion, holding onto hatred is like drinking someone else's poison and expecting them to suffer. Forgiveness—whether toward a former partner, a parent, or an estranged relative—does not mean pretending the harm was acceptable or inviting unsafe dynamics back in; it means releasing our own energy from the grip of bitterness so we can keep living.
+- **Wisdom Meets Patience in Everyday Friction**: Spiritual practice is tested less on the cushion than in a crowded grocery aisle, a slow parking lot, or a tense family text thread. Noticing where our attention goes—and how quickly we tighten around small annoyances or surface judgments—gives us a gentle invitation to pause, breathe, and choose not to make ourselves a problem.
+- **Compassion Across Personal & Civic Separation**: Whether watching a parent and child kept apart in a custody dispute or reading about families separated in immigration detention, the same human ache appears. Staying connected to basic decency and community solidarity—without losing our balance to rage—keeps our hearts open and responsive.
 
 ---
 
 ## 💬 Quoted Expressions & Catchy Phrases
-
-### Quotes
-- **[07:45 AM] Andy** *(morning voice journal on sobriety)*: *"People look better when they're sober."*
-- **[08:10 AM] Andy** *(morning voice journal on practice)*: *"Wisdom without action is a fallacy."*
-- **[10:20 AM] Andy** *(to Ryan in the car)*: *"Remember, you are letting the door open for him to harm you. That's his poison and you are taking it."*
-- **[10:25 AM] Andy** *(to Ryan on self-responsibility)*: *"Look at your side of the street, always... You want to forgive him so that you can be free of him and move on."*
-- **[12:55 PM] Andy** *(to Ryan at Smokehouse)*: *"Resentments are the number one reason for relapse. Check yourself before you wreck yourself."*
-- **[01:40 PM] Andy** *(to Ryan on building confidence)*: *"You build self-esteem by doing esteemable acts."*
-- **[02:08 PM] Andy** *(quoting Ajahn Sumedho to Ryan)*: *"Don't make yourself a problem."*
-
-### Catchy Phrases & Key Sayings
-- *"Keep your side of the street clean"*
-- *"Check yourself before you wreck yourself"*
-- *"Don't make yourself a problem"*
-- *"You get to keep everything"* (when recovery comes first)
-
-### Notable Names Mentioned
-- **Ajahn Amaro & Ajahn Sumedho** — *Context:* Quoted Ajahn Sumedho's advice to a younger Ajahn Amaro on visiting his parents.
-- **Juan Atkins & Derek May** — *Context:* Detroit techno pioneers (*Model 500*) played on the drive back from Oakland.
-- **Will Meecham** — *Context:* Former ophthalmologist and mindfulness teacher whose *Mindful Muscle and Bones* daylong Andy attended on Saturday.
-- **Donald Trump, AOC & Jamie Raskin** — *Context:* Mentioned in brief spoken news remarks regarding ICE operations, Senate succession, and Supreme Court rulings.
+- **Andy** (`[04:06:10 AM]` Elasound): *"Wisdom without action is a fallacy."* — Context: Morning voice journaling on the gap between knowing what is wise and actually embodying it in daily habits.
+- **Andy** (`[04:11:49 AM]` Elasound): *"What are you putting your attention on? Are they good things or are they bad things?"* — Context: Reflecting on how *ānāpānasati* and body scanning amplify whatever we place our attention on.
+- **Andy** (`[06:21:13 AM]` Elasound): *"Remember you are letting the door open for him to harm you. That's his poison and you are taking it."* — Context: Coaching Ryan not to let Jamers' behavior keep hurting her from afar.
+- **Andy** (`[06:23:42 AM]` Elasound): *"When you forgive, you're not forgiving what he did... You want to forgive him so that you can be free of him and move on."* — Context: Explaining the difference between condoning abuse and releasing resentment.
+- **Andy** (`[08:48:58 AM]` Elasound): *"Check yourself before you wreck yourself, okay? Resentments are the number one reason for relapse."* — Context: Advising Ryan over lunch at the Smokehouse to stay focused on her own recovery.
+- **Andy** (`[09:33:00 AM]` Elasound): *"You build self-esteem by doing esteemable acts."* — Context: Encouraging Ryan during lunch as she rebuilds her life and confidence.
+- **Andy** (`[10:00:30 AM]` Elasound): *"Don't make yourself a problem. If other people have problems, let them be their own problems."* — Context: Recounting Ajahn Sumedho's advice to Ajahn Amaro before visiting his parents.
+- **Andy** (`[11:55:55 AM]` shifted clock): *"You keep your side of the street clean. That's a fundamental principle."* — Context: Summarizing his core message to Ryan for Andrea after returning from the visit.
+- **Andy** (`[07:26:12 PM]` PST): *"You treat them as people."* — Context: Explaining to Audel why the middle-schoolers on the Outdoor Ed trip responded so warmly to him.
 
 ---
 
 ## 📚 Stories & Case Examples Shared
-- **The Rehab Counselor's "Googly Eyes" Priority Exercise**: Andy recounted a group session from his own rehab where a counselor had everyone list their top 10 priorities (kids, job, etc.), then returned wearing a headband of googly eyes representing active addiction—snatching away every item from everyone until she reached the person who put **recovery** at #1, telling them, *"You get to keep everything."*
-- **Outdoor Ed Bunkhouse & School Award**: Shared with Audel how, years ago on a weekend Outdoor Ed beach trip, the principal was overwhelmed by three schools of rowdy boys in one bunkhouse; Andy walked bed to bed connecting with each kid as a person, played along when a 250-pound 6th-grader named Francisco tackled him in a friendly melee, and later received a school award for how he treated the students.
-- **Encyclopedia Sales & Rescuing a Kitten**: Recounted to Audel a story from his youth selling encyclopedias door-to-door near military bases—after being hassled on the street about his haircut, he found an abandoned kitten, picked it up, and sold nothing that day because caring for a creature in need came first.
+- **The Rehab "Googly Eyes" Priorities Exercise** (`[09:29:48 AM]` Elasound): Andy told Ryan about a rehab counselor who had everyone write down their top 10 priorities (kids, job, etc.), then walked around wearing a googly-eyes headband representing addiction and snatched every paper away—except the one person who put *recovery* #1, telling them, *"You get to keep everything."*
+- **Ajahn Amaro & Ajahn Sumedho on Visiting Parents** (`[10:00:30 AM]` Elasound & `[11:55:55 AM]`): Andy shared the story of Ajahn Amaro asking Ajahn Sumedho for advice before visiting his parents as a young monk, and Sumedho's simple counsel: *"Don't make yourself a problem."*
+- **Outdoor Ed Bunkhouse Melee & School Award** (`[07:22:09 PM]` PST): Andy recounted chaperoning his daughter's sixth-grade Outdoor Ed beach trip where the principal was having a meltdown over rowdy boys from three schools. By chatting calmly with each kid at bedtime and later playfully wrestling a sweet 250-pound sixth-grader named Francisco, Andy won the kids' trust and received a surprise recognition award in front of the school a week later.
+- **Door-to-Door Encyclopedia Sales & Rescuing a Kitten** (`[07:55:58 PM]` PST): Andy told Audel about being sent as a young "first pass" salesperson into military housing to sell encyclopedias; after birds kept diving at his fresh haircut, he found a stray kitten on the street, abandoned sales for the day, and brought the kitten home.
+- **Kira's Seven-Minute Labor** (`[08:26:31 AM]` Elasound): In the Reboot East Bay lobby, Andy encouraged a pregnant Swedish woman by sharing that his daughter Kira didn't realize she was in active labor until she arrived at the hospital and delivered in just seven minutes.
 
 ---
 
 ## 🧠 Physical & Mental Challenges
 | Category | Description |
 | :--- | :--- |
-| **Physical / Sensory** | Experienced ongoing neck and back stiffness (slightly aggravated during the long, untimed float), passing phantom pains, lightheadedness during deep breathing at Saturday's workshop due to reduced lung capacity, and evening chilliness (`67.8°F` in living room). |
-| **Mental / Emotional** | Navigated tender family grief and anger over Duncan and Julia excluding him and Ryan from Capri's life, balanced intense protective care for Ryan's sobriety and court path, and felt brief claustrophobia recalled from Sunday's crowded grocery trip. |
+| **Neck, Back & Hip Pain** | Persistent neck and back soreness (briefly aggravated inside the float pod when the timer wasn't set, prompting a note to see a chiropractor), left hip pain during the cold afternoon walk, and phantom pains mentioned later in the afternoon. |
+| **Lung Capacity & Lightheadedness** | Experienced lightheadedness during a deep-breathing exercise at Will's Saturday workshop due to reduced lung capacity; wisely sat down and returned to normal breathing. |
+| **Cold Sensitivity** | Body cramping up in 38°F overnight cold and chilly evening indoor temperatures, prompting thermostat adjustments and preference for heat/saunas over cold plunges. |
+| **Claustrophobia & Impatience** | Unusual feeling of claustrophobia and rising impatience in a crowded grocery store and congested parking lot the previous day, used as a mindfulness cue. |
+| **Emotional & Moral Distress** | Deep hurt and anger over family exclusion (being disinvited from his grandson's wrestling match and Capri's visitation conflict), plus being moved to tears by news of immigrant family separations in Dilley, Texas. |
 
 ---
 
 ## 📻 Miscellaneous Media & References Encountered
-
-### Music & Audio
-- **Model 500** — *Mind & Body* (Detroit techno tracks played in the car for Ryan on the drive back to American Canyon).
-
-### Film, Video & TV Shows
-- **Golden State Warriors vs. New Orleans Pelicans** — Watched live in the late afternoon/evening (Steph Curry returning and scoring 47 points in a Warriors win).
-- **Saturday Night Live (SNL)** — *Midday News* comedy sketches (with Shane Gillis) queued up for Andrea.
-
-### News & Current Events
-- **ICE Detention & Family Separation (Dilley/Dellen, Texas)**: Andy spoke with deep emotion about an MS NOW report on a Honduran family (a doctor father, community-helper mother, and high-school junior son) separated in detention, and about a separate ICE parking-lot shooting where federal agents claimed local authorities had no jurisdiction.
-- **U.S. Politics & Courts**: Briefly remarked on **Alexandria Ocasio-Cortez (AOC)** being floated to replace Chuck Schumer and **Rep. Jamie Raskin** criticizing the Supreme Court's shadow-docket rulings.
+- **Film / TV Shows**:
+  - *Saturday Night Live (SNL)* — *Midday News* (WANU) sketch with Michael Che/Colin Jost/Shane Gillis-style race-scoring humor, plus the pilot/flight attendant galley sketch.
+  - Upcoming movie previews discussed/watched: Robert Eggers' *Werewulf* (starring Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp), *Avengers: Doomsday* (Russo brothers, Robert Downey Jr. as Doctor Doom), *Artificial* (Luca Guadagnino, Andrew Garfield as Sam Altman), *The Beekeeper 2*, *Narnia: The Magician's Nephew* (Greta Gerwig), *Karoshi*, and *The Exorcist: Martyrs* (Mike Flanagan).
+  - *Golden State Warriors vs. New Orleans Pelicans* NBA broadcast (Steph Curry's 47-point return game), plus a YouTube analytics breakdown on whether Anthony Edwards or Luka Dončić can catch Curry's all-time 3-point record (4,291), and a Bill Burr comedy bit on YouTube.
+- **Music / Audio**:
+  - **Model 500** (*Mind & Body* album) and Detroit techno pioneer **Juan Atkins** (Andy also queried his voice assistant about Juan Atkins / Derek May).
+  - Reference to *Smiling Faces Sometimes* ("They smile in your face... backstabbers").
+- **News & Current Events**:
+  - Shooting of unarmed painter **Jose Marcos Cisaguida (Iseguirre)** by an ICE agent in San Antonio, Texas, and updates from Rep. Joaquin Castro.
+  - Sen. **Richard Blumenthal** interview on MS Now regarding Trump family business ventures and Iran; Rep. **Jamie Raskin** criticizing the Supreme Court; speculation about **AOC** succeeding Chuck Schumer.
+  - Reports from **Dilley (Dellen), Texas** ICE detention center regarding a separated Honduran family emailing an MS Now correspondent.
+  - **Bodhi Day** (noted for December 8 on Andy's Buddhist calendar).
 
 *Report automatically generated on 2026-12-08 04:13:16*
