@@ -8,12 +8,12 @@ tags:
 ---
 
 # 🎙️ Personal Voice Journal — Master Subject Index & Navigation Hub
-*Last Updated: 2026-12-13 05:03 AM PDT | Latest Journal Entry Date: **Undated***
+*Last Updated: 2026-12-14 10:02 AM PDT | Latest Journal Entry Date: **Undated***
 
 > *"We don't need another thousand concepts; we need presence... Real wealth is having a quiet morning, an open heart, and nobody owning your soul."*  
 > — **Andy McGuire**, *Personal Voice Journal Archive*
 
-Welcome to the master thematic index for Andy's ongoing **Personal Voice Journal Archive**. This hub organizes all **574 verified contemplative voice entries** spanning December 2025 through December 2026 into seven core thematic pillars, providing instant cross-referencing for personal reflection, meditation teaching, and the ongoing development of the *Living Mindfully* book and essays.
+Welcome to the master thematic index for Andy's ongoing **Personal Voice Journal Archive**. This hub organizes all **579 verified contemplative voice entries** spanning December 2025 through December 2026 into seven core thematic pillars, providing instant cross-referencing for personal reflection, meditation teaching, and the ongoing development of the *Living Mindfully* book and essays.
 
 ---
 
@@ -40,8 +40,8 @@ Prior to the systematic voice recording archive, Andy documented personal practi
 | **September 2026** | [[Personal Voice Journal 2026-09 September.md|September 2026]] | **57** | 55.8 KB | *The Two Arrows*, *Spirit Rock Labor Day Retreat*, *Vedanā*, *Equanimity in Sickness*, *Neighbor Care* |
 | **October 2026** | [[Personal Voice Journal 2026-10 October.md|October 2026]] | **61** | 71.3 KB | *Self-Care vs. Punting*, *Sensory Doors*, *Quiet Living*, *Relational Warmth*, *Stream of Awareness* |
 | **November 2026** | [[Personal Voice Journal 2026-11 November.md|November 2026]] | **50** | 60.7 KB | *MMTCP Connect*, *Point Reyes Surf*, *Data Addiction Inquiry*, *Postpartum Non-Contention*, *Sangha Redwoods* |
-| **December 2026** | [[Personal Voice Journal 2026-12 December.md|December 2026]] | **51** | 103.3 KB | *Mindfulness & Creativity*, *Somatic Meditation*, *Pāli Mettā*, *Recovery & Sobriety*, *Side of the Street* |
-| **TOTAL** | **14 Monthly Volumes** | **489** | **Curated Archive** | **Complete Contemplative Audio Journal Archive** |
+| **December 2026** | [[Personal Voice Journal 2026-12 December.md|December 2026]] | **56** | 111.4 KB | *Mindfulness & Creativity*, *Somatic Meditation*, *Pāli Mettā*, *Recovery & Sobriety*, *Side of the Street* |
+| **TOTAL** | **14 Monthly Volumes** | **494** | **Curated Archive** | **Complete Contemplative Audio Journal Archive** |
 
 ## 🗂️ Standalone & Pre-October 2025 Journal Archive (26 Notes)
 *Individual voice journals, memoirs, and council records stored directly in `Personal Voice Journals and Reflections`.*
@@ -145,22 +145,22 @@ Prior to the systematic voice recording archive, Andy documented personal practi
 
 | Subject Tag | Entries | Representative Notes |
 | :--- | :---: | :--- |
-| #somatic-awareness | **147** | [[Personal Voice Journal 2025-12 December|2025-12-01]], [[Personal Voice Journal 2025-12 December|2025-12-01]], [[Personal Voice Journal 2025-12 December|2025-12-15]], [[Personal Voice Journal 2025-12 December|2025-12-25]], [[Personal Voice Journal 2025-12 December|2025-12-30]] *(+142 more)* |
-| #meditation | **115** | [[Personal Voice Journal 2025-12 December|2025-12-01]], [[Personal Voice Journal 2025-12 December|2025-12-24]], [[Personal Voice Journal 2025-12 December|2025-12-25]], [[Personal Voice Journal 2026-01 January|2026-01-05]], [[Personal Voice Journal 2026-01 January|2026-01-11]] *(+110 more)* |
-| #book-writing | **113** | [[Personal Voice Journal 2025-12 December|2025-12-15]], [[Personal Voice Journal 2025-12 December|2025-12-24]], [[Personal Voice Journal 2025-12 December|2025-12-28]], [[Personal Voice Journal 2026-01 January|2026-01-31]], [[Personal Voice Journal 2026-04 April|2026-04-14]] *(+108 more)* |
-| #dharma | **106** | [[Personal Voice Journal 2025-12 December|2025-12-01]], [[Personal Voice Journal 2025-12 December|2025-12-01]], [[Personal Voice Journal 2025-12 December|2025-12-01]], [[Personal Voice Journal 2025-12 December|2025-12-01]], [[Personal Voice Journal 2025-12 December|2025-12-15]] *(+101 more)* |
-| #family | **78** | [[Personal Voice Journal 2025-12 December|2025-12-01]], [[Personal Voice Journal 2025-12 December|2025-12-15]], [[Personal Voice Journal 2026-01 January|2026-01-16]], [[Personal Voice Journal 2026-01 January|2026-01-26]], [[Personal Voice Journal 2026-04 April|2026-04-19]] *(+73 more)* |
+| #somatic-awareness | **151** | [[Personal Voice Journal 2025-12 December|2025-12-01]], [[Personal Voice Journal 2025-12 December|2025-12-01]], [[Personal Voice Journal 2025-12 December|2025-12-15]], [[Personal Voice Journal 2025-12 December|2025-12-25]], [[Personal Voice Journal 2025-12 December|2025-12-30]] *(+146 more)* |
+| #meditation | **118** | [[Personal Voice Journal 2025-12 December|2025-12-01]], [[Personal Voice Journal 2025-12 December|2025-12-24]], [[Personal Voice Journal 2025-12 December|2025-12-25]], [[Personal Voice Journal 2026-01 January|2026-01-05]], [[Personal Voice Journal 2026-01 January|2026-01-11]] *(+113 more)* |
+| #book-writing | **115** | [[Personal Voice Journal 2025-12 December|2025-12-15]], [[Personal Voice Journal 2025-12 December|2025-12-24]], [[Personal Voice Journal 2025-12 December|2025-12-28]], [[Personal Voice Journal 2026-01 January|2026-01-31]], [[Personal Voice Journal 2026-04 April|2026-04-14]] *(+110 more)* |
+| #dharma | **107** | [[Personal Voice Journal 2025-12 December|2025-12-01]], [[Personal Voice Journal 2025-12 December|2025-12-01]], [[Personal Voice Journal 2025-12 December|2025-12-01]], [[Personal Voice Journal 2025-12 December|2025-12-01]], [[Personal Voice Journal 2025-12 December|2025-12-15]] *(+102 more)* |
+| #family | **79** | [[Personal Voice Journal 2025-12 December|2025-12-01]], [[Personal Voice Journal 2025-12 December|2025-12-15]], [[Personal Voice Journal 2026-01 January|2026-01-16]], [[Personal Voice Journal 2026-01 January|2026-01-26]], [[Personal Voice Journal 2026-04 April|2026-04-19]] *(+74 more)* |
 | #work-stress | **71** | [[Personal Voice Journal 2025-12 December|2025-12-01]], [[Personal Voice Journal 2025-12 December|2025-12-01]], [[Personal Voice Journal 2025-12 December|2025-12-15]], [[Personal Voice Journal 2025-12 December|2025-12-25]], [[Personal Voice Journal 2026-01 January|2026-01-11]] *(+66 more)* |
-| #recovery | **68** | [[Personal Voice Journal 2025-12 December|2025-12-01]], [[Personal Voice Journal 2025-12 December|2025-12-01]], [[Personal Voice Journal 2026-01 January|2026-01-15]], [[Personal Voice Journal 2026-01 January|2026-01-16]], [[Personal Voice Journal 2026-01 January|2026-01-26]] *(+63 more)* |
+| #recovery | **69** | [[Personal Voice Journal 2025-12 December|2025-12-01]], [[Personal Voice Journal 2025-12 December|2025-12-01]], [[Personal Voice Journal 2026-01 January|2026-01-15]], [[Personal Voice Journal 2026-01 January|2026-01-16]], [[Personal Voice Journal 2026-01 January|2026-01-26]] *(+64 more)* |
 | #quest-and-council | **67** | [[Personal Voice Journal 2025-12 December|2025-12-20]], [[Personal Voice Journal 2026-04 April|2026-04-19]], [[Personal Voice Journal 2026-06 June|2026-06-09]], [[Personal Voice Journal 2026-06 June|2026-06-16]], [[Personal Voice Journal 2026-07 July|2026-07-01]] *(+62 more)* |
-| #nature | **62** | [[Personal Voice Journal 2025-12 December|2025-12-01]], [[Personal Voice Journal 2025-12 December|2025-12-06]], [[Personal Voice Journal 2025-12 December|2025-12-28]], [[Personal Voice Journal 2025-12 December|2025-12-29]], [[Personal Voice Journal 2026-01 January|2026-01-05]] *(+57 more)* |
+| #nature | **63** | [[Personal Voice Journal 2025-12 December|2025-12-01]], [[Personal Voice Journal 2025-12 December|2025-12-06]], [[Personal Voice Journal 2025-12 December|2025-12-28]], [[Personal Voice Journal 2025-12 December|2025-12-29]], [[Personal Voice Journal 2026-01 January|2026-01-05]] *(+58 more)* |
 | #personal-journal | **45** | [[Personal Voice Journal 2011-04-27|2011-04-27]], [[Personal Voice Journal 2021-01-02|2021-01-02]], [[Personal Voice Journal 2007-12-02|2007-12-02]], [[Personal Voice Journal 2007-12-03|2007-12-03]], [[Personal Voice Journal 2007-12-04|2007-12-04]] *(+40 more)* |
 | #living-mindfully | **44** | [[Personal Voice & Written Journals - Combined Report by Subject|Undated]], [[Personal Voice Journal - Contemplative Foundations (2023-2025)|2023-20]], [[Personal Voice Journal 2020-05-17 - Sticking To It|2020-05-17]], [[Personal Voice Journal 2021-07-05 - Claw Meditation Running Comments|2021-07-05]], [[Personal Voice Journal 2021-07-13 - Morning Mindfulness Reflection|2021-07-13]] *(+39 more)* |
 | #metta | **44** | [[Personal Voice Journal 2025-12 December|2025-12-09]], [[Personal Voice Journal 2026-01 January|2026-01-16]], [[Personal Voice Journal 2026-03 March|2026-03-12]], [[Personal Voice Journal 2026-06 June|2026-06-15]], [[Personal Voice Journal 2026-06 June|2026-06-24]] *(+39 more)* |
 | #contemplative-reflections | **32** | [[Personal Voice Journal 2021-07-28 - Reflecting on Difficulties and Work Worry|2021-07-28]], [[2021-07-13 - Reflection Mindfulness 210713 AM|2021-07-13]], [[2021-07-28 - Reflection on difficulties worry about work incident 210728|2021-07-28]], [[2021-07-29 - Andy reflection in car on forgiveness|2021-07-29]], [[2021-10-10 - Reflection on Priorities|2021-10-10]] *(+27 more)* |
 | #civic-ethics | **27** | [[Personal Voice Journal 2026-01 January|2026-01-31]], [[Personal Voice Journal 2026-06 June|2026-06-06]], [[Personal Voice Journal 2026-06 June|2026-06-09]], [[Personal Voice Journal 2026-06 June|2026-06-18]], [[Personal Voice Journal 2026-06 June|2026-06-25]] *(+22 more)* |
 | #voice-reflection | **27** | [[Personal Voice Journal 2021-01-02|2021-01-02]], [[Personal Voice Journal 2007-12-02|2007-12-02]], [[Personal Voice Journal 2007-12-03|2007-12-03]], [[Personal Voice Journal 2007-12-04|2007-12-04]], [[Personal Voice Journal 2007-12-05|2007-12-05]] *(+22 more)* |
-| #karma | **20** | [[Personal Voice Journal 2025-12 December|2025-12-20]], [[Personal Voice Journal 2026-05 May|2026-05-09]], [[Personal Voice Journal 2026-06 June|2026-06-01]], [[Personal Voice Journal 2026-09 September|2026-09-21]], [[Personal Voice Journal 2026-10 October|2026-10-01]] *(+15 more)* |
+| #karma | **23** | [[Personal Voice Journal 2025-12 December|2025-12-20]], [[Personal Voice Journal 2026-05 May|2026-05-09]], [[Personal Voice Journal 2026-06 June|2026-06-01]], [[Personal Voice Journal 2026-09 September|2026-09-21]], [[Personal Voice Journal 2026-10 October|2026-10-01]] *(+18 more)* |
 | #2007-2008-audio-archive | **13** | [[Personal Voice Journal 2007-12-02|2007-12-02]], [[Personal Voice Journal 2007-12-03|2007-12-03]], [[Personal Voice Journal 2007-12-04|2007-12-04]], [[Personal Voice Journal 2007-12-05|2007-12-05]], [[Personal Voice Journal 2007-12-27|2007-12-27]] *(+8 more)* |
 | #2009-audio-archive | **13** | [[Personal Voice Journal 2009-08-09|2009-08-09]], [[Personal Voice Journal 2009-08-10|2009-08-10]], [[Personal Voice Journal 2009-08-19|2009-08-19]], [[Personal Voice Journal 2009-08-26|2009-08-26]], [[Personal Voice Journal 2009-09-14|2009-09-14]] *(+8 more)* |
 | #equanimity | **5** | [[Personal Voice Journal 2021-07-05 - Claw Meditation Running Comments|2021-07-05]], [[Personal Voice Journal 2021-07-13 - Morning Mindfulness Reflection|2021-07-13]], [[Personal Voice Journal 2025-04-26 - Spring Reflection, Papanca, and Digital Noise|2025-04-26]], [[2021-10-10 - Reflection on Priorities|2021-10-10]], [[2022-01-04 - Saturday at 11-30 AM|2022-01-04]] |
@@ -355,7 +355,7 @@ Prior to the systematic voice recording archive, Andy documented personal practi
 ### 1. Somatic Mindfulness & Nervous System Regulation
 *Embodied presence, biological survival reflexes, gut tension, softening the belly, Dr. Sarno's TMS theory, Qigong, walking meditation, and meeting pain without the Second Arrow.*
 
-**Total Reflections Recorded**: 126
+**Total Reflections Recorded**: 129
 
 | Date | Entry Code & Title | File Source | Thematic Opening / Insight |
 | :--- | :--- | :--- | :--- |
@@ -470,6 +470,9 @@ Prior to the systematic voice recording archive, Andy documented personal practi
 | `2026-12-07` | **[[Personal Voice Journal 2026-12 December#REFL-06|REFL-06]]** — Personal Voice Reflection | [[Personal Voice Journal 2026-12 December]] | *"Love everybody and mistrust everybody because guess what and I feel sick all the time..."* |
 | `2026-12-08` | **[[Personal Voice Journal 2026-12 December#MEDI-01|MEDI-01]]** — Somatic Meditation, Posture & Pain Witnessing | [[Personal Voice Journal 2026-12 December]] | *"We are fighting for a better world in a better United States in the best way that we ..."* |
 | `2026-12-09` | **[[Personal Voice Journal 2026-12 December#MEDI-01|MEDI-01]]** — Somatic Meditation, Posture & Pain Witnessing | [[Personal Voice Journal 2026-12 December]] | *"this is a very pleasant experience Still the emphasis in a nutshell at the very end w..."* |
+| `2026-12-13` | **[[Personal Voice Journal 2026-12 December#MEDI-01|MEDI-01]]** — Somatic Meditation, Posture & Pain Witnessing | [[Personal Voice Journal 2026-12 December]] | *"December 13th I'm sitting in my oven coffee Yeah and this cushion in my right leg hur..."* |
+| `2026-12-13` | **[[Personal Voice Journal 2026-12 December#MEDI-02|MEDI-02]]** — Somatic Meditation, Posture & Pain Witnessing | [[Personal Voice Journal 2026-12 December]] | *"I noticed the neck didn't bother me too bad but then that I was adjusting and letting..."* |
+| `2026-12-13` | **[[Personal Voice Journal 2026-12 December#REFL-05|REFL-05]]** — Personal Voice Reflection | [[Personal Voice Journal 2026-12 December]] | *"Uh oh He's gonna kill everybody's feeds Killing everybody! trying to survive himself ..."* |
 | `Undated` | **[[Personal Voice Journal - Little Adjustments, Somatic Pain, and Resting in What Is#ARCH|ARCH]]** — Little Adjustments, Somatic Pain, and Resting in What Is | [[Personal Voice Journal - Little Adjustments, Somatic Pain, and Resting in What Is]] | *"While sitting on rough rocks during an outdoor meditation, Andy experiences intense p..."* |
 | `2021-07-05` | **[[Personal Voice Journal 2021-07-05 - Claw Meditation Running Comments#ARCH|ARCH]]** — Claw Meditation Running Comments | [[Personal Voice Journal 2021-07-05 - Claw Meditation Running Comments]] | *"After experiencing mental blanking while teaching at Mindful Recovery the previous ev..."* |
 | `2021-07-28` | **[[Personal Voice Journal 2021-07-28 - Reflecting on Difficulties and Work Worry#ARCH|ARCH]]** — Reflecting on Difficulties and Work Worry | [[Personal Voice Journal 2021-07-28 - Reflecting on Difficulties and Work Worry]] | *"After receiving an email from his supervisor the night before—implying he should not ..."* |
@@ -491,7 +494,7 @@ Prior to the systematic voice recording archive, Andy documented personal practi
 ### 2. Canonical Dhamma & Forest Monastic Wisdom
 *Foundational Buddhist insights, classical suttas, Theravada forest lineage (Ajahn Chah, Ajahn Sumedho, Abhayagiri), Two Arrows, Sakkāya-diṭṭhi, Brahmavihāras, Vitakka-Vicāra, Suññatā, and Vedanā.*
 
-**Total Reflections Recorded**: 180
+**Total Reflections Recorded**: 181
 
 | Date | Entry Code & Title | File Source | Thematic Opening / Insight |
 | :--- | :--- | :--- | :--- |
@@ -633,6 +636,7 @@ Prior to the systematic voice recording archive, Andy documented personal practi
 | `2026-12-06` | **[[Personal Voice Journal 2026-12 December#DHAMMA-05|DHAMMA-05]]** — Dharma & Contemplative Reflection | [[Personal Voice Journal 2026-12 December]] | *"Chinderma. Fai Chi. Mindfully. Eye exam. What? Legal Observer. ABCs of Capitalization..."* |
 | `2026-12-08` | **[[Personal Voice Journal 2026-12 December#DHAMMA-03|DHAMMA-03]]** — Dharma & Contemplative Reflection | [[Personal Voice Journal 2026-12 December]] | *"One of the precepts is to not take intoxicating drink or drug and so this is a violat..."* |
 | `2026-12-09` | **[[Personal Voice Journal 2026-12 December#DHAMMA-04|DHAMMA-04]]** — Dharma & Contemplative Reflection | [[Personal Voice Journal 2026-12 December]] | *"I had really good meditation this morning. Well it was interesting going out to Parzi..."* |
+| `2026-12-13` | **[[Personal Voice Journal 2026-12 December#BOOK-04|BOOK-04]]** — Book Writing, Dharma & Teachings | [[Personal Voice Journal 2026-12 December]] | *"tablets my Android tablet while I'm watching the Raider game And so I'm and he is so ..."* |
 | `2021-10-02` | **[[Council Circle 2021-10-02 - Council for Pat#ARCH|ARCH]]** — Council for Pat | [[Council Circle 2021-10-02 - Council for Pat]] | *"[!NOTE] Quest & Council Context (*Kalyāṇa-mittatā*)"* |
 | `2000-09` | **[[Personal Memoir 2000-09 - What I Hear#ARCH|ARCH]]** — What I Hear | [[Personal Memoir 2000-09 - What I Hear]] | *"**Dates of Entry**: September 6, 2000 – September 9, 2000"* |
 | `Undated` | **[[Personal Voice & Written Journals - Combined Report by Subject#ARCH|ARCH]]** — Personal Voice & Written Journals - Combined Report by Subject | [[Personal Voice & Written Journals - Combined Report by Subject]] | *"*Last Updated: 2026-12-12 12:38 PM PDT / Latest Entry Date: **2026-12-09** / Total En..."* |
@@ -899,7 +903,7 @@ Prior to the systematic voice recording archive, Andy documented personal practi
 ### 7. Civic Ethics, Society & 'Radicalized by Basic Decency'
 *Institutional honesty versus gaslighting, human dignity and immigration, media discernment, collective voice, non-retaliation, mutual aid, and basic human kindness in a polarized world.*
 
-**Total Reflections Recorded**: 90
+**Total Reflections Recorded**: 91
 
 | Date | Entry Code & Title | File Source | Thematic Opening / Insight |
 | :--- | :--- | :--- | :--- |
@@ -977,6 +981,7 @@ Prior to the systematic voice recording archive, Andy documented personal practi
 | `2026-12-09` | **[[Personal Voice Journal 2026-12 December#INQUIRY-02|INQUIRY-02]]** — Mental Health, Social Media & Self-Inquiry | [[Personal Voice Journal 2026-12 December]] | *"PWJ I'll read a detailed report about this article and put this in my Psychology Toda..."* |
 | `2026-12-09` | **[[Personal Voice Journal 2026-12 December#PALI-03|PALI-03]]** — Pāli Impermanence & Mettā Reflections | [[Personal Voice Journal 2026-12 December]] | *"Leading inwards Mental Formations SABE SANKHARA ANICCHA All conditions are transient...."* |
 | `2026-12-12` | **[[Personal Voice Journal 2026-12 December#DHAMMA-01|DHAMMA-01]]** — Mindfulness, Creativity & Mental Proliferation | [[Personal Voice Journal 2026-12 December]] | *"of these on this day at least. The first thing I say when I turn on all the recorders..."* |
+| `2026-12-13` | **[[Personal Voice Journal 2026-12 December#MEDI-03|MEDI-03]]** — Somatic Meditation, Posture & Pain Witnessing | [[Personal Voice Journal 2026-12 December]] | *"cross It takes most people three to four years about half of them fit Eleanor McGuire..."* |
 | `2024-09-15` | **[[Personal Voice Journal 2024-09-15 - The Human Realm and Manufactured Conflict#ARCH|ARCH]]** — The Human Realm and Manufactured Conflict | [[Personal Voice Journal 2024-09-15 - The Human Realm and Manufactured Conflict]] | *"Andy reflects on the stark contrast between natural elemental challenges and human-ma..."* |
 | `2025-04-26` | **[[Personal Voice Journal 2025-04-26 - Spring Reflection, Papanca, and Digital Noise#ARCH|ARCH]]** — Spring Reflection, Papanca, and Digital Noise | [[Personal Voice Journal 2025-04-26 - Spring Reflection, Papanca, and Digital Noise]] | *"On a brisk, unsettled spring morning, Andy observes a casual prompt on Bluesky regard..."* |
 | `2025-07-08` | **[[Personal Voice Journal 2025-07-08 - Civic Ethics and the Moral Purpose of Governance#ARCH|ARCH]]** — Civic Ethics and the Moral Purpose of Governance | [[Personal Voice Journal 2025-07-08 - Civic Ethics and the Moral Purpose of Governance]] | *"Andy contemplates the moral necessity of civic government and regulatory oversight ag..."* |

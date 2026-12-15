@@ -701,3 +701,61 @@ tags:
 
 ---
 
+## 📅 Sunday, December 13, 2026 (2026-12-13)
+- **Date**: 2026-12-13
+- **Entries Recorded**: 5
+- **Last Updated**: 2026-12-14 10:01:37 PDT
+
+### 📌 Subject Index & Summary
+- **[MEDI-01] Somatic Meditation, Posture & Pain Witnessing** (8:14 AM) — #meditation #somatic-awareness #karma #sobriety #family
+- **[MEDI-02] Somatic Meditation, Posture & Pain Witnessing** (9:07 AM) — #meditation #somatic-awareness #karma
+- **[MEDI-03] Somatic Meditation, Posture & Pain Witnessing** (10:43 AM) — #meditation #book-writing
+- **[BOOK-04] Book Writing, Dharma & Teachings** (3:11 PM) — #dharma #living-mindfully
+- **[REFL-05] Personal Voice Reflection** (7:15 PM) — #somatic-awareness #karma
+
+### 🎙️ Verbatim Voice Journals & Reflections
+
+#### 1️⃣ [MEDI-01] Somatic Meditation, Posture & Pain Witnessing
+- **Time**: 8:14 AM | **Topic Code**: `MEDI-01`
+- **Tags**: #meditation #somatic-awareness #karma #sobriety #family
+- **Full Verbatim Journal Entry**:
+> - **[8:14:56 AM] Andy**: December 13th I'm sitting in my oven coffee Yeah and this cushion in my right leg hurts already So I have a couple things I read in the morning that this is a journal entry and it's going to be a long one and then I'm going to meditate So there will be a period of silence I'm not sure if I'll pick up on the journal entry after this But there's this reflection called four thoughts that turn the mind to practice. I do think about them It's funny how contemplation is you know do I really think about them or am I thinking about it now And then during my day just kind of forget them. mind as a forgetter I have happy faces over my house in various locations and I barely look at them And that's what I used as a representation as my higher power especially in early sobriety I have one on my door our exit door I have a mug I have a clock.
+- **[8:29:54 AM] Andy**: I joked about some thong underwear and then had a night light that I collected and I have a pen I've collected these things over the years I rarely look at them and think about them too much But when I do look at them they do remind me I think that's a lot of the important things here the reminders. Four thoughts that turn the mind to practice Number one reflecting on the preciousness of human life without a doubt Although I did reflect on abortion you know when is the fetus become a baby Yeah Chicken and the egg one And I do believe in a woman's
+- **[8:36:41 AM] Andy**: and you know relations hurt relationships hurt our feelings can be hurt. So that's where I need to apologize to Julia if it comes up. But she's not giving me a chance at this point. And I've tried already so. So reflections on karma are actions that have consequences. Yeah that's very obvious. I just haven't been part of it. and every action has consequences So me sitting here doing this journal meditating, having coffee everything affects karma especially in my own life in the things that I do personally Now there's other karma effects that I know also impact me but in different
+- **[8:37:44 AM] Andy**: ways Karma is a deep thing There's a lot there I hear some people don't even believe in karma which is how that could be They're reflecting on suffering and how suffering really needs to be addressed Yes especially worldwide and even in our lives This whole I imagine I just know it for myself it has And so this is a daily reflection on my meditation. So in today's meditation I'm sitting on my cushion which is a good thing. The legs really don't bother me so much even though they do ache a little bit especially the right knee but it's comfortable enough for sitting with no problem. It felt really good to go in and meditate which is bringing attention inward into the body into my experience inner experience. For the most part it was very peaceful nice to be in with the body.
+
+---
+
+#### 2️⃣ [MEDI-02] Somatic Meditation, Posture & Pain Witnessing
+- **Time**: 9:07 AM | **Topic Code**: `MEDI-02`
+- **Tags**: #meditation #somatic-awareness #karma
+- **Full Verbatim Journal Entry**:
+> - **[9:07:35 AM] Andy**: I noticed the neck didn't bother me too bad but then that I was adjusting and letting go when tension would all of a sudden arise. So I was kind of thinking about my earlier reflections but mainly on karma and what I was doing. I had a lot of thoughts coming and going when they were there but I just kept coming really back to the body. I didn't really get too deep but it was really nice to spend the attention put the attention there anyway and reflected I needed a little bit more time on the cushion because then that would help reinforce and connect the the wisdom that I see is already there, being with things.
+- **[9:08:45 AM] Andy**: So yeah I think that's the biggest takeaway you know that I've got some piece, karma of my you know what's on my mind the last you know the karma the things I think about during the day or news all that kind of stuff kind of bubbles through. But watching it like clouds knowing it's there and not making it a big deal but just being present with it in the best way that I can which is to just stay within the body and allow it to come and go. End of that journal thing that I put in my notes in the Insight timer. Replying to Andrea. Going to go shopping earlier so I can get back home and it's football afternoon.
+
+---
+
+#### 3️⃣ [MEDI-03] Somatic Meditation, Posture & Pain Witnessing
+- **Time**: 10:43 AM | **Topic Code**: `MEDI-03`
+- **Tags**: #meditation #book-writing
+- **Full Verbatim Journal Entry**:
+> - **[10:43:53 AM] Andy**: cross It takes most people three to four years about half of them fit Eleanor McGuire and Captain Woollett followed 79 trainees through And at the end something had happened that the textbooks said could not happen in adults The posterior hippocampus the part of the brain that builds maps had grown More gray matter than when they started They were not born different they were made different by years of driving with a map in their head They paid a price too On some other memory tests the cabbies did worse than people who had never studied the knowledge The brain does not grow in every direction It grows in the direction of the cushion That's not a flaw in the system That is the system But their story has a hole in it They had four years to spare Most of us don't Which is why the third thing these three agreed
+
+---
+
+#### 4️⃣ [BOOK-04] Book Writing, Dharma & Teachings
+- **Time**: 3:11 PM | **Topic Code**: `BOOK-04`
+- **Tags**: #dharma #living-mindfully
+- **Full Verbatim Journal Entry**:
+> - **[3:11:53 PM] Andy**: tablets my Android tablet while I'm watching the Raider game And so I'm and he is so I turn the audio down on it Raider's defense is poor So I'm going to oh Andrew's coming home in a second so I'm going to leave it there for a second while I go to that This is his teachings on nature so it was a Dharma talk before he went to Spirit Rock for a day long. So the first thing he talks about is that Ajahn Chah talked about practice as that of a coconut tree which draws nutrients from the ground to the planet and it draws and things both good and bad clean and dirty their roots but it produces fruit which is both sweet water and delicious meat So that's a good thing for us to recognize that we draw in our experience And he's talking about that in terms of us and our minds.
+
+---
+
+#### 5️⃣ [REFL-05] Personal Voice Reflection
+- **Time**: 7:15 PM | **Topic Code**: `REFL-05`
+- **Tags**: #somatic-awareness #karma
+- **Full Verbatim Journal Entry**:
+> - **[7:15:09 PM] Andy**: Uh oh He's gonna kill everybody's feeds Killing everybody! trying to survive himself and he took somebody else to take the fall for him so he could survive So now they're going to go after that guy See what he's doing I mean he thinks he's saving the world by saving the vaccine They're going after him Now they're taking him They're going after bullets There's his karma Uh oh See, I'm beginning more and more scented even though they're brain dead. See this is when people freak out and think about themselves. Never want to be like that. Fear is a really shitty thing man People do strange things based on fear. I mean it's got good qualities to it obviously but at the same time
+
+---
+
