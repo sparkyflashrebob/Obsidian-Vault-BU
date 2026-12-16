@@ -942,4 +942,10 @@ tags:
 
 ---
 
+## Comparative Syntheses
+
+- [[Comparative Synthesis - I'm Right, You're Wrong (Ajahn Sumedho & Thanissaro Bhikkhu)]] — Cross-teacher comparison of the 2008 Spirit Rock talk (including `Track 23` & `Unknown.m4a`) with Thanissaro Bhikkhu's [[TB-1754 - 140529 Right but Wrong - 85 - 2014 Dhamma Talks]] (WhisperX `large-v3` CUDA)
+
+---
+
 *Grand Total Talks Indexed: 829*

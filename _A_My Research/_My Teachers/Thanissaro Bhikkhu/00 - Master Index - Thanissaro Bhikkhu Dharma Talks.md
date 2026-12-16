@@ -2,9 +2,9 @@
 title: "00 - Master Index - Thanissaro Bhikkhu Dharma Talks"
 speaker: "Thanissaro Bhikkhu (Ajahn Geoff)"
 type: "master-index"
-updated: "2026-11-18"
-completed_reports: 4716
-total_archive_tracks: 4716
+updated: "2026-12-16"
+completed_reports: 4723
+total_archive_tracks: 4723
 tags:
   - master-index
   - thanissaro-bhikkhu
@@ -15,7 +15,7 @@ tags:
 
 # 00 - Master Index - Thanissaro Bhikkhu Dharma Talks
 
-**Archive Status:** `4716 / 4716` Gold Standard reports completed (pre-transcription: `4,716 / 4,716` complete). Last updated: `2026-11-18`.
+**Archive Status:** `4723 / 4723` Gold Standard reports completed (pre-transcription: `4,716 / 4,716` complete; WhisperX backlog: `7` completed). Last updated: `2026-12-16`.
 
 ## Related Vault Resources
 - [[Pali to English Dictionary|Master Pāli-English Dictionary]]
@@ -2472,7 +2472,7 @@ tags:
 | `TB-4341` | 2015-09-19 | `01:26:09` | [[TB-4341 - IMC-the thai forest masters part 1 - 20150919 - Unknown\|IMC-the thai forest masters part 1 - 20150919 - Unknown]] | Not explicitly cited by number |
 | `TB-4342` | 2015-09-20 | `43:03` | [[TB-4342 - IMC-the true dharma has disappeared - 20150920 - Insight Meditation Center Talks\|IMC-the true dharma has disappeared - 20150920 - Insight Meditation Center Talks]] | Not explicitly cited by number |
 
-### 2016 Dhamma Talks (76 talks)
+### 2016 Dhamma Talks (77 talks)
 
 | Index | Date | Duration | Talk Report | Sutta / Reference |
 | :--- | :--- | :--- | :--- | :--- |
@@ -2552,8 +2552,9 @@ tags:
 | `TB-3181` | 2016-09-24 | `01:29:13` | [[TB-3181 - 2016-09-24 The Noble Eightfold Path - Part 1 - 20160924 - Sati Center\|2016-09-24  The Noble Eightfold Path - Part 1 - 20160924 - Sati Center]] | Not explicitly cited by number |
 | `TB-3182` | 2016-09-24 | `01:25:04` | [[TB-3182 - 2016-09-24 The Noble Eightfold Path - Part 2 - 20160924 - Sati Center\|2016-09-24  The Noble Eightfold Path - Part 2 - 20160924 - Sati Center]] | Not explicitly cited by number |
 | `TB-3183` | 2016-09-24 | `01:24:48` | [[TB-3183 - 2016-09-24 The Noble Eightfold Path - Part 3 - 20160924 - Sati Center\|2016-09-24  The Noble Eightfold Path - Part 3 - 20160924 - Sati Center]] | AN 6:55 (Soṇa Sutta / The Tuned Lute) |
+| `TB-4722` | 2016-09-25 | `42:10` | [[2016-09-25 - The Treasures of Spiritual Materialism - Insight Meditation Center\|2016-09-25 - The Treasures of Spiritual Materialism (IMC)]] | Seven Noble Treasures (*satta-dhana*) |
 
-### 2017 Dhamma Talks (225 talks)
+### 2017 Dhamma Talks (230 talks)
 
 | Index | Date | Duration | Talk Report | Sutta / Reference |
 | :--- | :--- | :--- | :--- | :--- |
@@ -2782,8 +2783,13 @@ tags:
 | `TB-2421` | 2017-12-30 | `16:41` | [[TB-2421 - 171230 Desires Have Their Reasons - 223 - 2017 Dhamma Talks\|171230 Desires Have Their Reasons - 223 - 2017 Dhamma Talks]] | SN 36:6 (Sallatha Sutta / The Arrow) |
 | `TB-2422` | 2017-12-31 | `13:48` | [[TB-2422 - 171231 A Self Rightly Directed - 224 - 2017 Dhamma Talks\|171231 A Self Rightly Directed - 224 - 2017 Dhamma Talks]] | Not explicitly cited by number |
 | `TB-4346` | 2017-09-19 | `34:40` | [[TB-4346 - IMSB-ananda the man with the questions-46864 - 20170919 - Insight Meditation Center Talks\|IMSB-ananda the man with the questions-46864 - 20170919 - Insight Meditation Center Talks]] | Not explicitly cited by number |
+| `TB-4717` | 2017-09-16 | `01:28:55` | [[TB-4717 - IMC-the ten perfections discernment teachings - 20170916 - Unknown\|IMC-the ten perfections discernment teachings - 20170916 - Unknown]] | AN 10.95, MN 12, SN 44.10, MN 2, AN 10.58, AN 8.54, AN 7.6, AN 7.64, Sn 1.8, MN 21, Dhp 290 |
+| `TB-4719` | 2017-09-16 | `01:25:35` | [[TB-4719 - IMC - The Ten Perfections (Metta) - 20170916 - Insight Meditation Center\|IMC - The Ten Perfections (Mettā) - 20170916 - Insight Meditation Center]] | Passages 2–4, 9–11 (AN 4.115, AN 4.17–19, AN 4.184, MN 21, AN 3.99, AN 11.16, SN 4.13, SN 47.19, Dhp 129–130, Sn 1.8) |
+| `TB-4720` | 2017-09-17 | `01:19:07` | [[TB-4720 - IMC - The Ten Perfections (Persistence and Giving) - 20170917 - Insight Meditation Center\|IMC - The Ten Perfections (Persistence and Giving) - 20170917 - Insight Meditation Center]] | Passages 22–24, 28, 30 (SN 45.8, MN 2, MN 20, AN 6.55, AN 7.60, Dhp 290, Thag 1.32, SN 3.24, AN 5.148, AN 7.49) |
+| `TB-4721` | 2017-09-16 | `01:34:31` | [[TB-4721 - IMC - The Ten Perfections (Truth and Virtue) - 20170916 - Insight Meditation Center\|IMC - The Ten Perfections (Truth and Virtue) - 20170916 - Insight Meditation Center]] | *Sacca* & *Sīla Pāramī* |
+| `TB-4723` | 2017-09-18 | `46:04` | [[IMC - Wisdom Over Justice - 20170918 - Insight Meditation Center\|IMC - Wisdom Over Justice - 20170918 - Insight Meditation Center]] | MN 86, AN 3.101, MN 90 |
 
-### 2018 Dhamma Talks (238 talks)
+### 2018 Dhamma Talks (239 talks)
 
 | Index | Date | Duration | Talk Report | Sutta / Reference |
 | :--- | :--- | :--- | :--- | :--- |
@@ -3025,6 +3031,7 @@ tags:
 | `TB-2660` | 2018-12-31 | `12:53` | [[TB-2660 - 181231 Taking a Stance - 236 - 2018 Dhamma Talks\|181231 Taking a Stance - 236 - 2018 Dhamma Talks]] | Not explicitly cited by number |
 | `TB-3184` | 2018-04-25 | `35:29` | [[TB-3184 - 2018-04-25 In the Elephant’s Footprint - 20180425 - Cambridge Insight Meditation Center\|2018-04-25  In the Elephant’s Footprint - 20180425 - Cambridge Insight Meditation Center]] | Not explicitly cited by number |
 | `TB-4347` | 2018-09-26 | `43:34` | [[TB-4347 - IMSB-refuge-52512 - 20180926 - Insight Meditation Center Talks\|IMSB-refuge-52512 - 20180926 - Insight Meditation Center Talks]] | Not explicitly cited by number |
+| `TB-4718` | 2018-09-23 | `38:58` | [[TB-4718 - 2018-09-23 In the Elephant's Footprint - Insight Meditation Center\|2018-09-23 In the Elephant's Footprint (IMC)]] | MN 28 (Mahāhatthipadopama Sutta), SN 56.11, SN 22.59, MN 22, AN 8.6, SN 45.2 |
 
 ### 2019 Dhamma Talks (211 talks)
 
