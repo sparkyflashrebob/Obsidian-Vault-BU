@@ -186,6 +186,24 @@ ollama, open-webui, hydrogen-bandwidth, kaiser-permanente, blood-pressure, iprov
 
 ---
 
+
+## 🚗 Google Maps Timeline — Mileage & Locations
+> *Source: Android On-Device Timeline (`Timeline.json`)*
+
+- **Total Mileage Driven**: **0.00 miles** (0 trip(s))
+- **Walking / Foot Distance**: **0.70 miles**
+
+### 🛣️ Trips
+| Time | Mode | Distance |
+| :--- | :--- | :---: |
+| 4:12 PM – 4:38 PM | Walking | 0.70 mi |
+
+### 📍 Locations Visited
+| Arrival – Departure | Location | Type | Map |
+| :--- | :--- | :--- | :---: |
+| 4:38 PM – 12/09 11:03 AM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
+
+---
 ## 📅 Google Calendar Events Today
 - *Google Calendar fetch error: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})*
 ---

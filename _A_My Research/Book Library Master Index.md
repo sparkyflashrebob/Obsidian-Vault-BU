@@ -254,6 +254,11 @@ Books available in both `Books PDF` and `Books EPUB` under the same author and t
 | IntelligentHeart_251013 | `PDF / EPUB` | 1011 KB | [PDF](<file:///G:/Google%20Drive%20%28260611%29/Library%20%28Books%20and%20Articles%29/Books%20PDF/Buddhism/Ajaan%20Suwat%20Suvaco/IntelligentHeart_251113.pdf>) • [EPUB](<file:///G:/Google%20Drive%20%28260611%29/Library%20%28Books%20and%20Articles%29/Books%20EPUB/Buddhism/Ajaan%20Suwat%20Suvaco/IntelligentHeart_251013.epub>) |
 | Phra Ajaan Suwat Suvaco - Fistful of Sand The Light of Discernment Teachings of Phra Ajaan Suwa | `EPUB` | 346 KB | [Open EPUB](<file:///G:/Google%20Drive%20%28260611%29/Library%20%28Books%20and%20Articles%29/Books%20EPUB/Buddhism/Ajaan%20Suwat%20Suvaco/Phra%20Ajaan%20Suwat%20Suvaco%20-%20Fistful%20of%20Sand%20%20The%20Light%20of%20Discernment%20Teachings%20of%20Phra%20Ajaan%20Suwa.epub>) |
 
+### Ajahn Abhinando (1)
+| Book Title | Format | Size | Link |
+| :--- | :---: | ---: | :---: |
+| Kindness - Ajahn Abhinando | `PDF` | 345 KB | [Open PDF](<file:///G:/Google%20Drive%20%28260611%29/Library%20%28Books%20and%20Articles%29/Books%20PDF/Buddhism/Ajahn%20Abhinando/Kindness%20-%20Ajahn%20Abhinando.pdf>) • [[Ajahn Abhinando - 2010 - Kindness\|View Report]] |
+
 ### Ajahn Amaro (27)
 | Book Title | Format | Size | Link |
 | :--- | :---: | ---: | :---: |

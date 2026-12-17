@@ -167,6 +167,29 @@ mindful muscle and bone, living mindfully, escom, somatic awareness, musculoskel
 
 ---
 
+## 🚗 Google Maps Timeline — Mileage & Locations
+> *Source: Android On-Device Timeline (`Timeline.json`)*
+
+- **Total Mileage Driven**: **11.19 miles** (5 trip(s))
+
+### 🛣️ Trips
+| Time | Mode | Distance |
+| :--- | :--- | :---: |
+| 7:52 AM – 8:02 AM | Driving | 2.76 mi |
+| 8:58 AM – 9:09 AM | Driving | 3.20 mi |
+| 9:29 AM – 9:34 AM | Driving | 1.23 mi |
+| 9:40 AM – 9:54 AM | Driving | 2.65 mi |
+| 3:04 PM – 3:17 PM | Driving | 1.34 mi |
+
+### 📍 Locations Visited
+| Arrival – Departure | Location | Type | Map |
+| :--- | :--- | :--- | :---: |
+| 8:02 AM – 8:58 AM | Lundy's (4th St, San Rafael, CA) | Unknown | [Map](https://maps.google.com/?q=37.9730765,-122.5293629) |
+| 9:09 AM – 9:29 AM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
+| 9:34 AM – 9:40 AM | Sir Francis Drake Boulevard, Kentfield | Inferred Work | [Map](https://maps.google.com/?q=37.9557822,-122.5496479) |
+| 9:54 AM – 3:04 PM | Sir Francis Drake Boulevard, Kentfield | Inferred Work | [Map](https://maps.google.com/?q=37.9557822,-122.5496479) |
+| 3:17 PM – 12/06 01:45 PM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
+---
 ## 📅 Google Calendar Events Today
 - *Google Calendar fetch error: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})*
 ---

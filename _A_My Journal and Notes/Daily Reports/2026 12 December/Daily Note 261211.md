@@ -184,6 +184,18 @@ the mindful householder, wispr flow, antigravity editing, blood pressure managem
 
 ---
 
+
+## 🚗 Google Maps Timeline — Mileage & Locations
+> *Source: Android On-Device Timeline (`Timeline.json`)*
+
+- **Total Mileage Driven**: **0.00 miles** (0 trip(s))
+
+### 📍 Locations Visited
+| Arrival – Departure | Location | Type | Map |
+| :--- | :--- | :--- | :---: |
+| 12:43 PM – 12/12 09:08 AM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
+
+---
 ## 📅 Google Calendar Events Today
 - *Google Calendar fetch error: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})*
 ---

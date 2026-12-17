@@ -169,6 +169,26 @@ memoir drafting, early recovery, 12-step surrender, Theravada Buddhism, karma an
 
 ---
 
+## 🚗 Google Maps Timeline — Mileage & Locations
+> *Source: Android On-Device Timeline (`Timeline.json`)*
+
+- **Total Mileage Driven**: **7.05 miles** (2 trip(s))
+- **Walking / Foot Distance**: **0.75 miles**
+
+### 🛣️ Trips
+| Time | Mode | Distance |
+| :--- | :--- | :---: |
+| 1:45 PM – 2:00 PM | Driving | 3.24 mi |
+| 2:24 PM – 2:34 PM | Driving | 3.81 mi |
+| 4:23 PM – 4:43 PM | Walking | 0.75 mi |
+
+### 📍 Locations Visited
+| Arrival – Departure | Location | Type | Map |
+| :--- | :--- | :--- | :---: |
+| 2:00 PM – 2:24 PM | Whole Foods Market (San Rafael, CA) | Unknown | [Map](https://maps.google.com/?q=37.9713513,-122.5168422) |
+| 2:34 PM – 4:23 PM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
+| 4:43 PM – 12/07 09:07 AM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
+---
 ## 📅 Google Calendar Events Today
 - *Google Calendar fetch error: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})*
 ---

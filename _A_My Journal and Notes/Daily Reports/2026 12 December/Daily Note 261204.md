@@ -150,6 +150,25 @@ ESCOM, Living Mindfully, College of Marin, Abhayagiri Buddhist Monastery, assist
 
 ---
 
+
+## 🚗 Google Maps Timeline — Mileage & Locations
+> *Source: Android On-Device Timeline (`Timeline.json`)*
+
+- **Total Mileage Driven**: **3.05 miles** (2 trip(s))
+
+### 🛣️ Trips
+| Time | Mode | Distance |
+| :--- | :--- | :---: |
+| 12:18 PM – 12:25 PM | Driving | 1.63 mi |
+| 2:22 PM – 2:31 PM | Driving | 1.42 mi |
+
+### 📍 Locations Visited
+| Arrival – Departure | Location | Type | Map |
+| :--- | :--- | :--- | :---: |
+| 12:25 PM – 2:22 PM | Sir Francis Drake Boulevard, Kentfield | Inferred Work | [Map](https://maps.google.com/?q=37.9557822,-122.5496479) |
+| 2:31 PM – 12/05 07:52 AM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
+
+---
 ## 📅 Google Calendar Events Today
 - *No scheduled busy events for today.*
 ---

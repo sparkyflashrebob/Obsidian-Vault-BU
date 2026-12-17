@@ -150,6 +150,25 @@ meditation, neck pain, blood pressure, kaiser permanente, omron, target, council
 
 ---
 
+
+## 🚗 Google Maps Timeline — Mileage & Locations
+> *Source: Android On-Device Timeline (`Timeline.json`)*
+
+- **Total Mileage Driven**: **9.70 miles** (2 trip(s))
+
+### 🛣️ Trips
+| Time | Mode | Distance |
+| :--- | :--- | :---: |
+| 11:03 AM – 11:24 AM | Driving | 5.36 mi |
+| 11:44 AM – 11:59 AM | Driving | 4.33 mi |
+
+### 📍 Locations Visited
+| Arrival – Departure | Location | Type | Map |
+| :--- | :--- | :--- | :---: |
+| 11:24 AM – 11:44 AM | Shoreline Parkway, San Rafael | Unknown | [Map](https://maps.google.com/?q=37.9553573,-122.4914831) |
+| 11:59 AM – 12/10 01:19 PM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
+
+---
 ## 📅 Google Calendar Events Today
 - *Google Calendar fetch error: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})*
 ---

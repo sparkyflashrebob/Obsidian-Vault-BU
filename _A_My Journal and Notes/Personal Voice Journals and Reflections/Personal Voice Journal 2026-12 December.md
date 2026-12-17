@@ -835,3 +835,185 @@ tags:
 
 ---
 
+## 📅 Tuesday, December 15, 2026 (2026-12-15)
+- **Date**: 2026-12-15
+- **Entries Recorded**: 5
+- **Last Updated**: 2026-12-16 10:37:33 PDT
+
+### 📌 Subject Index & Summary
+- **[MEDI-01] Somatic Meditation, Posture & Pain Witnessing** (8:17 AM) — #meditation
+- **[BOOK-02] Book Writing, Dharma & Teachings** (8:33 AM) — #meditation #dharma #book-writing #family #health
+- **[COUNCIL-03] Quest, Council & Spiritual Friendship** (9:22 AM) — #meditation #anapanasati #somatic-awareness #karma
+- **[BOOK-04] Book Writing, Dharma & Teachings** (9:26 AM) — #meditation #book-writing #living-mindfully #family #quest-and-council
+- **[REFL-05] Personal Voice Reflection** (9:32 AM) — #somatic-awareness
+
+### 🎙️ Verbatim Voice Journals & Reflections
+
+#### 1️⃣ [MEDI-01] Somatic Meditation, Posture & Pain Witnessing
+- **Time**: 8:17 AM | **Topic Code**: `MEDI-01`
+- **Tags**: #meditation
+- **Full Verbatim Journal Entry**:
+> - **[8:17:46 AM] Andy**: Gotta be AI. I'm responding to Andrea with a couple of texts. She's at work. I'm sitting on my cushion meditation cushion in the living room.
+
+---
+
+#### 2️⃣ [BOOK-02] Book Writing, Dharma & Teachings
+- **Time**: 8:33 AM | **Topic Code**: `BOOK-02`
+- **Tags**: #meditation #dharma #book-writing #family #health
+- **Full Verbatim Journal Entry**:
+> - **[8:33:03 AM] Andy**: So I got this quote from Insight Timer. When we love we always strive to become better than we are. What a beautiful mindset. A lot of spiritual practice is quite simply just your mindset. So when I look at my own mindset I find that a lot of it has to do with striving. In some ways that's what comes to mind. because I have some particular goals and when I say that then I look at the other things that I say I have goals but I'm not taking any action towards them. So having intentions Like for instance I want to lose weight. I say I want to but I'm not doing anything to really lose it. Kind of like I'm waiting for that quote again waiting for the medicine. Waiting. And when I say that it's because my mind is like oh well when I get the medicine it's going to help me do blah. And so um yeah. So what's on top of mind of used to be Dhamma. Well it still kind of is Dhamma. This isn't it's now it's it's documenting what's in my head. And uh, going to look at the notes because there are a lot of things I said yesterday when I was writing that were pretty good and they're going to be rewritten it's going to be different in the book that we're writing so my journal and notes my personal should reflect that The daily note stuff is more of a documentation of the day and I want it to be accurate. But the personal notes are becoming very important to the journal because I'm doing a lot of journaling that way like now.
+- **[8:36:43 AM] Andy**: So I guess the reason why I said this is that this whole idea of when we love we strive to be better. When I think of when we try to love I think about that being around others which is a good thing to have. I was thinking of the mind being the ground of awareness and the leaves. So to me my idea is that some of this stuff is just natural occurs. For instance we're naturally happy when we're unburdened. That's almost very clear to me. Joy arises when we see this love in others. But I guess we can see these in ourselves too. So learning to love myself is different. Because when we learn to love ourselves there's a certain nurturance like nurturing ourselves taking care. And in some ways I'm not doing it. I haven't done it in my whole life. It's habitual.
+- **[8:38:49 AM] Andy**: Like I've ruined my teeth and I just live with it as it is right now. So I just do my little bit. So I guess that's some love too right? Because we strive to be better. I have some negative pressure in my head blew my nose nothing came out but definitely maybe before I go and start to actually meditate I need to bring my nose up
+
+---
+
+#### 3️⃣ [COUNCIL-03] Quest, Council & Spiritual Friendship
+- **Time**: 9:22 AM | **Topic Code**: `COUNCIL-03`
+- **Tags**: #meditation #anapanasati #somatic-awareness #karma
+- **Full Verbatim Journal Entry**:
+> - **[9:22:28 AM] Andy**: Okay so this meditation was more about being present with what is but also with the understanding then there's mind and then there's leaves objects of the lives of the objects of the mind. things that were coming up and being perceived in the senses and so that brought about uh so being with that and seeing that unfolding for a while and then I realized so am I the ground And it just came back to the mind to where I was and just sat with everything that again continuing. So this is a good thing. I mean I followed my breath. I mean at a certain point I realized that following a certain path within the mind meaning I could go with the mind I can go with the breath I could go with the good nurturance love inside of me and healing and not really holding on to any of that stuff just a tincture a drop of that in my presence. I could find myself falling into that. So yeah there's a lot in there. There's a lot of discomfort in the body in various places. And at this point I'm thinking that is my karma.
+
+---
+
+#### 4️⃣ [BOOK-04] Book Writing, Dharma & Teachings
+- **Time**: 9:26 AM | **Topic Code**: `BOOK-04`
+- **Tags**: #meditation #book-writing #living-mindfully #family #quest-and-council
+- **Full Verbatim Journal Entry**:
+> - **[9:26:03 AM] Andy**: But I might follow up on that as a question. I have the teachings in front of me. I have my tablet. And it keeps on going to the third page. I'm going to go to my Kindle here. Kindle part of it. So I had opened up this book Aloneness to Oneness 22 Life Lessons to Change the Way what? we see the world from Todd Perlamuter. Interesting guy. And uh the last comment I have here uh and, when I'm reading here. To direct one's attention with conscious intention is a remarkable ability we all have. Through meditation we nurture and strengthen it.
+- **[9:28:17 AM] Andy**: A lot of really good things that he talks about here. And one thing he highlights just before this last thing here is that he says that Ouch sorry. Scratched my eye. So the key to becoming spiritual isn't that we do anything. It's the opposite. We have to undo everything. So I think that's really what he's talking about. And you also notice about these you know so he comes to this conclusion because we have these hindrances because we have these conditioned minds. He also comments talks about a lack of contentment that is getting in the way of that presence and wonder. When we feel the beautiful sunset. So that's a reflection I could talk about here. That I had when I got into concentration practice. And I went on the concentration retreat. Doing the Budo mantra that I was taught. And eventually I was going on a walking path in the back and I just noticed this bird this baby bird. It was springtime. And the baby bird was just jumping off a limb and taking maybe you know a foot or two and turning around and flying right back over and over. So practicing jumping and landing turning around. It was so beautiful to me. But then that led to another realization of When I had been to the beach and I love the beach I love the waves and I thought to really being there with the waves.
+- **[9:31:02 AM] Andy**: But then I thought about the times when I was at the beach and I wasn't even thinking about the waves. I wasn't present for the waves. It was like I was just there. But I wasn't taking it in. Because I was preoccupied. Within myself. And that's a lot of times. Being preoccupied. Even now I guess I'm preoccupied. But I'm reflecting on it.
+
+---
+
+#### 5️⃣ [REFL-05] Personal Voice Reflection
+- **Time**: 9:32 AM | **Topic Code**: `REFL-05`
+- **Tags**: #somatic-awareness
+- **Full Verbatim Journal Entry**:
+> - **[9:32:19 AM] Andy**: So you can stop banging your head against the wall but until you're free you're not completely stopping that. Now I'm not harming myself when I say this. It's not like I'm physically banging my head against the wall. But back to this whole word of Dukkha where things aren't quite right. The squeaky wheel as Joseph Goldstein talks about. So things don't feel quite right because I have some preconceived conditions some conditioning of the way it should be otherwise. So this is the great undoing. There's this Nate Hagen guy that I follow I really love. He's smart and he's trying to do what he can to enlighten us to what we're doing to this planet and to ourselves. And so his big pitch is the Great Simplification. He believes that there will be a collapse. in society because we just don't have the energy to keep running the way we're running. But we can't stop it. This whole idea of capitalism can't stop eating itself up and everything else.
+- **[9:34:08 AM] Andy**: And the reality is that that's kind of like we're parasites. We're a species of parasites feeding on each other feeding on our homes building up walls by tearing down others. This plant is big and beautiful. We obviously have to recycle but we can find ways around. And when we're going to burn up the fossil fuels there's no doubt about that. I mean we could probably dig to the core of the earth and suck everything out of the core of the earth. we won't need to so we don't really need to again there's we have to find a way that's better natural man we have the sun here powering us every day why can't we take advantage of that take advantage of nature as it is instead of having to just convert it convert the energy instead of Well we are converting energy oil to impact energy but in ways that don't cause environmental harm. That we could use these resources to better take care of the things we need for transportation and manufacturing and you know these things powering our lights and our computers and find ways that are better than polluting ourselves that's where research should be going into So 9.38 a.m Fitting sore.
+
+---
+
+## 📅 Wednesday, December 16, 2026 (2026-12-16)
+- **Date**: 2026-12-16
+- **Entries Recorded**: 11
+- **Last Updated**: 2026-12-17 03:33:35 PDT
+
+### 📌 Subject Index & Summary
+- **[BOOK-01] Book Writing, Dharma & Teachings** (9:19 AM) — #meditation #living-mindfully
+- **[DHAMMA-02] Dharma & Contemplative Reflection** (9:26 AM) — #meditation #dharma
+- **[DHAMMA-03] Dharma & Contemplative Reflection** (10:08 AM) — #meditation #anapanasati #somatic-awareness
+- **[COUNCIL-04] Quest, Council & Spiritual Friendship** (12:53 PM) — #karma #sobriety #book-writing
+- **[FAMILY-05] Family, Relationships & Boundaries** (1:59 PM) — #somatic-awareness #family
+- **[DHAMMA-06] Dharma & Contemplative Reflection** (3:02 PM) — #mindfulness #health
+- **[BOOK-07] Book Writing, Dharma & Teachings** (3:32 PM) — #mindfulness #meditation #recovery #book-writing #living-mindfully
+- **[DHAMMA-08] Mindfulness, Creativity & Mental Proliferation** (5:05 PM) — #mindfulness #meditation #somatic-awareness
+- **[DHAMMA-09] Dharma & Contemplative Reflection** (8:48 PM) — #meditation #health
+- **[FAMILY-10] Family, Relationships & Boundaries** (8:56 PM) — #dharma #family
+- **[BOOK-11] Book Writing, Dharma & Teachings** (9:23 PM) — #dharma #book-writing
+
+### 🎙️ Verbatim Voice Journals & Reflections
+
+#### 1️⃣ [BOOK-01] Book Writing, Dharma & Teachings
+- **Time**: 9:19 AM | **Topic Code**: `BOOK-01`
+- **Tags**: #meditation #living-mindfully
+- **Full Verbatim Journal Entry**:
+> - **[9:19:58 AM] Andy**: Generally we got the gist of things I believe and maybe to clarify in some of the quotes. For instance there's a quote about the Spirit Rock teachers who are being picked up. The more important thing was commenting on the subject of their of the meditation retreat called Opening to Insight and Love. And that's what my quote was about was the title and the appeal to it.
+
+---
+
+#### 2️⃣ [DHAMMA-02] Dharma & Contemplative Reflection
+- **Time**: 9:26 AM | **Topic Code**: `DHAMMA-02`
+- **Tags**: #meditation #dharma
+- **Full Verbatim Journal Entry**:
+> - **[9:26:27 AM] Andy**: I have a light sore throat and a light headache just at the very bottom of pain.
+- **[9:28:37 AM] Andy**: One thing I noticed that the monks always do is before they start a session where they're going to speak are quiet meditative. When everything settles down in their room, Then they will proceed whether it's a Dharma talk or the Buddha chanting or what.
+- **[9:30:09 AM] Andy**: In the middle of the night I had some pain in both hips. So something even better I turned on my back. And I needed it. I say that because I'm about to sit and my right knee again hurts. Okay see if we can get the costs for the guy Lawrence said we stayed with the last time.
+
+---
+
+#### 3️⃣ [DHAMMA-03] Dharma & Contemplative Reflection
+- **Time**: 10:08 AM | **Topic Code**: `DHAMMA-03`
+- **Tags**: #meditation #anapanasati #somatic-awareness
+- **Full Verbatim Journal Entry**:
+> - **[10:08:24 AM] Andy**: Okay so today's meditation report as I enter it in the insight timer. Overall noticing tension in the neck that I was working with a lot. Actually I started out with going to a comfortable place in the breath and body and not forcing it there but allowing it to be there. So there's a difference. So there's kind of like an intention a direction that is always there but sometimes it's masked. So it's just a matter of kind of maybe remembering it and returning. I'm doing it kind of now.
+
+---
+
+#### 4️⃣ [COUNCIL-04] Quest, Council & Spiritual Friendship
+- **Time**: 12:53 PM | **Topic Code**: `COUNCIL-04`
+- **Tags**: #karma #sobriety #book-writing
+- **Full Verbatim Journal Entry**:
+> - **[12:53:25 PM] Andy**: Can you create chapter one for my review so we can start developing this chapter?
+- **[12:55:58 PM] Andy**: Delete the first line and start with the patterns we spend years untangling in sobriety.
+- **[12:57:14 PM] Andy**: In fact change the start of that the patterns we spend years unconditioning ourselves are usually survival strategies. I would like to pad this first paragraph now sentence out by talking about conditioning and karma.
+
+---
+
+#### 5️⃣ [FAMILY-05] Family, Relationships & Boundaries
+- **Time**: 1:59 PM | **Topic Code**: `FAMILY-05`
+- **Tags**: #somatic-awareness #family
+- **Full Verbatim Journal Entry**:
+> - **[1:59:30 PM] Andy**: One night we were left alone when I was about five years old and I remember Shelly and I playing in a fire where the heater was burning paper and blowing it out. And back in those days it's when the pajamas were flammable and I got a little bit on Shelly's leg And it caught fire and she got burned really bad. So I remember taking her to the hospital and really getting a severe spanking which I believe I deserved obviously at that point. But being five years old you don't know that.
+- **[2:00:30 PM] Andy**: The first place I remember that I'm trying to find is where we lived in an apartment complex that had a parking lot. And there was like two or three buildings that were kind of in a U shape with the parking lot in the middle. And then there was a little area in the middle for a tree. They had carved out a little space for the tree. And I remember Robert my father at the time let a man spank us with a switch because we were on the fence protecting that tree. In that same time period we were hanging out on another fence in the back area which was between our apartment complex and a house and a man saw us on the fence and he sprayed us with a hose.
+- **[2:01:38 PM] Andy**: Across the street from that apartment complex which I can't find the address for there was a little kind of play area with a merry-go-round on it. And one day I was on that merry-go-round playing and some other kids came up, with me on it and spun it around very very fast so fast I was afraid and then I tried to jump off and when I did I spun around and the bars on the metal merry-go-round hit me in my nose and so to this day I have a scar underneath my chin where it cut me open And I've had sinus conditions ever since but because my nose I think was broken and I just didn't know it. You're resilient when you're young so you can get through it but that doesn't mean it doesn't do damage.
+- **[2:02:42 PM] Andy**: Anyway that same apartment complex I'm telling you about there was a fire and I wonder if my mom was talking about that fire. She talked about Barrett so I'm going to look there Barrett Avenue which makes sense because that's near where there might be a hospital and it's near where the train tracks are because I remember getting on the candy one day climbing over and getting candy from a train over by where the train tracks were. But that's where the fire was and that was where I saw my first person get shot. He got shot in the throat right below me. So I saw the whole thing. So I'm going to be speaking about a lot of trauma things here And I'm going to pause while I go to my Tai Chi class.
+- **[2:05:16 PM] Andy**: OK go here. This is mustering energy to do this.
+
+---
+
+#### 6️⃣ [DHAMMA-06] Dharma & Contemplative Reflection
+- **Time**: 3:02 PM | **Topic Code**: `DHAMMA-06`
+- **Tags**: #mindfulness #health
+- **Full Verbatim Journal Entry**:
+> - **[3:02:33 PM] Andy**: And then head up out here to the outside and not too close to your face. Get out of here. A couple inches further out of course. And now as we come around to our right this time we're going to hold our weight on the right side stop at the arms here and left leg into right. And any time you can go home like this in front of our face their vision their effects that's our use of the mirror here. So if I were in order to do some tight-shell I'm going to take a little bit of time to go over and do a little help. This is pretty fast. I can change it. And now as we come around to the left right leg forward. So we're going to just do the one time or two times. Shifting back. One more time. Never shift too far forward. You don't want them to be half on and much beyond. Really it's the edge of your toes. You don't want to hurt them too much. So just be mindful of that cognizant of that aspect of shifting. And right arm up right arm facing towards you. And center line if you're running go right into the center as opposed to out here. And about three quarters of the way out with your arm.
+- **[3:05:43 PM] Andy**: Not way way out. Left is down. Left has a very precise location. Next to the leg palm facing behind. It's not here or out here. It's right here. And we fall over. This is called equal spreads of swings. And in. Palm. See this hand goes from here to here and then just rotates back and swings back. And rotates the other way around. Bring it center line. So look straight ahead. You want to see your palm is the line. And let it sneak out to the right. I've got to be forward. And now we're going to shift the weight back lower down the arms. The arms will be out between our hands with our right leg touching back to center. Heel out to the right shifting right arms down. Right here all knees. Left. Bring it forward. Bring it back.
+
+---
+
+#### 7️⃣ [BOOK-07] Book Writing, Dharma & Teachings
+- **Time**: 3:32 PM | **Topic Code**: `BOOK-07`
+- **Tags**: #mindfulness #meditation #recovery #book-writing #living-mindfully
+- **Full Verbatim Journal Entry**:
+> - **[3:32:50 PM] Andy**: I won't be here. There is a class next week the 23rd. Then I think we're shut down until what was it the 6th maybe? January 6th which is the first night. Okay so I won't be here.
+- **[3:34:20 PM] Andy**: Oh you're not in the way. I can move too. Yeah my neck was hurting after my retreat so I didn't come a couple times. And then of course now I have. I figured I'll come anyway. It helps work it out actually. It doesn't get better laying around unfortunately. So how are you otherwise? Really good. Nothing I can think of to complain about. That's wonderful. So I'm writing my book right now. It's going to be a combination of biography with meditation. Kind of mindfulness integrated into it. Recovery stuff too. So it's going to be pretty comprehensive. Comprehensive yeah. So we'll see. So I'm trying to I'm writing as I go and then if I teach it, So what ended up happening
+
+---
+
+#### 8️⃣ [DHAMMA-08] Mindfulness, Creativity & Mental Proliferation
+- **Time**: 5:05 PM | **Topic Code**: `DHAMMA-08`
+- **Tags**: #mindfulness #meditation #somatic-awareness
+- **Full Verbatim Journal Entry**:
+> - **[5:05:19 PM] Andy**: They'd go to school an hour early and they'd play kickball. Was it bowling? Yeah it was And we'd play kickball and it was fun. And then we didn't do soccer. It was concrete so kickball was easy you know like baseball but with the ball. Yeah we used to play it too in third and fourth grade. Yeah and then we'd also play basketball. And so that was fun. And football. So we'd play football even on the concrete and we would just play touch. Touch back then was touch. I mean we didn't have sophisticated as flags at that point. So we'd just do touch. You'd touch the people with two hands not one two. And so yeah that was and in this classroom though, That's the one where I was going to play Charlie Brown. And we had and it was like all the smart kids in the school. So yeah they were a nice group. We went and did things together. I remember we saw what was the one movie that Oprah Winfrey became famous for that she was in? Curl or Purple. We saw the color purple in the synodome there. You know they had the synodome being out there by the airport. And I remember we went as a class to it. And we went to the beach. I remember we went to Moss Landing and that was an exciting thing. And I got buried by my classmates. Well I mean yeah it was a part of the So I was a good group.
+- **[5:07:17 PM] Andy**: And then when I went to Havas Court all of those kids were still there. And I remembered that I was in band and playing the clarinet. That's when I started playing the clarinet because they gave us a test in elementary school. And then they wanted me to play the clarinet. saxophone or something. It was either the saxophone or the flute. I forget which one. And I said Dope! I'll play the clarinet! And back then you could rent your instruments. Warriors are losing by 10. Will mentioned confirmed all mindfulness meditation clubs are on break. This is all. Hold on here. Well emailed saying that the meditation clubs Or on break. Let's see what does he say here? Dear friend thank you for participating in my clubs and our classes over the years. None of the clubs will meet again before January. Here's when the clubs will next meet. Oh they're his clubs. Yeah that's okay. I'm beyond it. I'm not going to do it. This will be the last one until next year.
+- **[5:10:36 PM] Andy**: He sent this today and he has his clubs on Tuesdays. So this is after his meeting yesterday. And if you don't want to go I'll just go and I will I didn't say I didn't want to go. I was just wondering when the campus shuts down for the holidays. Oh here we go. Oh listen to you. Okay this place shows where it is now. Includes $75 off a service. Nestled between 2.5 acres of Joshua trees in Rocky Hill you will enjoy the views and scenery of this spacious two-bedroom home. Recently renovated you can enjoy cooking in our remodeled kitchen lazy read in various nooks. Soak under the stars in the hot tub. Agorafor walks to enjoy nature. All town amenities are less than 15 minutes away. That sounds very good. I'm going to go put my
+
+---
+
+#### 9️⃣ [DHAMMA-09] Dharma & Contemplative Reflection
+- **Time**: 8:48 PM | **Topic Code**: `DHAMMA-09`
+- **Tags**: #meditation #health
+- **Full Verbatim Journal Entry**:
+> - **[8:48:32 PM] Andy**: okay we got our yucca valley stay confirmed yep okay so one less thing to go now we just packed the car and drive Well we'll figure that out. I mean we already kind of know what we kind of eat for breakfast. If we want you know to drink with us. That's going to be an easy thing. So drinks and all that kind of stuff that we want to carry with us. And depending on the weather we'll choose your car or my car. My car can handle a lot. We don't have too much. We have our luggage and then our food.
+- **[8:49:37 PM] Andy**: That's great. We could pack it with a lot of food. Oh no problem. It's you know it's something I could do. Wow you have warm feet. I took my socks off. I've been freezing for two nights in a row straight. It's very uncomfortable. I had to curl up in a ball and then my hips were hurting. So that's one of the things that's hurting my hips is laying on the bed all night like that. So I actually turned to my back because both hips were hurting. I just turned on my back and I went to sleep. Sometimes I worry because when I'm on my back my mind is like, Okay we're meditating. It's like Stop! Okay great.
+
+---
+
+#### 10️⃣ [FAMILY-10] Family, Relationships & Boundaries
+- **Time**: 8:56 PM | **Topic Code**: `FAMILY-10`
+- **Tags**: #dharma #family
+- **Full Verbatim Journal Entry**:
+> - **[8:56:26 PM] Andy**: Also I would like to create a prompt for summarizing transcripts that are Dharma Talk reports or personal voice journals. Also it seems like
+
+---
+
+#### 11️⃣ [BOOK-11] Book Writing, Dharma & Teachings
+- **Time**: 9:23 PM | **Topic Code**: `BOOK-11`
+- **Tags**: #dharma #book-writing
+- **Full Verbatim Journal Entry**:
+> - **[9:23:04 PM] Andy**: Also I believe, that some of the slash commands include these parameters as far as the numctx I used the Create Dharma Talk report in Ollama Web UI to initiate this. So would you help me to create another prompt that would have me work with written PDF and booklets?
+- **[9:25:44 PM] Andy**: I have slash commands and then I have prompts and I'm confused on when to use them and in what order.
+- **[9:27:47 PM] Andy**: To add context to your feedback here is where the models are listed.
+
+---
+

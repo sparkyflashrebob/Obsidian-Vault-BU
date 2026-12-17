@@ -159,6 +159,7 @@ comments: "Comprehensive sub-master mind map breaking down the 10 Core Buddhist 
 * **Canonical Foundation**: MN 55 (*Jīvaka Sutta*), DN 13 (*Tevijja Sutta*).
 * **The Four Boundless Hearts**:
   * **1. Mettā (Loving-Kindness)**: Universal goodwill wishing genuine welfare for all beings.
+    * **Teacher Reference & Story Bank**: [[Ajahn Abhinando - 2010 - Kindness]] ([PDF](<file:///G:/Google%20Drive%20%28260611%29/Library%20%28Books%20and%20Articles%29/Books%20PDF/Buddhism/Ajahn%20Abhinando/Kindness%20-%20Ajahn%20Abhinando.pdf>)) — *Mettā* as **"patient kindness"** (Luang Por Sumedho), somatic heart-space (*citta*), the **Amaravati shrine room story** (*"put up a tent in the middle of a storm"*), the **weight-lifter simile**, and **tuning the instrument**.
   * **2. Karuṇā (Compassion)**: The tender quivering of the heart when meeting suffering.
   * **3. Muditā (Appreciative Joy)**: Unjealous delight in the happiness and virtue of others.
   * **4. Upekkhā (Equanimity)**: Calm, balanced neutrality rooted in understanding conditionality.

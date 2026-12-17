@@ -1,0 +1,550 @@
+# Plaud Daily Transcript - Tuesday, December 15, 2026
+- **Date**: 2026-12-15
+- **Total Audio Sessions Processed**: 3
+- **Generated**: 2026-12-17 02:43:11
+
+---
+
+## 🎙️ Session 1: 2026-12-15 08:09:41 (5h0m)
+- **Source File**: `2026-12-15 08_09_41.mp3`
+- **Audio ID**: `f_01a27df656f77cb09f22b8d3828ddda9`
+
+- **[8:10:05 AM] Andy**: Okay it is December 15th 2026 at 810 a.m And last night was super cold.
+- **[8:15:06 AM] Andy**: Thank you.
+- **[8:17:46 AM] Andy**: Gotta be AI. I'm responding to Andrea with a couple of texts. She's at work. I'm sitting on my cushion meditation cushion in the living room.
+- **[8:21:16 AM] Andy**: I'm checking to see when my packages are going to come today. what
+- **[8:22:42 AM] Andy**: We like them real.
+- **[8:25:53 AM] Andy**: 5 plus 5 times 2 times 3 times 4 40.
+- **[8:26:55 AM] Andy**: He put himself there.
+- **[8:27:44 AM] Andy**: Look how beautiful she is.
+- **[8:32:21 AM] Andy**: Thank you.
+- **[8:33:03 AM] Andy**: So I got this quote from Insight Timer. When we love we always strive to become better than we are. What a beautiful mindset. A lot of spiritual practice is quite simply just your mindset.
+- **[8:33:45 AM] Andy**: So when I look at my own mindset I find that a lot of it has to do with striving. In some ways that's what comes to mind.
+- **[8:34:03 AM] Andy**: because I have some particular goals and when I say that then I look at the other things that I say I have goals but I'm not taking any action towards them. So having intentions Like for instance I want to lose weight. I say I want to but I'm not doing anything to really lose it. Kind of like I'm waiting for that quote again waiting for the medicine. Waiting.
+- **[8:34:47 AM] Andy**: And when I say that it's because my mind is like oh well when I get the medicine it's going to help me do blah. And so um yeah. So what's on top of mind of used to be Dhamma. Well it still kind of is Dhamma. This isn't it's now it's it's documenting what's in my head. And uh,
+- **[8:35:39 AM] Andy**: going to look at the notes because there are a lot of things I said yesterday when I was writing that were pretty good and they're going to be rewritten it's going to be different in the book that we're writing so my journal and notes my personal should reflect that
+- **[8:36:14 AM] Andy**: The daily note stuff is more of a documentation of the day and I want it to be accurate. But the personal notes are becoming very important to the journal because I'm doing a lot of journaling that way like now.
+- **[8:36:43 AM] Andy**: So I guess the reason why I said this is that this whole idea of when we love we strive to be better.
+- **[8:36:59 AM] Andy**: When I think of when we try to love I think about that being around others which is a good thing to have.
+- **[8:37:21 AM] Andy**: I was thinking of the mind being the ground of awareness and the leaves.
+- **[8:37:34 AM] Andy**: So to me my idea is that some of this stuff is just natural occurs. For instance we're naturally happy when we're unburdened. That's almost very clear to me. Joy arises when we see this love in others. But I guess we can see these in ourselves too. So learning to love myself is different. Because when we learn to love ourselves there's a certain nurturance like nurturing ourselves taking care. And in some ways I'm not doing it. I haven't done it in my whole life. It's habitual.
+- **[8:38:49 AM] Andy**: Like I've ruined my teeth and I just live with it as it is right now.
+- **[8:38:57 AM] Andy**: So I just do my little bit. So I guess that's some love too right? Because we strive to be better.
+- **[8:39:40 AM] Andy**: I have some negative pressure in my head blew my nose nothing came out but definitely maybe before I go and start to actually meditate I need to bring my nose up
+- **[8:44:36 AM] Andy**: Thank you.
+- **[9:22:28 AM] Andy**: Okay so this meditation was more about being present with what is but also with the understanding then there's mind and then there's leaves objects of the lives of the objects of the mind. things that were coming up and being perceived in the senses and so that brought about uh so being with that and seeing that unfolding for a while and then I realized so am I the ground
+- **[9:23:33 AM] Andy**: And it just came back to the mind to where I was and just sat with everything that again continuing.
+- **[9:23:51 AM] Andy**: So this is a good thing. I mean I followed my breath. I mean at a certain point I realized that
+- **[9:24:04 AM] Andy**: following a certain path within the mind meaning I could go with the mind I can go with the breath I could go with the good nurturance love inside of me and healing and not really holding on to any of that stuff just a tincture a drop of that in my presence. I could find myself falling into that. So yeah there's a lot in there.
+- **[9:24:49 AM] Andy**: There's a lot of discomfort in the body in various places. And at this point I'm thinking that is my karma.
+- **[9:25:06 AM] Andy**: So what are my motivations to doing something about it? So mind over Do I need to do calisthenics and all these different things? Do these gurus that are free from worldly concerns do they how they died were they contented with what was for them or do they exercise and have to follow diets and do all these different things maybe that's some investigation maybe that's not even known
+- **[9:26:03 AM] Andy**: But I might follow up on that as a question.
+- **[9:26:26 AM] Andy**: I have the teachings in front of me. I have my tablet.
+- **[9:26:45 AM] Andy**: And it keeps on going to the third page.
+- **[9:26:52 AM] Andy**: I'm going to go to my Kindle here. Kindle part of it.
+- **[9:27:12 AM] Andy**: So I had opened up this book Aloneness to Oneness 22 Life Lessons to Change the Way what? we see the world from Todd Perlamuter. Interesting guy. And uh the last comment I have here uh and, when I'm reading here. To direct one's attention with conscious intention is a remarkable ability we all have. Through meditation we nurture and strengthen it.
+- **[9:28:17 AM] Andy**: A lot of really good things that he talks about here.
+- **[9:28:25 AM] Andy**: And one thing he highlights just before this last thing here is that he says that Ouch sorry. Scratched my eye. So the key to becoming spiritual isn't that we do anything. It's the opposite. We have to undo everything. So I think that's really what he's talking about.
+- **[9:28:53 AM] Andy**: And you also notice about these you know so he comes to this conclusion because we have these hindrances because we have these conditioned minds.
+- **[9:29:14 AM] Andy**: He also comments talks about a lack of contentment that is getting in the way of that presence and wonder. When we feel the beautiful sunset. So that's a reflection I could talk about here. That I had when I got into concentration practice. And I went on the concentration retreat. Doing the Budo mantra that I was taught.
+- **[9:29:53 AM] Andy**: And eventually I was going on a walking path in the back and I just noticed this bird this baby bird. It was springtime. And the baby bird was just jumping off a limb and taking maybe you know a foot or two and turning around and flying right back over and over. So practicing jumping and landing turning around. It was so beautiful to me. But then that led to another realization of When I had been to the beach and I love the beach I love the waves and I thought to really being there with the waves.
+- **[9:31:02 AM] Andy**: But then I thought about the times when I was at the beach and I wasn't even thinking about the waves. I wasn't present for the waves. It was like I was just there. But I wasn't taking it in. Because I was preoccupied. Within myself. And that's a lot of times. Being preoccupied.
+- **[9:31:39 AM] Andy**: Even now I guess I'm preoccupied.
+- **[9:31:47 AM] Andy**: But I'm reflecting on it.
+- **[9:31:55 AM] Andy**: So it goes back to the banging your head against the wall. Banging your heads against the wall is when you kind of realize you're not free that you are conditioned but you're aware of that at the same time.
+- **[9:32:19 AM] Andy**: So you can stop banging your head against the wall but until you're free you're not completely stopping that. Now I'm not harming myself when I say this. It's not like I'm physically banging my head against the wall. But back to this whole word of Dukkha where things aren't quite right. The squeaky wheel as Joseph Goldstein talks about. So things don't feel quite right because I have some preconceived conditions some conditioning of the way it should be otherwise. So this is the great undoing.
+- **[9:33:17 AM] Andy**: There's this Nate Hagen guy that I follow I really love. He's smart and he's trying to do what he can to enlighten us to what we're doing to this planet and to ourselves. And so his big pitch is the Great Simplification. He believes that there will be a collapse. in society because we just don't have the energy to keep running the way we're running. But we can't stop it. This whole idea of capitalism can't stop eating itself up and everything else.
+- **[9:34:08 AM] Andy**: And the reality is that that's kind of like we're parasites. We're a species of parasites feeding on each other feeding on our homes building up walls by tearing down others.
+- **[9:34:39 AM] Andy**: This plant is big and beautiful.
+- **[9:34:48 AM] Andy**: We obviously have to recycle but we can find ways around. And when we're going to burn up the fossil fuels there's no doubt about that. I mean we could probably dig to the core of the earth and suck everything out of the core of the earth.
+- **[9:35:14 AM] Andy**: we won't need to so we don't really need to again there's we have to find a way that's better natural man we have the sun here powering us every day why can't we take advantage of that
+- **[9:35:52 AM] Andy**: take advantage of nature as it is instead of having to just convert it convert the energy instead of Well we are converting energy oil to impact energy but in ways that don't cause environmental harm. That we could use these resources to better take care of the things we need for transportation and manufacturing and you know these things powering our lights and our computers and find ways that are better than polluting ourselves that's where research should be going into
+- **[9:37:05 AM] Andy**: So 9.38 a.m Fitting sore.
+- **[9:38:24 AM] Andy**: Flaxseed.
+- **[9:38:30 AM] Andy**: Hemp seeds.
+- **[9:41:36 AM] Andy**: Thank you.
+- **[9:44:51 AM] Andy**: We forgot how to get back.
+- **[9:45:51 AM] Andy**: How was I doing that? How was I getting the travel data?
+- **[9:58:43 AM] Andy**: Mm-mm.
+- **[10:00:17 AM] Andy**: Where do I create folders into my Windows 11 start menu? How do I do that?
+- **[10:05:20 AM] Andy**: I'm looking in Windows Explorer and I'm seeing the network locations for the Sparky DSM have gone offline again. This is the second time in a week. Do we know why this has happened?
+- **[10:06:28 AM] Andy**: I can actually access the Sparky DSM through this address.
+- **[10:09:44 AM] Andy**: When I clicked the W drive they all came online and show connected now.
+- **[10:10:51 AM] Andy**: So this is a Windows quirk and I don't have to worry about it? Anything I can do to change this?
+- **[10:12:04 AM] Andy**: It only bothers me because all of the other drives when I show they're there when I click on this PC these don't.
+- **[10:12:59 AM] Andy**: Neither.
+- **[10:13:49 AM] Andy**: Are there any old programs or resources on my computer I can clean up?
+- **[10:18:18 AM] Andy**: Do you recommend I delete the old thumbnails?
+- **[10:19:25 AM] Andy**: What about DirectX shader cache?
+- **[10:20:12 AM] Andy**: I don't see the port master files at all here.
+- **[10:22:50 AM] Andy**: go ahead and clear the older ones.
+- **[10:28:31 AM] Andy**: Okay where are we at with looking at old programs and settings that we need to adjust to provide peak performance for this computer?
+- **[10:29:24 AM] Andy**: I'm going through the list number two above for old duplicate or rarely used programs I could uninstall.
+- **[10:30:57 AM] Andy**: I'm going to keep Soundforge 17 and vMix although with vMix I am moving towards OBS Studio because it seems simpler and with vMix I just need to reevaluate which program I use for production video production I believe I need the docker desktop but you can help me to evaluate that I know that there's something I use in anti-gravity where one of the services runs through there.
+- **[10:32:10 AM] Andy**: I believed I had deleted power toys already.
+- **[10:35:28 AM] Andy**: I love you too. Looks like things are going well and dad is adjusting well.
+- **[10:37:25 AM] Andy**: I'm going through and organizing all my pictures so I have a few duplicates. I ran into that and thought it was funny that I'd poke at you guys.
+- **[10:37:44 AM] Andy**: I remember when you guys complained that you had to do the dishes at lunch and you were missing the pool. That's why I did that. I remember I ended up having to do the dishes myself at a certain point.
+- **[10:38:18 AM] Andy**: Much love.
+- **[10:40:45 AM] Andy**: With power toys I really like the ability to power rename. I wish I could have that in the system all the time. But now that I have you I'm doing less of that.
+- **[10:43:55 AM] Andy**: I remember all those little girls nagging Ryan.
+- **[10:44:08 AM] Andy**: She would just look at me and I could tell that she was saying like really?
+- **[10:49:09 AM] Andy**: vMix is crashing and when I add my Insta360 camera I get an error that says attempted to read or write protected memory. This is often an indication that other memory is corrupt. And my camera is actually very flaky right now and I can't use the screen capture so I can clip it right now.
+- **[10:51:14 AM] Andy**: vMix crashes when I close that error window anyway. I'll try OBS but I'm sure that there's nothing wrong with it.
+- **[10:51:29 AM] Andy**: I paid money for vMix so this is disappointing.
+- **[10:52:09 AM] Andy**: When I get to RTX 3060 will this improve my video performance for things like if I want to do broadcast video kind of things?
+- **[10:54:06 AM] Andy**: We previously checked the power supply. I have 850 watts so I'm good and I have the free 8-pin PCIe power connector. Also the K-SIT was also tested earlier in another thread here in anti-gravity.
+- **[10:55:09 AM] Andy**: I expect to get the RTX 3060 later today. And we were going to go through some pre-checks to make sure everything was okay before I install it. Because previously when I tried to install a card into this MSI computer it would wipe out my hard drives and I had to reinstall it. over and over.
+- **[10:57:01 AM] Andy**: Thank you.
+- **[11:18:23 AM] Andy**: I downloaded all of the BitLocker recovery keys and information and have it in one password. But you can now check to see the BitLocker status right now. I couldn't find the setting in Windows where I could check this. So I just went to the link you sent me.
+- **[11:20:41 AM] Andy**: I got this.
+- **[11:21:14 AM] Andy**: help me to have encryption at some point.
+- **[11:21:50 AM] Andy**: Okay so this is something I should add to my laptops.
+- **[11:21:59 AM] Andy**: What about my tablets? Phone.
+- **[11:22:44 AM] Andy**: What valuable information should I put into one password in an encrypted vault? I have my passport my driver's license et cetera information on this computer.
+- **[11:23:10 AM] Andy**: What else would I put in there?
+- **[11:24:15 AM] Andy**: How can I find where my social security number is located?
+- **[11:24:31 AM] Andy**: Can we collect all items that be secure and put them in a folder right now for me to bring into 1Password?
+- **[11:26:21 AM] Andy**: Can 1Password actually create a vault for me where I can just put them in there as files?
+- **[11:28:01 AM] Andy**: Go ahead and stage them as you recommended on the desktop. I want to see how large this is.
+- **[11:28:24 AM] Andy**: Since you're copying nothing is going to be deleted at this time.
+- **[11:29:20 AM] Andy**: Are there any photos also that need to be included in this?
+- **[11:31:15 AM] Andy**: I think I have passport photos and driver's licenses in my photos.
+- **[11:32:33 AM] Andy**: What about photos here?
+- **[11:33:07 AM] Andy**: Also I think I have my tax records from way back.
+- **[11:34:01 AM] Andy**: Shouldn't these all be included?
+- **[11:35:25 AM] Andy**: For now yes.
+- **[11:36:14 AM] Andy**: Are there any other options for maybe encrypting my whole personal folder?
+- **[11:40:11 AM] Andy**: I currently sync this on Google Drive.
+- **[11:40:34 AM] Andy**: This comes up to not my Google Drive per se. but it syncs to my computer. So I believe I'm syncing directly to the computer and not to my Google Drive with these.
+- **[11:41:48 AM] Andy**: If I want to move everything to my personal computer and I just delete that desktop 21 password folder right now.
+- **[11:42:26 AM] Andy**: Okay so let's delete that folder and then I want to make sure that I move everything from personal into the crypt-o-mator.
+- **[11:43:01 AM] Andy**: So after the deletion I want to set that up.
+- **[11:44:11 AM] Andy**: Yes go ahead and install Cryptomator 1.19.7.
+- **[11:45:21 AM] Andy**: Yes.
+- **[11:48:12 AM] Andy**: Do I want to enable expert settings?
+- **[11:55:00 AM] Andy**: Okay I created the drive. Can I drag my personal folder over to this vault to copy it?
+- **[11:55:56 AM] Andy**: Go ahead. It is now on drive H.
+- **[11:57:55 AM] Andy**: Okay that's good to know. I think we're going to be good here with the Cryptomator Vault.
+- **[11:59:19 AM] Andy**: Okay I have opened files. So number one has been verified. I double checked that I have the password and the recovery keys saved already. So I will go and add that. I'm going to go to Google Drive Sync now and add that as a folder now.
+- **[12:02:08 PM] Andy**: Since I'm backing up my desktop I should not put anything that needs to be secure on there correct?
+- **[12:05:12 PM] Andy**: Currently the H drive is unlocked. Now if this is accessed from Google Drive that will only have the encrypted files correct?
+- **[12:05:38 PM] Andy**: Do I need to lock the crypto mat uh the the crypto mater drive on my desktop computer
+- **[12:07:45 PM] Andy**: okay I believe I have it set up for automatic
+- **[12:08:23 PM] Andy**: Cryptomator.
+- **[12:13:06 PM] Andy**: If I ever wanted to look at files from my phone or elsewhere is there a way that I could add Cryptomator to that or what are my options there?
+- **[12:14:36 PM] Andy**: Who is the creator? I'm seeing that there is a company called Skymatic GmbH. Is that them?
+- **[12:15:02 PM] Andy**: Sounds like I'll need to pay for that app.
+- **[12:15:38 PM] Andy**: Do you know if it just allows me to use it like a folder if I was but if I was uploading to Google Drive I would normally put it on my personal folder there.
+- **[12:16:03 PM] Andy**: I use the scan to scan folders and place them in my personal drive a lot.
+- **[12:17:25 PM] Andy**: The scans inbox would not allow me to view what's on in the crypto vault. So maybe that won't work.
+- **[12:18:39 PM] Andy**: I am in the Android app right now and it's asking me to create a new vault. I don't want to do that do I?
+- **[12:20:27 PM] Andy**: When I go to Google Drive it only goes to the actual drive and does not allow me to browse to computers. I don't believe.
+- **[12:22:09 PM] Andy**: So I actually have to stop this from syncing on Google Drive correct?
+- **[12:23:44 PM] Andy**: So I have stopped that. So on Google Drive do I go to Google Drive and then add that folder?
+- **[12:25:36 PM] Andy**: in Cryptomator is still shown as the personal vault.
+- **[12:28:42 PM] Andy**: Okay it is added back and now unlocked.
+- **[12:29:37 PM] Andy**: I have re-enabled the Google Drive to start syncing again.
+- **[12:30:06 PM] Andy**: I am going to go to the web version of Google Drive to see if I can see the folder.
+- **[12:32:50 PM] Andy**: I see that it's actually uploading encrypted files but the file names are even encrypted and I don't see the master or the root vault underscore personal underscore vault appear yet.
+- **[12:51:57 PM] Andy**: More data.
+- **[12:53:35 PM] Andy**: When will WhisperFlow have the same features as what's available on iPhones?
+- **[12:55:12 PM] Andy**: How does Whisper X compare to Kanto 2?
+- **[12:56:41 PM] Andy**: So Kanto 2 is closer to the Gemini for translate apps.
+- **[12:57:39 PM] Andy**: Is there a localized version of WhisperX that I can run so that I don't necessarily have to go to the cloud?
+- **[12:59:03 PM] Andy**: there are some advantages to using whisper flow that i like i'm actually using it here with anti-gravity so it's picking up things in both ways and you're also putting them in my daily notes this way
+- **[12:59:33 PM] Andy**: It just doesn't allow me to record from meetings and other things. So I'm kind of it's behind the eight ball and I would be able to eliminate crisp if it had some same capabilities as on the iPhone I believe.
+
+---
+
+## 🎙️ Session 2: 2026-12-15 13:09:42 (5h0m)
+- **Source File**: `2026-12-15 13_09_42.mp3`
+- **Audio ID**: `f_01a27df65713727eb45cde695f95e879`
+
+- **[1:11:24 PM] Andy**: Thank you.
+- **[1:16:23 PM] Andy**: So she's in the wrong too it looks like regardless.
+- **[1:22:42 PM] Andy**: Bye.
+- **[1:23:17 PM] Andy**: Thank you.
+- **[1:46:31 PM] Andy**: There it is.
+- **[1:47:10 PM] Andy**: Okay I've got enough to add the personal vault on my Cryptomator on my Android now.
+- **[1:49:34 PM] Andy**: Apparently the file vault.cryptomator is still missing. So I guess I have to wait for that to sync.
+- **[1:59:03 PM] Andy**: Okay I finally got it to open the vault and I opened up some files.
+- **[2:00:15 PM] Andy**: so I can safely delete the old link to computers my computer and the personal folder safely.
+- **[2:01:07 PM] Andy**: It is already not syncing on Google Drive.
+- **[2:02:07 PM] Andy**: I deleted the old personal folder from my computer but now I still see the old personal vault on my computer there.
+- **[2:02:26 PM] Andy**: I believe I need to delete that also correct?
+- **[2:03:41 PM] Andy**: They are both wiped from Google Drive on the cloud. Now I'm going to go to my PC.
+- **[2:05:16 PM] Andy**: Okay personal is now deleted from the D drive and I have emptied the trash.
+- **[2:08:11 PM] Andy**: Hey.
+- **[2:09:10 PM] Andy**: Is there a reason for me to keep the old graphics card?
+- **[2:09:19 PM] Andy**: I have a USB card in there and would like to remove the old graphics card if possible.
+- **[2:10:30 PM] Andy**: I didn't realize that I can get a third monitor from this device. So that's why I'm surprised. I believed I was struggling to get the third monitor connected at one point.
+- **[2:11:09 PM] Andy**: But before I install the RTX 3060 in I already have three displays connected to my computer.
+- **[2:12:04 PM] Andy**: Okay recheck that because I just turned on the monitor because I don't use it all the time.
+- **[2:12:39 PM] Andy**: So I thought you said I could not install three displays on this computer.
+- **[2:13:23 PM] Andy**: So how am I connecting the third display?
+- **[2:14:02 PM] Andy**: Mmm.
+- **[2:15:15 PM] Andy**: Thank you.
+- **[2:21:42 PM] Andy**: Where did this charger go?
+- **[2:24:37 PM] Andy**: Get some of this stuff out of here right now.
+- **[2:26:07 PM] Andy**: Thank you.
+- **[2:30:24 PM] Andy**: Come on.
+- **[2:31:27 PM] Andy**: Yes it sucks.
+- **[2:35:34 PM] Andy**: I'm so kept by that treasure.
+- **[2:37:22 PM] Andy**: Thank you.
+- **[2:39:16 PM] Andy**: Okay I was gonna keep this.
+- **[2:41:34 PM] Andy**: Where can I?
+- **[2:44:19 PM] Andy**: Thank you.
+- **[2:47:24 PM] Andy**: Nothing in here.
+- **[2:47:57 PM] Andy**: Thank you.
+- **[2:50:57 PM] Andy**: I'll try and check that out.
+- **[2:52:06 PM] Andy**: Thank you.
+- **[2:53:42 PM] Andy**: Brutus.
+- **[2:55:05 PM] Andy**: Get this out.
+- **[2:57:16 PM] Andy**: Okay so it's safe to power down the PC as it is correct?
+- **[3:15:27 PM] Andy**: I wonder where that went. Don't bother me. I've had enough to tell you many times to fix it.
+- **[3:15:56 PM] Andy**: So I'm gonna transfer this to here because I'm getting a bit hot. Hot. I swear it's just amazing how some of this stuff Hmm. Mmm. Yum.
+- **[3:16:37 PM] Andy**: Where's my whisker? Where's my wand?
+- **[3:17:03 PM] Andy**: Mmm.
+- **[3:17:36 PM] Andy**: I should put on my mask too.
+- **[3:17:48 PM] Andy**: That's right.
+- **[3:18:17 PM] Female**: What is this?
+- **[3:19:04 PM] Andy**: It's amazing. Get all the way out of the way like that.
+- **[3:26:07 PM] Andy**: I have already updated FL Studio as the email notices.
+- **[3:27:39 PM] Andy**: What do I want to do though? Do I really want to take this apart yet? Or do I want to wait?
+- **[3:28:42 PM] Andrea**: Oh I see.
+- **[3:30:16 PM] Andy**: So I might have to run another cable is what I might have to do.
+- **[3:30:56 PM] Andy**: Where'd that go? This keeps falling all the time.
+- **[3:31:58 PM] Andy**: This is what I wanted to clean up.
+- **[3:33:21 PM] Andy**: What was this thing here?
+- **[3:34:53 PM] Andy**: It's this one.
+- **[3:36:05 PM] Andy**: Who's here?
+- **[3:36:16 PM] Andy**: My goal is to make it home before the Christmas lights turn on and I didn't beat them today but I did shave seven minutes off. I went all the way down East Francisco got on the freeway came over through Larksville Landing went down the freeway to the The Madera exit went by the folks and came all the way around. Five minutes difference. Yeah I missed the train traffic. How did they miss it at the train? Train. Also there's all the parents. That's what I'm saying. 3.30 why avoid that?
+- **[3:36:58 PM] Andy**: The slowest part was through coming back this way. That means the freeway is me in accidents backed up.
+- **[3:37:10 PM] Andy**: The what is? What did you say? Oh I understand. That's what I'm saying. A lot of people come Magnolia when the freeway is blocked up. So they get off early. Sir Francis Drake's blocked up. They get off early. They go this way and it clogs this up.
+- **[3:37:35 PM] Andy**: It's the same backup. It's those freaking lights. And the kids getting out of school.
+- **[3:38:14 PM] Andy**: I'll give it a new package. Insane for your membrane. What are you doing? I'm getting ready to get this dry so I've got to get a package here in a second. So I'm trying to clean up clean my I couldn't find the I had a charger for this thing for this battery and I can't find the charger. That's why we kept it. where it freaking went. I've been looking
+- **[3:38:36 PM] Andy**: I spent like an hour looking for it.
+- **[3:38:41 PM] Andy**: Is it buried in here? Something was I thought it was. I've got horseshoes. What's this?
+- **[3:38:54 PM] Andy**: Well this is your picture. This is your old vacuum. where when I've been looking everywhere. And I say that specifically because it's really nice. Kleenex? Oh my gosh not Kleenex. I'm joking I'm playing with it. No I've got my own Kleenex sweetie pie.
+- **[3:39:38 PM] Andy**: How does this work?
+- **[3:39:48 PM] Andy**: I guess we could. I would say sooner than later because the box is going to get here and then I'm going to want to go. I'm going to get overheated here so I'm trying to manage my energy here. Thank you. Yes that's the rationale. It's cool outside. You can go get there and get hot out there and then you can come back in here.
+- **[3:40:38 PM] Andy**: so uh
+- **[3:41:56 PM] Andrea**: Okay let's see.
+- **[3:42:37 PM] Andy**: Sink?
+- **[3:43:20 PM] Andy**: And then there's the button thing.
+- **[3:44:40 PM] Andy**: These things here.
+- **[3:45:10 PM] Andy**: That might work better for that. Oh that's an extender.
+- **[3:47:53 PM] Andy**: That's a problem. And what about this one?
+- **[3:49:36 PM] Andy**: So both of these are short.
+- **[3:50:41 PM] Andy**: What's the movement out there? Huh no movement.
+- **[3:50:56 PM] Andy**: Oh no movement. What are we doing? I'm ready to go. I'm all passed up and ready to go. Oh you didn't tell me. I'm gonna be busy for hours if I unless you know if you don't want to go then you didn't have to tell me trying to clean up hopefully have long enough cables otherwise I might have to deflect too
+- **[3:51:48 PM] Andy**: Hello.
+- **[3:52:21 PM] Andy**: Nice we don't have the flooding anymore huh? Otherwise you're worrying every other day huh? Yeah we'll be starting up again soon. Well hopefully this is going to hold up better from now on. This is Hazel yeah. Hi Hazel. Oh hi. You're a cat Hazel too. You're a cat? No but we babysit a lot so occasionally.
+- **[3:52:41 PM] Andy**: My parents have a cat and my brother has a cat. your name. Oh I'm Gwen. I don't live here. I just come a lot. But you wanted to say thanks for the card right? Yeah she did. I got her a card. Oh cool. You're welcome.
+- **[3:53:00 PM] Andy**: It's all on her. That was a great idea.
+- **[3:53:15 PM] Andy**: It's another way to say hi. Yeah this is the toughest year ever that's ever happened. Ever. Ever. Ever. This is the worst. We haven't protested but maybe once this year. We protested ten times last year but this year was worse. Sounds scary. Oh boy.
+- **[3:54:09 PM] Andy**: So I saw some of that roadway thing that happened. I think they're both involved. I saw that she Did you hear that she had something in 2023? Did you hear that she also had something in 2023 that her license expended? Oh no. Yeah but I think it was both of them. I saw that in the footage She was actually chasing him. She was going around him at some point.
+- **[3:54:42 PM] Andy**: Oh so they showed more? Yeah they showed it from her car. Camera from her car. So it was undeniable. Her car. And so he sped up. Well what he did was he cut her off. The first yeah. So that doesn't invalidate everything else.
+- **[3:55:10 PM] Andy**: Just because somebody else does something wrong. So he wouldn't let go. She chased him. And it put herself in she was trying to go around him left and right. So she may have been an educator but She had her issues. Maybe she saw it was a dude. Maybe she's angry at dudes. You know what I'm saying? It's a mental illness when you hate dudes.
+- **[3:55:58 PM] Andy**: It's a mental illness when you
+- **[3:56:04 PM] Andy**: Why do you have such big yellow feet? That's I think that's Simon's bird or something.
+- **[3:56:29 PM] Andy**: Well still it doesn't keep somebody from shooting somebody. But he says it was self-defense but I doubt it because she had to get out of the car and I don't think she had a gun. Yeah I know.
+- **[3:56:52 PM] Andy**: Is it self-defense? When you're safe in your car and you have a gun and you get out of the car with a gun, The other person doesn't have a gun. Is that self-defense? I don't think so. Okay well fine. Same thing. That validates it even more. No it's not. That's what I'm saying.
+- **[3:57:24 PM] Andy**: You're welcome. Is there any idea of a blind spot? I'm trying to watch out for you.
+- **[3:58:27 PM] Andy**: Well it should cover the torch.
+- **[3:58:40 PM] Andy**: That's what I was trying to tell you before. They ignore it. For now they've set up their own internal review task force thing I saw today. Ice investigating ice. That's going to work.
+- **[3:58:59 PM] Andy**: Well that's because Minnesota's doing it right? Yeah the states do it. It's not the feds. They won't do it.
+- **[3:59:30 PM] Andy**: It's called a sit-down now okay? I renamed everything. It's a sit-down. No it's a sit-down with no support. It was support.
+- **[4:00:08 PM] Andy**: I didn't know either. I'm trying to get prepped and clean up. I've done a lot of stuff today.
+- **[4:00:23 PM] Andy**: I encrypted my personal drive. So now it's secured from So encrypted it. and their social security numbers. Well I mean we're already kind of safe. Somebody has to log in. I have all the protections. So Yeah. Because of my recorder? Because I'm hot okay?
+- **[4:01:00 PM] Andy**: So whatever. It's functional okay? It's a new thing. it's the fat man's plunging neckline he's going down the walkway oh no yeah
+- **[4:01:37 PM] Andy**: So I have my app too so I can save everything securely. And it's lifetime. It's one time and not a subscription.
+- **[4:01:56 PM] Andy**: But I did add a subscription. So my Toyota thing relapsed. That means no medications in your doors are open or where your car is. So I decided to get the low cough just so I have that. I am going senile. Oh I'm gonna I'm trying to keep my mind active as much as possible Well by now time is So Ah!
+- **[4:02:59 PM] Andy**: Yeah you know sometimes when you're well not sometimes I was telling you that when you're you know doing training trying to learn something sometimes I would get my fucking brain let's wait. You're doing great.
+- **[4:03:27 PM] Andy**: I deny. It's really neat. It's neat but the ground is all wet. Yeah like now. We'll be wearing out. Yeah this hill hasn't gone away because this place is probably the coldest place on the path where these big trees are. It's just like that. Yeah I'm gonna Honey I wonder why they made the fingertips of two fingers gray. Because for people when you're doing shrinking and it getting bigger and smaller on a screen your two fingers are used. Oh shit yeah.
+- **[4:04:10 PM] Andy**: I'm tired.
+- **[4:04:34 PM] Andy**: see that works a little bit go higher yeah yeah but i think that's oh see see that's what's here you're able to do it so i think
+- **[4:04:57 PM] Andy**: I sent this to them. When they did my car they put the wrong mileage on it. Because what comes out the car is miles to service. So we had 6,000 miles to get for more service. I guess they want you to change your oil at 10,000 miles. And so I only had 4,000 miles on it. Do you guys drive 2,000 miles in the two hours you had in my car? I sent them a snapshot of what the Toyota app said. That's what actually made me look at the And I thought the idea was oh find my car. That's right.
+- **[4:05:42 PM] Andy**: That's a great thing. Where in the frickin' is my car? Honk! Honk! Honk! I know. The day I took mine in it was so packed full of cars. And people had to do that too. Oh you did? Where are you?
+- **[4:06:03 PM] Andy**: Just a second sweetie. I know you've got ants in your pants and you need to dance. I can't stand up. I've been sitting down all day. Who said that line? It wasn't me.
+- **[4:06:22 PM] Andy**: But I just got dust on me. You had these cute little hairs that were sticking out. Yeah so now you I was going to take a shower today anyway because I'm going to be really dusty here soon. I'm trying to clean up some of that stuff in there from I never cleaned up. Hopefully I'll be able to get it going.
+- **[4:06:52 PM] Andy**: Just had to wait. It's just like I get a little yeah I need to settle back down. So I'm not good when it is down. You've seen that very lofty. Most famously going up the mountain.
+- **[4:07:23 PM] Andy**: I can't imagine. Well we were so close though. We could see it when we stopped. I saw it. I saw the trail. There were people going across. I'm like that's the trail. Oh I can't see it. I think 95% of it. That was quite funny.
+- **[4:07:50 PM] Andy**: Sheesh. Yeah I didn't know it had heart trouble. Luckily I didn't have it on the mountain.
+- **[4:08:13 PM] Andy**: Yeah that's a that was a good I mean that was a sign. Whenever I spin over again my knee had to be on the ground at work. I had trouble. That was a hell-tell sign to me.
+- **[4:08:59 PM] Andy**: Guess who's coming back? He's going to block it. If you take the left I'll take the right. Little bummer.
+- **[4:09:25 PM] Andy**: She's in the middle and we're going to have to scoot way right. I think she's in the middle way.
+- **[4:09:47 PM] Andy**: We are?
+- **[4:09:57 PM] Andy**: Oh you got like a half hour.
+- **[4:10:20 PM] Andy**: Yeah I know. There you go. I was making a joke when you were coming up about how we were going to get around you. There you go. You know Rolla Derby? Yes. I joke with her about Rolla Derby. Remember Joni Weston? Okay they had the Bay Area Bombers. So that was the Bay Area Bombers.
+- **[4:10:54 PM] Andy**: And I was at the biggest roller derby game ever played. It was in the middle of the Coliseum. 50,000 people at the Coliseum. That's big. It was the Bay Area Bombers and I forget who the other team is. Then the bombers folded and I watched the Los Angeles team. They had a good team I watched on TV all the time. You know. I'm not missing. You are?
+- **[4:11:24 PM] Andy**: Good to see you guys. You take care. You better scoot along okay? Take care.
+- **[4:11:34 PM] Andy**: I saw it. I'm just going to tell you. people there. Did he go over the fence or did he go under? He went right for that hole. There's a grate over there.
+- **[4:12:00 PM] Andy**: Well he probably got him over the fence.
+- **[4:12:11 PM] Andy**: Last night was Oh oh oh! Oh my gosh I was freezing. That's the first time I woke up. You were cold in bed? Yes! I was cold No? Well I'm trying not to because remember I'm trying to defunkify.
+- **[4:12:40 PM] Andy**: You see the big water thing with the dark hole there? What is that? It's a whale.
+- **[4:13:10 PM] Andy**: I just saw this cute video from Mississippi and Australia and the people are like debating who's on better onto their seats and they're teaming up with that man and he's too dumb. He's also like me. Oh really? He's like that. I'm telling the truth.
+- **[4:13:46 PM] Andy**: You can see that Big NASA and NOAA and USGS got hacked. Yeah I guess they broke in. And they might be in fact it happened right when there was an eruption before the eruption so the USGS didn't know that there was an eruption. Yeah because they didn't have that. They just had the footage from the camera to know that it happened. It happened between midnight and 4 a.m so it was short. Yeah that's right. Yeah but it was short at this time 2500 meters. That's all. Only 500 feet.
+- **[4:14:36 PM] Andy**: That's about 5 to 6 pounds of palm tree there. Shoot.
+- **[4:15:06 PM] Andy**: We were tired.
+- **[4:15:15 PM] Andy**: Trying to time it.
+- **[4:15:25 PM] Andy**: If I had known it was going to do what it was going to do I would have waited for it to go off and then drove down there. That would have been easy. A couple hours of sleep yeah. Hype up on something. I thought it had been good but I didn't realize it was one minute here one minute there and here.
+- **[4:15:59 PM] Andy**: It was cold last night. I think I will put on some more thermos tonight.
+- **[4:16:31 PM] Andy**: I got stuff. Just
+- **[4:16:50 PM] Andy**: See you tomorrow. I've been waiting all this time and then it's not going to show up. Well I could do a test. I want to take the opportunity to clean the computer and get it kind of ready.
+- **[4:17:24 PM] Andy**: Let's go to the back
+- **[4:17:57 PM] Andy**: Hey Dad what are you talking about?
+- **[4:18:25 PM] Andy**: So Gwen do you know her name? No what's the other one? Okay that's neat. Okay what's the mom's name? There's two of them? Are they just friends? So she lives here by herself? Hold on.
+- **[4:18:56 PM] Andy**: Like Diana. Did you hear they passed the Medicare thing today?
+- **[4:19:19 PM] Andy**: What they did was finally the last days before the end of the year and all of a sudden they're pushing all this stuff and because it's one they really I think they're trying to save face. They're trying to save face because they're going to be up next.
+- **[4:19:47 PM] Andy**: Mainly mainly it's stuff that we have. I think that's around the country in the last week or so.
+- **[4:20:40 PM] Andy**: That's why I didn't start dinner. Just do your thing sweetie. Just do your thing.
+- **[4:20:55 PM] Andy**: It is past your bedwitching hour since you got here so late. And now we're doing the walk. Now it's time for night-night. It's almost bedtime.
+- **[4:21:16 PM] Andrea**: Thank you.
+- **[4:21:57 PM] Andy**: All these revisionist things about history.
+- **[4:22:11 PM] Andy**: Massive El Nino swells. Hey everybody welcome aboard here.
+- **[4:22:25 PM] Andrea**: It's been raining for a while. It looks like it will eventually come to an end. So I'm calling that the RDR the rain blocking ridge. And it's still in place obviously. Beautiful weather here over the next couple of days. You can see a strong storm. We'll call that storm one. And then storm two literally right behind it. Both of those producing massive swell potential here along the west coast. And storm number one has really already happened.
+- **[4:22:52 PM] Andy**: So that swell is inbound. arriving probably around New Day on Thursday and building rather quickly. 45 feet.
+- **[4:23:04 PM] Andrea**: And you can see the blob moving along. And then you notice the second swell right there.
+- **[4:23:10 PM] Andy**: This could actually be in terms of pure numbers actually a little bit larger in terms of the seas. We'll see somewhere.
+- **[4:23:17 PM] Andrea**: The first one peaked out at about 48 feet.
+- **[4:23:20 PM] Andy**: The second one 55 foot sea right now.
+- **[4:23:33 PM] Andy**: So those are accurate because they have things out there buoys measuring them. Long period so spaced out huh? Sure anything you give me.
+- **[4:23:54 PM] Andrea**: that last week was also north in fact further north than this. And we got wallops from that one. So definitely tracking this. You can see the blob. A couple of things too.
+- **[4:24:05 PM] Andy**: Now I want you to look towards the coast here. Watch the seas increasing here on Thursday at 3 to 4 AM.
+- **[4:24:13 PM] Andrea**: Offshore we're talking probably 15 to 20 feet of swell. at about 22 to 24 seconds. So that's really that x factor that
+- **[4:24:25 PM] Andy**: And that's really just a measurement really
+- **[4:24:58 PM] Andy**: Yeah these guys are going to need to be reined in. You don't have to consent. Yes I do. That's against the Constitution.
+- **[4:25:36 PM] Andy**: Hey everybody. Michael Snyder California.
+- **[4:25:38 PM] Andrea**: Weather-wise today is December 15th and right now we're looking at the infrared satellite imagery.
+- **[4:25:43 PM] Andy**: And right now in California
+- **[4:26:03 PM] Andy**: Oh I'm Getting to the.
+- **[4:26:24 PM] Andrea**: the state of California.
+- **[4:26:25 PM] Andy**: So you can see we're not looking that far off in the forecast. We're looking about 180 hours or so.
+- **[4:26:30 PM] Andrea**: You'll really be able to see that pattern change start to develop. In fact we'll even be a little bit earlier than that.
+- **[4:26:34 PM] Andy**: But a week out we'll see that pattern change actually starting to get a foothold.
+- **[4:26:38 PM] Andrea**: And then as we go out for 10 days here we should be getting a bit more active into the state of California.
+- **[4:26:43 PM] Andy**: You know that southwest moist flow back in. That's Christmas.
+- **[4:26:47 PM] Andrea**: A few rounds of storms as we go through the end of December coming up. Right at the king tides.
+- **[4:26:58 PM] Andrea**: I think I feel a lot more confident about our chances.
+- **[4:27:04 PM] Andy**: Yeah we feel better now depending on how strong it is.
+- **[4:27:10 PM] Andrea**: If it's multiple inches during the day then it could be a real problem.
+- **[4:27:39 PM] Andy**: Mac and cheese. Listen to you. Is it mac and cheese or is it mashed potatoes? Green beans. Oh always green beans. Mac and cheese. Mac and cheese again. And meatloaf. Yeah I like the meatloaf.
+- **[4:28:18 PM] Andy**: The most accurate time travel movie. How could a time travel movie be accurate? This is the most accurate time travel movie ever. There's a lot of physics and we don't know anything about time travel. Yeah I think that's the point you're making. Yes. I just love these headlines. I thought it was the most believable time travel movie. Then this other guy. Check out this one.
+- **[4:28:54 PM] Andy**: He knows everything. The nonverbal man who can access all knowledge.
+- **[4:29:08 PM] Andy**: I guess Democrats flipped another seat.
+- **[4:29:18 PM] Andy**: In a house or a state seat? In a house.
+- **[4:29:44 PM] Andy**: Robert Reich has a Medicare for all thing if anybody wants to watch it.
+- **[4:30:19 PM] Andrea**: Thank you very much. Mr President of the United States of America Donald Trump thank you for hosting us here distinguished heads of state and government.
+- **[4:30:33 PM] Andy**: Before I begin my remarks I would like to especially acknowledge Mexicans in the United States.
+- **[4:30:42 PM] Andrea**: women and men who are honest there's solidarity they're hardworking and entrepreneurial who support the U.S economy the economy of the U.S and the economies of their families in Mexico. And every day they build bridges of brotherhood and friendship between our two countries.
+- **[4:31:01 PM] Andy**: I'll go to the topic that brings us together today.
+- **[4:31:04 PM] Andrea**: I'm convinced that we can build a world
+- **[4:31:06 PM] Andy**: where all nations can become developed and prosper without the development of one go against the development of another.
+- **[4:31:15 PM] Andrea**: Sovereignty means that each people have the right to decide their destiny themselves and they may build their own path. Mexican foreign policy is based on the principles established in our Constitution.
+- **[4:31:29 PM] Andy**: Among them the self-determination of people non-intervention,
+- **[4:31:34 PM] Andrea**: the peaceful solution to conflicts and international cooperation for development. I'd like to think that Mexico and the U.S are an example of what can be done through cooperation. We have the most important trade relationship in the world daily across our borders. About 300,000 vehicles cross and our trade Imports and exports are over $870 billion.
+- **[4:32:05 PM] Andy**: This integration benefits our companies our workers and our societies.
+- **[4:32:12 PM] Andrea**: We have also advanced when it comes to building the most secure border in recent history via close cooperation when it comes to security that helps both countries while respecting both of our territory our laws and our sovereign decisions with shared responsibility and shared trust.
+- **[4:32:36 PM] Andy**: and peoples of the world. At the same time in Mexico we are building a model for our own development where public and private investments complement each other.
+- **[4:32:46 PM] Andrea**: Economic growth goes hand in hand with a more equitable distribution of wealth and prosperity turns into well-being and good lives for all. The results can be seen according to the World Bank 17.3 million Mexicans
+- **[4:33:04 PM] Andy**: have been lifted out of poverty. Our population in this condition went from 35 to 20 percent. We have historic numbers of formal employment and historic levels of foreign direct investment.
+- **[4:33:18 PM] Andrea**: We have shown that it's possible to combine a solid economy financial stability and investment with social justice and a reduction of poverty. because development should not be measured only by the size of the economy or the volume of trade but rather by the quality of lives of people and the possibility of everyone having access to opportunities.
+- **[4:33:43 PM] Andy**: That is our conviction that trade investment science and technology artificial intelligence must be tools so that we can build a more just and prosperous world. I'd like to conclude with a reflection on the deep meaning of development and happiness. Former president of Uruguay Pepe Mujica said I learned that if you can't be happy with few things, you will not be happy with many of them. And as the former president of Mexico Lopez Obrador said let's not forget that happiness does not reside in money that material possessions diplomas fame or the search for power. Happiness means being all right with yourself with your conscience and your fellow man. This is a lesson for nations as well. Being great for a country is not based only on wealth or power but in the happiness of its people in the justice of a society and the dignity that everyone enjoys.
+- **[4:34:48 PM] Andrea**: I'll conclude with the immortal words of former President Benito Juarez Garcia. words that continue to guide us in Mexico and worldwide among individuals as among nations. Respect for the rights of others is peace. Thank you very much.
+- **[4:35:11 PM] Andy**: That was a very great speech. Sure was.
+- **[4:35:19 PM] Andy**: Very brave.
+- **[4:36:11 PM] Andy**: Thank you Mr Chairman. You have not promoted the safety and soundness of the banking system but you have certainly promoted the financial interests of President Trump and his cronies. Under your direction the OCC conditionally approved the World Liberty Trust National Bank Charter in August. Donald Trump owns 40% of that bank. And who else owns Trump's bank? According to the Wall Street Journal a legal entity backed by the so-called spy shape The UAE's national security advisor and brother of the country's president owns a 49% stake. Comptroller Gould how many national banks in the United States are owned by or affiliated with a senior foreign intelligence officer? Well Senator I think as you likely know there's no prohibition against foreign ownership of a U.S bank. That's not my question.
+- **[4:37:10 PM] Andy**: It's a really easy question. How many other banks? are owned by a senior foreign national security advisor. Senator again because this is not a statute. Is it more than zero? Senator because this is not a statute. Is it more than zero? I will take it as a zero. So the OCC's licensing manual requires senior management to quote demonstrate sufficient relevant banking experience to operate a bank successfully.
+- **[4:37:43 PM] Andy**: Bedrock requirement. Zachary Whitcock is World Liberty Trust Company's president. He's the 33-year-old son of Trump's Middle East envoy Steve Whitcock. He spent one year as an entry-level financial analyst at Wells Fargo and he also had a summer internship at a bank. That's his total banking experience. Comptroller Gould did the OCC actually find that Woodcock has quote sufficient relevant banking experience to operate a multi-billion dollar bank? Well thank you Ranking Member Warren for looking at our licensing manual. In addition to assessing relevant banking experience we also look as you probably read in that manual to relevant experience running the proposed business which is the subject of the business plan. Could you please just answer my question? Stop the dancing.
+- **[4:38:45 PM] Andy**: Did they actually find this is what's required in your own documents, There is no management. There's no oversight at all. Did you find that? It's not automated. It's just they do what the fuck they want to do. You know what I'm saying? That's what they do.
+- **[4:39:18 PM] Andy**: What the fuck? I'm just going to do it my way. Hey do it anyway. I'm going to make a lot of money. I'm going to do it my way. Skim a little here. Skim a little there. Bribe someone here. Get a payout there.
+- **[4:40:29 PM] Andrea**: Save some money and use these calendars that we're getting now.
+- **[4:41:11 PM] Andy**: Audie Murphy.
+- **[4:41:48 PM] Andy**: I forgot to ask Google to turn on the living room light.
+- **[4:41:51 PM] Andrea**: I just turned it on.
+- **[4:41:53 PM] Andy**: Because it was never turned off. The living room? I mean the dining room. Hey Google turn off the dining room light.
+- **[4:42:12 PM] Andy**: Hey Google turn on the dining room light.
+- **[4:42:20 PM] Andy**: I have to separate out the salt lamp from that. You could actually turn What would you like me to do with the salt lamp? Nothing right now thank you. Understood. Have a great day. You too.
+- **[4:42:58 PM] Andy**: You're even kind to the AI. I try to be.
+- **[4:43:26 PM] Andy**: So that evil lady lost.
+- **[4:43:28 PM] Andrea**: Who's that?
+- **[4:43:32 PM] Andy**: That old lady white lady from wherever if she's from Alabama or whatever. Oh we're talking about the Louisiana race? Yeah the lady.
+- **[4:43:48 PM] Andy**: Do you guys remember this Republican Congresswoman Virginia Foxx? speech because she lost her election after being a very outrageous man tankers that's always satisfying but then she did break down in tears so we'll take a look at that which if we continue investing in renewable energy we continue investing in EVs and the price will come down that can be solved Once you actually purchase it as an EV owner myself there's so many wonderful benefits. Also they drive really fast.
+- **[4:44:38 PM] Andy**: EVs are actually nicer in a lot of ways. But yeah. I like my hybrid.
+- **[4:45:36 PM] Andy**: The years that I've been president Wait a minute. Wait wait. Remember you're CNN fake news. Listen to this. Listen to me.
+- **[4:45:48 PM] Andrea**: There's no corruption for me.
+- **[4:45:50 PM] Andy**: I'm not a corrupt person. You're a corrupt person. You only do fake news. You're a corrupt person. You're never going to have a nuclear weapon. They're on the balls of their ass right now. They're never going to have They want to make it All right folks. We have some truthies. Trump.
+- **[4:46:07 PM] Andy**: What's her name? Triggered Trump again. Caitlyn yeah. Shut the fuck up you bean. Caitlyn's very moxie. She's got a lot of moxie.
+- **[4:46:28 PM] Andy**: All the women are coming for you Donald.
+- **[4:46:44 PM] Andy**: Tightness in the backhoe now. Your family children are coming to you. My children are coming after me? What did I do? No they're coming after Trump. All the women who are formerly children are coming after Trump.
+- **[4:47:14 PM] Andy**: Okay be here now.
+- **[4:47:55 PM] Andy**: You looking for your camping spot? Look at your shirt.
+- **[4:48:14 PM] Andy**: Here's a hot greenish penis.
+- **[4:48:28 PM] Andy**: See I've warped you. Marley! That was partly warped already. I know. I'm just steaming.
+- **[4:48:57 PM] Andy**: I can't wait until the day you do something like that in front of your parents. That would be so funny. I've managed to avoid it so far. Of course if I ever lose my faculties you'll probably be hearing a lot more stuff like this.
+- **[4:49:41 PM] Andy**: Yeah I actually want to quiz you. So if I die you know what to do. Probably be a good idea to do that sometime.
+- **[4:50:00 PM] Andy**: Because that would be the worst thing. Imagine
+- **[4:50:09 PM] Andy**: Couldn't access any money. Couldn't access my accounts to pay bills. That wouldn't be good for you.
+- **[4:50:27 PM] Andy**: You should pick a day when I'm not working and you can give me a tutorial.
+- **[4:50:40 PM] Andy**: Kind of like what I've had to do with my parents a couple times.
+- **[4:50:47 PM] Andy**: But I'm trying to
+- **[4:50:53 PM] Andy**: I might put some instructions in one password. And then
+- **[4:51:03 PM] Andy**: If you can access that then that would be a reminder. I got some text in there.
+- **[4:51:13 PM] Andy**: You know what my parents did was put together went to great trouble and put together a binder. With all these instructions.
+- **[4:51:30 PM] Andy**: That's what I'm hoping to do with my stuff. I have this book that I bought that has lots of spaces inside to write. It's called I'm Dead Now What? It has instructions for how my stuff is distributed who gets what what kind of funeral I want. You can put the stuff for earth burial in there.
+- **[4:52:09 PM] Andy**: I thought I gave you one but maybe it was John. I'm going to give it to John. I have one for him so he can do his own.
+- **[4:52:33 PM] Andy**: I think mine is fairly simple. Just a couple of key things. I've been trying to teach you how to use Google Drive.
+- **[4:52:52 PM] Andy**: Now that I've encrypted this file I've got to think about that. Well I can put those instructions in too.
+- **[4:53:48 PM] Andy**: Yeah maybe I'll do that. Yeah maybe I'll do that and then I can run you through it. That would be great.
+- **[4:54:10 PM] Andy**: I plan on keeping you for at least 20 more years and not more. Yeah I mean that'd be nice. Yeah but when nature does its thing. So that's all I'm thinking about. We have no control over when our end date is.
+- **[4:55:35 PM] Andy**: The pictures Kara sent they were really adorable. You saw what I was I sent them some pictures. Proof! They hate me! From their kid. You said proof that they love you. I know I was being sarcastic. Did you see their face? That was love?
+- **[4:56:10 PM] Andy**: Daddy why? The next picture I showed them all laughing and giggling and having fun.
+- **[4:56:26 PM] Andy**: Is that the same retreat? Same one. Oh yeah the family retreat.
+- **[4:56:39 PM] Andy**: So Thursday we're going to be picking up four teachers from Spirit Rock. Picking up three of them at 1045 and one of them at 2. Taking them all to the airport. which teachers they are. I just have a contact number a guy named Doug who probably works in admin. That's very nice for using us a lot Could always look up
+- **[4:57:35 PM] Andy**: Who are the current Dharma teachers teaching at Spirit Rock Meditation Center on the existing retreat going on right now? It's over in two days.
+- **[4:57:56 PM] Andy**: It says right here.
+- **[4:58:02 PM] Andy**: Oh Kate Johnson. I know her. Pamela Weiss I know her too. Erin Treat Pamela Weiss Kate Johnson and Jonathan Relucio. So I think it is a opening to insight and love. That's what I'm talking about. Of course it's going to be overflowing with people want to be in that one especially women. I know. It's like a metta retreat metta and vipassana. Yeah well that's what I'm saying.
+- **[4:58:46 PM] Andy**: What do they mean by love? See that's what I'm talking about. They have to
+- **[4:58:58 PM] Andy**: I think it's the best retreat ever on insight and love.
+- **[4:59:07 PM] Andy**: I came away just bursting at the seams! With love! Me too!
+- **[4:59:29 PM] Andy**: My sarcasm. Double meanings to things. Marketing. I like what what's her name from Mexico said. And she quoted all Mexican presidents you know in those quotes four quotes. One from Bolivia one from Mexico. Oh right. I really like her. She's super intelligent. She's like a PhD.
+- **[5:00:00 PM] Andy**: And I love her heart. I mean she's really obviously about her people.
+- **[5:00:09 PM] Andy**: She's pretty reasonable too. So she doesn't get caught up in his rhetoric bullshit stuff. You know she sees the need for security. She sees the need for mutual you know Yeah. They benefited I mean they benefited from NAFTA and you know screwed American workers. And you know and I I care about Mexican workers too. People are people. It wasn't just for people.
+- **[5:00:45 PM] Andy**: I just think that yeah Clinton everybody loves what they did but they did a lot of stuff that was pro-business and People don't realize how you know they put a lot of black people in jail. They grew the prison system private prison system. They yeah they did a you sure you don't want to wipe your mouth? Put it all in there right. There you go. I'll wait for you though. That's a good bathroom.
+- **[5:02:30 PM] Andy**: She did? You want me to go with you? I mean I don't mind. I have nothing to do. How much?
+- **[5:03:05 PM] Andy**: I'll make sure we have money in the bank to pay for it. I mean it would probably be really good knowledge to have.
+- **[5:03:15 PM] Andrea**: It's about the nervous system that's all about.
+- **[5:03:18 PM] Andy**: What I live with. Well I mean Yeah it's up to you. You know we've been putting these investments in things. Things are so much at work right now I don't think I want to take a lot of time off.
+- **[5:03:54 PM] Andrea**: That's soon after SpareWalk.
+- **[5:03:57 PM] Andy**: Okay that's why I mean you know best. I mean to me it's not the end of the world. You know what I mean? You could always get the information from other places. You could always you know I mean yeah I know that I could do some research for you.
+- **[5:04:25 PM] Andy**: You know what I mean? What I'm saying is that there's ways to Yeah. To be honest I just want to focus on getting the shoulder better and get my own practice up again. I've noticed that this has been a little bit more stronger lately. This is the second week in a row that there's more More bubbles.
+- **[5:04:57 PM] Andy**: Yeah so this is hard for me to swallow. There's more bubbles. They tweak the recipe. Formula.
+- **[5:05:04 PM] Andrea**: I'll think about it for the next couple of days and see what I want to do.
+- **[5:05:16 PM] Andy**: It's at the end of January right? I think it's in February. Well you know what days it is? Oh look at this. It's down in price. David Jack Marco. Sweet pie.
+- **[5:06:04 PM] Andy**: Hey Google turn on the office light.
+- **[5:06:22 PM] Andy**: Google's dead. Hey Google stop.
+- **[5:06:43 PM] Andy**: I disabled that whole setting on that speaker and it's still doing it.
+- **[5:07:04 PM] Andy**: I see the network is off I think. I think the network is off. I did that.
+- **[5:08:02 PM] Andy**: Jeez. That thing. Gotta unclog that. That's really loud.
+- **[5:09:00 PM] Andy**: A nuclear missile going off.
+- **[5:12:42 PM] Andy**: I need a better headlamp.
+- **[5:13:37 PM] Andy**: this one
+- **[5:14:16 PM] Andy**: Good night.
+- **[5:21:09 PM] Andy**: I have this computer board and I need to install the RTX 3060 into it. Which slot does that go into? And where is that on the board compared to the power supply or the processor?
+- **[5:22:11 PM] Andy**: As I mentioned I need to install an RTX 3060 GPU.
+- **[5:22:40 PM] Andy**: Silver reinforcement.
+- **[5:22:55 PM] Andy**: What do you mean by top? Is that the one that is near the power supply or the one that's near the CPU?
+- **[5:23:18 PM] Andy**: Oh it came. Oh great. Oh you can take the knife. I've got one here. Thank you.
+- **[5:24:43 PM] Andy**: Get some of these out.
+- **[5:29:12 PM] Andy**: That's that one. Is there a spare here?
+- **[5:30:27 PM] Andy**: 8-10.
+- **[5:31:46 PM] Andy**: I have a Corsair RM850X power supply. What cable do I need to plug in? It looks like the top four power areas are taken up. So can I plug into the next row below? And what pins do I need on the GeForce RTX?
+- **[5:39:51 PM] Andrea**: Thank you.
+- **[5:40:39 PM] Andy**: I have my brush somewhere I did not
+- **[5:43:28 PM] Andy**: That's a jet engine boy.
+- **[5:45:25 PM] Andy**: What is this?
+- **[5:45:55 PM] Andy**: Might just make it.
+- **[5:46:03 PM] Andy**: Here is what.
+- **[5:48:23 PM] Andy**: What's that one? What is this one? Oh it's right here.
+- **[5:48:54 PM] Andy**: That's my cleaner. Now where is this ball container?
+- **[5:49:10 PM] Andy**: There we go.
+- **[5:49:27 PM] Andy**: Yes.
+- **[5:50:57 PM] Andy**: One of these the other one.
+- **[5:52:24 PM] Andy**: I think we got this now.
+- **[5:52:34 PM] Andy**: I want to make this taller.
+- **[5:55:09 PM] Andy**: Over.
+- **[5:55:50 PM] Andy**: All right here.
+- **[5:58:23 PM] Andy**: Okay for now.
+- **[6:05:33 PM] Andy**: That's a drive.
+- **[6:08:08 PM] Andy**: I don't think so.
+- **[6:08:49 PM] Andy**: Here's the balloon.
+
+---
+
+## 🎙️ Session 3: 2026-12-15 18:09:43 (2h51m)
+- **Source File**: `2026-12-15 18_09_43.mp3`
+- **Audio ID**: `f_01a27df6571d7e608b648c245a991d22`
+
+- **[6:09:51 PM] Andy**: That's a good sign.
+- **[6:11:07 PM] Andy**: Okay let me turn.
+- **[6:11:14 PM] Andy**: This one.
+- **[6:12:41 PM] Andy**: Here we go.
+- **[6:16:47 PM] Andy**: Okay I have the RTX 360 in but I didn't believe I installed the NVIDIA software or anything and one of the monitors is not working right now. But I believe it's all connected properly.
+- **[6:17:17 PM] Andy**: So that's good news. I'll clean this up in a minute.
+- **[6:18:07 PM] Andy**: The second Samsung is still dark like it doesn't have an input.
+- **[6:21:39 PM] Andy**: I swapped the cables and the same display came up.
+- **[6:21:56 PM] Andy**: If I use some blood pressure support T then I could just get some upper arm cinnamon.
+- **[6:22:03 PM] Andrea**: If you want to try it see how it does with you.
+- **[6:23:20 PM] Andy**: Okay Okay so I'll start cleaning up
+- **[6:27:24 PM] Andy**: okay the RTX 360 TI is installed now what do we need to do to bring online all the things we had talked about
+- **[6:34:13 PM] Andy**: Great. The blue air worked great. I like that.
+- **[6:37:17 PM] Andy**: Phew almost there.
+- **[6:37:59 PM] Andy**: Thank you.
+- **[6:38:52 PM] Andy**: here. This one goes here. Oh shoot. That one goes there.
+- **[6:40:35 PM] Andy**: Sweet princess.
+- **[6:41:42 PM] Andy**: You could see what the costs are. For socializing it might be good there. But for privacy it might be not.
+- **[6:41:57 PM] Andy**: But yeah whatever you.
+- **[6:42:03 PM] Andy**: OK Huh? Oh I'm finishing up. I'm doing all the troubleshooting. I'm cleaning up right now. So I'm doing fine.
+- **[6:42:29 PM] Andy**: About to bring the vacuum cleaner and all the rest of the stuff in.
+- **[6:43:58 PM] Andy**: How much?
+- **[6:44:02 PM] Andy**: Okay that's not so bad. That's what $175 a day? I can research if you get to find out how much the cost is for their place versus getting our place again. It'd be the winter time huh? So that means I can really enjoy it I think. Let's see here. I don't want to get
+- **[6:45:28 PM] Andy**: Gigabyte.
+- **[6:57:32 PM] Andy**: So I signed up. I saw that. If you did go with me it would mean missing an escom club. Well I'll just miss it.
+- **[6:57:50 PM] Andy**: And I think you why don't you choose where we stay? Because that will be important for you to have someplace that you enjoy. I'll have the car so I'll be able to drive wherever I want. So I'm not worried about that. I'm just wondering if you wanted to be there on the staying at the place. I'll have to think about that. It was kind of nice to leave and go away for a while and then come back.
+- **[6:58:24 PM] Andrea**: And then go out to dinner. I thought that was nice.
+- **[6:58:33 PM] Andy**: So you gave me the dates right?
+- **[6:58:41 PM] Andy**: But I think there's not really a big hurry to book anything because you've got your own projects going and you can maybe do it over the weekend. Or next week sometimes. like I said I'm busy at this moment but tomorrow or you know the next couple days I'll organize it since you're saying you're going so Yeah. I'm going to go for it. I've been getting It sounds like they're really encouraging me to go. Well of course they are. Okay so No I think I thought of Months ago I was thinking it would be a great class.
+- **[6:59:23 PM] Andy**: In Hollywood so
+- **[6:59:24 PM] Andrea**: It's a combination.
+- **[6:59:27 PM] Andy**: Plus it'd be nice to get out of town.
+- **[6:59:34 PM] Andy**: I bet that we liked it there. I mean I thought we liked it there.
+- **[6:59:37 PM] Andrea**: We enjoyed it.
+- **[6:59:38 PM] Andy**: Yeah we did.
+- **[6:59:39 PM] Andrea**: Yeah the desert in the winter is really cool.
+- **[6:59:41 PM] Andy**: Yeah it's going to be neat. So okay. Yeah it's going to be neat as long as the flooding is done.
+- **[6:59:55 PM] Andrea**: They were kind of out of the area though.
+- **[7:00:00 PM] Andy**: They're on a hill so it depends on where the water You know where the You know the street where you go up to the Joshua Tree? I bet you that street floods. Because it's a collection spot for all of the stuff. Well everything that rains in Joshua Tree has to come downhill. Because that's uphill. So it's all going to collect on that street in that valley where we bought where we ate the dinner at the place that was kind of lively. That was kind of nice there. And right that whole area is a flood plain because the water keeps going downhill. And then actually the restaurant we like the most that's also it would go downhill turn right and go down that way. Yeah and all the cactus wouldn't stop if they wouldn't be able to stop.
+- **[7:00:58 PM] Andy**: No they'd just say hi we get to drink. Yes.
+- **[7:01:08 PM] Andy**: Okay so I'll figure I'll try to I'll figure out this in the next couple days.
+- **[7:01:25 PM] Andy**: Yeah but I just need to know you know I could figure out what their costs are.
+- **[7:09:03 PM] Andy**: I am installing all three.
+- **[7:36:22 PM] Andy**: Thank you.
+- **[7:40:39 PM] Andy**: You're wearing shoes.
+- **[7:40:58 PM] Andy**: Oh boy.
+- **[7:50:12 PM] Andy**: What is NVIDIA Super Resolution?
+- **[7:51:16 PM] Andy**: I am looking for both video streaming and or video editing and development. I have an RTX 3060.
+- **[8:12:22 PM] Andy**: Thank you.
+- **[8:17:46 PM] Andy**: In DaVinci Resolve I have no way of knowing where to get to the settings at.
+- **[8:18:03 PM] Andy**: Where do I set the preferences and system at?
+- **[8:18:34 PM] Andy**: Thank you.
+- **[8:19:44 PM] Andy**: Oh man.
+- **[8:20:51 PM] Andy**: I may not go with DaVinci Resolve. Seems a little bit weird to operate. There are others I have on my computer that might work better.
+- **[8:39:02 PM] Andy**: The website asks me to agree to share my hugging face information to access this model and it's asking for a company or university or a website and I have neither. Well I guess I do have a website but
+- **[8:43:13 PM] Andy**: I have it in one password.
+- **[8:44:09 PM] Andy**: So I replace the token. what HF is. And then a user. Is it basically all three of the things I did on hugging face?
+- **[8:45:09 PM] Andy**: So the second part is quote hf underscore and then dot dot dot and then the token.
+- **[8:45:54 PM] Andy**: It just takes a second.
+- **[8:46:01 PM] Andy**: And remember if you want it on long term you have to tell it to stay on and then turn it off.
+- **[8:46:37 PM] Andy**: okay I have a double HF in there so can I run that again
+- **[8:47:44 PM] Andy**: Okay I'll rerun it.
+- **[8:48:35 PM] Andy**: Okay so I guess I don't understand what our process is now.
+- **[8:48:48 PM] Andy**: Am I running the transcriptions differently?
+- **[8:49:13 PM] Andy**: Blah.
+- **[8:50:02 PM] Andy**: I want to trust you and just switch over to WhisperX.
+- **[8:50:25 PM] Andy**: I do have a folder where I was going to add these transcriptions to compare the different talks on the same subject.
+- **[8:50:52 PM] Andy**: But I was also going to include this into our gold standard transcriptions and bring into all of our indexing that we've been doing for all of the teachings.
+- **[8:51:56 PM] Andy**: These are all single voice speaker talks right now.
+- **[8:52:28 PM] Andy**: Will it auto detect if there are multiple speakers and then change modes?
+- **[8:52:59 PM] Andy**: Okay so when we do our daily note then that will be with diarize correct?
+- **[8:53:40 PM] Andy**: Remember we had a whole pipeline waiting for this to come in so that we could start this. So after we do the test here then we can go and work on all those.
+- **[8:54:41 PM] Andy**: In a lot of Dharma talks particularly with monastics there is some chanting either at the beginning or the end. How do you think it would handle this kind of audio coming in for speakers?
+- **[8:56:22 PM] Andy**: Okay so just so you know the Abiyah Gary Chanting book is actually two books now.
+- **[8:58:30 PM] Andy**: It should be in the PDF library.
+- **[8:59:17 PM] Andy**: I believe all of these talks that we're actually transcribing in WhisperX we may already have and may have already done all this work and put them in the gold standard already.
+- **[8:59:39 PM] Andy**: What I intended to do is actually compare the three versions of the transcripts to what might be different so I can get a teaching that is all-encompassing on this subject.
+- **[9:00:42 PM] Andy**: Okay I am going to end
+- **[9:01:11 PM] Andy**: Okay stopping the recording for both.
+
+---

@@ -140,6 +140,33 @@ abhayagiri, ai-ethics, bernie-sanders, civic-engagement, council-circle, daily-r
 
 ---
 
+## 🚗 Google Maps Timeline — Mileage & Locations
+> *Source: Android On-Device Timeline (`Timeline.json`)*
+
+- **Total Mileage Driven**: **12.66 miles** (5 trip(s))
+
+### 🛣️ Trips
+| Time | Mode | Distance |
+| :--- | :--- | :---: |
+| 9:08 AM – 9:21 AM | Driving | 2.66 mi |
+| 10:34 AM – 10:36 AM | Driving | 0.38 mi |
+| 10:48 AM – 10:59 AM | Driving | 3.08 mi |
+| 1:47 PM – 2:01 PM | Driving | 3.31 mi |
+| 2:11 PM – 2:26 PM | Driving | 3.24 mi |
+
+### 📍 Locations Visited
+| Arrival – Departure | Location | Type | Map |
+| :--- | :--- | :--- | :---: |
+| 9:21 AM – 10:34 AM | Lundy's (4th St, San Rafael, CA) | Unknown | [Map](https://maps.google.com/?q=37.9730765,-122.5293629) |
+| 10:36 AM – 10:48 AM | Tamalpais Avenue, San Rafael | Unknown | [Map](https://maps.google.com/?q=37.9728027,-122.5227862) |
+| 10:59 AM – 1:47 PM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
+| 2:01 PM – 2:11 PM | Fifth Avenue, San Rafael | Searched Address | [Map](https://maps.google.com/?q=37.9731168,-122.5231106) |
+| 2:26 PM – 12/13 09:15 AM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
+
+> ⚠️ **Unidentified Location(s) — What is this place?** *(Click Map to check, then tell Antigravity to name it)*
+> - **10:36 AM – 10:48 AM**: `Tamalpais Avenue, San Rafael` ([Map](https://maps.google.com/?q=37.9728027,-122.5227862)) • `placeId: ChIJ91gn1_aZhYARA2amAkeR47w`
+> - **2:01 PM – 2:11 PM**: `Fifth Avenue, San Rafael` ([Map](https://maps.google.com/?q=37.9731168,-122.5231106)) • `placeId: ChIJUa5g1faZhYARuFyD061iFvI`
+---
 ## 📅 Google Calendar Events Today
 - *Google Calendar fetch error: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})*
 ---

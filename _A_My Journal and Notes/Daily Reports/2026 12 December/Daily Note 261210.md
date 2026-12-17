@@ -184,6 +184,25 @@ living mindfully, escom club, forgiveness, kala, hooponopono, khama, pali, mindf
 
 ---
 
+
+## 🚗 Google Maps Timeline — Mileage & Locations
+> *Source: Android On-Device Timeline (`Timeline.json`)*
+
+- **Total Mileage Driven**: **2.76 miles** (2 trip(s))
+
+### 🛣️ Trips
+| Time | Mode | Distance |
+| :--- | :--- | :---: |
+| 1:19 PM – 1:25 PM | Driving | 1.35 mi |
+| 3:04 PM – 3:15 PM | Driving | 1.41 mi |
+| 3:15 PM – 12:43 PM | Walking | 0.00 mi |
+
+### 📍 Locations Visited
+| Arrival – Departure | Location | Type | Map |
+| :--- | :--- | :--- | :---: |
+| 1:25 PM – 3:04 PM | Sir Francis Drake Boulevard, Kentfield | Inferred Work | [Map](https://maps.google.com/?q=37.9557822,-122.5496479) |
+
+---
 ## 📅 Google Calendar Events Today
 - *Google Calendar fetch error: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})*
 ---

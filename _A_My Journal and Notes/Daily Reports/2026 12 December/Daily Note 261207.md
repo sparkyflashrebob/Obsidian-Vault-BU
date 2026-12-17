@@ -192,6 +192,32 @@ recovery, sobriety, honesty, willingness, surrender, karma, conditionality, cust
 
 ---
 
+## 🚗 Google Maps Timeline — Mileage & Locations
+> *Source: Android On-Device Timeline (`Timeline.json`)*
+
+- **Total Mileage Driven**: **125.18 miles** (5 trip(s))
+- **Walking / Foot Distance**: **0.75 miles**
+
+### 🛣️ Trips
+| Time | Mode | Distance |
+| :--- | :--- | :---: |
+| 9:07 AM – 9:52 AM | Driving | 33.18 mi |
+| 10:06 AM – 10:48 AM | Driving | 29.42 mi |
+| 12:46 PM – 12:50 PM | Driving | 0.53 mi |
+| 1:47 PM – 2:32 PM | Driving | 28.28 mi |
+| 2:40 PM – 3:27 PM | Driving | 33.78 mi |
+| 4:12 PM – 4:31 PM | Walking | 0.75 mi |
+
+### 📍 Locations Visited
+| Arrival – Departure | Location | Type | Map |
+| :--- | :--- | :--- | :---: |
+| 9:52 AM – 10:06 AM | Golden Brook Lane, American Canyon | Unknown | [Map](https://maps.google.com/?q=38.1735175,-122.250685) |
+| 10:48 AM – 12:46 PM | Reboot Float & Spa (Oakland, CA) | Searched Address | [Map](https://maps.google.com/?q=37.8499691,-122.2526934) |
+| 12:50 PM – 1:47 PM | Woolsey Street, Berkeley | Unknown | [Map](https://maps.google.com/?q=37.8531738,-122.2598685) |
+| 2:32 PM – 2:40 PM | American Canyon Road | Unknown | [Map](https://maps.google.com/?q=38.1651527,-122.2507362) |
+| 3:27 PM – 4:12 PM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
+| 4:31 PM – 12/08 04:12 PM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
+---
 ## 📅 Google Calendar Events Today
 - **Pick up Ryan** (10:00 AM)
 - **Float Session at Reboot East Bay** (11:00 AM)

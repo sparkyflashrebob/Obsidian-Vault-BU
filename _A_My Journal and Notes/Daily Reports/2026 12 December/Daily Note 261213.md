@@ -105,6 +105,23 @@ four-thoughts, ajahn-chah, ajahn-pasanno, teachings-on-nature, morning-meditatio
 
 ---
 
+## 🚗 Google Maps Timeline — Mileage & Locations
+> *Source: Android On-Device Timeline (`Timeline.json`)*
+
+- **Total Mileage Driven**: **7.76 miles** (2 trip(s))
+
+### 🛣️ Trips
+| Time | Mode | Distance |
+| :--- | :--- | :---: |
+| 9:15 AM – 9:33 AM | Driving | 3.84 mi |
+| 9:57 AM – 10:06 AM | Driving | 3.92 mi |
+
+### 📍 Locations Visited
+| Arrival – Departure | Location | Type | Map |
+| :--- | :--- | :--- | :---: |
+| 9:33 AM – 9:57 AM | Whole Foods Market (San Rafael, CA) | Unknown | [Map](https://maps.google.com/?q=37.9713513,-122.5168422) |
+| 10:06 AM – 12/14 09:21 AM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
+---
 ## 📅 Google Calendar Events Today
 - *No scheduled busy events for today.*
 ---

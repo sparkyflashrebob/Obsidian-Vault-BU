@@ -88,6 +88,33 @@ mindful-householder, living-sober, dalai-lama, four-noble-truths, compassion, re
 
 ---
 
+
+## 🚗 Google Maps Timeline — Mileage & Locations
+> *Source: Android On-Device Timeline (`Timeline.json`)*
+
+- **Total Mileage Driven**: **8.32 miles** (2 trip(s))
+- **Walking / Foot Distance**: **1.08 miles**
+
+### 🛣️ Trips
+| Time | Mode | Distance |
+| :--- | :--- | :---: |
+| 9:21 AM – 9:24 AM | Walking | 0.02 mi |
+| 9:24 AM – 9:39 AM | Driving | 4.46 mi |
+| 10:00 AM – 10:06 AM | Walking | 0.21 mi |
+| 10:44 AM – 10:50 AM | Walking | 0.03 mi |
+| 10:59 AM – 11:09 AM | Driving | 3.86 mi |
+| 4:13 PM – 4:36 PM | Walking | 0.81 mi |
+
+### 📍 Locations Visited
+| Arrival – Departure | Location | Type | Map |
+| :--- | :--- | :--- | :---: |
+| 9:39 AM – 10:00 AM | Francisco Boulevard East, San Rafael | Unknown | [Map](https://maps.google.com/?q=37.9680137,-122.5182984) |
+| 10:06 AM – 10:44 AM | Third Street, San Rafael | Unknown | [Map](https://maps.google.com/?q=37.9709633,-122.517852) |
+| 10:50 AM – 10:59 AM | Francisco Boulevard East, San Rafael | Unknown | [Map](https://maps.google.com/?q=37.9680137,-122.5182984) |
+| 11:09 AM – 4:13 PM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
+| 4:36 PM – 12/15 03:51 PM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
+
+---
 ## 📅 Google Calendar Events Today
 - **Travel to Toyota** (9:30 AM)
 - **Service appointment 72033 - Toyota Marin** (9:40 AM)

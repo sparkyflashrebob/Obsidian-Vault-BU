@@ -7,8 +7,8 @@ sutta_reference: "SN 56.11 (Dhammacakkappavattana Sutta); DN 16 (Mahāparinibbā
 collection: "Samyutta Nikāya / Dīgha Nikāya"
 type: dharma-talk-report
 status: completed
-transcription_engine: "faster-whisper (base.en)"
-transcription_date: "2026-12-11"
+transcription_engine: "whisperx (large-v3, float16, CUDA)"
+transcription_date: "2026-12-16"
 transcription_quality: "verbatim-complete"
 tags:
   - stream-entry
@@ -62,7 +62,7 @@ Abhayagiri Buddhist Monastery, Redwood Valley, California; delivered on a quiet 
 Sparked by tea-time discussions earlier that day on the three fetters (*saṃyojana*) that fall away at stream-entry (*sotāpatti*), set against the quiet winter atmosphere of December poinsettias, Christmas lights, and stillness at the monastery.
 
 ### People Involved
-- **Speaker**: Ajahn Ñāṇiko (Senior monastic and Co-Abbot of Abhayagiri Buddhist Monastery).
+- **Speaker**: Ajahn Ñāṇiko (Senior monastic and Co-Abbot of Abhayagiri Buddhist Monastery). [He is the sole Abbott currently]
 - **Teachers & Figures Referenced**: Venerable Ānanda, Venerable Aññā Koṇḍañña, Luang Por Chah, Luang Por Pasanno, Luang Por Ban, and the Wat Pah Pong monks of Ajahn Ñāṇiko's generation.
 - **Assembly**: Abhayagiri resident monastics, novices, anāgārikas, and lay guests.
 
@@ -73,10 +73,10 @@ Understanding the three fetters that fall away at stream-entry (*sakkāya-diṭ�
 Stream-entry is characterized by the falling away of three fetters: personality view (*sakkāya-diṭṭhi*), clinging to rites and observances (*sīlabbata-parāmāsa*), and wavering doubt (*vicikicchā*). Rather than trying to pry these fetters off directly, they dissolve naturally through sustained insight into impermanence (*anicca*). Along the path, practice inevitably brings *dukkha*—both subtle and acute—which serves as a "death process" (*"die before you die"*) purifying old habits. Ultimately, insight into not-self (*anattā*) does not leave us lost or ungrounded; it confers unshakable confidence and solidity because there is no longer an artificial edifice of "who and what I am" to defend, and nowhere for kamma to land.
 
 ### Expanded Version of the Teachings
-- **How to Recognize *Sakkāya-diṭṭhi* in Daily Mind**: Even when we cannot easily spot personality view in ourselves, we can detect it by its *function*: fixing and defining ourselves and others (*"this person is this way; they're always that way"*). Deep insight into impermanence dissolves that rigid fixing—things are simply this way in the moment and in flux.
-- **Both Sides of *Sīlabbata-parāmāsa***: Clinging to rites and rituals means mistaking precepts, chants, or mantras as liberating *in and of themselves*. Crucially, the reverse is also *sīlabbata-parāmāsa*: believing that *rejecting* chanting, bowing, or Buddha images is what brings liberation. Skillful practice knows the supportive usefulness of monastic forms without mistaking them for the goal.
-- **Two Dimensions of *Vicikicchā***: Doubt operates both as wavering uncertainty about the Triple Gem (Buddha's awakening, truth of the Dhamma, rightness of the Sangha) and as uncertainty about what is wholesome versus unwholesome. Stream-entry ends that vacillation—not that one never makes a mistake, but one knows unmistakably what is skillful and unskillful.
-- **Learning from *Dukkha* ("Dukkhaville")**: Meditation brings our whole life into focus like a purification or death process. Progress is gradual, like a growing tree; pulling on the tree out of impatience only reveals craving. Meeting intense *dukkha* with mindfulness turns suffering into the cause for the ending of suffering.
+- **How to Recognize *Sakkāya-diṭṭhi* in Daily Mind**: Even when we cannot easily spot personality view in ourselves, ==we can detect it by its *function*: fixing and defining ourselves and others== (*"this person is this way; they're always that way"*). Deep insight into impermanence dissolves that rigid fixing—==things are simply this way in the moment and in flux.==
+- **Both Sides of *Sīlabbata-parāmāsa***: Clinging to rites and rituals means mistaking precepts, chants, or mantras as liberating *in and of themselves*. Crucially, the reverse is also *sīlabbata-parāmāsa*: believing that *rejecting* chanting, bowing, or Buddha images is what brings liberation. ==Skillful practice knows the supportive usefulness of monastic forms without mistaking them for the goal.==
+- **Two Dimensions of *Vicikicchā***: Doubt operates both as wavering uncertainty about the Triple Gem (Buddha's awakening, truth of the Dhamma, rightness of the Sangha) and as uncertainty about what is wholesome versus unwholesome. Stream-entry ends that vacillation—not that one never makes a mistake, but ==one knows unmistakably what is skillful and unskillful.==
+- **Learning from *Dukkha* ("Dukkhaville")**: ==Meditation brings our whole life into focus like a purification or death process. Progress is gradual, like a growing tree; pulling on the tree out of impatience only reveals craving. Meeting intense *dukkha* with mindfulness turns suffering into the cause for the ending of suffering.==
 - ***Anattā* as Unshakable Confidence**: Seeing the five aggregates (*khandhas*) as not-self is the "Dhamma of no reference." As Luang Por Ban taught, while defilement remains, every contact feels like touching an open wound; when the mind sees the Dhamma, everything is simply Dhamma in the natural order of things.
 
 ---
@@ -95,14 +95,16 @@ Stream-entry is characterized by the falling away of three fetters: personality 
 
 - **Venerable Ānanda at the *Parinibbāna*** (`[01:53]`): Despite being a once-returner (*sakadāgāmī*) already free of the three fetters, Ānanda wept when the Buddha was about to pass away because subtler attachments (before Arahantship and the full ending of *asmi-māna*, "I am" conceit) remained alongside his deep love for the Buddha.
 - **The Tea-Time Question on Impermanence** (`[11:24]`): A practitioner told Ajahn Ñāṇiko, *"Ajahn, I contemplated impermanence and nothing happened."* Ajahn Ñāṇiko pointed out that the expectation itself (*"I'm supposed to be enlightened"*) was the very craving to contemplate.
-- **"Dukkhaville" at Poo Jom Gom** (`[12:34]`–`[16:30]`): With a dislocated shoulder in a sling, Ajahn Ñāṇiko swept the monastery one-armed ahead of Luang Por Pasanno's visit, hoping only three monks would be present so Pātimokkha wouldn't be chanted. A fourth senior monk arrived at the last minute; exhausted and in pain, Ajahn Ñāṇiko forgot the Pātimokkha and had to read it, was harshly criticized afterward by that same monk, gave up his *kuṭi* for Luang Por Pasanno, and spent a freezing night shivering under one blanket on a small outdoor platform—a "perfect storm for *mahā-dukkha*" that became a lasting touchstone of resilience.
-- **Twenty Wat Pah Pong Monks After Shoulder Surgery** (`[16:43]`–`[18:43]`): Right after finding a deceased monk at Poo Jom Gom and undergoing shoulder surgery, Ajahn Ñāṇiko felt raw, lonely, and discombobulated. The very next day, twenty Wat Pah Pong monks of his generation showed up spontaneously to check on him and stayed two days—captured in the framed photo in the Abhayagiri monks' office—revealing the often-invisible support of Sangha.
+- ==**"Dukkhaville" at Poo Jom Gom** (`[12:34]`–`[16:30]`): With a dislocated shoulder in a sling, Ajahn Ñāṇiko swept the monastery one-armed ahead of Luang Por Pasanno's visit, hoping only three monks would be present so Pātimokkha wouldn't be chanted. A fourth senior monk arrived at the last minute; exhausted and in pain, Ajahn Ñāṇiko forgot the Pātimokkha and had to read it, was harshly criticized afterward by that same monk, gave up his *kuṭi* for Luang Por Pasanno, and spent a freezing night shivering under one blanket on a small outdoor platform—a "perfect storm for *mahā-dukkha*" that became a lasting touchstone of resilience.==
+- ==**Twenty Wat Pah Pong Monks After Shoulder Surgery** (`[16:43]`–`[18:43]`): Right after finding a deceased monk at Poo Jom Gom and undergoing shoulder surgery, Ajahn Ñāṇiko felt raw, lonely, and discombobulated. The very next day, twenty Wat Pah Pong monks of his generation showed up spontaneously to check on him and stayed two days—captured in the framed photo in the Abhayagiri monks' office—revealing the often-invisible support of Sangha.==
 
 ---
 
 ## 5. Notable Quotes with Exact Audio Timestamps
 
+- **`[03:26]`**: *"The Four Noble Truths are impersonal. The Buddha says there is suffering. He doesn't say there is my suffering or there is your suffering."*
 - **`[04:31]`**: *"If our mind is going, 'this person is this way, that person is that way,' that's a function of sakkāya-diṭṭhi. And when the heart has that insight into impermanence, it won't fix ourselves or others—it'll just be: things are this way in the moment, and they're going to change."*
+- **`[06:42]`**: *"If one thinks by not bowing, by not chanting, by not having Buddha images, that that will liberate in and of itself... then that would also be sīlabbata-parāmāsa—it's just the other side of the same coin."*
 - **`[09:28]`**: *"Luang Por Chah's teaching of 'die before you die'—it is like a death process. When we undertake a life of meditation practice, our whole life is going to be brought into focus at different times... letting go of old habits, letting go of our old ways in order to be peaceful."*
 - **`[18:54]`**: *"Being able to see dukkha and experience dukkha, but also go through dukkha and learn from dukkha—if we learn from it, then it's the dukkha leading to the ending of dukkha. If we don't learn from it, we'll wallow in it and our proliferations will end up making it worse."*
 - **`[20:24]`**: *"Not-self is the Dhamma of no reference—there's nowhere for kamma to land. That's the freedom from kamma, freedom from dukkha... we don't have to on a daily basis build that edifice of who and what I am, which takes a huge amount of effort."*
