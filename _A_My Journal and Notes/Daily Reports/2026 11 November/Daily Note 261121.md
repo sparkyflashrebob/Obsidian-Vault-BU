@@ -204,7 +204,10 @@ A rich, eventful transition day as we prepared in Larkspur and San Rafael, monit
 ### 📍 Locations Visited
 | Arrival – Departure | Location | Type | Map |
 | :--- | :--- | :--- | :---: |
-| 8:34 AM – 9:33 AM | B Street, San Rafael | Unknown | [Map](https://maps.google.com/?q=37.9730765,-122.5293629) |
+| 8:34 AM – 9:33 AM | Lundy's (4th St, San Rafael, CA) | Unknown | [Map](https://maps.google.com/?q=37.9730765,-122.5293629) |
 | 9:45 AM – 12:25 PM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
 | 12:41 PM – 12:50 PM | Fifth Avenue, San Rafael | Searched Address | [Map](https://maps.google.com/?q=37.9859501,-122.5544081) |
 | 3:01 PM – 11/27 12:06 PM | Applegate Jesuit Retreat Center (Applegate, CA) | Unknown | [Map](https://maps.google.com/?q=38.9957511,-120.9778329) |
+
+> ⚠️ **Unidentified Location(s) — What is this place?** *(Click Map to check, then tell Antigravity to name it)*
+> - **12:41 PM – 12:50 PM**: `Fifth Avenue, San Rafael` ([Map](https://maps.google.com/?q=37.9859501,-122.5544081)) • `placeId: ChIJPx-w322XhYAR2H4AeW5Z7oU`

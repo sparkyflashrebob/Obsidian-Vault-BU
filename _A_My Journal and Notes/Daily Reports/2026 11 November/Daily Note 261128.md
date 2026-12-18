@@ -129,7 +129,6 @@ Based strictly on Andy's Linearity audio recordings:
 
 ---
 
-
 ## 🚗 Google Maps Timeline — Mileage & Locations
 > *Source: Android On-Device Timeline (`Timeline.json`)*
 
@@ -145,7 +144,6 @@ Based strictly on Andy's Linearity audio recordings:
 | Arrival – Departure | Location | Type | Map |
 | :--- | :--- | :--- | :---: |
 | 3:17 PM – 11/29 11:00 AM | Applegate Jesuit Retreat Center (Applegate, CA) | Unknown | [Map](https://maps.google.com/?q=38.9957511,-120.9778329) |
-
 ---
 ## 📅 Google Calendar Events Today
 - **Abhayagiri Thanksgiving Retreat** (3:00 PM)

@@ -140,7 +140,6 @@ synology-dsm, andymcguire-com, cloudflare-dns, obsidian-backup, wispr-flow, post
 
 ---
 
-
 ## 🚗 Google Maps Timeline — Mileage & Locations
 > *Source: Android On-Device Timeline (`Timeline.json`)*
 
@@ -155,9 +154,8 @@ synology-dsm, andymcguire-com, cloudflare-dns, obsidian-backup, wispr-flow, post
 ### 📍 Locations Visited
 | Arrival – Departure | Location | Type | Map |
 | :--- | :--- | :--- | :---: |
-| 10:32 AM – 11:24 AM | Fourth Street, San Rafael | Unknown | [Map](https://maps.google.com/?q=37.9713513,-122.5168422) |
-| 11:33 AM – 12/02 11:52 AM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
-
+| 10:32 AM – 11:24 AM | Whole Foods Market (San Rafael, CA) | Unknown | [Map](https://maps.google.com/?q=37.9713513,-122.5168422) |
+| 11:33 AM – 12/03 01:17 PM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
 ---
 ## 📅 Google Calendar Events Today
 - **Audel & Andy SDRT** (6:30 PM)

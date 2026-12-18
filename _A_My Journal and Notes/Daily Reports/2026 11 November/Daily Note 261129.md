@@ -206,7 +206,6 @@ abhayagiri-2026, thanksgiving-retreat, day-nine, closing-ceremony, five-precepts
 
 ---
 
-
 ## 🚗 Google Maps Timeline — Mileage & Locations
 > *Source: Android On-Device Timeline (`Timeline.json`)*
 
@@ -226,6 +225,9 @@ abhayagiri-2026, thanksgiving-retreat, day-nine, closing-ceremony, five-precepts
 | 3:19 PM – 3:36 PM | Fifth Avenue, San Rafael | Searched Address | [Map](https://maps.google.com/?q=37.9859501,-122.5544081) |
 | 3:51 PM – 11/30 10:16 AM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
 
+> ⚠️ **Unidentified Location(s) — What is this place?** *(Click Map to check, then tell Antigravity to name it)*
+> - **11:11 AM – 12:55 PM**: `Rio Vista Drive, Placer County` ([Map](https://maps.google.com/?q=38.9268122,-121.055573)) • `placeId: ChIJdSWn3tQEm4ARgaUF0Qevefw`
+> - **3:19 PM – 3:36 PM**: `Fifth Avenue, San Rafael` ([Map](https://maps.google.com/?q=37.9859501,-122.5544081)) • `placeId: ChIJPx-w322XhYAR2H4AeW5Z7oU`
 ---
 ## 📅 Google Calendar Events Today
 - **Abhayagiri Thanksgiving Retreat** (3:00 PM)

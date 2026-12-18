@@ -9,14 +9,14 @@ tags:
   - meditation
   - somatic-mindfulness
   - conditionality
-date: 2026-12-10
-coverage: 2026-10-01 to 2026-12-10 (9 Full Sessions)
+date: 2026-12-17
+coverage: 2026-10-01 to 2026-12-17 (10 Full Sessions)
 source: Krisp Meeting Assistant, Linearity Room Capture & Obsidian Vault Reports
 ---
 
 # 📚 Living Mindfully ESCOM Club — Master Topic Index & Teaching Quotes (Oct–Dec 2026)
 
-This master reference indexes every contemplative topic raised across the **9 full Living Mindfully ESCOM Club sessions** (October 1 – December 10, 2026) and collates verbatim quotes from **Andy McGuire** and **Participants** (anonymized for use in Buddhism, mindfulness, and meditation teachings, e.g., *"One Participant said..."*).
+This master reference indexes every contemplative topic raised across the **10 full Living Mindfully ESCOM Club sessions** (October 1 – December 17, 2026) and collates verbatim quotes from **Andy McGuire** and **Participants** (anonymized for use in Buddhism, mindfulness, and meditation teachings, e.g., *"One Participant said..."*).
 
 ---
 
@@ -33,6 +33,7 @@ This master reference indexes every contemplative topic raised across the **9 fu
 | **2026-11-19** | ~62 min | *"Caring Discomfort Without Closing Down"* — Joanna Macy (*Active Hope*) | [[Living Mindfully ESCOM Meeting Report - 2026-11-19]] | [[Living Mindfully ESCOM 261119 transcript]] |
 | **2026-12-03** | ~66 min | *"The Guest House"* — Mawlānā Jalāl ad-Dīn Rūmī | [[Living Mindfully ESCOM Meeting Report - 2026-12-03]] | [[Living Mindfully ESCOM 261203 transcript]] |
 | **2026-12-10** | ~61 min | *"Untying the Cords"* (*Ho'oponopono* / *Kala*) | [[Living Mindfully ESCOM Meeting Report - 2026-12-10]] | [[Living Mindfully ESCOM 261210 transcript]] |
+| **2026-12-17** | ~64 min | *"The Centering Moment: Letting the Spirit Catch Up"* — Howard Thurman | [[Living Mindfully ESCOM Meeting Report - 2026-12-17]] | [[Living Mindfully ESCOM 261217 transcript]] |
 
 ---
 
@@ -46,6 +47,8 @@ This master reference indexes every contemplative topic raised across the **9 fu
 - **Concentration (*Samādhi*) as Collecting** *(Nov 19)*: Inspired by seeing someone rake leaves and a teaching recalled from Sally Armstrong, Andy framed concentration practice as gently collecting scattered awareness.
 - **Non-Striving (*Wherever You Go, There You Are*)** *(Oct 8)*: Meditation is a form of "non-doing"—releasing the cultural habit of treating mindfulness as another self-improvement metric or productivity project.
 - **Awareness Outside of *Dukkha*** *(Oct 15)*: Distress (*dukkha*) acts as an obvious alarm bell to wake up, yet it is equally vital to stay mindful during high-energy, pleasant moments so we do not inadvertently step on others' toes.
+- **Mindfulness Off the Cushion as Self-Observation** *(Dec 17)*: Mindfulness is not confined to sitting on a cushion—it is continual self-observation of what we are doing, how we are doing it, and whether it is skillful or causing suffering.
+- **Seeing Habits Clearly Without Self-Judgment** *(Dec 17)*: Noticing a recurring habit (rather than blindly *"banging your head against the wall"*) is the essence of mindfulness; seeing it clearly—even before behavior changes—can be met with self-compassion and humor.
 
 ### 2. Somatic Mindfulness, Conditionality (*Idappaccayatā*) & the Nervous System
 - **Pain & Tension as Bells of Mindfulness** *(Oct 1, Oct 22)*: Physical discomfort (headaches, sinus pressure, seasonal sluggishness, hunger) is a natural biological condition (*idappaccayatā*), not a moral failing; it can be met without adding the Second Arrow of aversion.
@@ -57,6 +60,9 @@ This master reference indexes every contemplative topic raised across the **9 fu
 - **Acute Emotions vs. Chronic Moods (*Dukkha-Dukkha*)** *(Dec 3)*: Distinguishing sharp, intense emotional waves from the softer, persistent underbelly of everyday existential stress (*dukkha-dukkha*).
 - **Somatic Acceptance ("I Accept") vs. Fighting Pain** *(Dec 10)*: After three years of resisting a chronic neck condition, One Participant silently said *"I accept"* during meditation and severe neck/hip tremors stopped immediately; Andy noted this was non-judgmental acknowledgment rather than adding commentary.
 - **Resentment Felt in Gut, Solar Plexus & Heart** *(Dec 10)*: One Participant described feeling resentment somatically as fear in the gut and solar plexus and heaviness in the heart, relieved by prayer and perspective-taking.
+- **Tension in Neck & Jaw, Dropping Shoulders & Safety** *(Dec 17)*: Guided by Howard Thurman's *"The Centering Moment,"* One Participant located weekly hurry in a clenched jaw and tense neck and described letting the spirit catch up as safety and *"a dropping of the weight from the day"*; Andy noted that simply noticing shoulder tension during meditation often causes it to release.
+- **Quiet Awareness Beyond the Breath** *(Dec 17)*: Andy described an accessible inner space of quiet, blank, peaceful awareness just beyond the breath—when everything settles there, everything opens right back up again.
+- **Skillful Punting vs. Screen Avoidance** *(Dec 17)*: Stepping back into brief distractions (like screens or YouTube) can serve as skillful grounding when overwhelmed, yet over-reliance becomes avoidance that turns us into a *"zombie"* and limits growth.
 
 ### 3. Working With Sensory Contact (*Phassa*), Sound & Distraction
 - **Sound as a Teacher of Equanimity** *(Oct 1, Oct 8, Oct 22, Nov 5)*: Across multiple sessions—adjacent dining hall roll-up doors, cafeteria construction noise, hallway footsteps, and distant traffic—the group practiced treating sound as bare vibration entering the ear-door rather than an enemy to concentration.
@@ -68,6 +74,7 @@ This master reference indexes every contemplative topic raised across the **9 fu
 - **Finger Pointing at the Moon & *The Cloud of Unknowing*** *(Nov 5)*: Even our most complex thoughts are simple compared to reality; accepting not-knowing brings greater peace (*"The less I know, the more peaceful I am"*).
 - **Seeing Through Unseen Biases** *(Nov 5)*: People tend to view themselves as solid entities rather than ongoing processes, wearing glasses of conditioning and bias shaped by upbringing.
 - **Beauty in Aging & Dying** *(Nov 12)*: One Participant reflected on finding beauty in dying autumn leaves and shared a story from Mark Lesser about his dying mother asking for her bed in the living room so she could stay among family and life until the end.
+- **The "Pocket Universe" of Future-Focused Thinking & Control** *(Dec 17)*: One Participant observed how anticipating planned events spins up an obsessive mental *"pocket universe"* mixing excitement and dread—which Andy connected to looking out through our mental *"box"* and noted that living in the unknown future is an anxious, controlling habit (including in his own morning AI check-ins).
 
 ### 5. Compassion, Boundaries & Holding the World Skillfully
 - **Radical Self-Compassion ("Wild Geese")** *(Oct 1)*: Releasing harsh moral perfectionism and letting *"the soft animal of your body love what it loves."*
@@ -79,12 +86,14 @@ This master reference indexes every contemplative topic raised across the **9 fu
 - **Renunciation & Non-Binding Presence in Retirement** *(Dec 3)*: Examining busyness in retirement, Andy framed Buddhist renunciation not as cold withdrawal from people, but as engaging along the Middle Way without being *bound* by human concerns or stirring unnecessary waves.
 - **Forgiveness as *Kala* (Unbinding) & Pāli *Khamā*** *(Dec 10)*: Anchored by *"Untying the Cords"* (*Ho'oponopono*), forgiveness was framed as setting down poison we hold for ourselves rather than letting anyone off the hook—connected to Jack Kornfield's teaching, recovery's *"cleaning up your side of the street,"* and the Pāli *khamā* (patience/forbearance).
 - **Skillful Resistance vs. Added Tension** *(Dec 10)*: Resisting greed, hatred, ignorance, and fear can serve as a compassionate call toward a better world, while the ultimate aim of practice remains returning to mindful awareness without added tension.
+- **Coming With Love & Releasing Control of Outcomes** *(Dec 17)*: Preparing for a sensitive family hike, Andy committed to *"just going to come with love"*—doing his part with an open heart while accepting that the other person's response lies outside his control.
 
 ### 6. Sangha, Community, Solitude & Vulnerability
 - **The Sacred Value of One Person (Pat's Desert Meeting)** *(Oct 1, Oct 8, Nov 19)*: Showing up faithfully—even when only one person arrives, or when sitting alone—honors the integrity of practice regardless of headcount.
 - **Redwoods Growing in Circles** *(Nov 12)*: Redwoods grow in family circles and interlock roots, standing stronger as a forest than as a single tree; One Participant noted this reminds us *"we're not alone in this world."*
 - **Vulnerability Over Prodding** *(Nov 12)*: To invite deeper conversations with others, sharing openly ourselves creates safety far more effectively than prodding private people with questions.
 - **Living the Questions (Rilke)** *(Oct 15)*: When energy is low or direction is unclear, holding plans gently "in a cocoon" and living the questions patiently rather than forcing premature answers.
+- **Sacred Home Shrines, Plants & Ordinary Bathroom Rituals** *(Dec 17)*: Cultivating quietude at home through small shrines, keepsakes (*"Choose to Shine"*), houseplants as teachers of rooted survival, and focused presence during bathroom routines like brushing teeth or putting in contacts.
 
 ---
 
@@ -102,6 +111,9 @@ This master reference indexes every contemplative topic raised across the **9 fu
 - **Andy McGuire** *(Nov 5)*: *"Mindfulness is... be present with whatever is here."*
 - **Andy McGuire** *(Oct 22)*: *"Notice how the ear receives the vibration naturally. The ear doesn't judge; only the thinking mind adds the commentary: 'They shouldn't be making noise.' We drop the commentary and rest in bare hearing."*
 - **One Participant** *(Nov 19)*: *"Not really feeling upset or moved or driven by any of them, just like aware."*
+- **Andy McGuire** *(Dec 17, on mindfulness off the cushion)*: *"It's not necessarily that you're on the cushion... It's about being mindful of what you're doing, how you're doing it—is it skillful or not, causing suffering."*
+- **Andy McGuire** *(Dec 17, on quiet awareness beyond the breath)*: *"There's this place of consciousness or awareness... a place that's blank and quiet and peaceful... When everything settles down, it's a funny thing: when you go there, then everything opens right back up."*
+- **One Participant** *(Dec 17, on letting the spirit catch up)*: *"Safety. Just like a dropping of the weight from the day."*
 
 ### On Conditioning, Grasping & Not-Knowing
 - **Andy McGuire** *(Nov 5, on noticing grasping without self-blame)*: *"Caught again."*
@@ -109,6 +121,9 @@ This master reference indexes every contemplative topic raised across the **9 fu
 - **One Participant** *(Nov 5)*: *"Every thought is conditioned."*
 - **One Participant** *(Nov 5)*: *"The most complicated thought is still incredibly simple compared to the complexity of reality."*
 - **One Participant** *(Nov 5, on walking through a fog bank in meditation)*: *"We just have to help each other and walk together and proceed with caution."*
+- **One Participant** *(Dec 17, on future-focused anticipation)*: *"It's like a pocket universe, this little mental universe gets booted, and there it is."*
+- **Andy McGuire** *(Dec 17, on anticipating the future)*: *"The danger of looking forward all the time is it's an anxious place, it's unknown, so a lot of it is like controlling, and that's unpleasant."*
+- **Andy McGuire** *(Dec 17, on screen distraction vs. presence)*: *"Punting can be skillful... It's avoidance, really... There's a lot of growth in paying attention to what you're doing, and basically you're a zombie when you're just sitting there watching the screen."*
 
 ### On Compassion, Caring & Holding the World
 - **Andy McGuire** *(Nov 19)*: *"I'm working on holding the world and at the same time holding myself in the world."*
@@ -123,6 +138,7 @@ This master reference indexes every contemplative topic raised across the **9 fu
 - **One Participant** *(Dec 10, on world anger)*: *"I'm sitting on a simmering pot of water."*
 - **One Participant** *(Nov 19)*: *"I'm really proud of this heart that I have. It's very compassionate."*
 - **One Participant** *(Nov 5)*: *"Compassion and trying to understand people around me. Because it's all human generated."*
+- **Andy McGuire** *(Dec 17, on meeting a difficult family situation)*: *"I'm just going to come with love. If there's a problem with that, it's out of my control. I'm doing my part."*
 
 ### On Nature, Community, Aging & Sangha
 - **Andy McGuire** *(Nov 19)*: *"If one person shows up, that's... how much that changes the dynamic of the meeting."*
@@ -131,3 +147,4 @@ This master reference indexes every contemplative topic raised across the **9 fu
 - **One Participant** *(Nov 12)*: *"There even can be beauty in death."*
 - **One Participant** *(Nov 12)*: *"We're not alone in this world."*
 - **One Participant** *(Nov 5, on prioritizing friendship over defensiveness)*: *"I do know that we're friends and we have been for quite a while. That's what really matters."*
+- **One Participant** *(Dec 17, on houseplants as quiet spots at home)*: *"My plants, they're like my teachers—they teach me all the time about survival, regularly surviving and staying rooted, and putting a good face to the world."*

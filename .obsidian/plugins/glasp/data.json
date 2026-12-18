@@ -1,7 +1,7 @@
 {
   "accessToken": "gt-quJZEvEkWu813Fx32qIcbR1w0eM74Zns-xGcCvIgW5gQM_AqzH",
   "folder": "_A_My Research/_Book Markups & Highlights/Kindle Glasp Sync",
-  "kindleFolder": "_A_My Research/_Book Markups & Highlights/Kindle Glasp Sync",
+  "kindleFolder": "_A_My Research/_Book Markups & Highlights/Book Highlights",
   "summaryFolder": "_A_My Research/_Book Markups & Highlights/Kindle Glasp Sync",
   "bookmarkFolder": "_A_My Research/_Book Markups & Highlights/Kindle Glasp Sync",
   "template": "",
@@ -9,15 +9,67 @@
   "summaryTemplate": "",
   "bookmarkTemplate": "",
   "summaryIncludeContent": false,
-  "lastUpdated": "2026-12-17T06:15:27.174Z",
-  "kindleLastUpdated": "",
-  "summaryLastUpdated": "2026-12-17T06:15:32.420Z",
-  "bookmarkLastUpdated": "2026-12-17T06:15:32.616Z",
+  "lastUpdated": "2026-12-17T15:51:04.731Z",
+  "kindleLastUpdated": "2026-08-24T20:54:24.277Z",
+  "summaryLastUpdated": "2026-12-17T15:51:17.305Z",
+  "bookmarkLastUpdated": "2026-12-17T15:51:17.669Z",
   "updateFrequency": "1440",
   "basesCreated": {
     "Glasp Web Highlights.base": "_A_My Research/_Book Markups & Highlights/Kindle Glasp Sync",
-    "Glasp Kindle Highlights.base": "_A_My Research/_Book Markups & Highlights/Kindle Glasp Sync",
+    "Glasp Kindle Highlights.base": "_A_My Research/_Book Markups & Highlights/Book Highlights",
     "Glasp Summaries.base": "_A_My Research/_Book Markups & Highlights/Kindle Glasp Sync",
     "Glasp Bookmarks.base": "_A_My Research/_Book Markups & Highlights/Kindle Glasp Sync"
+  },
+  "createBasesViews": true,
+  "writtenAhead": {
+    "kindleLastUpdated": {
+      "https://www.amazon.com/dp/B00H6UOITQ": "2026-08-24T20:54:24.278Z#1fqmzu1"
+    }
+  },
+  "shownAhead": {
+    "kindleLastUpdated": {
+      "https://www.amazon.com/dp/B00H6UOITQ": "2026-08-24T20:54:24.278Z#1fqmzu1 h8s29x"
+    }
+  },
+  "lastSyncReport": {
+    "schemaVersion": 1,
+    "finishedAt": "2026-12-17T16:03:55.298Z",
+    "sources": [
+      {
+        "source": "web highlights",
+        "fetched": 0,
+        "created": 0,
+        "updated": 0,
+        "unchanged": 0,
+        "failed": 0
+      },
+      {
+        "source": "Kindle highlights",
+        "fetched": 296,
+        "created": 3,
+        "updated": 0,
+        "unchanged": 293,
+        "failed": 0
+      },
+      {
+        "source": "summaries",
+        "fetched": 0,
+        "created": 0,
+        "updated": 0,
+        "unchanged": 0,
+        "failed": 0
+      },
+      {
+        "source": "bookmarks",
+        "fetched": 0,
+        "created": 0,
+        "updated": 0,
+        "unchanged": 0,
+        "failed": 0
+      }
+    ],
+    "totalFailures": 0,
+    "failures": [],
+    "truncated": false
   }
 }

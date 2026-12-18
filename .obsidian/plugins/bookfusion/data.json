@@ -1,0 +1,8 @@
+{
+  "token": "9QD7VAayycI_boZTeT9hBpKJZmc1pRqNWpGtgenMgus=",
+  "cursor": "eyJfcmFpbHMiOnsiZGF0YSI6eyJ1cGRhdGVkX2F0IjpudWxsLCJzdGFnZSI6bnVsbCwiaWQiOm51bGwsImxhc3RfY29tcGxldGVkX3N0YXJ0X3RpbWVzdGFtcCI6IjIwMjYtMTItMTcgMTk6MDY6MzcgVVRDIiwiY3VycmVudF9zdGFydF90aW1lc3RhbXAiOm51bGx9LCJwdXIiOiJwYWdpbmF0aW9uIn19--722837fd34fded51cafc3b4c03a184e5687ac7de",
+  "syncInterval": null,
+  "nextSyncAt": null,
+  "syncLogEnabled": true,
+  "syncLogPath": "BookFusion/Sync Log.md"
+}

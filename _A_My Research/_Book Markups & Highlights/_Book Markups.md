@@ -1,37 +1,325 @@
 ---
-title: "Book Markups & Highlights Hub"
+title: Master Book Markups & Highlights Index
+total_books: 296
+total_highlights: 19074
+updated: 2026-12-17
 tags:
-  - reading-notes
-  - book-markups
-  - kindle-highlights
-  - readwise
-  - glasp
-category: Research Hub
+  - index
+  - book-highlights
+  - kindle
 ---
 
-# Book Markups & Highlights Hub
+# Master Book Markups & Highlights Index
 
-Welcome to your central library of personal reading notes, highlights, and annotations from **Kindle**, **Readwise**, and **Glasp**.
+Unified catalog of **296 books** (**19,074 total highlights**) stored in [[Book Highlights/]] (merged from your complete Kindle Highlights archive and active Glasp sync).
 
----
+- **Active Glasp Sync Folder**: `Book Highlights/` *(new Kindle highlights sync here automatically)*
+- **Web & Reader Articles**: [[Readwise/Articles/|Readwise Articles]] *(288 articles kept intact)*
+- **Personal Reading Notes**: [[My Reading Notes/]]
+- **Raw Book Library (PDF/EPUB)**: Stored separately in `G:\Google Drive (260611)\Library (Books and Articles)\`
 
-### Collections
-
-| Collection | Notes | Description |
-|---|---|---|
-| **[Kindle Book Notes](file:///G:/Google%20Drive%20(260611)/Obsidian%20Master%20Vault/Flashrebob%20Obsidian/_A_My%20Research/_Book%20Markups%20&%20Highlights/Kindle%20Book%20Notes)** | **285 Books** | Direct Obsidian Kindle Plugin sync with ASIN, links, and complete highlight logs. |
-| **[Kindle Glasp Sync](file:///G:/Google%20Drive%20(260611)/Obsidian%20Master%20Vault/Flashrebob%20Obsidian/_A_My%20Research/_Book%20Markups%20&%20Highlights/Kindle%20Glasp%20Sync)** | **293 Books** | Glasp web highlight exports with book covers and Amazon URLs. |
-| **[Readwise Books](file:///G:/Google%20Drive%20(260611)/Obsidian%20Master%20Vault/Flashrebob%20Obsidian/_A_My%20Research/_Book%20Markups%20&%20Highlights/Readwise/Books)** | **243 Books** | Formatted Readwise book highlights with chapter bullets. |
-| **[Readwise Articles](file:///G:/Google%20Drive%20(260611)/Obsidian%20Master%20Vault/Flashrebob%20Obsidian/_A_My%20Research/_Book%20Markups%20&%20Highlights/Readwise/Articles)** | **288 Articles** | Web articles, essays, and long-form readings saved from Readwise. |
-| **Core Monograph Notes** | **69 Books** | In-depth study markups on Analayo, Bhikkhu Bodhi, Buddhadasa, and classic Dhamma works. |
+> [!TIP]
+> You can find any book in Obsidian Quick Switcher (`Ctrl+O`) by typing either its **Book Title** or **`Author - Title`**.
 
 ---
 
-### Recent Reading Highlights (Dataview)
+## All Books (Alphabetical by Title)
 
-```dataview
-TABLE file.mtime AS "Last Modified", category AS "Category"
-FROM "_A_My Research/_Book Markups & Highlights"
-SORT file.mtime DESC
-LIMIT 15
-```
+| Title | Author | Highlights | Last Annotated | Source |
+| :--- | :--- | :--- | :--- | :--- |
+| [[Book Highlights/12 Steps on Buddha's Path Bill, Buddha, and We\|12 Steps on Buddha's Path Bill, Buddha, and We]] | Laura S. and Sylvia Boorstein | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/3 Books In 1 • Unconscious Bias + Diversity And Inclusion In Organizations + Equality & Equity (Diversity, Inclusion and\|3 Books In 1 • Unconscious Bias + Diversity And Inclusion In Organizations + Equality & Equity (Diversity, Inclusion and]] | David George | 36 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/A Call for Revolution A Vision for the Future\|A Call for Revolution A Vision for the Future]] | Dalai Lama and Sofia Stril-Rever | 3 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/A Clinician's Guide to Teaching Mindfulness The Comprehensive Session-by-Session Program for Mental Health Professionals\|A Clinician's Guide to Teaching Mindfulness The Comprehensive Session-by-Session Program for Mental Health Professionals]] | Christiane Wolf, J. Greg Serpa, Jack Kornfield, and Trudy Goodman | 112 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/A Comprehensive Manual of Abhidhamma The Abhidhammattha Sangaha\|A Comprehensive Manual of Abhidhamma The Abhidhammattha Sangaha]] | Bhikkhu Bodhi | 150 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/A Guide to the Bodhisattva Way of Life\|A Guide to the Bodhisattva Way of Life]] | Santideva, B. Alan Wallace, and Vesna Wallace | 8 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/A Guide to the Mangala Sutta\|A Guide to the Mangala Sutta]] | Kyaw Htut and Mya Tin | 36 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/A Meditator's Guide to Buddhism The Path of Awareness, Compassion, and Wisdom\|A Meditator's Guide to Buddhism The Path of Awareness, Compassion, and Wisdom]] | Cortland Dahl and Yongey Mingyur Rinpoche | 3 | 2026-08-17 | Glasp |
+| [[Book Highlights/A Mind Without Craving\|A Mind Without Craving]] | Delson Armstrong | 22 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/A Spacious Path to Freedom Practical Instructions on the Union of Mahamudra and Atiyoga\|A Spacious Path to Freedom Practical Instructions on the Union of Mahamudra and Atiyoga]] | Karma Chagme, B. Alan Wallace, and Gyatrul Rinpoche | 24 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/A Whole-Life Path A Lay Buddhist’s Guide to Crafting a Dhamma-Infused Life\|A Whole-Life Path A Lay Buddhist’s Guide to Crafting a Dhamma-Infused Life]] | Gregory Kramer | 2 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Afrikan Wisdom New Voices Talk Black Liberation, Buddhism, and Beyond\|Afrikan Wisdom New Voices Talk Black Liberation, Buddhism, and Beyond]] | Valerie Mason-John and Jan Willis | 16 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Alcoholics Anonymous, 4th Edition\|Alcoholics Anonymous, 4th Edition]] | A.A. World Services Inc | 154 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/An Easy Guide to Meditation\|An Easy Guide to Meditation]] | Roy Eugene Davis | 7 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/An Open Heart Practicing Compassion in Everyday Life\|An Open Heart Practicing Compassion in Everyday Life]] | Dalai  Lama, Nicholas Vreeland, Khyongla Rato, and Richard Gere | 4 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Anyway The Paradoxical Commandments Finding Personal Meaning in a Crazy World\|Anyway The Paradoxical Commandments Finding Personal Meaning in a Crazy World]] | Kent M. Keith and Spencer Johnson | 11 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/As Bill Sees It\|As Bill Sees It]] | AA World Services Inc | 33 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/As Bill Sees It Unique compilation of insightful and inspiring short contributions from A.A. co-founder Bill W.\|As Bill Sees It Unique compilation of insightful and inspiring short contributions from A.A. co-founder Bill W.]] | Inc. Alcoholics Anonymous World Services | 6 | 2026-08-17 | Glasp |
+| [[Book Highlights/As It Is, Volume I Essential Teachings from the Dzogchen Perspective\|As It Is, Volume I Essential Teachings from the Dzogchen Perspective]] | >- | 3 | 2026-08-24 | Kindle Highlights + Glasp |
+| [[Book Highlights/As One Is To Free the Mind from All Condition\|As One Is To Free the Mind from All Condition]] | Jiddu Krishnamurti | 157 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Awakening of Intelligence (The Collected Works of J. Krishnamurti Book 1)\|Awakening of Intelligence (The Collected Works of J. Krishnamurti Book 1)]] | J. Krishnamurti | 21 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Awakening to Infinite Presence The Clarity of Self-realization\|Awakening to Infinite Presence The Clarity of Self-realization]] | Robert Wolfe | 74 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Awakening Together The Spiritual Practice of Inclusivity and Community\|Awakening Together The Spiritual Practice of Inclusivity and Community]] | Larry Yang, Jan Willis, and Sylvia Boorstein | 96 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Awareness Conversations with the Masters\|Awareness Conversations with the Masters]] | Anthony de Mello, SJ and J. Francis Stroud | 30 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Be As You Are The Teachings of Sri Ramana Maharshi (Arkana S.)\|Be As You Are The Teachings of Sri Ramana Maharshi (Arkana S.)]] | Ramana Maharshi | 5 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Become What You Are Expanded Edition\|Become What You Are Expanded Edition]] | Alan W. Watts | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Becoming Wise Deluxe An Inquiry into the Mystery and Art of Living\|Becoming Wise Deluxe An Inquiry into the Mystery and Art of Living]] | Krista Tippett | 12 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Being Aware of Being Aware (The Essence of Meditation Series)\|Being Aware of Being Aware (The Essence of Meditation Series)]] | Rupert Spira | 51 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Being Peace (Thich Nhat Hanh Classics)\|Being Peace (Thich Nhat Hanh Classics)]] | Thich Nhat Hanh and Jack Kornfield | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Being Peace (Thich Nhat Hanh Classics) (B083RYTKVJ)\|Being Peace (Thich Nhat Hanh Classics)]] | Thich Nhat Hanh and Jane Goodall | 9 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Beyond Recovery Nonduality and the Twelve Steps\|Beyond Recovery Nonduality and the Twelve Steps]] | Fred Davis and John Ames | 154 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Bigger Than Bernie How We Can Win Democratic Socialism in Our Time\|Bigger Than Bernie How We Can Win Democratic Socialism in Our Time]] | Micah Uetricht and Meagan Day | 3 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Black Elk Speaks The Complete Edition\|Black Elk Speaks The Complete Edition]] | John G. Neihardt, Vine Deloria, and Philip J. Deloria | 50 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Blackfoot Physics A Journey into the Native American Worldview\|Blackfoot Physics A Journey into the Native American Worldview]] | F. David Peat | 25 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Blueprint for Revolution How to Use Rice Pudding, Lego Men, and Other Nonviolent Techniques to Galvanize Communities, Ov\|Blueprint for Revolution How to Use Rice Pudding, Lego Men, and Other Nonviolent Techniques to Galvanize Communities, Ov]] | Srdja Popovic and Matthew Miller | 34 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Breaking the Habit of Being Yourself How to Lose Your Mind and Create a New One\|Breaking the Habit of Being Yourself How to Lose Your Mind and Create a New One]] | Joe Dispenza | 226 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Breath by Breath The Liberating Practice of Insight Meditation (Shambhala Classics)\|Breath by Breath The Liberating Practice of Insight Meditation (Shambhala Classics)]] | Larry Rosenberg | 84 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Buddha’s Ancient Path, The\|Buddha’s Ancient Path, The]] | Piyadassi Thera | 56 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Buddhism without Beliefs A Contemporary Guide to Awakening\|Buddhism without Beliefs A Contemporary Guide to Awakening]] | Stephen Batchelor | 96 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Capital in the Twenty-First Century\|Capital in the Twenty-First Century]] | Thomas Piketty and Arthur Goldhammer | 5 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Change Your Thoughts, Change Your Life Living the Wisdom of the Tao\|Change Your Thoughts, Change Your Life Living the Wisdom of the Tao]] | Wayne W. Dyer | 45 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Choosing Notes Creativity, Ear Training, Harmony & Music Theory\|Choosing Notes Creativity, Ear Training, Harmony & Music Theory]] | M.J. Murphy | 2 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Collective Illusions Conformity, Complicity, and the Science of Why We Make Bad Decisions\|Collective Illusions Conformity, Complicity, and the Science of Why We Make Bad Decisions]] | Todd Rose | 30 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Comfortable with Uncertainty 108 Teachings on Cultivating Fearlessness and Compassion\|Comfortable with Uncertainty 108 Teachings on Cultivating Fearlessness and Compassion]] | Pema Chodron | 2 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Commentary on the Thirty Seven Practices of Bodhisattva\|Commentary on the Thirty Seven Practices of Bodhisattva]] | XIV Dalai Lama and Acharya Nyima Tsering | 10 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Compassion and Emptiness in Early Buddhist Meditation\|Compassion and Emptiness in Early Buddhist Meditation]] | Analayo | 828 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Compassionate Mindful Inquiry in Therapeutic Practice A Practical Guide for Mindfulness Teachers, Yoga Teachers and Alli\|Compassionate Mindful Inquiry in Therapeutic Practice A Practical Guide for Mindfulness Teachers, Yoga Teachers and Alli]] | Karen Atkinson and Vidyamala Burch | 21 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Composing Electronic Music A New Aesthetic\|Composing Electronic Music A New Aesthetic]] | Curtis Roads | 19 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Conscious A Brief Guide to the Fundamental Mystery of the Mind\|Conscious A Brief Guide to the Fundamental Mystery of the Mind]] | Annaka Harris | 60 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Conscious Recovery A Fresh Perspective on Addiction\|Conscious Recovery A Fresh Perspective on Addiction]] | TJ Woodward | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Copaganda How Police and the Media Manipulate Our News\|Copaganda How Police and the Media Manipulate Our News]] | Alec Karakatsanis | 3 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Creation of Experience The Syntergic Theory\|Creation of Experience The Syntergic Theory]] | Jacobo Grinberg-Zylberbaum | 57 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/CTS-D Certified Technology Specialist-Design Exam Guide\|CTS-D Certified Technology Specialist-Design Exam Guide]] | Brad Grimes and AVIXA Inc. | 35 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Daily Reflections A Book of Reflections by A.A. Members for A.A. Members\|Daily Reflections A Book of Reflections by A.A. Members for A.A. Members]] | Alcoholics Anonymous World Service Inc. and AA World Services Inc | 2 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Dance Music Manual Tools, Toys, and Techniques\|Dance Music Manual Tools, Toys, and Techniques]] | Rick Snoman | 30 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Dancing with Elephants Mindfulness Training For Those Living With Dementia, Chronic Illness or an Aging Brain (How to Di\|Dancing with Elephants Mindfulness Training For Those Living With Dementia, Chronic Illness or an Aging Brain (How to Di]] | Jarem Sawatsky | 31 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Dancing With Life Buddhist Insights for Finding Meaning and Joy in the Face of Suffering\|Dancing With Life Buddhist Insights for Finding Meaning and Joy in the Face of Suffering]] | Phillip Moffitt and Venerable Ajahn Sumedho | 214 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Dependent Origination in Plain English\|Dependent Origination in Plain English]] | Bhante Gunaratana and Veronique Ziegler | 4 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Determined A Science of Life without Free Will\|Determined A Science of Life without Free Will]] | Robert M. Sapolsky | 15 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Don't Take Your Life Personally\|Don't Take Your Life Personally]] | Ajahn Sumedho and Diana St Ruth | 31 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Dreaming Yourself Awake Lucid Dreaming and Tibetan Dream Yoga for Insight and Transformation\|Dreaming Yourself Awake Lucid Dreaming and Tibetan Dream Yoga for Insight and Transformation]] | B. Alan Wallace and Brian Hodel | 10 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/E-Squared Nine Do-It-Yourself Energy Experiments That Prove Your Thoughts Create Your Reality\|E-Squared Nine Do-It-Yourself Energy Experiments That Prove Your Thoughts Create Your Reality]] | Pam Grout | 59 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Eight Mindful Steps to Happiness Walking the Buddha's Path (Meditation in Plain English)\|Eight Mindful Steps to Happiness Walking the Buddha's Path (Meditation in Plain English)]] | Henepola Gunaratana | 57 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Eight Step Recovery Using the Buddha's Teachings to Overcome Addiction\|Eight Step Recovery Using the Buddha's Teachings to Overcome Addiction]] | Valerie Mason-John and Dr. Paramabandhu Groves | 31 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Einstein Questions, Buddha Answers The New Edition\|Einstein Questions, Buddha Answers The New Edition]] | Supawan Green | 8 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Emotional Sobriety I\|Emotional Sobriety I]] | AA Grapevine Inc | 360 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Emotional Sobriety II\|Emotional Sobriety II]] | AA Grapevine Inc | 284 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Emptiness A Practical Guide for Meditators\|Emptiness A Practical Guide for Meditators]] | Guy Armstrong and Joseph Goldstein | 207 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Eternity Now\|Eternity Now]] | Francis Lucille | 62 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Evolve Your Brain The Science of Changing Your Mind\|Evolve Your Brain The Science of Changing Your Mind]] | Joe Dispenza | 491 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Excursions into the Thought-World of the Pali Discourses\|Excursions into the Thought-World of the Pali Discourses]] | Bhikkhu Analayo | 172 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Falling into Grace Insights on the End of Suffering\|Falling into Grace Insights on the End of Suffering]] | Adyashanti | 437 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Feeling & Knowing Making Minds Conscious\|Feeling & Knowing Making Minds Conscious]] | Antonio Damasio | 4 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Feeling Good Together The Secret to Making Troubled Relationships Work\|Feeling Good Together The Secret to Making Troubled Relationships Work]] | David D. Burns | 33 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Finding Inner Courage\|Finding Inner Courage]] | Mark Nepo and Megan Devine | 10 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Four Quartets\|Four Quartets]] | T. S. Eliot | 3 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Freedom from the Known\|Freedom from the Known]] | Jiddu Krishnamurti and Mary Lutyens | 56 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Full Catastrophe Living (Revised Edition) Using the Wisdom of Your Body and Mind to Face Stress, Pain, and Illness\|Full Catastrophe Living (Revised Edition) Using the Wisdom of Your Body and Mind to Face Stress, Pain, and Illness]] | Jon Kabat-Zinn and Thich Nhat Hanh | 54 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Fully Present The Science, Art, and Practice of Mindfulness\|Fully Present The Science, Art, and Practice of Mindfulness]] | Diana Winston and Susan L. Smalley PhD | 89 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Galileo's Error Foundations for a New Science of Consciousness\|Galileo's Error Foundations for a New Science of Consciousness]] | Philip Goff | 114 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Hagakure The Book of the Samurai\|Hagakure The Book of the Samurai]] | Yamamoto Tsunetomo and William Scott Wilson | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Happiness A Guide to Developing Life's Most Important Skill\|Happiness A Guide to Developing Life's Most Important Skill]] | Matthieu Ricard and Daniel Goleman | 551 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Healing and Recovery\|Healing and Recovery]] | David R. Hawkins | 87 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Healing Resistance A Radically Different Response to Harm\|Healing Resistance A Radically Different Response to Harm]] | Kazu Haga, Bernard LaFayette Jr., and David C. Jehnsen | 32 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Heartwood of the Bodhi Tree The Buddha's Teaching on Voidness\|Heartwood of the Bodhi Tree The Buddha's Teaching on Voidness]] | Buddhadasa, Santikaro, and Dhammavicayo | 4 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Hidden Dimensions The Unification of Physics and Consciousness (Columbia Series in Science and Religion)\|Hidden Dimensions The Unification of Physics and Consciousness (Columbia Series in Science and Religion)]] | B. Alan Wallace | 315 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/How to Be Sick (Second Edition) A Buddhist-Inspired Guide for the Chronically Ill and Their Caregivers\|How to Be Sick (Second Edition) A Buddhist-Inspired Guide for the Chronically Ill and Their Caregivers]] | Toni Bernhard | 12 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/How To Do Motivational Interviewing A Guidebook\|How To Do Motivational Interviewing A Guidebook]] | Bill Matulich | 24 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/How We Learn The Surprising Truth About When, Where, and Why It Happens\|How We Learn The Surprising Truth About When, Where, and Why It Happens]] | Benedict Carey | 34 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Impermanence in Plain English\|Impermanence in Plain English]] | Bhante Gunaratana and Julia Harris | 7 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/In the Buddha's Words An Anthology of Discourses from the Pali Canon (Teachings of the Buddha)\|In the Buddha's Words An Anthology of Discourses from the Pali Canon (Teachings of the Buddha)]] | Bhikkhu Bodhi and The Dalai Lama | 83 | 2026-08-17 | Glasp (more complete) |
+| [[Book Highlights/In the Buddha's Words An Anthology of Discourses from the Pali Canon (The Teachings of the Buddha)\|In the Buddha's Words An Anthology of Discourses from the Pali Canon (The Teachings of the Buddha)]] | The Dalai Lama, Bhikkhu Bodhi, and Dalai Lama | 46 | 2026-08-17 | Glasp (more complete) |
+| [[Book Highlights/In the Realm of Hungry Ghosts Close Encounters with Addiction\|In the Realm of Hungry Ghosts Close Encounters with Addiction]] | Gabor Mate Md and Peter A. Levine | 15 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/In Tune With the Infinite\|In Tune With the Infinite]] | Ralph Waldo Trine | 14 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Instructions for Spiritual Living\|Instructions for Spiritual Living]] | Paul Brunton and Paul Brunton Philosophic Foundation | 255 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Integral Meditation Mindfulness as a Way to Grow Up, Wake Up, and Show Up in Your Life\|Integral Meditation Mindfulness as a Way to Grow Up, Wake Up, and Show Up in Your Life]] | Ken Wilber | 61 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Integral Psychology Consciousness, Spirit, Psychology, Therapy\|Integral Psychology Consciousness, Spirit, Psychology, Therapy]] | Ken Wilber | 8 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/IntraConnected MWe (Me + We) as the Integration of Self, Identity, and Belonging\|IntraConnected MWe (Me + We) as the Integration of Self, Identity, and Belonging]] | Daniel J. Siegel | 145 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Jataka Tales Volume 1 Folk Tales of the Buddha’s Previous Lives\|Jataka Tales Volume 1 Folk Tales of the Buddha’s Previous Lives]] | Eric Van Horn | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Karma A Yogi's Guide to Crafting Your Destiny\|Karma A Yogi's Guide to Crafting Your Destiny]] | Sadhguru | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Knowing, Naming, and Negation A Sourcebook on Tibetan Sautrantika (Translations in Indo-Tibetan Buddhism)\|Knowing, Naming, and Negation A Sourcebook on Tibetan Sautrantika (Translations in Indo-Tibetan Buddhism)]] | Anne Carolyn Klein | 11 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Kybalion Hermetic Philosophy & Seven Laws of the Universe (Annotated Edition)\|Kybalion Hermetic Philosophy & Seven Laws of the Universe (Annotated Edition)]] | The Three Initiates, Reyna Gunin, and William W. Atkinson | 10 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Last Days of the Buddha The Mahāparinibbāna Sutta\|Last Days of the Buddha The Mahāparinibbāna Sutta]] | Sister Vajira and Francis Story | 26 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Let Go A Buddhist Guide to Breaking Free of Habits\|Let Go A Buddhist Guide to Breaking Free of Habits]] | Martine Batchelor | 31 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Letting Go The Pathway of Surrender\|Letting Go The Pathway of Surrender]] | David R. Hawkins | 136 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Liberation IS The End of the Spiritual Path\|Liberation IS The End of the Spiritual Path]] | Salvadore Poe | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Life is Meditation - Meditation is Life A Practical Guide to the Emancipation Proclamation of the Anapanasati Sutta and\|Life is Meditation - Meditation is Life A Practical Guide to the Emancipation Proclamation of the Anapanasati Sutta and]] | Bhante Vimalaramsi | 20 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Light on the Path - Illustrated\|Light on the Path - Illustrated]] | Maybel Collins | 8 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Living Dharma Teachings and Meditation Instructions from Twelve Theravada Masters\|Living Dharma Teachings and Meditation Instructions from Twelve Theravada Masters]] | Jack Kornfield, Ram Dass, and Chogyam Trungpa | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Living Nonduality Enlightenment Teachings of Self-realization\|Living Nonduality Enlightenment Teachings of Self-realization]] | Robert Wolfe | 59 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Living Untethered Beyond the Human Predicament\|Living Untethered Beyond the Human Predicament]] | Michael A. Singer | 91 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Man's Search for Meaning\|Man's Search for Meaning]] | Viktor E. Frankl, Harold S. Kushner, and William J. Winslade | 10 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Manual of Insight\|Manual of Insight]] | >- | 529 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Manual of Insight and The Noble Eightfold Path and Its Factors Explained Vipassana Dipani and Magganga Dipani\|Manual of Insight and The Noble Eightfold Path and Its Factors Explained Vipassana Dipani and Magganga Dipani]] | Ledi Sayadaw | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Master The Circle Of Fifths And Take Your Piano Playing To The Next Level (Music Theory, Keys, Scales & Chords)\|Master The Circle Of Fifths And Take Your Piano Playing To The Next Level (Music Theory, Keys, Scales & Chords)]] | Mantius Cazaubon | 2 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Meditation (The Notebooks of Paul Brunton Book 4) (Volume 4)\|Meditation (The Notebooks of Paul Brunton Book 4) (Volume 4)]] | Paul Brunton | 2 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Meditation on Emptiness\|Meditation on Emptiness]] | Jeffrey Hopkins | 17 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Meditation on Perception Ten Healing Practices to Cultivate Mindfulness\|Meditation on Perception Ten Healing Practices to Cultivate Mindfulness]] | Henepola Gunaratana | 335 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Metta The Philosophy and Practice of Universal Love\|Metta The Philosophy and Practice of Universal Love]] | Acariya Buddharakkhita | 5 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Mind A Brief Introduction (Fundamentals of Philosophy) (Fundamentals of Philosophy Series)\|Mind A Brief Introduction (Fundamentals of Philosophy) (Fundamentals of Philosophy Series)]] | John R. Searle | 200 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Mindful of Race Transforming Racism from the Inside Out\|Mindful of Race Transforming Racism from the Inside Out]] | Ruth King | 59 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Mindful Universe Quantum Mechanics and the Participating Observer (The Frontiers Collection)\|Mindful Universe Quantum Mechanics and the Participating Observer (The Frontiers Collection)]] | Henry P. Stapp | 5 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Mindfully Facing Disease and Death Compassionate Advice from Early Buddhist Texts\|Mindfully Facing Disease and Death Compassionate Advice from Early Buddhist Texts]] | Analayo | 19 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Mindfulness A Practical Guide to Awakening\|Mindfulness A Practical Guide to Awakening]] | Joseph Goldstein | 1163 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Mindfulness in Action Making Friends with Yourself through Meditation and Everyday Awareness\|Mindfulness in Action Making Friends with Yourself through Meditation and Everyday Awareness]] | Chogyam Trungpa and Carolyn Rose Gimian | 23 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Mindfulness in Early Buddhism Characteristics and Functions\|Mindfulness in Early Buddhism Characteristics and Functions]] | Bhikkhu Anālayo, Rupert Gethin, and Mark Allon | 34 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Mindfulness in Plain English 20th Anniversary Edition\|Mindfulness in Plain English 20th Anniversary Edition]] | Bhante Gunaratana | 4 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Mindfulness of Breathing A Practice Guide and Translations\|Mindfulness of Breathing A Practice Guide and Translations]] | Bhikkhu Ana layo and Jon Kabat-Zinn | 41 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Mindfulness with Breathing A Manual for Serious Beginners\|Mindfulness with Breathing A Manual for Serious Beginners]] | Phra  Thēpwisutthimēthī, Larry Rosenberg, and Santikaro | 2 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Mindfulness, Bliss, and Beyond A Meditator's Handbook\|Mindfulness, Bliss, and Beyond A Meditator's Handbook]] | Brahm and Jack Kornfield | 23 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Mindfulness-Based Sobriety A Clinician's Treatment Guide for Addiction Recovery Using Relapse Prevention Therapy, Accept\|Mindfulness-Based Sobriety A Clinician's Treatment Guide for Addiction Recovery Using Relapse Prevention Therapy, Accept]] | Nick Turner, Phil Welches, and Sandra Conti | 4 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Minding Closely The Four Applications of Mindfulness\|Minding Closely The Four Applications of Mindfulness]] | B. Alan Wallace | 50 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Minding the Brain Models of the Mind, Information, and Empirical Science\|Minding the Brain Models of the Mind, Information, and Empirical Science]] | Angus Menuge, Brian Krouse, and Robert Marks | 34 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/More Than Allegory On Religious Myth, Truth And Belief\|More Than Allegory On Religious Myth, Truth And Belief]] | Bernardo Kastrup | 432 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Morphic Resonance The Nature of Formative Causation\|Morphic Resonance The Nature of Formative Causation]] | Rupert Sheldrake | 3 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Music Theory for Computer Musicians\|Music Theory for Computer Musicians]] | Michael Hewitt | 12 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Music Theory From Beginner to Expert - The Ultimate Step-By-Step Guide to Understanding and Learning Music Theory Effort\|Music Theory From Beginner to Expert - The Ultimate Step-By-Step Guide to Understanding and Learning Music Theory Effort]] | Nicolas Carter | 2 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Musical Scales of the World\|Musical Scales of the World]] | Michael Hewitt | 20 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Naval Ravikant Quotes (Navalism)\|Naval Ravikant Quotes (Navalism)]] | Naval Ravikant and Shehraj Singh | 14 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/No Self, No Problem How Neuropsychology Is Catching Up to Buddhism (The No Self Wisdom Series)\|No Self, No Problem How Neuropsychology Is Catching Up to Buddhism (The No Self Wisdom Series)]] | Chris  Niebauer Ph.D. | 121 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Noble Truths, Noble Path The Heart Essence of the Buddha's Original Teachings\|Noble Truths, Noble Path The Heart Essence of the Buddha's Original Teachings]] | Bhikkhu Bodhi | 505 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Nonviolent Communication A Language of Life Life-Changing Tools for Healthy Relationships (Nonviolent Communication Guid\|Nonviolent Communication A Language of Life Life-Changing Tools for Healthy Relationships (Nonviolent Communication Guid]] | Marshall B. Rosenberg and Deepak Chopra | 4 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Notes from the Underground (AmazonClassics Edition)\|Notes from the Underground (AmazonClassics Edition)]] | Fyodor Dostoyevsky and Constance Garnett | 12 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Old Path White Clouds Walking in the Footsteps of the Buddha\|Old Path White Clouds Walking in the Footsteps of the Buddha]] | Thich Nhat Hanh and Nguyen Thi Hop | 86 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/On Repeat How Music Plays the Mind\|On Repeat How Music Plays the Mind]] | Elizabeth Hellmuth Margulis | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/One Dharma The Emerging Western Buddhism\|One Dharma The Emerging Western Buddhism]] | Joseph Goldstein | 33 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Oneness Principles of World Peace (The Message of Global Unity Book 1)\|Oneness Principles of World Peace (The Message of Global Unity Book 1)]] | Brian Scott Baskins, Lillian De Jesus, Lewis Baskins, and Chance Hammock | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Open to Desire The Truth About What the Buddha Taught\|Open to Desire The Truth About What the Buddha Taught]] | Mark Epstein | 39 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/People, Power, Change Organizing for Democratic Renewal\|People, Power, Change Organizing for Democratic Renewal]] | Marshall Ganz | 3 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Perspectives on Satipatthana\|Perspectives on Satipatthana]] | Analayo | 85 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Perspectives The Timeless Ways of Wisdom, Notebooks on Paul Brunton (The Notebooks of Paul Brunton Book 1)\|Perspectives The Timeless Ways of Wisdom, Notebooks on Paul Brunton (The Notebooks of Paul Brunton Book 1)]] | Paul Brunton | 65 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Power and Care Toward Balance for Our Common FutureScience, Society, and Spirituality\|Power and Care Toward Balance for Our Common FutureScience, Society, and Spirituality]] | Tania Singer, Matthieu Ricard, and Kate Karius | 2 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Power vs. Force The Hidden Determinants of Human Behavior\|Power vs. Force The Hidden Determinants of Human Behavior]] | David R. Hawkins | 82 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Practicing the Jhanas Traditional Concentration Meditation as Presented by the Venerable Pa Auk Sayadaw\|Practicing the Jhanas Traditional Concentration Meditation as Presented by the Venerable Pa Auk Sayadaw]] | Stephen Snyder, Tina Rasmussen, and Pa Auk Sayadaw | 3 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Practicing the Power of Now Essential Teachings, Meditations, and Exercises from the Power of Now\|Practicing the Power of Now Essential Teachings, Meditations, and Exercises from the Power of Now]] | Eckhart Tolle | 3 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Presence, Volume I The Art of Peace and Happiness\|Presence, Volume I The Art of Peace and Happiness]] | Rupert Spira and John J. Prendergast | 59 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Progressive Stages of Meditation on Emptiness\|Progressive Stages of Meditation on Emptiness]] | Khenpo Tsultrim Gyamtso Rinpoche and Lama Shenpen Hookham | 43 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Quantum Strangeness Wrestling with Bell's Theorem and the Ultimate Nature of Reality (The MIT Press)\|Quantum Strangeness Wrestling with Bell's Theorem and the Ultimate Nature of Reality (The MIT Press)]] | George S. Greenstein and David Kaiser | 3 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Quantum Theory\|Quantum Theory]] | Max Planck | 4 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Radical Acceptance\|Radical Acceptance]] | Tara Brach | 58 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Radical Compassion Learning to Love Yourself and Your World with the Practice of RAIN\|Radical Compassion Learning to Love Yourself and Your World with the Practice of RAIN]] | Tara Brach | 154 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Radical Friendship Seven Ways to Love Yourself and Find Your People in an Unjust World\|Radical Friendship Seven Ways to Love Yourself and Find Your People in an Unjust World]] | Kate Johnson | 4 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Reading the Buddha's Discourses in Pali A Practical Guide to the Language of the Ancient Buddhist Canon\|Reading the Buddha's Discourses in Pali A Practical Guide to the Language of the Ancient Buddhist Canon]] | Bhikkhu Bodhi | 42 | 2026-08-17 | Glasp (more complete) |
+| [[Book Highlights/Real Change Mindfulness to Heal Ourselves and the World\|Real Change Mindfulness to Heal Ourselves and the World]] | Sharon Salzberg | 23 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Rediscovering Life Awaken to Reality\|Rediscovering Life Awaken to Reality]] | Anthony De Mello | 91 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Refuge Recovery A Buddhist Path to Recovering from Addiction\|Refuge Recovery A Buddhist Path to Recovering from Addiction]] | Noah Levine | 3 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Relational Mindfulness A Handbook for Deepening Our Connections with Ourselves, Each Other, and the Planet\|Relational Mindfulness A Handbook for Deepening Our Connections with Ourselves, Each Other, and the Planet]] | Deborah Eden Tull | 31 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Return of the World Soul Wolfgang Pauli, C.G. Jung and the Challenge of Psychophysical Reality - Part I The Battle of th\|Return of the World Soul Wolfgang Pauli, C.G. Jung and the Challenge of Psychophysical Reality - Part I The Battle of th]] | Remo F. Roth | 45 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Return to Mindfulness Disrupting Default Habits for Personal Fulfillment, Effective Leadership, and Global Impact\|Return to Mindfulness Disrupting Default Habits for Personal Fulfillment, Effective Leadership, and Global Impact]] | Shalini  Bahl | 9 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Reverse Meditation How to Use Your Pain and Most Difficult Emotions as the Doorway to Inner Freedom\|Reverse Meditation How to Use Your Pain and Most Difficult Emotions as the Doorway to Inner Freedom]] | Andrew Holecek | 174 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Right Concentration A Practical Guide to the Jhanas\|Right Concentration A Practical Guide to the Jhanas]] | Leigh Brasington | 2 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Sacred Instructions Indigenous Wisdom for Living Spirit-Based Change\|Sacred Instructions Indigenous Wisdom for Living Spirit-Based Change]] | Sherri Mitchell and Larry Dossey | 10 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Samadhi Unity of Consciousness and Existence (Existence - Consciousness - Bliss Book 3)\|Samadhi Unity of Consciousness and Existence (Existence - Consciousness - Bliss Book 3)]] | Ivan Antic | 8 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Satipatthana Meditation (enhanced and non enhanced) A Practice Guide\|Satipatthana Meditation (enhanced and non enhanced) A Practice Guide]] | Analayo | 61 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Satipatthana The Direct Path to Realization\|Satipatthana The Direct Path to Realization]] | Analayo | 78 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Science and Spiritual Practices Transformative Experiences and Their Effects on Our Bodies, Brains, and Health\|Science and Spiritual Practices Transformative Experiences and Their Effects on Our Bodies, Brains, and Health]] | Rupert Sheldrake | 18 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Science and the Akashic Field An Integral Theory of Everything\|Science and the Akashic Field An Integral Theory of Everything]] | Ervin Laszlo | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Science of the Sages Scientists Encountering Nonduality from Quantum Physics to Cosmology to Consciousness\|Science of the Sages Scientists Encountering Nonduality from Quantum Physics to Cosmology to Consciousness]] | Robert Wolfe | 86 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Searching for the Self (The Library of Wisdom and Compassion)\|Searching for the Self (The Library of Wisdom and Compassion)]] | His Holiness the Dalai Lama and Venerable Thubten Chodron | 50 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Seeing That Frees Meditations on Emptiness and Dependent Arising\|Seeing That Frees Meditations on Emptiness and Dependent Arising]] | Rob Burbea | 12 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Seeking the Heart of Wisdom The Path of Insight Meditation (Shambhala Classics)\|Seeking the Heart of Wisdom The Path of Insight Meditation (Shambhala Classics)]] | Joseph Goldstein, Jack Kornfield, Dalai Lama, and Robert K. Hall | 21 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Self Comes to Mind Constructing the Conscious Brain\|Self Comes to Mind Constructing the Conscious Brain]] | Antonio Damasio | 152 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Self-Coaching Daily Results-Oriented Skills to Overcome Stress, Anxiety, Fear and Procrastination\|Self-Coaching Daily Results-Oriented Skills to Overcome Stress, Anxiety, Fear and Procrastination]] | Joe DeFrancesco | 36 | 2026-08-17 | Glasp |
+| [[Book Highlights/Self-Compassion The Proven Power of Being Kind to Yourself\|Self-Compassion The Proven Power of Being Kind to Yourself]] | Kristin Neff | 23 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Shamanic Power Animals Embracing the Teachings of Our Non-Human Friends (Shamanic Wisdom)\|Shamanic Power Animals Embracing the Teachings of Our Non-Human Friends (Shamanic Wisdom)]] | don Jose Ruiz and don Miguel Ruiz | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Siddhartha\|Siddhartha]] | Hermann Hesse | 34 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Six-Minute X-Ray Rapid Behavior Profiling\|Six-Minute X-Ray Rapid Behavior Profiling]] | Chase Hughes | 79 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Spiritual Enlightenment Awakening to the Supreme Reality\|Spiritual Enlightenment Awakening to the Supreme Reality]] | Dr. Robert Puff | 10 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Spiritual Words to Live by 81 Daily Wisdoms and Meditations to Transform Your Life\|Spiritual Words to Live by 81 Daily Wisdoms and Meditations to Transform Your Life]] | Todd Perelmuter | 7 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Stages of Meditation The Buddhist Classic on Training the Mind (Core Teachings of Dalai Lama Book 5)\|Stages of Meditation The Buddhist Classic on Training the Mind (Core Teachings of Dalai Lama Book 5)]] | >- | 119 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Stamped from the Beginning The Definitive History of Racist Ideas in America\|Stamped from the Beginning The Definitive History of Racist Ideas in America]] | Ibram X. Kendi | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Tattoos on the Heart The Power of Boundless Compassion\|Tattoos on the Heart The Power of Boundless Compassion]] | Gregory Boyle | 2 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Teachings of the Buddha\|Teachings of the Buddha]] | Jack Kornfield | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Addictive Personality Understanding the Addictive Process and Compulsive Behavior\|The Addictive Personality Understanding the Addictive Process and Compulsive Behavior]] | Craig Nakken | 20 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Art of Happiness, 10th Anniversary Edition A Handbook for Living\|The Art of Happiness, 10th Anniversary Edition A Handbook for Living]] | Dalai Lama | 2 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Art of Learning An Inner Journey to Optimal Performance\|The Art of Learning An Inner Journey to Optimal Performance]] | Josh Waitzkin | 123 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/The Art of Living a Meaningless Existence Ideas from Philosophy That Change the Way You Think\|The Art of Living a Meaningless Existence Ideas from Philosophy That Change the Way You Think]] | Robert Pantano | 12 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Art of Power A Zen Master's Guide to Redefining Power, Achieving True Freedom and Discovering Lasting Happiness in a\|The Art of Power A Zen Master's Guide to Redefining Power, Achieving True Freedom and Discovering Lasting Happiness in a]] | Thich Nhat Hanh | 38 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Attention Revolution Unlocking the Power of the Focused Mind\|The Attention Revolution Unlocking the Power of the Focused Mind]] | B. Alan Wallace Ph.D. and Daniel Goleman | 307 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/The Best of Friedrich Nietzsche\|The Best of Friedrich Nietzsche]] | Friedrich Nietzsche and Original Thinkers\_Institute | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Black Swan Second Edition The Impact of the Highly Improbable (Incerto Book 2)\|The Black Swan Second Edition The Impact of the Highly Improbable (Incerto Book 2)]] | Nassim Nicholas Taleb | 10 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Body Keeps the Score Brain, Mind, and Body in the Healing of Trauma\|The Body Keeps the Score Brain, Mind, and Body in the Healing of Trauma]] | Bessel  van der Kolk | 18 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Book of Undoing\|The Book of Undoing]] | Fred Davis | 39 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Buddha's Teachings on Social and Communal Harmony An Anthology of Discourses from the Pali Canon (The Teachings of t\|The Buddha's Teachings on Social and Communal Harmony An Anthology of Discourses from the Pali Canon (The Teachings of t]] | Bodhi and Dalai Lama | 47 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Collected Works of Sri Ramana Maharshi\|The Collected Works of Sri Ramana Maharshi]] | Ramana Maharshi | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Compass of Zen (Shambhala Dragon Editions)\|The Compass of Zen (Shambhala Dragon Editions)]] | Seung Sahn | 9 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Connected Discourses of the Buddha A New Translation of the Samyutta Nikaya (The Teachings of the Buddha)\|The Connected Discourses of the Buddha A New Translation of the Samyutta Nikaya (The Teachings of the Buddha)]] | Bhikkhu Bodhi and Bodhi | 66 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Courage to Teach Exploring the Inner Landscape of a Teacher's Life\|The Courage to Teach Exploring the Inner Landscape of a Teacher's Life]] | Parker J. Palmer | 56 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Craving Mind From Cigarettes to Smartphones to Love—Why We Get Hooked and How We Can Break Bad Habits\|The Craving Mind From Cigarettes to Smartphones to Love—Why We Get Hooked and How We Can Break Bad Habits]] | Judson Brewer and Jon Kabat-Zinn Ph.D. | 58 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Cure is in the Cupboard (Revised Edition)\|The Cure is in the Cupboard (Revised Edition)]] | Dr. Cass Ingram | 34 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Diamond in Your Pocket Discovering Your True Radiance\|The Diamond in Your Pocket Discovering Your True Radiance]] | Gangaji and Eckhart Tolle | 9 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Direct Path A User Guide\|The Direct Path A User Guide]] | Greg Goode | 25 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Discourse on the All-Embracing Net of Views The Brahmajāla Sutta and Its Commentaries\|The Discourse on the All-Embracing Net of Views The Brahmajāla Sutta and Its Commentaries]] | Bhikkhu Bodhi | 72 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Ellipsis Manual analysis and engineering of human behavior\|The Ellipsis Manual analysis and engineering of human behavior]] | Chase Hughes | 5 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The End of Your World Uncensored Straight Talk on the Nature of Enlightenment\|The End of Your World Uncensored Straight Talk on the Nature of Enlightenment]] | Adyashanti | 88 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/The Eye of the I From Which Nothing is Hidden\|The Eye of the I From Which Nothing is Hidden]] | David R. Hawkins | 25 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Five Keys to Mindful Communication Using Deep Listening and Mindful Speech to Strengthen Relationships, Heal Conflic\|The Five Keys to Mindful Communication Using Deep Listening and Mindful Speech to Strengthen Relationships, Heal Conflic]] | Susan Gillis Chapman | 10 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Four Agreements A Practical Guide to Personal Freedom (A Toltec Wisdom Book)\|The Four Agreements A Practical Guide to Personal Freedom (A Toltec Wisdom Book)]] | Don Miguel Ruiz and Janet Mills | 6 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Four Noble Truths The Essential Spirituality Guide to Mindfulness and Buddhist Ethics\|The Four Noble Truths The Essential Spirituality Guide to Mindfulness and Buddhist Ethics]] | Dalai  Lama | 255 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/The Four Virtues of a Leader Navigating the Hero's Journey Through Risk to Results\|The Four Virtues of a Leader Navigating the Hero's Journey Through Risk to Results]] | Eric Kaufmann | 44 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Fourth Turning Imagining the Evolution of an Integral Buddhism\|The Fourth Turning Imagining the Evolution of an Integral Buddhism]] | Ken Wilber | 121 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/The Fundamental Wisdom of the Middle Way Nagarjuna's Mulamadhyamakakarika\|The Fundamental Wisdom of the Middle Way Nagarjuna's Mulamadhyamakakarika]] | Nagarjuna and Jay L. Garfield | 21 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Game of Life & How to Play It Quantum Codex Edition\|The Game of Life & How to Play It Quantum Codex Edition]] | Florence Scovel Shinn | 2 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Glass Bead Game\|The Glass Bead Game]] | Hermann Hesse | 29 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Healing Power of Mindfulness A New Way of Being\|The Healing Power of Mindfulness A New Way of Being]] | Jon Kabat-Zinn | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Heart of the Buddha's Path Wisdom, Mindfulness, and Serenity\|The Heart of the Buddha's Path Wisdom, Mindfulness, and Serenity]] | Eric Van Horn | 4 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Heart of the Buddha's Teaching Transforming Suffering into Peace, Joy, and Liberation\|The Heart of the Buddha's Teaching Transforming Suffering into Peace, Joy, and Liberation]] | Thich Nhat Hanh | 2 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Heart Sutra\|The Heart Sutra]] | Red Pine | 138 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/The Hero with a Thousand Faces (The Collected Works of Joseph Campbell)\|The Hero with a Thousand Faces (The Collected Works of Joseph Campbell)]] | Joseph Campbell | 2 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Joy of Half a Cookie Using Mindfulness to Lose Weight and End the Struggle with Food\|The Joy of Half a Cookie Using Mindfulness to Lose Weight and End the Struggle with Food]] | Jean Kristeller and Alisa Bowman | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Law of Success Using the Power of Spirit to Create Health, Prosperity, and Happiness\|The Law of Success Using the Power of Spirit to Create Health, Prosperity, and Happiness]] | Paramahansa Yogananda | 10 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Let Them Theory A Life-Changing Tool That Millions of People Can't Stop Talking About\|The Let Them Theory A Life-Changing Tool That Millions of People Can't Stop Talking About]] | Mel Robbins and Sawyer Robbins | 20 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Life of the Buddha According to the Pali Canon\|The Life of the Buddha According to the Pali Canon]] | Bhikkhu Ñanamoli | 7 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Little Book of Being Practices and Guidance for Uncovering Your Natural Awareness\|The Little Book of Being Practices and Guidance for Uncovering Your Natural Awareness]] | Diana Winston | 2 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Long Discourses of the Buddha A Translation of the Digha Nikaya (The Teachings of the Buddha)\|The Long Discourses of the Buddha A Translation of the Digha Nikaya (The Teachings of the Buddha)]] | Maurice O''C.  Walshe, Sumedho Thera, and Maurice Walshe | 16 | 2026-08-17 | Glasp (more complete) |
+| [[Book Highlights/The Lords of Creation The History of America's 1 Percent (Forbidden Bookshelf)\|The Lords of Creation The History of America's 1 Percent (Forbidden Bookshelf)]] | Frederick Lewis Allen, Mark Crispin Miller, and Gretchen Morgenson | 7 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Manual A Philosopher's Guide to Life\|The Manual A Philosopher's Guide to Life]] | Epictetus, Ancient Renewal, and Sam Torode | 19 | 2026-08-17 | Glasp (more complete) |
+| [[Book Highlights/The Masnavi I Ma'navi of Rumi Complete 6 books\|The Masnavi I Ma'navi of Rumi Complete 6 books]] | Maulana Jalalu-'d-din Muhammad Rumi and E.H. Whinfield | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Meaning of Happiness The Quest for Freedom of the Spirit in Modern Psychology and the Wisdom of the East\|The Meaning of Happiness The Quest for Freedom of the Spirit in Modern Psychology and the Wisdom of the East]] | Alan Watts | 4 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Middle Length Discourses of the Buddha A Translation of the Majjhima Nikaya (The Teachings of the Buddha)\|The Middle Length Discourses of the Buddha A Translation of the Majjhima Nikaya (The Teachings of the Buddha)]] | Bhikkhu Nanamoli and Bhikkhu Bodhi | 954 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/The Mindful Therapist A Clinician's Guide to Mindsight and Neural Integration (Norton Series on Interpersonal Neurobiolo\|The Mindful Therapist A Clinician's Guide to Mindsight and Neural Integration (Norton Series on Interpersonal Neurobiolo]] | Daniel J. Siegel | 16 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Myth of Mental Illness Foundations of a Theory of Personal Conduct\|The Myth of Mental Illness Foundations of a Theory of Personal Conduct]] | Thomas Szasz | 6 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Nature of Consciousness Essays on the Unity of Mind and Matter\|The Nature of Consciousness Essays on the Unity of Mind and Matter]] | Rupert Spira, Deepak Chopra, and Bernardo Kastrup | 42 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Neville Collection All the Books of a Modern Master\|The Neville Collection All the Books of a Modern Master]] | Neville Goddard and The Neville Collection | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Noble Eightfold Path Way to the End of Suffering\|The Noble Eightfold Path Way to the End of Suffering]] | Bhikkhu Bodhi, PhD | 117 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/The Numerical Discourses of the Buddha A Complete Translation of the Anguttara Nikaya (The Teachings of the Buddha)\|The Numerical Discourses of the Buddha A Complete Translation of the Anguttara Nikaya (The Teachings of the Buddha)]] | Bhikkhu Bodhi | 12 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Observer is The Observed (The Collected Works of J. Krishnamurti Book 16)\|The Observer is The Observed (The Collected Works of J. Krishnamurti Book 16)]] | J. Krishnamurti | 80 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Path of Purification Visuddhimagga\|The Path of Purification Visuddhimagga]] | Bhadantacariya   Buddhaghosa and Bhikkhu  Ñanamoli | 7 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Path of the Spiritual Warrior Based On The Teachings Of Jacobo Grinberg\|The Path of the Spiritual Warrior Based On The Teachings Of Jacobo Grinberg]] | G.P. MARTINEZ | 9 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Phenomenology of Spirit (The Phenomenology of Mind)\|The Phenomenology of Spirit (The Phenomenology of Mind)]] | Georg W. F. Hegel and J. B. Baillie | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Poetry of Impermanence, Mindfulness, and Joy\|The Poetry of Impermanence, Mindfulness, and Joy]] | John Brehm | 20 | 2026-08-24 | Glasp |
+| [[Book Highlights/The Prophet With Original 1923 Illustrations by the Author\|The Prophet With Original 1923 Illustrations by the Author]] | Kahlil Gibran and Anthony Horvath | 4 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Quantum and the Lotus A Journey to the Frontiers Where Science and Buddhism Meet\|The Quantum and the Lotus A Journey to the Frontiers Where Science and Buddhism Meet]] | Matthieu Ricard and Trinh Xuan Thuan | 4 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Secret of Light\|The Secret of Light]] | Walter Russell | 20 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Seven-Point Mind Training A Tibetan Method For Cultivating Mind And Heart\|The Seven-Point Mind Training A Tibetan Method For Cultivating Mind And Heart]] | B. Alan Wallace | 78 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Short Path to Enlightenment Instructions for Immediate Awakening\|The Short Path to Enlightenment Instructions for Immediate Awakening]] | Paul Brunton | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Signless and the Deathless On the Realization of Nirvana\|The Signless and the Deathless On the Realization of Nirvana]] | Bhikkhu Analayo | 213 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/The Simplicity of Spiritual Enlightenment\|The Simplicity of Spiritual Enlightenment]] | Roy Eugene Davis | 25 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Six Dharma Gates to the Sublime (Kalavinka Buddhist Classics)\|The Six Dharma Gates to the Sublime (Kalavinka Buddhist Classics)]] | Shramana Zhiyi and Bhikshu Dharmamitra | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Surrender Experiment My Journey into Life's Perfection\|The Surrender Experiment My Journey into Life's Perfection]] | Michael A. Singer | 7 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Terrible Paradox of Self-Awareness How Awareness Is the Beginning and End of Suffering\|The Terrible Paradox of Self-Awareness How Awareness Is the Beginning and End of Suffering]] | Robert Pantano | 14 | 2026-08-17 | Glasp |
+| [[Book Highlights/The Theory of Knowledge A Jargon-Free Guide to Epistemology (Jargon-Free Guides to Philosophy)\|The Theory of Knowledge A Jargon-Free Guide to Epistemology (Jargon-Free Guides to Philosophy)]] | Doug Erlandson | 55 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Tibetan Book of the Dead\|The Tibetan Book of the Dead]] | John Baldock and John C. Baldock | 2 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Transparency of Things\|The Transparency of Things]] | Rupert Spira | 179 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/The Upanishads Breath of the Eternal\|The Upanishads Breath of the Eternal]] | Swami Prabhavananda, Frederick Manchester, and Ferderick Manchester | 23 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Varieties of Religious Experience Complete and Unabridged (Illustrated)\|The Varieties of Religious Experience Complete and Unabridged (Illustrated)]] | William James and CrossReach Publications | 17 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Way of Liberation A Practical Guide to Spiritual Enlightenment\|The Way of Liberation A Practical Guide to Spiritual Enlightenment]] | Adyashanti | 3 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Way of Qigong The Art and Science of Chinese Energy Healing\|The Way of Qigong The Art and Science of Chinese Energy Healing]] | Ken Cohen | 7 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Way Out of Suffering Reaching Your Ultimate Potential\|The Way Out of Suffering Reaching Your Ultimate Potential]] | Todd Perelmuter | 6 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Wisdom of Insecurity A Message for an Age of Anxiety\|The Wisdom of Insecurity A Message for an Age of Anxiety]] | Alan Watts and Deepak Chopra | 4 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Wisdom of No Escape And the Path of Loving Kindness\|The Wisdom of No Escape And the Path of Loving Kindness]] | Pema Chödrön | 8 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/The Wise Heart A Guide to the Universal Teachings of Buddhist Psychology\|The Wise Heart A Guide to the Universal Teachings of Buddhist Psychology]] | Jack Kornfield | 242 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Thoughts without a Thinker Psychotherapy from a Buddhist Perspective\|Thoughts without a Thinker Psychotherapy from a Buddhist Perspective]] | Mark Epstein | 91 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Transcending the Levels of Consciousness The Stairway to Enlightenment\|Transcending the Levels of Consciousness The Stairway to Enlightenment]] | David R. Hawkins | 11 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Trauma-Sensitive Mindfulness Practices for Safe and Transformative Healing\|Trauma-Sensitive Mindfulness Practices for Safe and Transformative Healing]] | David A. Treleaven and Willoughby Britton | 152 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Tribe On Homecoming and Belonging\|Tribe On Homecoming and Belonging]] | Sebastian Junger | 142 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/True Refuge Finding Peace and Freedom in Your Own Awakened Heart\|True Refuge Finding Peace and Freedom in Your Own Awakened Heart]] | Tara Brach | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Truth Medicine Healing and Living Authentically Through Psychedelic Psychotherapy\|Truth Medicine Healing and Living Authentically Through Psychedelic Psychotherapy]] | Michael Ryoshin Sapiro PsyD and Rick Doblin Ph.D | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Twelve Steps and Twelve Traditions\|Twelve Steps and Twelve Traditions]] | Alcoholics Anonymous World Service Inc. | 344 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Uncovering Mindfulness\|Uncovering Mindfulness]] | Paul A Mudd | 56 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Under the Bodhi Tree Buddha's Original Vision of Dependent Co-arising\|Under the Bodhi Tree Buddha's Original Vision of Dependent Co-arising]] | Buddhadasa and Santikaro | 1 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Untangling Self A Buddhist Investigation of Who We Really Are\|Untangling Self A Buddhist Investigation of Who We Really Are]] | Andrew Olendzki | 138 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Vaster Than Sky, Greater Than Space What You Are Before You Became\|Vaster Than Sky, Greater Than Space What You Are Before You Became]] | Mooji | 6 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Wake Up Now\|Wake Up Now]] | Stephan Bodian | 225 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/What Is Real The Unfinished Quest for the Meaning of Quantum Physics\|What Is Real The Unfinished Quest for the Meaning of Quantum Physics]] | Adam Becker | 8 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/What's Beyond Mindfulness Waking Up to This Precious Life\|What's Beyond Mindfulness Waking Up to This Precious Life]] | Stephen Fulder | 20 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/When Awareness Becomes Natural A Guide to Cultivating Mindfulness in Everyday Life\|When Awareness Becomes Natural A Guide to Cultivating Mindfulness in Everyday Life]] | Sayadaw U Tejaniya and Robert French | 35 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Who Is My Self A Guide to Buddhist Meditation\|Who Is My Self A Guide to Buddhist Meditation]] | Khema | 4 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Whole Brain Living The Anatomy of Choice and the Four Characters That Drive Our Life\|Whole Brain Living The Anatomy of Choice and the Four Characters That Drive Our Life]] | Jill Bolte Taylor | 50 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Why Buddhism is True The Science and Philosophy of Meditation and Enlightenment\|Why Buddhism is True The Science and Philosophy of Meditation and Enlightenment]] | Robert Wright | 2 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/Wisdom Wide and Deep A Practical Handbook for Mastering Jhana and Vipassana\|Wisdom Wide and Deep A Practical Handbook for Mastering Jhana and Vipassana]] | Shaila Catherine and Pa-Auk | 6 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/You Are Not Your Pain Using Mindfulness to Relieve Pain, Reduce Stress, and Restore Well-Being\|You Are Not Your Pain Using Mindfulness to Relieve Pain, Reduce Stress, and Restore Well-Being]] | Vidyamala Burch and Danny Penman | 35 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/You Are Now Less Dumb How to Conquer Mob Mentality, How to Buy Happiness, and All the Other Ways to Outsmart Yourself\|You Are Now Less Dumb How to Conquer Mob Mentality, How to Buy Happiness, and All the Other Ways to Outsmart Yourself]] | David McRaney | 141 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/You Are the Placebo Making Your Mind Matter\|You Are the Placebo Making Your Mind Matter]] | Joe Dispenza | 3 | 2026-08-17 | Kindle Highlights + Glasp |
+| [[Book Highlights/You Belong A Call for Connection\|You Belong A Call for Connection]] | Sebene Selassie | 99 | 2026-08-17 | Kindle Highlights (full) |
+| [[Book Highlights/Zen and the Art of Motorcycle Maintenance An Inquiry Into Values\|Zen and the Art of Motorcycle Maintenance An Inquiry Into Values]] | Robert M. Pirsig | 1 | 2026-08-17 | Kindle Highlights + Glasp |
