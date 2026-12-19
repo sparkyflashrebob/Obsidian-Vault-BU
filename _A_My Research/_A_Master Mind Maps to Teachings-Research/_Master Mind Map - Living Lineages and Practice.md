@@ -93,6 +93,8 @@ All the primary Western forest elders in this branch trace their lineage descent
   - *Concepts*: Unwinding the somatic knot; interoceptive breath alignment; Qigong integration; clarifying *taṇhā* vs. *chanda*.
 * **Ajahn Nyaniko** — *American* (b. 1976): Current Abbot of Abhayagiri Buddhist Monastery. Preceptor: Ajahn Pasanno.
   - *Concepts*: *"Looking into this dukkha"*; stepping into the unknown; calming the body-formation (*kāyasaṅkhāra*); fidelity to the Vinaya.
+* **[[00 - Master Index - Ayya Medhanandi|Ayyā Medhānandī]] (Mary Fiksel)** — *Canadian* (b. 1949): Theravāda *bhikkhunī* (Taiwan, 2007) and founder of Sati Sārāṇīya. Ordained under **[[00 - Master Index - Sayadaw U Pandita|Sayadaw U Pandita]]** at Mahāsī Sāsana Yeikthā (Burma, 1987); practised ten years at Amaravati Nuns' Community under **[[00 - Master Index - Ajahn Sumedho Dharma Talks|Ajahn Sumedho]]** (1990–1999) before solitary hermit life in New Zealand and Malaysia.
+  - *Concepts*: *Sārāṇīya dhammā* (reconciliation); *piṇḍapāt* and emptiness of the bowl; *cittaviveka*; *"Pain is pain; grief is grief; suffering is what we add when we resist"* (*[[Gone Forth, Going Beyond - Ayya Medhanandi|Gone Forth, Going Beyond]]*).
 
 ### 📜 The Dhammayut Lineage & Master Sutta Translator
 * **Thanissaro Bhikkhu (Ajaan Geoff)** — *American* (b. 1949): Abbot of Metta Forest Monastery (Valley Center, CA).

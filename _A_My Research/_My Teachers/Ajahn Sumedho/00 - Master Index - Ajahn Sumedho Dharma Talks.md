@@ -25,6 +25,7 @@ tags:
 - **Interactive Mind Map**: [[_Master Mind Map - Ajahn Sumedho Archive & Content Nodes|Master Mind Map - Ajahn Sumedho Archive & Content Nodes]]
 - **Master Pāli Dictionary**: [[Pali to English Dictionary|Master Pāli-English Dictionary]]
 - **English Doctrinal Index**: [[English to Pali-Sanskrit Index|English to Pāli & Sanskrit Doctrinal Index]]
+- **Students & Lineage**: [[00 - Master Index - Ayya Medhanandi|Ayyā Medhānandī]] *(practised 10 years at Amaravati Nuns' Community under Ajahn Sumedho, 1990–1999; see [[Gone Forth, Going Beyond - Ayya Medhanandi]])*
 
 ## 📊 Collections Summary (824 Talks)
 

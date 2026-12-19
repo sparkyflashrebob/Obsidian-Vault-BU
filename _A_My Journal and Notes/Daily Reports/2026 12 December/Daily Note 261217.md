@@ -80,6 +80,25 @@ living-mindfully, escom-club, college-of-marin, howard-thurman, the-centering-mo
 
 ---
 
+
+## 🚗 Google Maps Timeline — Mileage & Locations
+> *Source: Android On-Device Timeline (`Timeline.json`)*
+
+- **Total Mileage Driven**: **2.76 miles** (2 trip(s))
+
+### 🛣️ Trips
+| Time | Mode | Distance |
+| :--- | :--- | :---: |
+| 1:17 PM – 1:29 PM | Driving | 1.33 mi |
+| 3:06 PM – 3:17 PM | Driving | 1.43 mi |
+
+### 📍 Locations Visited
+| Arrival – Departure | Location | Type | Map |
+| :--- | :--- | :--- | :---: |
+| 1:29 PM – 3:06 PM | College of Marin | Inferred Work | [Map](https://maps.google.com/?q=37.9557822,-122.5496479) |
+| 3:17 PM – 12/18 10:19 AM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
+
+---
 ## 📅 Google Calendar Events Today
 - **Leave for ESCOM Club Meeting** (1:15 PM)
 - **Living Mindfully ESCOM Club Meeting** (2:00 PM)

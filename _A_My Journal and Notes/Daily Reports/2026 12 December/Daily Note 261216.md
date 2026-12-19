@@ -135,6 +135,28 @@ tai chi, balance training, memoir chapter one, childhood conditioning, oakland h
 
 ---
 
+
+## 🚗 Google Maps Timeline — Mileage & Locations
+> *Source: Android On-Device Timeline (`Timeline.json`)*
+
+- **Total Mileage Driven**: **3.66 miles** (2 trip(s))
+
+### 🛣️ Trips
+| Time | Mode | Distance |
+| :--- | :--- | :---: |
+| 2:12 PM – 2:21 PM | Driving | 1.49 mi |
+| 3:50 PM – 4:11 PM | Driving | 2.17 mi |
+
+### 📍 Locations Visited
+| Arrival – Departure | Location | Type | Map |
+| :--- | :--- | :--- | :---: |
+| 2:21 PM – 3:50 PM | Tamalpais Drive, Corte Madera | Unknown | [Map](https://maps.google.com/?q=37.9257635,-122.5241215) |
+| 4:11 PM – 12/17 01:17 PM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
+
+> ⚠️ **Unidentified Location(s) — What is this place?** *(Click Map to check, then tell Antigravity to name it)*
+> - **2:21 PM – 3:50 PM**: `Tamalpais Drive, Corte Madera` ([Map](https://maps.google.com/?q=37.9257635,-122.5241215)) • `placeId: ChIJU8To7IiahYARYQFu0-oXyFA`
+
+---
 ## 📅 Google Calendar Events Today
 - **Regular SSI Payment** (1:00 AM)
 - **Go to class** (2:10 PM)

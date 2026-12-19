@@ -150,7 +150,6 @@ meditation, neck pain, blood pressure, kaiser permanente, omron, target, council
 
 ---
 
-
 ## 🚗 Google Maps Timeline — Mileage & Locations
 > *Source: Android On-Device Timeline (`Timeline.json`)*
 
@@ -168,6 +167,8 @@ meditation, neck pain, blood pressure, kaiser permanente, omron, target, council
 | 11:24 AM – 11:44 AM | Shoreline Parkway, San Rafael | Unknown | [Map](https://maps.google.com/?q=37.9553573,-122.4914831) |
 | 11:59 AM – 12/10 01:19 PM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
 
+> ⚠️ **Unidentified Location(s) — What is this place?** *(Click Map to check, then tell Antigravity to name it)*
+> - **11:24 AM – 11:44 AM**: `Shoreline Parkway, San Rafael` ([Map](https://maps.google.com/?q=37.9553573,-122.4914831)) • `placeId: ChIJaXOQubSbhYAR2rTt3psJB2o`
 ---
 ## 📅 Google Calendar Events Today
 - *Google Calendar fetch error: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})*

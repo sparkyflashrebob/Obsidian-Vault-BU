@@ -88,7 +88,6 @@ mindful-householder, living-sober, dalai-lama, four-noble-truths, compassion, re
 
 ---
 
-
 ## 🚗 Google Maps Timeline — Mileage & Locations
 > *Source: Android On-Device Timeline (`Timeline.json`)*
 
@@ -114,6 +113,10 @@ mindful-householder, living-sober, dalai-lama, four-noble-truths, compassion, re
 | 11:09 AM – 4:13 PM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
 | 4:36 PM – 12/15 03:51 PM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
 
+> ⚠️ **Unidentified Location(s) — What is this place?** *(Click Map to check, then tell Antigravity to name it)*
+> - **9:39 AM – 10:00 AM**: `Francisco Boulevard East, San Rafael` ([Map](https://maps.google.com/?q=37.9680137,-122.5182984)) • `placeId: ChIJGwt6WR6ahYARn1aLa03R9Lk`
+> - **10:06 AM – 10:44 AM**: `Third Street, San Rafael` ([Map](https://maps.google.com/?q=37.9709633,-122.517852)) • `placeId: ChIJmY8YmfWZhYARicdg2NP8C_Y`
+> - **10:50 AM – 10:59 AM**: `Francisco Boulevard East, San Rafael` ([Map](https://maps.google.com/?q=37.9680137,-122.5182984)) • `placeId: ChIJGwt6WR6ahYARn1aLa03R9Lk`
 ---
 ## 📅 Google Calendar Events Today
 - **Travel to Toyota** (9:30 AM)

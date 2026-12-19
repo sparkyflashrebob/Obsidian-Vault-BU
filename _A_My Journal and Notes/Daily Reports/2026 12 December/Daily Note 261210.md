@@ -184,7 +184,6 @@ living mindfully, escom club, forgiveness, kala, hooponopono, khama, pali, mindf
 
 ---
 
-
 ## 🚗 Google Maps Timeline — Mileage & Locations
 > *Source: Android On-Device Timeline (`Timeline.json`)*
 
@@ -202,6 +201,8 @@ living mindfully, escom club, forgiveness, kala, hooponopono, khama, pali, mindf
 | :--- | :--- | :--- | :---: |
 | 1:25 PM – 3:04 PM | Sir Francis Drake Boulevard, Kentfield | Inferred Work | [Map](https://maps.google.com/?q=37.9557822,-122.5496479) |
 
+> ⚠️ **Unidentified Location(s) — What is this place?** *(Click Map to check, then tell Antigravity to name it)*
+> - **1:25 PM – 3:04 PM**: `Sir Francis Drake Boulevard, Kentfield` ([Map](https://maps.google.com/?q=37.9557822,-122.5496479)) • `placeId: ChIJe3ZTGbKQhYARDpYAF4ecgmo`
 ---
 ## 📅 Google Calendar Events Today
 - *Google Calendar fetch error: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})*

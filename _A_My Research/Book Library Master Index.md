@@ -613,10 +613,11 @@ Books available in both `Books PDF` and `Books EPUB` under the same author and t
 | Being Nobody, Going Nowhere_ Meditations on the Buddhist Path | `PDF / EPUB` | 1.3 MB | [PDF](<file:///G:/Google%20Drive%20%28260611%29/Library%20%28Books%20and%20Articles%29/Books%20PDF/Buddhism/Ayya%20Khema/Being%20Nobody%2C%20Going%20Nowhere_%20Meditations%20on%20the%20Buddhist%20Path.pdf>) • [EPUB](<file:///G:/Google%20Drive%20%28260611%29/Library%20%28Books%20and%20Articles%29/Books%20EPUB/Buddhism/Ayya%20Khema/Being%20Nobody%2C%20Going%20Nowhere_%20Meditations%20on%20the%20Buddhist%20Path_nodrm.epub>) |
 | BP523S. The Meditative Mind - Ayya Khema | `EPUB` | 416 KB | [Open EPUB](<file:///G:/Google%20Drive%20%28260611%29/Library%20%28Books%20and%20Articles%29/Books%20EPUB/Buddhism/Ayya%20Khema/BP523S.%20The%20Meditative%20Mind%20-%20Ayya%20Khema.epub>) |
 
-### Ayya Medhanandi (1)
+### Ayya Medhanandi (2)
 | Book Title | Format | Size | Link |
 | :--- | :---: | ---: | :---: |
 | BL152_ The Joy Hidden in Sorrow - Ayya Medhanandi | `EPUB` | 128 KB | [Open EPUB](<file:///G:/Google%20Drive%20%28260611%29/Library%20%28Books%20and%20Articles%29/Books%20EPUB/Buddhism/Ayya%20Medhanandi/BL152_%20The%20Joy%20Hidden%20in%20Sorrow%20-%20Ayya%20Medhanandi.epub>) |
+| Gone Forth, Going Beyond: Dhamma Reflections 1996 – 2007 | `PDF` | — | [[Gone Forth, Going Beyond - Ayya Medhanandi\|Gold Standard Book Report]] • [[00 - Master Index - Ayya Medhanandi\|Author Profile]] |
 
 ### B. Alan Wallace (3)
 | Book Title | Format | Size | Link |

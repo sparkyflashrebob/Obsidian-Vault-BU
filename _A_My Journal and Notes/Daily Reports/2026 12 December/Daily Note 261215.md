@@ -68,7 +68,6 @@ tags:
 
 ---
 
-
 ## 🚗 Google Maps Timeline — Mileage & Locations
 > *Source: Android On-Device Timeline (`Timeline.json`)*
 
@@ -83,8 +82,7 @@ tags:
 ### 📍 Locations Visited
 | Arrival – Departure | Location | Type | Map |
 | :--- | :--- | :--- | :---: |
-| 4:18 PM – 12/16 09:39 AM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
-
+| 4:18 PM – 12/16 02:12 PM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
 ---
 ## 📅 Google Calendar Events Today
 - **Benjamin died 2022** (1:00 PM)

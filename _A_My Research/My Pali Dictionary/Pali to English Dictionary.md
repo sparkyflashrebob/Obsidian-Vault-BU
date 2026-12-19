@@ -1149,6 +1149,22 @@ Tags: #bhava-tanha #craving #becoming #four-noble-truths #pali-dictionary
 * **Context from the Teachers:** Ajahn Amaro warns that even spiritual practice can be co-opted by *bhava-taṇhā*—trying to "fix" ourselves or become someone special—rather than resting in mindful awareness of things as they are.
 * **Related Pāli Terms:** `Taṇhā`, `Kāma-taṇhā`, `Vibhava-taṇhā`, `Bhava`, `Upādāna`
 
+---
+
+### Bodhicitta
+*(Sanskrit — Mahāyāna / Vajrayāna [Tib: byang chub kyi sems] | Pāli Equivalent: Bodhicitta [rare/post-canonical]; cf. Mettā, Karuṇā, Paññā)*
+Tags: #bodhicitta #mahayana #lojong #supplemental-teachings #chogyam-trungpa #pali-dictionary
+
+* **Primary Translation:** **Awakened Mind / Awakened Heart (Twofold: Ultimate & Relative)**
+* **Tradition / Language Origin:** **Sanskrit (Mahāyāna / Tibetan *Lojong*)** — *Supplemental Teaching (distinct from core Theravāda Pāli Canon)*
+* **Pāli Equivalent:** *Bodhicitta* (rare in Pāli commentaries; functionally corresponds to the union of *mettā* [loving-kindness], *karuṇā* [compassion], and *suññatā*/*paññā* [emptiness/wisdom], without the Mahāyāna *bodhisattva* vow to postpone individual *nibbāna* for all beings).
+* **Literal Root Meaning:** *Awake, enlightenment (`bodhi`) + mind, heart (`citta`)*
+* **Category / Domain:** `Mahāyāna Supplemental Teachings / Lojong (Mind Training)`
+* **Doctrinal Definition:** In *Training the Mind and Cultivating Loving-Kindness*, *bodhicitta* is unfolded in two inseparable dimensions: **Ultimate Bodhicitta** (resting in open emptiness/*śūnyatā* and unbiased *ālaya*, seeing phenomena as dreamlike) and **Relative Bodhicitta** (the tender, unarmored "soft spot" that opens outward in selfless care and *tonglen* practice).
+* **Vault Study Notes & Reports:** [[Training the Mind and Cultivating Loving-Kindness - Chögyam Trungpa]]
+* **Context from the Teachers:** Chögyam Trungpa Rinpoche emphasizes that ultimate *bodhicitta* prepares the ground for relative *bodhicitta*—without emptiness and non-territoriality, compassion degenerates into conditional "business deals" or self-righteous martyrdom.
+* **Related Terms:** `Lojong`, `Tonglen`, `Śūnyatā`, `Nyingje`, `Mettā`, `Karuṇā`
+
 ## C
 
 ### Cāga
@@ -1310,6 +1326,36 @@ Tags: #cittuppada #intention #resolution #sallekha-sutta #mn-8 #bodhicitta #pali
 ---
 
 ## D
+
+### Dharmapāla
+*(Sanskrit — Vajrayāna / Mahāyāna [Tib: chos skyong] | Pāli Equivalent: No direct equivalent; cf. Hiri-Ottappa & Sati)*
+Tags: #dharmapala #vajrayana #lojong #supplemental-teachings #chogyam-trungpa #pali-dictionary
+
+* **Primary Translation:** **Dharma Protector (Sharp Wakefulness Guarding Postmeditation Discipline)**
+* **Tradition / Language Origin:** **Sanskrit (Vajrayāna / Tibetan Buddhism)** — *Supplemental Teaching (distinct from core Theravāda Pāli Canon)*
+* **Pāli Equivalent:** *No direct canonical equivalent.* Functionally parallels **Hiri-Ottappa** (moral shame and fear of wrongdoing, *AN 2.9*) and **Sati** (mindfulness) acting as inner gatekeepers (*nagarūpama*, *AN 7.67*), without Vajrayāna deity-protector iconography.
+* **Literal Root Meaning:** *Truth, teaching (`dharma`) + protector, guardian (`pāla`)*
+* **Category / Domain:** `Vajrayāna Supplemental Teachings / Lojong (Point Three)`
+* **Doctrinal Definition:** In *Training the Mind* (Slogan 15), *dharmapālas* represent our own basic postmeditation awareness acting like a shepherd who corrals—or hurls—us back onto the path whenever we stray into aggression or self-deception.
+* **Vault Study Notes & Reports:** [[Training the Mind and Cultivating Loving-Kindness - Chögyam Trungpa]]
+* **Related Terms:** `Dön`, `Lojong`, `Hiri-Ottappa`, `Sati`
+
+---
+
+### Dön
+*(Tibetan: gdon — Tibetan Buddhism / Pön | Pāli Equivalent: No direct equivalent; cf. Upakkilesa & Kilesa)*
+Tags: #don #tibetan-buddhism #lojong #supplemental-teachings #chogyam-trungpa #pali-dictionary
+
+* **Primary Translation:** **Sudden Neurotic Attack / Seeming External "Possession" of Emotion**
+* **Tradition / Language Origin:** **Tibetan (Tibetan Buddhism / *Pön* cultural idiom)** — *Supplemental Teaching (distinct from core Theravāda Pāli Canon)*
+* **Pāli Equivalent:** *No direct equivalent.* In Theravāda psychology, sudden unprovoked surges of rage, terror, or lust are understood as conditioned **Kilesa** (defilements), **Āgantuka-upakkilesa** (adventitious mental corruptions), or **Anusaya** (latent tendencies) triggered by *phassa* (sensory contact), rather than external spirits.
+* **Literal Root Meaning:** *Tibetan `gdon`: obstacle-creating spirit, sudden possession*
+* **Category / Domain:** `Tibetan Buddhism Supplemental Teachings / Lojong (Point Three)`
+* **Doctrinal Definition:** In *Training the Mind* (Slogan 15), a *dön* is an abrupt, seemingly unprovoked wave of fear, anger, lust, or despair that "possesses" us whenever mindfulness slips. *Lojong* instructs us to welcome *döns* with symbolic *torma* (offerings) as wake-up alarms revealing lapsed awareness.
+* **Vault Study Notes & Reports:** [[Training the Mind and Cultivating Loving-Kindness - Chögyam Trungpa]]
+* **Related Terms:** `Dharmapāla`, `Kilesa`, `Upakkilesa`, `Anusaya`
+
+---
 
 ### Daḷhe Khīle
 *(Skt: Dṛḍhe Kīle)*
@@ -2068,6 +2114,21 @@ Tags: #kathasallapa #practice---speech #communal-life #pali-dictionary
 
 ---
 
+### Kāya (Four Kāyas)
+*(Sanskrit — Mahāyāna / Vajrayāna [Tib: sku bzhi] | Pāli Equivalent: Dhammakāya [DN 27] & Rūpakāya)*
+Tags: #kaya #four-kayas #dharmakaya #mahayana #vajrayana #supplemental-teachings #chogyam-trungpa #pali-dictionary
+
+* **Primary Translation:** **The Four Bodies of Awakening / Four Modes of Perception**
+* **Tradition / Language Origin:** **Sanskrit (Mahāyāna / Vajrayāna)** — *Supplemental Teaching (distinct from core Theravāda Pāli Canon)*
+* **Pāli Equivalent:** **Dhammakāya** (*DN 27*, *Aggañña Sutta* — originally meaning the Buddha's body of teachings) and **Rūpakāya** (physical form body). Early Theravāda does not teach the Mahāyāna *Trikāya* / *Four Kāyas* cosmology.
+* **Literal Root Meaning:** *Body, collection, mode of being (`kāya`)*
+* **Category / Domain:** `Mahāyāna & Vajrayāna Supplemental Teachings / Lojong (Slogan 14)`
+* **Doctrinal Definition:** In *Training the Mind* (Slogan 14), Chögyam Trungpa maps the Four Kāyas onto ordinary moment-to-moment perception: *dharmakāya* (unborn openness/uncertainty), *nirmāṇakāya* (clear grasp of form), *sambhogakāya* (the energetic bridge linking openness and form), and *svābhāvikakāya* (panoramic totality beyond birth, cessation, and dwelling).
+* **Vault Study Notes & Reports:** [[Training the Mind and Cultivating Loving-Kindness - Chögyam Trungpa]]
+* **Related Terms:** `Śūnyatā`, `Dhammakāya`, `Lojong`
+
+---
+
 ### Kāyagatāsati
 *(Skt: Kāyagatāsmṛti)*
 Tags: #kayagatasati #sati #kayanupassana #buddhist-psychology #pali-dictionary
@@ -2246,6 +2307,36 @@ Tags: #kuti #monastic-life #seclusion #thai-forest #pali-dictionary
 * **Related Pāli Terms:** `Viveka`, `Vihāra`, `Tudong`, `Santuṭṭhi`
 
 ## L
+
+### Lamkhyer
+*(Tibetan: lam khyer — Mahāyāna Lojong | Pāli Equivalent: Yoniso Manasikāra / Paṭipadā)*
+Tags: #lamkhyer #tibetan-buddhism #lojong #supplemental-teachings #chogyam-trungpa #pali-dictionary
+
+* **Primary Translation:** **Carrying Onto the Path / Transforming Adversity into Practice**
+* **Tradition / Language Origin:** **Tibetan (Mahāyāna *Lojong*)** — *Supplemental Teaching (distinct from core Theravāda Pāli Canon)*
+* **Pāli Equivalent:** **Yoniso Manasikāra** (wise, thorough attention) and **Paṭipadā** (the way of practice)—meeting pleasant, painful, and neutral experience with mindfulness rather than *papañca*.
+* **Literal Root Meaning:** *Path (`lam`) + carrying, bringing (`khyer`)*
+* **Category / Domain:** `Tibetan Buddhism Supplemental Teachings / Lojong (Point Three)`
+* **Doctrinal Definition:** The core principle of Point Three of *Training the Mind*: treating every mishap, insult, illness, or unexpected windfall as fuel for awakening rather than an interruption to practice.
+* **Vault Study Notes & Reports:** [[Training the Mind and Cultivating Loving-Kindness - Chögyam Trungpa]]
+* **Related Terms:** `Lojong`, `Yoniso Manasikāra`, `Khanti`
+
+---
+
+### Lojong
+*(Tibetan: blo sbyong — Mahāyāna Kadam & Kagyü | Pāli Equivalent: Citta-bhāvanā / Mano-bhāvanā)*
+Tags: #lojong #tibetan-buddhism #kadam-lineage #supplemental-teachings #chogyam-trungpa #pali-dictionary
+
+* **Primary Translation:** **Mind Training (Seven Points of Training the Mind)**
+* **Tradition / Language Origin:** **Tibetan (Mahāyāna — Kadam & Kagyü Lineages)** — *Supplemental Teaching (distinct from core Theravāda Pāli Canon)*
+* **Pāli Equivalent:** **Citta-bhāvanā** / **Mano-bhāvanā** (cultivation/development of the mind). While Theravāda *bhāvanā* centers on *sīla*, *samādhi*, and *paññā* toward *nibbāna*, Tibetan *lojong* uses 59 paradoxical aphorisms and *tonglen* specifically to reverse ego-cherishing within the *bodhisattva* path.
+* **Literal Root Meaning:** *Mind, intelligence (`blo` / `lo`) + training, cleaning, processing (`sbyong` / `jong`)*
+* **Category / Domain:** `Tibetan Buddhism Supplemental Teachings / Mind Training`
+* **Doctrinal Definition:** A 7-point, 59-slogan system transmitted by Atisha (982–1054) and codified by Geshe Chekawa Yeshe Dorje (1101–1175), uniting formal sitting meditation (*śamatha-vipaśyanā*, *ālaya*, *tonglen*) with spontaneous postmeditation discipline.
+* **Vault Study Notes & Reports:** [[Training the Mind and Cultivating Loving-Kindness - Chögyam Trungpa]]
+* **Related Terms:** `Tonglen`, `Bodhicitta`, `Lamkhyer`, `Pak-yang`, `Citta-bhāvanā`
+
+---
 
 ### Lobha
 *(Skt: Lobha)*
@@ -2471,6 +2562,20 @@ Tags: #maya #pretense #defilement #upakkilesa #unwholesome-cetasika #pali-dictio
 
 ---
 
+### Medhā
+*(Skt: Medhā)*
+Tags: #medha #panna #wisdom #pali-dictionary
+
+* **Primary Translation:** **Penetrating Wisdom / Sharp Discernment of Mind**
+* **Literal Root Meaning:** *Wisdom, intelligence, retentive understanding, keen mental discernment*
+* **Category / Domain:** `Wisdom / Insight (Paññā)`
+* **Doctrinal Definition:** Sharp, penetrating discernment that cuts through confusion and sees conditioned phenomena clearly. In *Gone Forth, Going Beyond* (Ch. 9, p. 88 & Glossary, p. 103), **Ayyā Medhānandī** reflects on her ordination name (*medhā* + *ānanda*, "the bliss of wisdom"), describing it as a daily aspiration toward *"love of wisdom"*—balance, clarity, and patience until the eyes of wisdom open.
+* **Canonical Sutta References:** *Dhp* 156; *SN* 1.48; *AN* 4.35; *Sutta Nipāta* (frequently paired with *paññā* and *bhūri*).
+* **Vault Study Notes & Reports:** [[Gone Forth, Going Beyond - Ayya Medhanandi]] • [[00 - Master Index - Ayya Medhanandi]]
+* **Related Pāli Terms:** `Paññā`, `Ānanda`, `Vipassanā`, `Sampajañña`
+
+---
+
 ### Mettā
 *(Skt: Maitrī)*
 Tags: #mett #brahmavih-ra---core-practice #pali-dictionary
@@ -2548,6 +2653,21 @@ Tags: #mara #hindrances #delusion #awakening #pali-dictionary
 * **Related Pāli Terms:** `Kilesa`, `Nīvaraṇa`, `Avijjā`, `Taṇhā`, `Dukkha`
 
 ## N
+
+### Nyingje
+*(Tibetan: snying rje — Mahāyāna | Pāli Equivalent: Karuṇā)*
+Tags: #nyingje #karuna #compassion #tibetan-buddhism #supplemental-teachings #chogyam-trungpa #pali-dictionary
+
+* **Primary Translation:** **Compassion / "Noble Heart"**
+* **Tradition / Language Origin:** **Tibetan (Mahāyāna / Vajrayāna)** — *Supplemental Teaching (distinct from core Theravāda Pāli Canon)*
+* **Pāli Equivalent:** **Karuṇā** (compassion—one of the four *Brahmavihāras*). In Mahāyāna *lojong*, *nyingje* is paired with the *bodhisattva* vow and *tonglen* exchange rather than remaining one of four boundless meditative abidings (*appamaññā*).
+* **Literal Root Meaning:** *Heart (`snying`) + noble, lordly, foremost (`rje`)*
+* **Category / Domain:** `Tibetan Buddhism Supplemental Teachings / Lojong`
+* **Doctrinal Definition:** Warmth and tenderness toward oneself and all beings, grounded in seeing our shared vulnerability ("soft spot") and willingness to work for others' liberation.
+* **Vault Study Notes & Reports:** [[Training the Mind and Cultivating Loving-Kindness - Chögyam Trungpa]]
+* **Related Terms:** `Karuṇā`, `Bodhicitta`, `Tonglen`, `Mettā`
+
+---
 
 ### Na Ca So, Na Ca Añño
 *(Pāli Post-Canonical Formula — Milindapañha)*
@@ -2750,6 +2870,20 @@ Tags: #obhasa #samadhi #vipassana-upakkilesa #nimitta #pali-dictionary
 
 ---
 
+### Ogha
+*(Skt: Ogha)*
+Tags: #ogha #asava #defilements #pali-dictionary
+
+* **Primary Translation:** **Flood / Mental Outflow / Torrent**
+* **Literal Root Meaning:** *Flood, torrent, overwhelming current of water*
+* **Category / Domain:** `Defilements / Fetters`
+* **Doctrinal Definition:** The four mental floods or impure outflows that sweep beings along in *saṃsāra*: (1) *kāmogha* (flood of sensuality), (2) *bhavogha* (flood of becoming/craving for existence), (3) *diṭṭhogha* (flood of views or opinions), and (4) *avijjogha* (flood of ignorance). Crossing the flood (*ogha-taraṇa*) without sinking or being swept away is a classic canonical metaphor for *Nibbāna*.
+* **Canonical Sutta References:** *SN* 1.1 (*Oghataraṇa Sutta* — Crossing the Flood); *SN* 45.171 (*Ogha Sutta*); *DN* 33 (*Saṅgīti Sutta*).
+* **Vault Study Notes & Reports:** [[Gone Forth, Going Beyond - Ayya Medhanandi]] *(Ch. 9, p. 91 & Glossary, p. 103 — clearing out "the rabble of 'oghas'")*
+* **Related Pāli Terms:** `Āsava`, `Saṃsāra`, `Nibbāna`, `Avijjā`, `Taṇhā`
+
+---
+
 ### Ot-thon
 *(Pāli equivalent: Khanti / Titikkhā; Thai: อดทน)*
 Tags: #ot-thon #patient-endurance #khanti #thai-forest-tradition #ascetic-discipline #dhutanga #pali-dictionary
@@ -2784,6 +2918,21 @@ Tags: #ovada #monastic-training #admonition #vinaya #pali-dictionary
 * **Related Pāli Terms:** `Pāṭimokkha`, `Khanti`, `Kalyāṇamitta`, `Desanā`
 
 ## P
+
+### Pak-yang
+*(Tibetan: bag yangs — Mahāyāna Lojong | Pāli Equivalent: Passaddhi / Mudutā / Upekkhā)*
+Tags: #pak-yang #tibetan-buddhism #lojong #supplemental-teachings #chogyam-trungpa #pali-dictionary
+
+* **Primary Translation:** **Carefree Relaxation / Positive Naiveté / Trust in Basic Goodness**
+* **Tradition / Language Origin:** **Tibetan (Mahāyāna *Lojong*)** — *Supplemental Teaching (distinct from core Theravāda Pāli Canon)*
+* **Pāli Equivalent:** **Passaddhi** (tranquility), **Mudutā** (pliancy/softness), and **Upekkhā** (equanimity)—relaxing neurotic tension without carelessness (*pamāda*).
+* **Literal Root Meaning:** *Tibetan `bag yangs`: relaxed, uninhibited, carefree, spacious*
+* **Category / Domain:** `Tibetan Buddhism Supplemental Teachings / Lojong (Point Two)`
+* **Doctrinal Definition:** In *Training the Mind* (Point Two), *pak-yang* is the natural ease that arises once *śamatha* and *vipaśyanā* settle aggression—allowing us to stop obsessively policing ourselves and rest in basic goodness.
+* **Vault Study Notes & Reports:** [[Training the Mind and Cultivating Loving-Kindness - Chögyam Trungpa]]
+* **Related Terms:** `Ālaya`, `Lojong`, `Passaddhi`, `Mudutā`
+
+---
 
 ### Pabbajjā
 *(Skt: Pravrajyā)*
@@ -4066,6 +4215,36 @@ Tags: #sunnata #emptiness #anatta #nibbana #pali-dictionary
 
 ## T
 
+### Tathāgatagarbha
+*(Sanskrit — Mahāyāna [Also: Sugatagarbha] | Pāli Equivalent: No Theravāda equivalent; cf. Pabhassara Citta, AN 1.49)*
+Tags: #tathagatagarbha #sugatagarbha #buddha-nature #mahayana #supplemental-teachings #chogyam-trungpa #pali-dictionary
+
+* **Primary Translation:** **Buddha-Nature / Womb or Essence of the Thus-Gone One**
+* **Tradition / Language Origin:** **Sanskrit (Mahāyāna — Third Turning / *Uttaratantra*)** — *Supplemental Teaching (distinct from core Theravāda Pāli Canon)*
+* **Pāli Equivalent:** *No Theravāda equivalent.* Nearest resonance is **Pabhassara Citta** (*AN 1.49–52*, the luminous mind obscured by adventitious defilements), which Theravāda understands as a conditioned potential of clarity rather than an ontological buddha-essence (*garbha*) or self-like ground.
+* **Literal Root Meaning:** *Thus-Gone One (`tathāgata`) + womb, embryo, essence (`garbha`)*
+* **Category / Domain:** `Mahāyāna Supplemental Teachings / Buddha-Nature`
+* **Doctrinal Definition:** In *Training the Mind*, *tathāgatagarbha* is described experientially as the inner "open wound" or indestructible basic wakefulness (*sugatagarbha*) that meets our outer tenderness to awaken *bodhisattva* compassion.
+* **Vault Study Notes & Reports:** [[Training the Mind and Cultivating Loving-Kindness - Chögyam Trungpa]]
+* **Related Terms:** `Ālaya`, `Pabhassara Citta`, `Bodhicitta`, `Anattā`
+
+---
+
+### Tonglen
+*(Tibetan: gtong len — Mahāyāna Lojong | Pāli Equivalent: No exact Theravāda equivalent; resonant with Mettā & Karuṇā)*
+Tags: #tonglen #tibetan-buddhism #lojong #supplemental-teachings #chogyam-trungpa #pali-dictionary
+
+* **Primary Translation:** **Sending and Taking (Breath-Based Exchange of Self and Others)**
+* **Tradition / Language Origin:** **Tibetan (Mahāyāna — Kadam & Kagyü *Lojong*)** — *Supplemental Teaching (distinct from core Theravāda Pāli Canon)*
+* **Pāli Equivalent:** *No exact Theravāda equivalent.* Resonant with **Mettā** (loving-kindness) and **Karuṇā** (compassion) in the *Brahmavihāras*, but Theravāda radiates goodwill outward without inhaling others' suffering or *kamma* on the in-breath.
+* **Literal Root Meaning:** *Sending out, letting go (`gtong`) + receiving, taking (`len`)*
+* **Category / Domain:** `Tibetan Buddhism Supplemental Teachings / Lojong (Slogan 7)`
+* **Doctrinal Definition:** The central sitting meditation of Relative Bodhichitta in *Training the Mind*: resting briefly in openness, breathing in heat/heaviness/others' suffering and the three poisons, and breathing out coolness/brightness/warmth and whatever ease one has—directly reversing ego's territorial habit.
+* **Vault Study Notes & Reports:** [[Training the Mind and Cultivating Loving-Kindness - Chögyam Trungpa]]
+* **Related Terms:** `Lojong`, `Bodhicitta`, `Mettā`, `Karuṇā`, `Nyingje`
+
+---
+
 ### Tadaṅga-Pahāna
 *(Skt: Tadaṅga-prahāṇa / Literally "abandoning by that respective factor")*
 Tags: #tadanga-pahana #pahana #vipassana #factor-substitution #bhikkhu-bodhi #pali-dictionary
@@ -5044,6 +5223,21 @@ Tags: #yuganaddha #samatha #vipassana #concentration #wisdom #mn-149 #pali-dicti
 ---
 
 ## Ā
+
+### Ālaya & Ālayavijñāna
+*(Sanskrit — Yogācāra / Mahāyāna | Pāli Equivalent: No canonical Nikāya equivalent; cf. Bhavaṅga in Abhidhamma)*
+Tags: #alaya #alayavijnana #yogacara #mahayana #supplemental-teachings #chogyam-trungpa #pali-dictionary
+
+* **Primary Translation:** **Unbiased Ground of Mind (*Ālaya*) & Storehouse Consciousness (*Ālayavijñāna*)**
+* **Tradition / Language Origin:** **Sanskrit (Yogācāra / Mahāyāna)** — *Supplemental Teaching (distinct from core Theravāda Pāli Canon)*
+* **Pāli Equivalent:** *No canonical Nikāya equivalent.* Early Theravāda teaches six sense consciousnesses (*viññāṇa*) and *anattā*; later Theravāda *Abhidhamma* posits *bhavaṅga* (life-continuum sub-conscious stream), which differs from Yogācāra's eighth *ālayavijñāna* karmic storehouse.
+* **Literal Root Meaning:** *Abode, home, basis (`ālaya`, as in Himālaya) + discerning consciousness (`vijñāna`)*
+* **Category / Domain:** `Mahāyāna Supplemental Teachings / Lojong (Slogan 5)`
+* **Doctrinal Definition:** In *Training the Mind* (Slogan 5), Chögyam Trungpa distinguishes neutral, unbiased **ālaya** (the "light bulb" behind the film projector of perception, home to basic goodness) from **ālayavijñāna** (where subtle duality of "I" and "other" begins). Resting in *ālaya* is used as a stepping stone in sitting practice—not an ontological self.
+* **Vault Study Notes & Reports:** [[Training the Mind and Cultivating Loving-Kindness - Chögyam Trungpa]]
+* **Related Terms:** `Tathāgatagarbha`, `Pak-yang`, `Viññāṇa`, `Bhavaṅga`, `Anattā`
+
+---
 
 ### Ādīnava
 *(Skt: Ādīnava)*
