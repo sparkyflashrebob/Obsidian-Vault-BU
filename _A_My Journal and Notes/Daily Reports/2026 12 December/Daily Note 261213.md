@@ -1,28 +1,43 @@
 ---
 tags:
 - ahsoka
+- ai-ecology
 - ai-learning
 - aidan-o-connell
 - ajahn-chah
 - ajahn-pasanno
 - andrea-axtell
 - andy-mcguire
+- animal-bioacoustics
 - antigravity-ai
+- battle-of-the-bulge
 - bdnf
 - bee-nlm-report
 - bee-reports
 - brock-bowers
 - budget-review
+- cajal
+- coconut-tree-simile
 - colony
 - colony-movie
+- creighton-abrams
 - crisp-ai
 - daily-notes
 - daily-operations
 - diarization-workflows
+- dolphin-bioacoustics
+- duolingo
+- duolingo-languages
+- early-sobriety
+- ecological-tension
 - eric-kandel
+- evening-drama
 - fernando-mendoza
 - flood-watch
 - four-thoughts
+- higher-power
+- hippocampus
+- history
 - home-life
 - host
 - impermanence
@@ -32,29 +47,40 @@ tags:
 - julia
 - julia-reconciliation
 - karma
+- knowing-mind
 - krisp-daily-summary
+- levi-montalcini
 - logging
+- longevity-science
 - longevity-walking
 - mindful-householder
 - morning-contemplation
+- morning-cushion-practice
 - morning-meditation
 - movie-evening
 - nate-hagens
+- netflix-apple-tv
 - neuroplasticity
+- nfl
 - nfl-football
 - obsidian
 - obsidian-android
 - olive
 - olive-visit
 - raiders-chargers
+- relational-karma
+- relational-karma-julia
 - rita-levi-montalcini
+- royal-society
 - rupert-spira
 - santiago-ramon-y-cajal
 - scoped-storage
+- signature-whistles
 - sobriety-lineage
 - sobriety-reminders
 - speaker-diarization
 - starla
+- sunday-football
 - teachings-on-nature
 - tide-monitoring
 - underworld-awakening
@@ -83,27 +109,29 @@ tags:
 ---
 
 ## 📌 Executive & Core Topics Overview
+
 ### Core Topics
-- **Morning Contemplation & The Four Thoughts**: Meditating on the living room cushion and reflecting on the preciousness of human life, death and impermanence, karma, suffering, and early-sobriety Higher Power reminders.
-- **Ajahn Chah's Teachings on Nature**: Reading Ajahn Pasanno's exposition of Ajahn Chah's similes of the coconut tree and leaves on the forest floor while watching the Raiders vs. Chargers game, then sharing them with Andrea after she arrived home around 3:30 PM.
-- **AI Learning, Writing & Diarization Workflows**: Refining speaker diarization for Friday's visit with Olive (`261211`), launching an Antigravity AI/writing feedback project, and discussing AI's environmental and accessibility impacts (Nate Hagens).
-- **Home Life, NFL Football & Movie Evening**: Morning grocery shopping, watching the Raiders vs. Chargers game, browsing and buying streaming films (*Colony*, *The Host*) with Andrea, watching *Colony*, and discussing longevity research (neuroplasticity, Duolingo, and walking).
+- **Morning Cushion Practice & Relational Karma (Julia)**: Sat on the living room cushion with coffee, working through right-leg discomfort and grounding in the Four Thoughts That Turn the Mind to Practice, while acknowledging the lingering estrangement with Julia and the wish to apologize if an opening arises.
+- **Ajahn Pasanno on Ajahn Chah's Nature Similes**: Reflected on Ajahn Pasanno's commentary on Ajahn Chah's coconut-tree simile (drawing both clean and dirty nutrients to yield sweet fruit) and leaves on the forest floor (still until the wind of sense-impressions blows), resting in the pristine "knowing" quality of mind.
+- **Neuroplasticity, BDNF & Longevity Science**: Listened to a neuroscience lecture on Santiago Ramón y Cajal (1894 Royal Society "garden of countless trees"), Eric Kandel, and Rita Levi-Montalcini, highlighting how pairing mental challenge (such as Andrea's three-language Duolingo study) with regular walking supports BDNF and hippocampal health.
+- **AI, Animal Bioacoustics & Ecological Tension**: Explored AI decoding of dolphin signature whistles and animal vocalizations alongside Nate Hagens's ecological warnings about AI data-center energy demands.
+- **Sunday Football, History & Evening Drama**: Watched the NFL broadcast (Raiders vs. Chargers), a WWII Battle of the Bulge documentary (Creighton Abrams & 37th Tank Battalion), and an evening TV thriller, while fixing Andy/Andrea speaker diarization swaps.
 
 ### Entities & Terms
-- **People**: Andy McGuire, Andrea Axtell, Julia, Olive, Starla, Jack O'Donnell, Ajahn Chah, Ajahn Pasanno, Rupert Spira, Rita Levi-Montalcini, Santiago Ramón y Cajal, Eric Kandel, Nate Hagens, Fernando Mendoza, Brock Bowers, Aidan O'Connell, Jim Plunkett
-- **Concepts & Texts**: Four Thoughts That Turn the Mind to Practice, *Ajahn Chah's Teachings on Nature*, Karma, Impermanence, Neuroplasticity, BDNF, Wispr Flow, Crisp AI, WhisperX, Scoped Storage
-- **Projects & Media**: *The Mindful Householder: The Way of the Pothole*, Antigravity AI, Obsidian Android, *Colony*, *The Host*, *Underworld: Awakening*, *Ahsoka*
+- **People**: Andy McGuire, Andrea Axtell, Julia, Olive, Ajahn Pasanno, Ajahn Chah, Santiago Ramón y Cajal, Eric Kandel, Rita Levi-Montalcini, Nate Hagens, Creighton Abrams
+- **Concepts & Terms**: Four Thoughts That Turn the Mind to Practice, *knowing* mind, coconut-tree simile, neuroplasticity, BDNF, hippocampus, Duolingo, signature whistles, Battle of the Bulge, speaker diarization
+- **Media & Platforms**: NFL (Raiders vs. Chargers), Netflix/Apple TV (*Colony*, *Alive*), Duolingo, Royal Society (1894 lecture)
 
 ### Key Actions
-- Completed morning meditation and Insight Timer journal reflection on the Four Thoughts.
-- Audited `261211` Daily Note transcripts and Voice & Speaker Studio diarization for Olive, Andrea, and Andy.
-- Initiated an Antigravity AI tutoring workflow for writing and organization skills ahead of April Social Security FRA.
-- Reviewed household bank balances and purchased *Colony* on Fandango for evening viewing with Andrea.
+- Fix swapped Andy/Andrea speaker labels in recent transcript clips (including Olive visit clips).
+- Continue pairing daily walking with cognitive engagement (reading, language study) for brain plasticity.
+- Hold space for an apology to Julia without forcing an opening that isn't yet present.
 
 ### Keywords
-four-thoughts, ajahn-chah, ajahn-pasanno, teachings-on-nature, morning-meditation, insight-timer, sobriety-reminders, karma, impermanence, julia-reconciliation, andrea-axtell, olive-visit, speaker-diarization, antigravity-ai, the-mindful-householder, neuroplasticity, rita-levi-montalcini, longevity-walking, nate-hagens, raiders-chargers, obsidian-android, budget-review, colony-movie, rupert-spira
+morning-meditation, four-thoughts, relational-karma, julia, early-sobriety, higher-power, ajahn-pasanno, ajahn-chah, coconut-tree-simile, knowing-mind, neuroplasticity, bdnf, cajal, levi-montalcini, duolingo, nate-hagens, ai-ecology, dolphin-bioacoustics, battle-of-the-bulge, speaker-diarization, raiders-chargers, duolingo-languages
 
 ---
+
 
 ## 🚗 Google Maps Timeline — Mileage & Locations
 > *Source: Android On-Device Timeline (`Timeline.json`)*
@@ -121,6 +149,7 @@ four-thoughts, ajahn-chah, ajahn-pasanno, teachings-on-nature, morning-meditatio
 | :--- | :--- | :--- | :---: |
 | 9:33 AM – 9:57 AM | Whole Foods Market (San Rafael, CA) | Unknown | [Map](https://maps.google.com/?q=37.9713513,-122.5168422) |
 | 10:06 AM – 12/14 09:21 AM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
+
 ---
 ## 📅 Google Calendar Events Today
 - *No scheduled busy events for today.*
@@ -309,33 +338,51 @@ four-thoughts, ajahn-chah, ajahn-pasanno, teachings-on-nature, morning-meditatio
 ---
 
 ## 💡 Key Points, Subjects and Themes
-- **Contemplative Practice & Relationally Navigating Karma**: Grounded the morning in the Four Thoughts That Turn the Mind to Practice, noting how lingering estrangement with Julia highlights the relational weight of karma and suffering, and how returning attention to the body during meditation lets thoughts pass like clouds.
-- **Nature Similes & The Knowing Mind**: Explored Ajahn Pasanno's commentary on Ajahn Chah's coconut-tree simile (drawing both clean and dirty nutrients to produce sweet fruit) and leaves on the forest floor (stirred only when the wind of sense-impressions blows), practicing resting in the still "knowing" quality of mind.
-- **AI Mastery, Accessibility & Ecological Tension**: Balanced enthusiasm for an interactive Antigravity AI tutoring workflow (prompting Andy with feedback to sharpen writing and organization before April FRA) and AI's potential to assist people with disabilities, against Nate Hagens's ecological warnings about AI data-center infrastructure.
-- **Longevity, Brain Plasticity & Everyday Domesticity**: Shared insights from a neuroscience lecture on Cajal, Kandel, and Rita Levi-Montalcini — pairing mental engagement (like Andrea's three-language Duolingo practice) with regular walking to support BDNF and hippocampal health.
-
-## 📚 Detailed Subject Matter
-*(Note: Plaud wall-clock timestamps anchor the afternoon and evening sessions; Linearity timestamps ran roughly 2 hours early due to recorder clock offset.)*
 
 ### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **06:27 AM - 07:22 AM | Morning Cushion Meditation & Four Thoughts Journal**: Sat on the living room cushion with coffee, reflected on the Four Thoughts That Turn the Mind to Practice (preciousness of human life, anti-war ethics and non-lethal policing, death and impermanence, karma, and suffering), noted unresolved pain around estrangement with Julia, and completed an Insight Timer meditation focusing on bodily presence and letting thoughts pass like clouds.
-- **07:22 AM - 08:40 AM | Grocery Run & Household Errands**: Picked up groceries early (bananas, eggs, water, ginger beer, carrot juice, figs, berries, Brussels sprouts) ahead of the afternoon football game.
-- **08:45 AM - 09:27 AM | Neuroscience Lecture & Bastogne History Audio**: Listened to a neuroscience talk on Santiago Ramón y Cajal, Eric Kandel, Rita Levi-Montalcini, London cabbies' hippocampal growth, and BDNF from walking, followed by a WWII history breakdown of Patton's relief of Bastogne.
-- **09:39 AM - 10:25 AM | 261211 Diarization Review & Antigravity AI Writing Project**: Reviewed Friday `261211` transcripts and Voice & Speaker Studio clips for Olive, Andrea, and Andy, then outlined a new Antigravity AI/Gemini tutoring workflow to build writing and organization skills ahead of April Social Security FRA.
+- **06:27 AM - 07:05 AM | Morning Cushion Meditation & Relational Reflection**: Sat on the living room cushion with coffee, noting right-leg pain, reflecting on early sobriety's higher power, and holding the relational suffering around estrangement with Julia.
+- **08:45 AM - 09:20 AM | Neuroplasticity Lecture & WWII Documentary**: Listened to a neuroscience talk on Cajal, Kandel, and Levi-Montalcini's brain-plasticity research, followed by a Battle of the Bulge documentary on Creighton Abrams and the 37th Tank Battalion.
+- **10:00 AM - 10:30 AM | Speaker Diarization Cleanup**: Reviewed Olive visit clips and flagged swapped Andy/Andrea speaker tags for cleanup.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **01:05 PM - 03:35 PM | Raiders vs. Chargers Game, Tech Checks & Ajahn Chah Reading**: Watched the Raiders vs. Chargers game while troubleshooting Android Obsidian scoped-storage indexing and comparing Wispr vs. Crisp AI; also read Ajahn Pasanno's *Ajahn Chah's Teachings on Nature* on the Android tablet, reflecting on the coconut-tree and forest-floor leaves similes.
-- **03:30 PM - 03:55 PM | Andrea Arrives Home, Ajahn Chah Similes & Nate Hagens**: Welcomed Andrea home, shared Ajahn Chah's coconut-tree and blowing-leaves similes and experimented with resting attention in stillness; discussed Nate Hagens's environmental critique of AI data centers alongside AI accessibility benefits, Antigravity writing feedback, and household budget planning.
-- **03:50 PM - 04:15 PM | Streaming Movie Selection & Bank Balance Check**: Browsed Prime and Fandango with Andrea across *Colony*, *The Host*, and *Hope*, reviewed household checking and savings balances alongside upcoming government/retreat funds, and purchased *Colony* on Fandango (`$7.99` buy vs. `$5.99` rent).
+- **12:13 PM - 01:10 PM | Sunday NFL (Raiders vs. Chargers)**: Watched the Raiders vs. Chargers game on television through the first half.
+- **01:27 PM - 01:45 PM | Ajahn Pasanno & Ajahn Chah's Leaves Simile**: Reflected on how the mind is naturally still like leaves on a forest floor, stirred only when the wind of sense-impressions blows.
+- **02:53 PM - 04:10 PM | Bioacoustics, Nate Hagens & Streaming Picks**: Watched segments on health insurance premiums, dolphin signature whistles and AI animal-sound models, Nate Hagens on AI's ecological cost, and browsed *Colony* / *Alive* with Andrea.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
-- **06:20 PM - 07:45 PM | Shared Viewing of *Colony* & Soundtrack Key Check**: Watched *Colony* with Andrea, reacting to the hive-mind progression, fear-driven characters, and ending cello cue (identifying the key as E minor).
-- **08:00 PM - 08:03 PM | Longevity, Duolingo & Evening Wind-Down**: Shared the Rita Levi-Montalcini neuroscience takeaway with Andrea, connecting her three-language Duolingo study with daily walking for long-term brain health, and picked up a dropped pen before winding down.
+- **05:08 PM - 07:40 PM | Evening TV Drama & Domesticity**: Watched an evening thriller/sci-fi series (vaccine/hive plotline) and took care of small household items.
+- **08:01 PM - 08:30 PM | Duolingo, Synapses & Evening Wind-Down**: Discussed how Andrea's three-language Duolingo practice keeps brain synapses active alongside physical movement.
+
+## 👥 Group Gatherings & Multi-Participant Key Points
+
+### 1. Afternoon & Evening Conversations with Andrea
+- **Participants**: Andy McGuire, Andrea Axtell.
+- **Synopsis**: Shared Sunday afternoon viewing—from Nate Hagens's ecological critique of AI to browsing *Colony* and *Alive*—and closed the evening discussing brain plasticity and Andrea's Duolingo language practice.
+- **Key Points**:
+  - Discussed Nate Hagens's nuanced view of AI: marveling at its capabilities while wishing the massive data-center energy footprint hadn't been unleashed.
+  - Compared renting vs. buying digital titles and looked up *Colony* on Netflix.
+  - Celebrated keeping the brain active through Duolingo language learning paired with walking to generate new synapses.
+
+## 📋 Detailed Subject Matter
+
+### 🌅 Morning Session (7:00 AM - 12:00 PM)
+- **06:27 AM - 07:05 AM | Morning Cushion Meditation & Relational Karma**: Began the morning on the living room cushion with coffee, noticing persistent right-leg discomfort. Reflected on early sobriety's representation of a higher power, impermanence even in extreme suffering, and the relational pain of estrangement with Julia—acknowledging a willingness to apologize if an opportunity arises while accepting that she is not currently open to it.
+- **08:45 AM - 09:20 AM | Neuroplasticity Lecture & Battle of the Bulge**: Listened to a lecture tracing Santiago Ramón y Cajal's 1894 Royal Society address (comparing the cortex to a "garden of countless trees"), Eric Kandel's learning/synapse experiments, Rita Levi-Montalcini's nerve-growth discoveries, and a 2011 human walking trial showing hippocampal/BDNF gains. Followed with a WWII documentary detailing Combat Commands A and B, engineers bridging the Sauer/Schur River at Martelange, and Lt. Col. Creighton Abrams's 37th Tank Battalion holding the eastern shoulder.
+- **10:00 AM - 10:30 AM | Speaker Diarization Cleanup**: Checked clips sent to Olive and noticed Andy and Andrea's speaker labels were occasionally inverted, queuing a cleanup.
+
+### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
+- **12:13 PM - 01:10 PM | Sunday NFL (Raiders vs. Chargers)**: Watched the Raiders vs. Chargers game through the first half (noting Herbert-to-Johnston catches and an interception before halftime).
+- **01:27 PM - 01:45 PM | Ajahn Pasanno & Ajahn Chah's Forest Floor Simile**: Reflected on Ajahn Pasanno's commentary on Ajahn Chah's similes—the coconut tree drawing both clean and dirty nutrients to produce sweet fruit, and leaves lying still on the forest floor until stirred by the wind of sense-impressions—noticing how disturbance arises when we chase the moving leaves instead of resting in the still knowing mind.
+- **02:53 PM - 04:10 PM | Bioacoustics, Nate Hagens & Streaming Picks**: Watched commentary on rising health insurance premiums, a science segment on dolphin signature whistles (2013 University of St. Andrews study) and 92%-accurate AI classification of animal grunts/squeals, and shared Nate Hagens's ecological warnings about AI with Andrea before browsing *Colony* and *Alive* for evening viewing.
+
+### 🌙 Evening Session (5:01 PM - 11:00 PM)
+- **05:08 PM - 07:40 PM | Evening TV Drama**: Watched an evening thriller/sci-fi show involving a hive/vaccine storyline and a father's unethical dealings, handling minor household items (replacing a dropped pen).
+- **08:01 PM - 08:30 PM | Duolingo & Synaptic Health**: Reflected on how Andrea's three-language Duolingo practice helps keep the brain active and build new synapses when paired with physical movement.
 
 ## 🗣️ Personal Monologues & Direct Thoughts
-- Reflected on early-sobriety happy-face reminders placed around the house (door, mug, clock, night light, pen) as gentle cues to return to Higher Power awareness throughout the day.
-- Examined feelings of self-doubt around writing and teaching when noticing how easily the mind gets pulled into "leaves blowing around" (sensory impressions and emotional reactions), recognizing the distinction between raw experience and mental proliferation.
-- Expressed a desire to use Antigravity AI interactively as a writing and organization tutor rather than letting AI generate everything passively, building competence ahead of April Social Security FRA.
+- **On Early Sobriety & Impermanence**: Reflected during morning sitting on how early sobriety gave him a workable representation of a higher power, and how even intense mental or physical states are impermanent.
+- **On Julia**: Acknowledged honestly that the estrangement with Julia causes suffering for multiple people, and that while he is ready to apologize, he cannot force an opening she isn't ready to offer.
+- **On Stillness vs. Sense Impressions**: Noted that when we bring our attention out to the "leaves blowing" in sense experience, we get stirred up—whereas the knowing mind itself remains undisturbed.
 
 ## 📓 Personal Voice Journal Entries
 Today's contemplative voice reflections have been transcribed, curated, and indexed into the permanent **Personal Voice Journal Archive**:
@@ -347,64 +394,39 @@ Today's contemplative voice reflections have been transcribed, curated, and inde
 ---
 
 ## 🧘 Spiritual and Societal Insights
-- **Dhamma & The Knowing Mind**: *Ajahn Chah's Teachings on Nature* (via Ajahn Pasanno) framed the mind as naturally still ground, disturbed only when attention chases the "leaves" of sights, sounds, and moods.
-- **Karma & Relationship Repair**: Contemplated how actions ripple outward through relationships, holding both a willingness to apologize to Julia and acceptance when the other person is not ready to engage.
-- **Technology, Ecology & Accessibility**: Weighed the environmental cost of massive AI data centers (Nate Hagens) against assistive AI breakthroughs (smart glasses helping visually impaired people navigate safely).
+- **Core Observation**: Just as leaves on the forest floor only scatter when the wind blows, our awareness is naturally still; agitation comes from chasing every gust of sense-impression or relational hurt.
+- **Systemic / Psychological Context**: Nate Hagens's tension—appreciating AI's brilliance while mourning its ecological cost—mirrors our broader human dilemma: intelligence without wisdom can become another source of misery, whereas cultivating the brain like Cajal's "garden" through movement and curiosity serves life.
+- **Practical Application**: Accepting what we cannot currently mend (such as Julia's distance) while tending our own garden—through cushion practice, walking, and patient kindness—keeps us grounded.
 
-## 💬 Quoted Expressions & Memorable Phrases
-- **Andy** *(~06:41 AM, Morning Cushion)*: *"My mind is a forgetter. I have happy faces over my house in various locations and I barely look at them. And that's what I used as a representation as my higher power, especially in early sobriety."*
-- **Andy** *(~06:50 AM, Four Thoughts Reflection)*: *"And reflection on suffering and how suffering really needs to be addressed. Yes, especially worldwide and even in our lives..."*
-- **Andy** *(~03:46 PM, Plaud / Sharing Ajahn Chah with Andrea)*: *"That's what I was talking about earlier when I was talking about, you know, that the mind is just, is the ground and the leaves blowing around... And so why do we get so caught up with the leaves blowing around?"*
+## 💬 Quoted Expressions & Catchy Phrases
+- **Andy McGuire (06:48 AM, Morning Cushion)**: *"So that's where I need to apologize to Julia if it comes up, but she's not giving me a chance at this point, and I've tried already."* — Reflecting candidly during morning meditation.
+- **Andy McGuire (06:50 AM, Morning Cushion)**: *"This whole thing with Julia is causing multiple people to suffer, I imagine."* — Recognizing the relational ripple of estrangement.
+- **Andy McGuire (01:27 PM, Afternoon Reflection)**: *"Our mind is naturally still... when the leaves are stirred up, meaning we have sense experience, then these things kind of stir up."* — Reflecting on Ajahn Chah's forest-floor simile.
 
-## 📖 Stories, Jokes & Examples Told
-- **Early Sobriety Happy Faces**: Recounted collecting smiley-face items over the years (on the exit door, mug, clock, night light, pen) as simple visual anchors for a Higher Power.
-- **Ajahn Chah's Coconut Tree & Forest Leaves**: Shared Ajahn Pasanno's retelling of Ajahn Chah's coconut-tree simile (turning both clean and dirty nutrients into sweet coconut water and meat) and leaves on the forest floor (only moving when the wind blows) with Andrea.
-- **Jim Plunkett Backup Comeback**: Recalled Jim Plunkett's career turnaround from being written off to taking the Raiders to two Super Bowls while discussing Aidan O'Connell stepping in for Fernando Mendoza.
+## 📚 Stories & Case Examples Shared
+- **Cajal's 1894 Royal Society Garden Metaphor (8:45 AM)**: Spanish neuroscientist Santiago Ramón y Cajal told the Royal Society in London in 1894 that the cerebral cortex could be cultivated like a garden of countless trees—a century before modern BDNF and walking trials proved adult neurogenesis.
+- **Dolphin Signature Whistles (2:59 PM)**: A 2013 University of St. Andrews study synthesized individual dolphins' unique early-life whistles at sea and observed them responding to their own "names."
 
-### 🏷️ Generated Tags
-- ahsoka
-- ai-learning
-- aidan-o-connell
-- ajahn-chah
-- ajahn-pasanno
-- andrea-axtell
-- andy-mcguire
-- antigravity-ai
-- bdnf
-- brock-bowers
-- budget-review
-- colony-movie
-- crisp-ai
-- diarization-workflows
-- eric-kandel
-- fernando-mendoza
-- four-thoughts
-- home-life
-- impermanence
-- insight-timer
-- jack-o-donnell
-- jim-plunkett
-- julia-reconciliation
-- karma
-- longevity-walking
-- mindful-householder
-- morning-meditation
-- movie-evening
-- nate-hagens
-- neuroplasticity
-- nfl-football
-- obsidian-android
-- olive-visit
-- raiders-chargers
-- rita-levi-montalcini
-- santiago-ramon-y-cajal
-- scoped-storage
-- sobriety-reminders
-- speaker-diarization
-- starla
-- teachings-on-nature
-- whisperx
-- wispr-flow
-- writing
+## 🧠 Physical & Mental Challenges
+| Category | Description |
+| :--- | :--- |
+| **Musculoskeletal / Right Leg** | Persistent right-leg discomfort noticed while sitting on the living room meditation cushion. |
+| **Relational Grief** | Carrying the quiet ache of estrangement with Julia while remaining open to future reconciliation. |
+| **Transcript Diarization** | Noticed Andy/Andrea speaker labels swapped in recent audio clips. |
+
+## 📻 Miscellaneous Media & References Encountered
+
+### Film, Video & TV Shows
+- **NFL Football: Las Vegas Raiders vs. Los Angeles Chargers** (Afternoon TV broadcast).
+- **WWII Documentary: Battle of the Bulge** (37th Tank Battalion / Creighton Abrams).
+- **Neuroscience Lecture** (Cajal, Kandel, Levi-Montalcini, BDNF walking study).
+- **Animal Bioacoustics / Dolphin Signature Whistles** & **Nate Hagens on AI** (YouTube).
+- **Evening Thriller/Sci-Fi Series** (Hive/vaccine storyline; also browsed *Colony* and *Alive*).
+
+### Music & Audio
+- *No dedicated music albums logged.*
+
+### News & Current Events
+- **Health Insurance Premiums**: Brief commentary on American families facing doubling or tripling health insurance premiums.
 
 *Report automatically generated on 2026-12-14 10:01:11*

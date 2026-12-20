@@ -2,44 +2,70 @@
 tags:
 - 1password
 - ajahn-chah
+- amazon-kindle
+- andrea-axtell
+- andy-mcguire
+- avengers-doomsday
 - baby-gago
 - bee-nlm-report
 - bee-reports
 - bookfusion
+- bookfusion-discovery
 - camo-studio
+- capri
+- capri-fidelity-accounts
 - centering-moment
+- charles-schwab
 - college-of-marin
 - college-of-marin-escom
 - community-building
 - corte-madera-creek
 - daily-notes
 - daily-operations
+- dune-3
 - epub-library
 - escom
 - escom-club
 - escom-living-mindfully
 - family-finances
+- fidelity
+- fidelity-account
 - flood-watch
+- flood-watch-drain-plug
+- flood-watch-relief
+- galaxy-s24
 - grandfatherhood
+- ground-of-existence
 - holiday-planning
 - howard-thurman
 - huddly-go
+- kindle-highlight-limits
 - kindle-highlights
 - krisp-daily-summary
+- leaves-metaphor
 - living-mindfully
+- living-mindfully-escom-club
 - logging
+- mindfulness
 - obsidian
 - obsidian-sync
+- pa-auk
 - pa-auk-meditation-manual
+- pa-auk-sayadaw
+- privacy-hardening
 - privacy-settings
 - rtx-3060
 - samsung-galaxy-s24
 - somatic-awareness
+- somatic-check-in
+- stylistics
 - tai-chi
 - tai-chi-soreness
 - tide-monitoring
+- universal-audio
 - workflow
 - workflow-logging
+- yucca-mesa
 ---
 # Daily Report - Thursday, December 17, 2026
 📅 **Date**: Thursday, December 17, 2026 (2026-12-17)
@@ -66,17 +92,28 @@ tags:
 ---
 
 ## 📌 Executive & Core Topics Overview
+
 ### Core Topics
-Living Mindfully ESCOM Club holiday finale, Kindle highlight export limits, BookFusion and Obsidian library migration, Huddly Go webcam & Camo Studio setup, Andrea's Galaxy S24 privacy & 1Password onboarding, family financial planning & Gago's savings account, holiday lasagna & Yucca Valley trip planning.
+- **Somatic Check-In & "Ground of Existence"**: Checked in on post-Tai Chi soreness and digestive discomfort while planning office floor space and practicing not letting "the leaves" of passing thoughts cause suffering.
+- **Kindle Highlight Limits & BookFusion Discovery**: Discovered Amazon Kindle's silent highlight export caps, migrated Dhamma EPUBs and PDFs to BookFusion with working Obsidian sync, separated Ajahn Chah excerpts, and organized Pa Auk's meditation manual series.
+- **Living Mindfully ESCOM Club Holiday Finale**: Drove to College of Marin in Kentfield listening to The Stylistics and co-held the final 2026 ESCOM Club session with Andrea—sharing Howard Thurman's *The Centering Moment*, a 20-minute sit, and mindful check-ins.
+- **Baby Gago & Capri Fidelity Accounts & Flood-Watch Relief**: Discussed Andrea setting up a Fidelity savings account for baby Gago alongside Capri's, reviewed debt-free household finances, and noted the Corte Madera Creek drain plug holding back flooding.
+- **RTX 3060 Video/Audio Fixes & Andrea's Galaxy S24 Privacy**: Resolved RTX 3060 multi-monitor and Universal Audio changes, adopted Camo Studio for Huddly Go auto-framing, uncovered a closed laptop privacy shutter, and disabled Google Ad ID / ad-tracking on Andrea's Galaxy S24 while setting up 1Password autofill for Charles Schwab.
 
 ### Entities & Terms
-College of Marin, ESCOM Club, Howard Thurman, *The Centering Moment*, Ajahn Chah, Ajahn Brahm, Pa Auk Sayadaw, Bhikkhu Bodhi, *In the Buddha's Words*, *Majjhima Nikāya*, *Wings to Awakening*, *The Art of Disappearing*, *Alagaddūpama Sutta*, BookFusion, Glasp, Readwise, Kindle, Moon+ Reader, Calibre, Obsidian, Huddly Go, Camo Studio, RTX 3060, Universal Audio, 1Password, Samsung Galaxy S24, Charles Schwab, Fidelity, TreasuryDirect, Corte Madera Creek, Rustic Bakery, Yucca Valley, Joshua Tree, Gago, Capri, Kiera, Ryan, Tracy, Bob.
+- **People**: Andy McGuire, Andrea Axtell, Howard Thurman, Ajahn Chah, Pa Auk Sayadaw, Baby Gago, Capri
+- **Places & Organizations**: College of Marin (Kentfield), Living Mindfully ESCOM Club, Corte Madera Creek, Yucca Mesa (*Casa Descanso*), Charles Schwab, Fidelity
+- **Tools & Media**: BookFusion, Amazon Kindle, Obsidian, Camo Studio, Huddly Go, Universal Audio, RTX 3060, Galaxy S24, 1Password, The Stylistics, *Dune 3*, *Avengers: Doomsday*
+- **Concepts & Terms**: *The Centering Moment*, "the leaves" metaphor, mindfulness as skillful observation, flood-watch drain plug, Do Not Sell privacy portal
 
 ### Key Actions
-Migrated EPUB library to BookFusion with Obsidian sync, repaired PDF metadata and separated short Dhamma excerpts, configured Camo Studio and resolved laptop privacy shutter for ESCOM Zoom, facilitated Living Mindfully ESCOM Club meeting, walked Andrea through Galaxy S24 ad-tracking removal, Chrome sync, and 1Password setup, planned Christmas lasagna and Yucca Valley trip.
+- Use BookFusion + Obsidian sync for Dhamma EPUB/PDF highlights instead of Kindle's capped export.
+- Set up Baby Gago's Fidelity savings account alongside Capri's.
+- Keep Google Ad ID and ad-tracking disabled on Andrea's Galaxy S24 with 1Password autofill active.
+- Reply to PayPal order correspondence (completed 10:46 PM).
 
 ### Keywords
-living-mindfully, escom-club, college-of-marin, howard-thurman, the-centering-moment, bookfusion, kindle-highlights, obsidian-sync, epub-library, pa-auk-meditation-manual, ajahn-chah, huddly-go, camo-studio, rtx-3060, privacy-settings, samsung-galaxy-s24, 1password, family-finances, baby-gago, corte-madera-creek, flood-watch, holiday-planning, tai-chi-soreness, somatic-awareness
+living-mindfully, escom-club, howard-thurman, the-centering-moment, bookfusion, kindle-highlights, pa-auk, ajahn-chah, baby-gago, capri, fidelity-account, corte-madera-creek, flood-watch, galaxy-s24, privacy-hardening, 1password, charles-schwab, camo-studio, huddly-go, the-stylistics, tai-chi-soreness, mindfulness
 
 ---
 
@@ -317,13 +354,13 @@ living-mindfully, escom-club, college-of-marin, howard-thurman, the-centering-mo
 ## 💡 Key Points, Subjects and Themes
 
 ### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **07:38 AM - 08:30 AM | Somatic Check-In, Office Space & "Ground of Existence"**: Checked in on post-Tai Chi soreness and digestive discomfort while planning office floor space and practicing not letting "the leaves" cause suffering.
+- **07:38 AM - 08:30 AM | Somatic Check-In, Office Space & "Ground of Existence"**: Checked in on post-Tai Chi soreness and digestive discomfort while planning office space and practicing not letting "the leaves" cause suffering.
 - **08:03 AM - 11:30 AM | Kindle Highlight Limits & BookFusion Discovery**: Discovered Amazon Kindle's silent highlight export caps and migrated EPUBs to BookFusion with working Obsidian sync.
 - **09:30 AM - 09:50 AM | Household Check-In, Budget & Generosity**: Discussed Andrea's Duolingo practice, a New Jersey candlelight vigil, Christmas lasagna prep, and balancing generosity with household budgeting.
 - **11:15 AM - 12:55 PM | RTX 3060 Quirks, Holiday Plans & Flood-Watch Relief**: Noted multi-monitor/audio quirks after the RTX 3060 install, discussed *Dune 3* / *Avengers: Doomsday* movie plans, and noted the Corte Madera Creek drain plug holding back flooding.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **01:15 PM - 01:45 PM | Drive to College of Marin & Parking Lot Discovery**: Drove to Kentfield listening to The Stylistics, noticed a minor car scuff, and parked near the campus trail connection.
+- **01:15 PM - 01:45 PM | Drive to College of Marin & Parking**: Drove to Kentfield listening to The Stylistics, noticed a minor car scuff, and parked near the campus trail connection.
 - **01:55 PM - 03:30 PM | Living Mindfully ESCOM Club Holiday Finale**: Co-held the final 2026 ESCOM session with Andrea, featuring check-ins, Howard Thurman's *The Centering Moment*, a 20-minute sit, and reflection sharing.
 - **03:30 PM - 04:45 PM | Huddly Go, Camo Studio & Laptop Privacy Shutter**: Resolved RTX 3060 multi-monitor and Universal Audio changes, adopted Camo Studio for Huddly Go auto-framing, and uncovered a closed laptop privacy shutter.
 
@@ -334,91 +371,64 @@ living-mindfully, escom-club, college-of-marin, howard-thurman, the-centering-mo
 - **07:35 PM - 10:45 PM | Light Dinner, Winding Down & Outgoing Correspondence**: Shared cheese, apple, and crackers, noted the California Do Not Sell privacy portal, and sent a PayPal order reply at 10:46 PM.
 
 ## 👥 Group Gatherings & Multi-Participant Key Points
-#### Living Mindfully ESCOM Club Meeting — Holiday Finale (1:55 PM – 3:30 PM PST)
-* **Meeting Synopsis**: Andy and Andrea met at College of Marin (Elizabeth Deedy Hall Rm 111) for the final ESCOM Club gathering of 2026 before a two-week holiday break, resuming in January 2027. After troubleshooting the legacy Huddly Go camera and Zoom connection, they held an unhurried check-in, read Howard Thurman's *The Centering Moment*, sat in 20 minutes of silent meditation, and reflected on somatic quietude and home sanctuaries.
-* **Key Points by Participant**:
-  * **Andy**: Announced the two-week holiday hiatus; shared about organizing his life and early-history memoir chapters with AI; reflected on post-Tai Chi soreness, approaching family dynamics (with Hayk and Julia) with love rather than control, and finding a quiet, blank inner space beyond the breath during meditation.
-  * **Andrea**: Shared her awareness of creating a future-oriented "pocket universe" in her mind around upcoming events like Spirit Walk, Christmas with Tracy and Bob, and family gatherings; reflected on holding tension in her jaw and neck, and finding groundedness in her living-room altar, houseplants, and bathroom mirror reminders.
 
-#### Morning & Evening Household Planning with Andrea (9:30 AM & 6:00 PM – 7:35 PM PST)
-* **Meeting Synopsis**: Throughout the morning and evening, Andy and Andrea coordinated household logistics, holiday cooking, family gifting, and digital security.
-* **Key Points by Participant**:
-  * **Andy**: Shared his completed Christmas lasagna recipe and shopping document, affirmed their debt-free financial footing (car and credit cards paid off), and guided Andrea step-by-step through Galaxy S24 ad-tracking removal, Samsung password reset, Chrome profile sync, and 1Password autofill.
-  * **Andrea**: Shared about practicing conversational speaking with Duolingo characters, wanting to set up a Fidelity savings account for baby Gago (waiting on his Social Security number from Kiera) similar to Capri's, and appreciating the step-by-step 1Password walkthrough before heading to rest.
+### 1. Living Mindfully ESCOM Club Holiday Finale (1:55 PM - 3:30 PM)
+- **Participants**: Andy McGuire, Andrea Axtell, ESCOM Club participants.
+- **Synopsis**: Co-held the final 2026 session at College of Marin, reading Howard Thurman's *The Centering Moment*, sitting together for 20 minutes, and sharing reflections on staying steeped in mindful presence throughout daily life.
+
+### 2. Evening Finance & Privacy Session with Andrea (6:00 PM - 7:35 PM)
+- **Participants**: Andy McGuire, Andrea Axtell.
+- **Synopsis**: Planned Fidelity savings accounts for grandchildren Baby Gago and Capri, reviewed debt-free finances, and hardened Andrea's Galaxy S24 privacy and 1Password/Schwab access.
 
 ## 📋 Detailed Subject Matter
 
 ### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **07:38 AM - 08:30 AM | Somatic Check-In, Office Space & "Ground of Existence"**: Woke up sore with a backache from Wednesday's Tai Chi class and mild constipation; noted that the pain highlighted specific weak muscle areas. Discussed clearing floor space in the office by moving a storage box, consolidating the old meditation kit (dafu and cushions), and adding incremental height padding for sitting. Practiced applying the metaphor of the "ground of existence" and "the leaves," reminding ourselves not to let passing physical discomfort ("the leaves") create mental suffering.
-- **08:03 AM - 11:30 AM | Kindle Highlight Export Caps & BookFusion Migration**: Audited Obsidian book notes (`Kindle Book Notes` vs. `Glasp` vs. `Readwise`) and discovered that Amazon Kindle silently truncates highlights (e.g., *In the Buddha's Words* showing 83 highlights with hidden/truncated entries) and blocks exporting highlights from sideloaded free Buddhist books. Tested `My Clippings.txt` via USB, evaluated Moon+ Reader and Calibre, and adopted **BookFusion** (upgrading to the $5/month Advanced plan for storage). Enabled the BookFusion Obsidian plugin, tested highlight and note syncing across desktop and tablet (learning to use Notes rather than Comments for Obsidian export), and confirmed smooth immediate sync.
-- **09:30 AM - 09:50 AM | Household Check-In, Lasagna Plan & Budgeting**: Andrea shared that she has been practicing speaking aloud to cartoon characters in Duolingo and floated the idea of attending a candlelight vigil in New Jersey. Andy asked Andrea to review his complete lasagna recipe and shopping list (planning three pans: one small gluten-free and two regular for family). Briefly discussed charitable giving/dāna and tax-deductibility, balancing Andrea's generosity with living on a careful budget.
-- **11:15 AM - 12:55 PM | RTX 3060 Display/Audio Quirks & Movie Planning**: Noted windows opening on the powered-off third monitor, slow mouse movement, and Bluetooth/NVIDIA Broadcast/Krisp audio switching quirks following the RTX 3060 GPU installation. Checked showtimes for *Dune 3* / *Avengers: Doomsday* at Larkspur and Fairfax for Friday afternoon (preferring standard 2D over loud premium large format). Discussed Andrea's upcoming call with her vision-impaired friend Larice (who lives at The Commons in San Rafael and has a dog named Oliver).
+- **07:38 AM - 08:30 AM | Somatic Check-In, Office Space & "Ground of Existence"**: Checked in on post-Tai Chi muscle soreness and digestive discomfort while planning office floor space and practicing not letting "the leaves" of passing thoughts cause suffering.
+- **08:03 AM - 11:30 AM | Kindle Highlight Limits & BookFusion Discovery**: Discovered Amazon Kindle's silent highlight export caps and migrated Dhamma EPUBs to BookFusion with clean Obsidian sync.
+- **09:30 AM - 09:50 AM | Household Check-In, Budget & Generosity**: Discussed Andrea's Duolingo practice, a New Jersey candlelight vigil, Christmas lasagna prep, and balancing generosity with household budgeting.
+- **11:15 AM - 12:55 PM | RTX 3060 Quirks, Holiday Plans & Flood-Watch Relief**: Noted multi-monitor/audio quirks after the RTX 3060 install, discussed *Dune 3* / *Avengers: Doomsday* movie plans (and noted *Casa Descanso* in Yucca Mesa), and saw the Corte Madera Creek drain plug holding back flooding.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **01:15 PM - 01:45 PM | Drive to College of Marin & Campus Arrival**: Drove to Kentfield listening to *The Stylistics* on the radio, noticing a minor scuff on the car and navigating early school-dismissal traffic along Sir Francis Drake Blvd. Parked in the back lot near the campus trail connection, arrived at Elizabeth Deedy Hall Room 111, and teased Andrea about earning the "most dedicated ESCOM member of the month" award.
-- **01:55 PM - 03:30 PM | Living Mindfully ESCOM Club Meeting (Holiday Finale)**: Opened the final 2026 ESCOM Club session and announced a two-week break for Christmas Eve and New Year's Eve, resuming in January 2027. During check-in, Andy reflected on organizing his life and writing early-history memoir chapters with AI, Tai Chi soreness, looking forward to Spirit Walk, and choosing to approach upcoming family interactions (with Hayk and Julia) with love rather than control. Andrea shared her tendency to live in a future-focused "pocket universe" when planning events, plus ongoing shoulder PT. Andy read Howard Thurman's *The Centering Moment* ("Letting the Spirit Catch Up"), followed by a 20-minute silent meditation and reflection on where tension lives (Andrea: jaw and neck) and quiet home sanctuaries (Andrea's living-room altar and plants; Andy's inner stillness beyond the breath).
-- **03:30 PM - 04:45 PM | Huddly Go Webcam, Camo Studio & Universal Audio**: Troubleshooted why the legacy Huddly Go camera's auto-framing was unsupported by the newer Huddly Connect app; discovered **Camo Studio** (using Intel Iris Xe / OpenVINO on the laptop), which restored smooth auto-framing. Also resolved a black integrated laptop webcam by noticing its closed physical privacy shutter, and checked the updated Universal Audio Universal Control app (now under Fender branding) for SPDIF outboard recording routing.
+- **01:15 PM - 01:45 PM | Drive to College of Marin**: Drove to Kentfield listening to The Stylistics, noticed a minor car scuff, and parked near the campus trail connection.
+- **01:55 PM - 03:30 PM | Living Mindfully ESCOM Club Holiday Finale**: Co-held the final 2026 ESCOM session with Andrea, passing the baton for mindful check-ins, reading Howard Thurman's *The Centering Moment*, leading a 20-minute sit, and reflecting on mindfulness as noticing whether what we're doing is skillful or causing suffering.
+- **03:30 PM - 04:45 PM | Huddly Go, Camo Studio & Privacy Shutter**: Resolved RTX 3060 multi-monitor and Universal Audio changes, adopted Camo Studio for Huddly Go auto-framing, and discovered a closed laptop privacy shutter.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
-- **05:13 PM - 06:45 PM | Dhamma PDF Cleanup & Pa Auk Meditation Manual**: Audited BookFusion uploads and cleaned up mislabeled PDFs (including removing `Microsoft Word - ` prefixes and archiving/deleting redundant PDFs where EPUBs already exist). Removed duplicate Ajahn Chah short excerpt *It Can* (`02-ITCAN`) and other Bruce Evans excerpts already contained in collected works. Organized Pa Auk Sayadaw's *Meditation Manual* series (correcting misattributed author tags from Ukandima to Pa Auk) and briefly reviewed *The Art of Disappearing* (Ajahn Brahm) and a dependent-origination sutta file.
-- **06:00 PM - 06:50 PM | Gago Savings Account, Debt-Free Finances & Flood Wall**: Andrea shared that she opened a Fidelity account for Capri and wants to set up one for baby Gago once Kiera gets his Social Security number. Andy and Andrea noted their zero-debt milestone (car and credit cards paid off) and discussed how the new Corte Madera Creek drain plug has kept water from gushing up during rains, though the creek-side tarp/sandbag edge is worn.
-- **06:47 PM - 07:35 PM | Andrea's Galaxy S24 Privacy & 1Password Onboarding**: Walked Andrea through her Samsung Galaxy S24 settings to verify her Google Advertising ID was deleted and toggle off Android ad-privacy features (suggested ads, ad measurement). Reset her forgotten Samsung account password (`dragonflylodge.aa@gmail.com`) via SMS verification, enabled Chrome profile sync, pinned the 1Password browser extension across her profiles, and demonstrated 1Password autofill with two-factor authentication on Charles Schwab so she can securely access all shared financial accounts.
-- **07:35 PM - 10:45 PM | Light Evening Snack & Outgoing Order Email**: Shared cheese, apple, and crackers while noting how learning new technical workflows can feel overwhelming. Mentioned the California "Do Not Sell" data-broker opt-out portal, wound down for the night, and sent a 10:46 PM email reply regarding PayPal Order #3278 ("Norway Track Pants").
+- **05:13 PM - 06:45 PM | Dhamma PDF Cleanup & Pa Auk Manual**: Audited BookFusion PDFs, separated Ajahn Chah excerpts, and organized Pa Auk's meditation manual series.
+- **06:00 PM - 06:50 PM | Gago & Capri Fidelity Accounts & Flood-Wall Reflections**: Discussed Andrea setting up a Fidelity savings account for baby Gago alongside Capri's, and reviewed debt-free household finances and creek flood mitigation.
+- **06:47 PM - 07:35 PM | Andrea's Galaxy S24 Privacy & 1Password Onboarding**: Disabled Google Ad ID and Android ad-tracking on Andrea's Galaxy S24, reset her Samsung password, linked Chrome profiles, and set up 1Password autofill for Charles Schwab.
+- **07:35 PM - 10:45 PM | Light Dinner & Outgoing Correspondence**: Shared cheese, apple, and crackers, noted the California Do Not Sell privacy portal, and sent a PayPal order reply at 10:46 PM.
 
 ## 🗣️ Personal Monologues & Direct Thoughts
-- **Steeped in Mindful Presence Off the Cushion**: Reflected during the ESCOM check-in that mindfulness is not confined to sitting on a meditation cushion—self-observation happens throughout the day as we notice what we are doing, how we are doing it, and whether it is skillful or causing suffering.
-- **The Habit of Control via AI**: Noticed with gentle honesty a pattern of waking up, getting dressed, and immediately checking in with AI to organize and manage things—recognizing that as the same urge to control and look ahead, balanced by using silent retreats and Spirit Walk to reconnect with unhurried quietude.
-- **Rewriting Life History**: Shared that revisiting early-history chapters for his memoir blueprint feels refreshing, even when telling familiar stories, as a way of chronicling his life with clearer perspective.
-- **Ground of Existence vs. The Leaves**: Anchored morning physical soreness and constipation in the metaphor of the ground of existence versus passing leaves, choosing not to let temporary bodily discomfort dictate mental suffering.
+- **Steeped in Mindful Presence**: Reflected during the ESCOM session that being steeped in mindful presence means observing what we are doing, how we are doing it, and whether it is skillful or causing suffering.
 
 ## 🧘 Spiritual and Societal Insights
-- **Letting the Spirit Catch Up (*The Centering Moment*)**: Drawing on Howard Thurman's *The Centering Moment*, Andy and Andrea explored how we cannot steady the world outside if we are continually hurried within. Sitting quietly gives the spirit permission to catch up with the body so the dust can settle and we can look upon the day with steady eyes and an open heart.
-- **"Pocket Universe" & "Getting in Our Box"**: Andrea's observation of living in a future-oriented "pocket universe" when planning events resonated with Andy's metaphor of "getting in our little box and looking out the window." Simply seeing that anxious, future-tripping habit clearly—and even smiling at it—softens its grip and returns us to the present.
-- **Meeting Family with Love**: Facing upcoming holiday gatherings and uncertainties around family relationships (including Hayk and Julia), Andy resolved to show up with an open, loving heart, recognizing that another person's reaction is outside our control while our own intention is ours to tend.
-- **Digital Privacy & Consumer Agency**: Andy emphasized practical digital hygiene—removing Google Advertising IDs, opting out via California's data-broker deletion tools, and replacing fragmented passwords with 1Password and two-factor authentication—as a grounded way to reduce unwanted noise and protect household security.
+- **Core Observation**: Mindfulness isn't confined to the cushion; it is simply paying attention to what we are doing in the moment and noticing whether it is skillful or adding unnecessary suffering.
+- **Systemic / Psychological Context**: Both freeing highlights from Kindle's walled garden into BookFusion and locking down ad-tracking on Andrea's phone reflect a consistent value of agency and clarity over passive friction.
+- **Practical Application**: Closing the 2026 ESCOM year with Howard Thurman and setting up Baby Gago's Fidelity account weave contemplative presence directly into family care.
 
 ## 💬 Quoted Expressions & Catchy Phrases
-### Quotes
-- **Andy** *(08:32 AM PST, morning somatic check-in)*: *"I'm trying to implement the ground of existence and then the leaves. And not getting the leaves to cause me any suffering."*
-- **Andy** *(02:07 PM PST, ESCOM Club check-in)*: *"It's about being mindful of what you're doing, how you're doing it, is it skillful or not, causing suffering, looking at what you're doing."*
-- **Andy** *(02:17 PM PST, ESCOM Club reflection)*: *"If there's a problem with that, it's out of my control. I'm doing my part, right?"*
-- **Andrea** *(02:11 PM PST, ESCOM Club check-in)*: *"So to be able to see that and have compassion for myself and also kind of laugh about it a little bit too. Say, oh, there I go again. I'm moving into my pocket universe."*
-- **Andrea** *(02:45 PM PST, ESCOM reflection on quiet spots)*: *"My plants are like my teachers. They teach me all the time about survival and kind of regularly surviving and staying rooted and putting a good face to the world."*
-
-### Catchy Phrases & Key Sayings
-- *"Ground of existence and then the leaves"* — Andy's shorthand for resting in stable awareness rather than reacting to passing discomfort.
-- *"Pocket universe"* — Andrea's phrase for the self-contained mental world we build when rehearsing future events.
-- *"Hobby, hobby land"* — Andrea's affectionate teasing of Andy's enthusiasm for camera, audio, and software tinkering.
-- *"Porkadora"* — Andy's playful family term for overindulging at a big meal.
-
-### Notable Names Mentioned
-* **Howard Thurman** — *Context:* Contemplative educator and civil rights mentor whose reading *The Centering Moment* anchored the ESCOM meditation.
-* **Ajahn Chah** — *Context:* Forest tradition master whose short excerpt *It Can* was deduplicated against his collected teachings in BookFusion.
-* **Pa Auk Sayadaw** — *Context:* Burmese meditation master whose *Meditation Manual* series Andy organized and corrected author metadata for.
-* **Bhikkhu Bodhi** — *Context:* Scholar-monk translator of *In the Buddha's Words* and *Majjhima Nikāya*.
-* **Larice & Olive** — *Context:* Andrea's vision-impaired friend at The Commons in San Rafael (with her dog Oliver), compared warmly to their late friend Olive.
+- **Andy McGuire (Morning Practice)**: *"And not getting the leaves to cause me any suffering."* — Returning to the forest-floor simile during somatic discomfort.
+- **Andy McGuire (ESCOM Club)**: *"It's about being mindful of what you're doing, how you're doing it, is it skillful or not, causing suffering, looking at what you're doing."* — Explaining everyday mindfulness to the ESCOM group.
 
 ## 📚 Stories & Case Examples Shared
-- **Discovering Kindle's Silent Highlight Cap**: While auditing Obsidian book notes, Andy noticed *In the Buddha's Words* had 83 highlights with truncated entries and learned that Amazon silently caps highlight exports and blocks sideloaded free Dhamma books. Testing `My Clippings.txt` and switching to BookFusion's Advanced plan ($5/month) restored full EPUB note-taking and instant Obsidian sync.
-- **The Closed Privacy Shutter**: After troubleshooting why the laptop's integrated webcam showed a black screen in both Zoom and the Windows Camera app despite correct settings, Andy discovered the physical privacy shutter was closed—instantly solving the issue alongside adopting Camo Studio for the legacy Huddly Go.
-- **Onboarding Andrea to 1Password & S24 Privacy**: Sitting together in the evening, Andy walked Andrea through deleting Android ad-tracking, resetting her forgotten Samsung password, syncing Chrome profiles, and testing 1Password autofill with 2FA on Charles Schwab—laying the groundwork so she can independently access all household accounts.
+- **The Closed Laptop Privacy Shutter (3:30 PM)**: After troubleshooting Camo Studio and RTX 3060 display changes, discovered the laptop's physical privacy shutter had simply been slid closed.
 
 ## 🧠 Physical & Mental Challenges
 | Category | Description |
 | :--- | :--- |
-| **Physical / Sensory** | Post-Tai Chi muscle soreness and backache in the morning highlighting weaker muscle areas; mild constipation; dental sensitivity preferring warm food; Andrea's ongoing shoulder physical therapy. |
-| **Mental / Emotional** | Frustration with Kindle's hidden highlight caps and messy PDF metadata; noticing the urge to control via AI/tech; Andrea's anxiety around upcoming holiday gatherings and feeling overwhelmed during rapid password/tech onboarding. |
+| **Post-Tai Chi & Digestion** | Morning muscle soreness after Tai Chi and mild digestive discomfort. |
+| **Tech Troubleshooting** | Kindle highlight export limits, RTX 3060 audio/display routing, and a closed webcam privacy shutter. |
 
 ## 📻 Miscellaneous Media & References Encountered
-### Music & Audio
-- **The Stylistics** — Played and appreciated during the afternoon drive to College of Marin (*"I love the Stylistics"*).
 
 ### Film, Video & TV Shows
-- **Dune 3 & Avengers: Doomsday** — Discussed showtimes at Larkspur and Fairfax theaters for Friday afternoon.
-- **The Eiger Sanction & Where Eagles Dare** — Briefly recalled Clint Eastwood and Richard Burton action/spy classics after the ESCOM meeting.
-- **Ghostbusters** — Referenced humorously when comparing overflowing San Francisco storm drains to the movie's erupting manholes.
+- Discussed upcoming *Dune 3* and *Avengers: Doomsday* movie plans.
+
+### Music & Audio
+- **The Stylistics** (Played during the drive to College of Marin).
 
 ### News & Current Events
-- **Epstein Files Veto / Override** — Briefly noted in passing (*"Oh, they vetoed it? Overrode it?"*) during morning news awareness.
+- Mentioned a **New Jersey candlelight vigil** during morning check-in.
 
 *Report automatically generated on 2026-12-18 02:45:28*

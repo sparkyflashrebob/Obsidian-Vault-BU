@@ -1,21 +1,38 @@
 ---
 tags:
 - ajahn-chah
+- alano-club
+- andrea-axtell
+- andy-mcguire
+- apple-tv
+- battle-of-clermont
 - bee-nlm-report
 - bee-reports
 - blood-pressure-tracking
+- california-weather-watch
+- capitalism-critique
+- carbon-pulse
+- charlemagne
 - compassion
+- condolence
 - daily-notes
 - daily-operations
 - dalai-lama
+- dark-ages
 - doctrine-of-discovery
+- domestic-humor
+- draymond-green
 - flood-watch
 - four-noble-truths
+- frankie
 - generosity-and-service
 - gluten-free-dinner
 - god-as-nature
+- golden-state-warriors
 - google-oauth-token
 - great-simplification
+- history
+- human-intelligence
 - inner-mental-attitude
 - kaiser-navigation
 - krisp-daily-summary
@@ -23,18 +40,35 @@ tags:
 - living-sober
 - logging
 - medicare-for-all
+- michael-snyder
 - mindful-householder
+- misery
+- mongol-history
+- mongol-withdrawal
 - nate-hagens
 - obsidian
+- ogedei-khan
+- olive-garden
 - photo-organization
+- pluribus
+- pope-urban-ii
 - recovery-lineage
+- recovery-meetings
+- rollo
+- ross-dress-for-less
+- ross-humor
+- scottie-pippen-jr
 - sobriety-boundaries
 - sobriety-lineage
+- steph-curry
 - tide-monitoring
 - toyota-prius-service
 - trauma-titration
+- truck-engineer
 - voice-speaker-studio
+- warriors-basketball
 - warriors-grizzlies
+- weather
 - weight-loss-fasting
 - workflow
 - workflow-logging
@@ -64,29 +98,26 @@ tags:
 ## 📌 Executive & Core Topics Overview
 
 ### Core Topics
-- #mindful-householder-book
-- #recovery-and-theravada
-- #dalai-lama-four-noble-truths
-- #toyota-prius-service
-- #blood-pressure-monitoring
-- #voice-and-speaker-studio
-- #great-simplification
-- #warriors-basketball
+- **Morning Prep, *The Great Simplification* & Recovery Reflections**: Reflected on Nate Hagens's carbon-pulse energy transition framing, how recovery meetings teach us by observing both our own and others' behavior, and memories of sleeping in the truck cab as a broadcast truck engineer at sporting events.
+- **Human Intelligence, Misery & Condolence**: Reflected on a teaching that unguided human intelligence can become a source of misery ("human beings are the biggest troublemakers"), and offered heartfelt condolences ("I'm sorry about your brother, sweetie").
+- **Frankie's Hospital Release & Alano Club**: Shared with Andrea that Frankie called Sunday for a ride to the Alano Club after just getting out of the hospital again.
+- **Weather, History & Capitalism Critique**: Watched Michael Snyder's December 14 *California Weather Watch* (infrared satellite), medieval/history videos (1242 Mongol withdrawal after Ögedei Khan's death; Dark Ages / Charlemagne / Rollo / Pope Urban II in 1095), and discussed capitalism's tendency to gobble up resources.
+- **Warriors Basketball & Domestic Humor**: Watched the Golden State Warriors game with Andrea (cheering Draymond Green's steals and Steph Curry handling Scottie Pippen Jr.'s pressure) and shared playful banter about Olive Garden breadsticks and "Ross Cheap Crap."
 
 ### Entities & Terms
-- Andy McGuire, Andrea Axtell, Laurent (Toyota Marin), Frankie, Kevin, Deborah, Barrie, Ajahn Chah, Ajahn Pasanno, Dalai Lama, Nate Hagens, Golden State Warriors, Memphis Grizzlies, Toyota Marin, Peet's Coffee, Living Sober
+- **People**: Andy McGuire, Andrea Axtell, Frankie, Nate Hagens, Michael Snyder, Draymond Green, Steph Curry, Scottie Pippen Jr., Ögedei Khan, Charlemagne, Rollo, Pope Urban II
+- **Places & Organizations**: Alano Club, California Weather Watch, Ross Dress for Less, Olive Garden, Golden State Warriors
+- **Concepts & Terms**: *The Great Simplification*, carbon pulse, truck engineer, Battle of Clermont (1095), Dark Ages, Mongol withdrawal (1242), Apple TV (*Pluribus*)
 
 ### Key Actions
-- Completed 5,000-mile service on the 2026 Toyota Prius at Toyota Marin (deferred rear-door recall due to backordered parts) and called to correct a mileage entry error on the service report.
-- Drafted and emailed Andrea a low-cost, gluten-free, egg-free spaghetti dinner plan for 10–15 people.
-- Revised *The Mindful Householder* book architecture and introduction, moving foundational *Living Sober* recovery principles into Chapter 1 and integrating reflections on *The Four Noble Truths* appendix on compassion.
-- Tracked twice-daily blood pressure readings on the new AMA-certified cuff and reviewed Voice & Speaker Studio diarization and Google OAuth token expiration.
-- Organized 772 loose photos in `G:\Photos` by date/location and verified SHA-256 screenshot duplicates in the evening Antigravity sessions.
+- Keep an eye on Frankie's post-hospital recovery and Alano Club rides.
+- Track California weather systems via Michael Snyder's infrared satellite updates.
 
 ### Keywords
-mindful-householder, living-sober, dalai-lama, four-noble-truths, compassion, recovery-lineage, god-as-nature, doctrine-of-discovery, trauma-titration, ajahn-chah, leaves-in-the-wind, toyota-prius-service, blood-pressure-tracking, weight-loss-fasting, nate-hagens, great-simplification, medicare-for-all, warriors-grizzlies, gluten-free-dinner, voice-speaker-studio, photo-organization, google-oauth-token, generosity-and-service, inner-mental-attitude, sobriety-boundaries
+the-great-simplification, nate-hagens, recovery-meetings, alano-club, frankie, truck-engineer, human-intelligence, michael-snyder, california-weather-watch, warriors-basketball, draymond-green, steph-curry, mongol-history, dark-ages, charlemagne, pope-urban-ii, capitalism-critique, ross-humor, pluribus
 
 ---
+
 
 ## 🚗 Google Maps Timeline — Mileage & Locations
 > *Source: Android On-Device Timeline (`Timeline.json`)*
@@ -117,6 +148,7 @@ mindful-householder, living-sober, dalai-lama, four-noble-truths, compassion, re
 > - **9:39 AM – 10:00 AM**: `Francisco Boulevard East, San Rafael` ([Map](https://maps.google.com/?q=37.9680137,-122.5182984)) • `placeId: ChIJGwt6WR6ahYARn1aLa03R9Lk`
 > - **10:06 AM – 10:44 AM**: `Third Street, San Rafael` ([Map](https://maps.google.com/?q=37.9709633,-122.517852)) • `placeId: ChIJmY8YmfWZhYARicdg2NP8C_Y`
 > - **10:50 AM – 10:59 AM**: `Francisco Boulevard East, San Rafael` ([Map](https://maps.google.com/?q=37.9680137,-122.5182984)) • `placeId: ChIJGwt6WR6ahYARn1aLa03R9Lk`
+
 ---
 ## 📅 Google Calendar Events Today
 - **Travel to Toyota** (9:30 AM)
@@ -341,71 +373,44 @@ mindful-householder, living-sober, dalai-lama, four-noble-truths, compassion, re
 ## 💡 Key Points, Subjects and Themes
 
 ### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **08:10 AM - 09:15 AM | Morning Prep, *The Great Simplification* & Dinner Planning**: Reflected on Nate Hagens's carbon-pulse energy transition, reviewed Plaud/Linearity clock sync and Gmail OAuth token expiration, and emailed Andrea a gluten-free, egg-free spaghetti dinner plan for 10–15 people.
-- **09:15 AM - 11:30 AM | Toyota Marin Service, Peet's Coffee & Ajahn Chah Reading**: Checked in the 2026 Toyota Prius for its 5,000-mile service with Laurent, deferred the rear-door recall due to backordered parts, walked to Peet's to read Ajahn Pasanno's book on Ajahn Chah's nature teachings, and called back to correct a mileage typo on the service report.
-- **11:30 AM - 12:00 PM | Blood Pressure Check, *Colony* Reflection & Studio Audit**: Logged breakfast and blood pressure readings, reflected on chest/head anxiety sensations and the previous night's movie *Colony*, and reviewed Voice & Speaker Studio mislabeling TV ambience as Andy.
+- **08:10 AM - 09:30 AM | *The Great Simplification*, Recovery & Truck Engineer Memories**: Reflected on Nate Hagens's energy transition framing, learning from peers in recovery meetings, sleeping in the cab as a sporting-event truck engineer, and how unskillful intelligence breeds misery.
+- **11:35 AM - 11:55 AM | Condolence Check-In**: Offered gentle condolences ("I'm sorry about your brother, sweetie") during a late-morning call.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **12:50 PM - 02:35 PM | *The Mindful Householder* Architecture, Recovery History & *Four Noble Truths***: Dictated extensive revisions for Chapter 1 (*Living Sober* principles, trauma titration, personal recovery history) and explored views on God as nature, the Doctrine of Discovery, and the Dalai Lama's appendix on compassion and friendliness.
-- **03:38 PM - 05:00 PM | Andrea Returns, Neighborhood Walk & Blood Pressure / Retreat Logistics**: Chatted with Andrea about dinner pans and adding Barrie to the group thread, walked outdoors observing a hawk and speaking with a Guatemalan neighbor about coyotes, and discussed post-hike blood pressure (142/81), fasting/weight loss, Frankie's hospitalization, and retreat ride/dishwashing logistics.
+- **12:45 PM - 01:15 PM | Frankie's Hospital Release & Weather Watch**: Updated Andrea on Frankie calling for a ride to the Alano Club after another hospital stay, then watched Michael Snyder's Dec 14 *California Weather Watch* and noted *Pluribus* on Apple TV.
+- **01:50 PM - 03:30 PM | Capitalism Critique, Road Rage & Mongol History**: Discussed capitalism's resource-gobbling dynamics, noted a road-rage incident, watched basketball highlights, and listened to a history video on the 1242 Mongol withdrawal after Ögedei Khan's death.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
-- **05:30 PM - 07:45 PM | YouTube Documentaries, Healthcare Debate & Warriors vs. Grizzlies**: Watched and commented with Andrea on a 5,000-year four-ideology simulation, G20/Putin news, Medicare for All arguments, stand-up comedy clips, and the Warriors vs. Memphis Grizzlies game.
-- **07:45 PM - 11:00 PM | Medieval History, Photo/File Cleanup & Late-Night Banter**: Watched a Fall-of-Rome-to-Hundred-Years-War history video, organized 772 photos and cleaned up duplicate screenshots via Antigravity, and shared light-hearted banter with Andrea about YouTube prank videos before bed.
-
----
+- **06:15 PM - 07:35 PM | Domestic Humor & Warriors Game**: Shared dinner/shopping banter (Olive Garden breadsticks, "Ross Cheap Crap") and watched the Warriors game with Andrea (Draymond Green's steal, Steph Curry vs. Scottie Pippen Jr.).
+- **07:40 PM - 08:00 PM | Dark Ages History Documentary & Rest**: Watched a European history documentary covering post-Roman Mediterranean shifts, Charlemagne's campaigns, Rollo's Normans, and Pope Urban II's 1095 Clermont call, followed by quiet evening rest.
 
 ## 👥 Group Gatherings & Multi-Participant Key Points
 
-### Toyota Marin Service Check-In & Pickup (Morning)
-* **Meeting Synopsis**: Andy brought his dark blue 2026 Toyota Prius to Toyota Marin for its 5,000-mile service, speaking with service advisor Laurent about a left-front low-tire-pressure alert and a rear-door moisture recall.
-* **Key Points by Participant**:
-  * **Andy**: Asked to check the tire pressure alert (noting cold weather likely triggered it), chose to defer the half-day rear-door recall until parts arrive rather than waiting, and later called back to have his incorrectly recorded mileage fixed.
-  * **Laurent (Service Advisor)**: Confirmed the tire pressure anomaly was weather-related, noted the recall parts were backordered (and logged the visit so Andy remains in the queue), and reviewed the two-year/25,000-mile warranty window.
-
-### Afternoon Domestic Check-In, Walk & Health Discussion with Andrea
-* **Meeting Synopsis**: Andy and Andrea reconnected in the afternoon around dinner prep, a neighborhood walk, blood pressure tracking, and upcoming retreat logistics.
-* **Key Points by Participant**:
-  * **Andy**: Shared his Toyota service update, his morning reading of Ajahn Pasanno's book on Ajahn Chah and the Dalai Lama's *Four Noble Truths*, his 4-day blood pressure average (125–130), his plan to fast/return to ~217 lbs and join a gym in January, and his check-in with Frankie (who was hospitalized to adjust blood pressure medication).
-  * **Andrea**: Discussed gluten-free/egg-free dinner logistics and baking pans, shared tips from her workday, noted Kevin's call and Christina's offer to drive for the retreat, and asked about Andy's post-hike blood pressure reading (142/81).
-
-### Evening Media, Politics & Basketball with Andrea
-* **Meeting Synopsis**: Andy and Andrea spent the evening watching YouTube essays, comedy clips, and the Golden State Warriors vs. Memphis Grizzlies game while discussing healthcare reform and economic systems.
-* **Key Points by Participant**:
-  * **Andy**: Critiqued resource-driven greed in the 5,000-year ideology simulation, argued that single-payer/Medicare for All simplifies payments already going to providers, and followed Steph Curry, Draymond Green, and Memphis rookie Cedric Coward's 40+ point night.
-  * **Andrea**: Engaged on healthcare choice and Kaiser travel coverage concerns, laughed along to comedy bits, and reacted to the Warriors' defensive struggles and late-game hustle.
-
----
+### 1. Afternoon & Evening Time with Andrea
+- **Participants**: Andy McGuire, Andrea Axtell.
+- **Synopsis**: Caught up on Frankie's recent hospitalization and Alano Club call, joked about shopping and dining, and watched the Warriors game and evening history documentaries together.
+- **Key Points**:
+  - Andy shared that Frankie called Sunday morning for a ride to the Alano Club right after getting out of the hospital again.
+  - Shared playful domestic humor about only eating breadsticks and salad at Olive Garden and renaming Ross Dress for Less to "Ross Cheap Crap."
+  - Cheered Draymond Green's defensive energy and Steph Curry's composure against Scottie Pippen Jr.'s full-court pressure.
 
 ## 📋 Detailed Subject Matter
-*(Note: Linearity recorder timestamps ran ~4.5 hours behind PST; entries below are anchored to actual wall-clock PST verified against Plaud, Calendar, Gmail, and Wispr timestamps.)*
 
 ### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **08:10 AM - 09:15 AM | Morning Prep, *The Great Simplification* & Dinner Planning**: Prepared for the 9:40 AM Toyota Marin service appointment while reflecting on Nate Hagens's *The Great Simplification* framing of the 21st-century downslope of the carbon pulse, decreasing energy quality, and the global economy as an energy-seeking superorganism. Reviewed the Daily Note via Wispr Flow, praising the Executive Overview while flagging missing Plaud sync data, the Linearity clock offset, and an expired Gmail OAuth token. Drafted a low-cost, gluten-free, egg-free spaghetti dinner plan for 10–15 people with Gemini and emailed it to Andrea (`9:08 AM`).
-- **09:15 AM - 10:55 AM | Toyota Marin 5,000-Mile Service & Peet's Coffee Reading**: Checked in the 2026 Toyota Prius with Laurent at Toyota Marin. Requested a check on the left-front tire pressure sensor and learned the rear-door recall parts were backordered and would take half a day once available, so opted to complete the routine service in an hour. Walked to Peet's Coffee for a regular latte and read Ajahn Pasanno's booklet on Ajahn Chah's nature teachings and Todd Perlmutter's book. Upon pickup, confirmed zero charge under warranty (valid through Dec 2027 / 25,000 miles) and shared appreciation for the dark blue Prius after losing an earlier '05 Prius (293,000 miles) in a rear-end collision.
-- **10:55 AM - 12:00 PM | Mileage Correction Call, Blood Pressure & Studio Audit**: Called Toyota Marin (`RO 962245`) to correct a technician's mileage entry error on the service report. Reviewed a Kaiser doctor's message requesting two weeks of twice-daily blood pressure readings on his new AMA-certified cuff, noting normal readings alongside mild chest/head anxiety sensations. Ate breakfast (three eggs and a banana), reflected on the previous night's film *Colony* (hive-mind feedback loops), and audited Voice & Speaker Studio via Wispr (`12:38 PM` note prep), flagging that TV ambience was being misattributed to Andy and requesting cleaner *Your Day Ahead* filtering (receipts/billing/direct emails only).
+- **08:10 AM - 09:30 AM | *The Great Simplification*, Recovery & Truck Engineer Memories**: Reflected on Nate Hagens's carbon-pulse energy framing, noted how in recovery meetings we learn from both others' behavior and our own reactions, recalled working as a broadcast truck engineer at sporting events and sleeping in the truck cab, and mused on a teaching that human intelligence—when unskillful—creates misery and makes us "the biggest troublemakers."
+- **11:35 AM - 11:55 AM | Condolence Check-In**: Shared a tender moment of condolence ("I'm sorry about your brother, sweetie") during a late-morning conversation.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **12:50 PM - 02:35 PM | *The Mindful Householder* Book Architecture & *Living Sober* Principles**: Dictated structural revisions for *The Mindful Householder*, proposing to move foundational recovery principles from *Living Sober* into Chapter 1—including not living with one's drug dealer, maintaining a safe environment, avoiding major life changes or new relationships in the first year, and guarding against resentments. Connected continuity of practice (daily meetings, therapy, Spirit Rock) to how he began teaching meditation, and linked karma (what we place attention on) with trauma titration—developing the good before touching the difficult so past trauma can be recognized without overwhelming us.
-- **01:10 PM - 02:00 PM | Personal Recovery History & Views on God, Colonization & Nature**: Recorded candid autobiographical material for Chapter 1: dealing with a suspended driver's license and impounded car while in a Nevada sober house, resolving his divorce with Katie without a lawyer so the kids could keep the house, seeing a therapist as a condition to see his children, and transitioning from sleeping in a cab as a truck engineer to a steadier AV job that enabled regular meetings and sponsorship. Examined Step 3 and why he rejected institutional religion—citing clerical abuse, the 15th-century *Doctrine of Discovery* (*Dum Diversas* 1452, Pope Alexander VI's 1493 bull, Treaty of Tordesillas, finally repudiated in 2023), and Nichiren followers' conduct—arriving at a view of "God as nature" governed by individual, societal, and human karma rather than an intervening deity.
-- **02:00 PM - 02:35 PM | Dalai Lama's *The Four Noble Truths* Appendix on Compassion & Generosity**: Re-read his underlines in the appendix ("Compassion: The Basis for Human Happiness") of the Dalai Lama's *The Four Noble Truths*. Highlighted that all beings—even the tiniest insect—seek happiness and avoid suffering, that human intelligence creates both insight and neurotic doubts/conflicts, and that inner mental attitude determines peace even in hostile surroundings. Emphasized creating a "ground of friendliness" before meeting others, finding refuge in inspiring figures (MLK, Gandhi), and practicing *dāna*/generosity both by giving when moved and by graciously accepting others' generosity rather than reflexively refusing it.
-- **03:38 PM - 05:00 PM | Andrea's Return, Neighborhood Walk & Health / Retreat Check-In**: Welcomed Andrea home, joked about being a "selector" rather than a DJ, helped add Barrie (`707-331-2439`) to their messaging thread, and reviewed gluten-free/egg-free dinner plans. Walked outdoors, spotting a hawk scattering smaller birds and chatting with a Guatemalan neighbor walking her dog about local coyote sightings at dusk. Checked blood pressure after the hike (`142/81`, noting his 4-day average of 125–130), discussed fasting down to 217 lbs and January gym plans, checked in on Frankie's recent hospitalization for blood pressure medication adjustment, and coordinated retreat logistics (Kevin's call, Deborah, Christina's ride offer, and room for Andy's drum and cushion).
+- **12:45 PM - 01:15 PM | Frankie's Hospital Release & Weather Watch**: Mentioned to Andrea that Frankie had called Sunday for a ride to the Alano Club just after being discharged from the hospital again. Tuned into Michael Snyder's December 14 *California Weather Watch* infrared satellite briefing and mentioned Apple TV shows like *Pluribus*.
+- **01:50 PM - 03:30 PM | Capitalism Critique, Road Rage & Mongol History**: Discussed how unchecked capitalism gobbles up resources, remarked on a ridiculous road-rage incident, watched basketball ("a boxing match" effort), and listened to a history segment explaining why the Mongols turned back in 1242 following Ögedei Khan's death.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
-- **05:30 PM - 06:45 PM | YouTube Essays, G20 News & Healthcare Reform Discussion**: Watched and discussed online videos with Andrea—including a 5,000-year four-ideology island simulation (Capitalism, Monarchy, Anarchy, Communism), news on Trump hosting the G20 in Florida and a $920M Vietnam Trump Tower deal while Putin appeared virtually, and an interview with Anthropic's CEO. Debated Medicare for All and AOC's response to funding concerns, weighing Kaiser travel-coverage gaps and physician reimbursement worries against single-payer simplicity.
-- **06:45 PM - 07:45 PM | Stand-Up Comedy & Warriors vs. Memphis Grizzlies**: Watched stand-up comedy bits (poking fun at Ross, In-N-Out lines, Trader Joe's parking, Spirit Airlines, and Hermosa Beach) and followed the Golden State Warriors vs. Memphis Grizzlies game. Noted Steph Curry's scoring and 1,083rd game milestone (matching Dell Curry), Draymond Green's early energy, and Memphis rookie Cedric Coward's 40+ point breakout performance as the Warriors struggled defensively.
-- **07:45 PM - 11:00 PM | Fall of Rome History Video, Antigravity Cleanup & Evening Wind-Down**: Watched a broad historical overview spanning the Fall of Western Rome (476 CE), Justinian's plague, the rise of Islam, Charlemagne, Viking raids, the Crusades, the Mongol conquests, and the Hundred Years' War. Spent the later evening (`8:14 PM – 11:01 PM`) in Antigravity reviewing a data-broker privacy repo, verifying and deleting 69 duplicate screenshots, and organizing 772 loose photos in `G:\Photos`, closing the night around `10:26 PM` with light-hearted banter with Andrea about YouTube prank videos.
-
----
+- **06:15 PM - 07:35 PM | Domestic Humor & Warriors Game**: Joked with Andrea about Olive Garden breadsticks/salad and "Ross Cheap Crap," then watched the Warriors game—celebrating Draymond Green's return and steal, Steph Curry handling Scottie Pippen Jr.'s tight defense, and hustle plays for rebounds.
+- **07:40 PM - 08:00 PM | Dark Ages History Documentary & Quiet Rest**: Watched a documentary on the "Dark Ages" (year 400 Rome, Charlemagne crushing the Saxons and Lombards, Rollo's Normans, and Pope Urban II's 1095 speech at Clermont), followed by quiet evening rest.
 
 ## 🗣️ Personal Monologues & Direct Thoughts
-- **Carbon Pulse & Economic Limits**: Reflected on Nate Hagens's view that civilization is moving down the carbon pulse toward decreasing energy quality and rising costs, questioning whether humanity will ever voluntarily shrink its throughput.
-- **Ajahn Chah's Leaves Simile**: Reminded himself to "stay awake, notice the leaves blowing—you're not the leaves," applying Ajahn Chah's teaching to passing thoughts and mild chest/head anxiety.
-- **Trauma Titration & Karma**: Articulated how *karma* operates through attention: if we focus solely on troubles, that becomes our disposition, whereas trauma titration—building a stable base of the good and gently touching the difficult—lets us recognize and grow beyond past trauma.
-- **Institutional Religion vs. Direct Proof**: Explained why he turned away from organized religions after seeing hypocrisy and colonial harm (the *Doctrine of Discovery*), seeking instead a practice where following beneficial teachings yields observable results in behavior and peace of mind.
-- **Accepting Generosity**: Noted that reflexively saying "oh, I don't need that" when someone offers a kindness denies the giver the joy of good karma; receiving graciously is distinct from neediness.
-
----
+- **On Learning in Recovery**: Noted that in recovery communities, observing how people behave in meetings gives us a mirror to gauge what is genuinely beneficial for our own path.
+- **On Human Intelligence**: Reflected that cleverness without wisdom easily turns into another source of unhappiness.
 
 ## 📓 Personal Voice Journal Entries
 Today's contemplative voice reflections have been transcribed, curated, and indexed into the permanent **Personal Voice Journal Archive**:
@@ -417,74 +422,36 @@ Today's contemplative voice reflections have been transcribed, curated, and inde
 ---
 
 ## 🧘 Spiritual and Societal Insights
-
-### 1. Inner Attitude & Creating a Ground of Friendliness
-- **Core Observation**: Drawing from the Dalai Lama's *The Four Noble Truths* appendix, Andy highlighted that external conditions—even hostile ones—cannot disturb inner peace if our mental attitude is grounded, whereas the best facilities cannot make an agitated mind happy.
-- **Systemic / Psychological Context**: Human intelligence is a double-edged sword: it enables wisdom and problem-solving, yet also fuels doubts, suspicions, and conflicts. When we harbor hostility while expecting friendliness from others, we act against cause and effect.
-- **Practical Application**: Before entering new encounters or difficult conversations, we can intentionally establish a ground of friendliness first, noticing our own mind's blocks as opportunities for testing and growth rather than final failures.
-
-### 2. Continuity of Practice, Recovery & Karma
-- **Core Observation**: Just as daily recovery meetings and *Living Sober* guardrails (safe environment, avoiding premature relationships, addressing resentments) stabilize sobriety, ongoing mindfulness practice gradually reshapes our baseline disposition.
-- **Systemic / Psychological Context**: Attention is karmic—whatever we repeatedly place our focus on grows in us. When practice lapses, old habits or new addictions (such as workaholism) quietly pull us away from groundedness.
-- **Practical Application**: Balancing honest recognition of pain and trauma with steady cultivation of wholesome states (titration) prevents overwhelm and allows healing to become a lived, everyday stance rather than an abstract ideal.
-
-### 3. God as Nature & Ethical Accountability
-- **Core Observation**: Rejecting the idea of an intervening deity who permits innocent suffering while rewarding institutional loyalty, Andy framed "God as nature"—an encompassing reality governed by individual, societal, and human karma.
-- **Systemic / Psychological Context**: Historical collusion between religious institutions and conquest (such as the 15th-century *Doctrine of Discovery*) shows how spiritual authority can be divorced from ethical conduct.
-- **Practical Application**: Rather than outsourcing responsibility, we can look directly at how our actions, generosity, and service reduce harm for ourselves and others right here.
-
----
+- **Core Observation**: Recovery fellowship is built on small, practical acts of care—like answering a Sunday morning call from someone just out of the hospital who needs a ride to the Alano Club.
+- **Systemic / Psychological Context**: Watching both macro-history (empires rising and turning back) and modern capitalism's appetite alongside our own daily habits reminds us that real steadiness comes from community and grounded awareness, not accumulation.
+- **Practical Application**: Showing up for friends like Frankie and keeping humor alive at home with Andrea keeps daily life warm and balanced.
 
 ## 💬 Quoted Expressions & Catchy Phrases
-
-### Verbatim Spoken Quotes
-- **Andy** *(Morning Prep)*: *"The 21st century will be a story of decreasing energy quality and rising energy costs, moving society from the upslope to the downslope of the carbon pulse."*
-- **Andy** *(Book Dictation — Recovery & Karma)*: *"So how we're placing our attention on and our focus on, those are things that grow in us."*
-- **Andy** *(Book Dictation — Faith & Practice)*: *"Faith is when somebody talks to you about some teachings that are beneficial and you follow those things and then you get the results without any other baggage involved."*
-- **Andy** *(Book Dictation — Generosity)*: *"When we deny other people to be generous to us, we're actually denying them having the good feeling of good karma."*
-- **Andy** *(Afternoon Reflection — Ajahn Chah)*: *"Stay awake. Notice the leaves blowing—you're not the leaves."*
-
-### Catchy Phrases & Memorable Formulations
-- *"Notice the leaves blowing—you're not the leaves."*
-- *"Creating a ground of friendliness."*
-- *"Turning poison into serum."*
-- *"God is nature."*
-
----
+- **Andy McGuire (08:23 AM, Morning Reflection)**: *"With someone in recovery, the idea is that we learn from others and we learn from ourselves. We get to see how people's behavior is in the meetings and then you can gauge whether that's beneficial."* — Reflecting on fellowship learning.
+- **Andy McGuire (09:16 AM, Morning Reflection)**: *"Intelligence can sometimes create a quite unhappy state of mind and it becomes another source of our misery."* — Musing on overthinking and human cleverness.
 
 ## 📚 Stories & Case Examples Shared
-- **Resolving the Suspended License & Divorce Without Resentment**: Andy recounted discovering his driver's license had been suspended while moving between addresses in a Nevada sober house, leading to an impounded car; rather than fighting or avoiding it, he paid the fine, went to court, and cleared it. Similarly, during his divorce with Katie, he declined to hire a lawyer or contest the house so the children would have stability, and agreed to see a therapist—who turned out to be wonderful—as a condition for seeing his kids.
-- **From Truck Engineer to 9-to-5 AV Work**: While working as a truck engineer sleeping in the cab at sporting events, Andy ran into former video-equipment acquaintances at a Giants game who offered him a steadier AV job. Leaving odd-hour shifts (when bars beckoned) for a regular schedule allowed him to attend local meetings, meet his sponsor, and eventually begin teaching meditation to peers who noticed his groundedness.
-- **Toyota Marin Recall & Mileage Fix**: When Toyota Marin informed him the rear-door recall parts were backordered and would require half a day, Andy chose to skip the recall and complete the 5,000-mile service in an hour while reading at Peet's—and later caught and called in to correct a technician's mileage error on the service report.
-
----
+- **Broadcast Truck Engineer Days (8:44 AM)**: Recalled working sporting events as a truck engineer and sleeping in the cab on the road.
+- **Frankie's Sunday Call (12:48 PM)**: Shared that Frankie called late Sunday morning for a ride to the Alano Club right after getting out of the hospital again.
 
 ## 🧠 Physical & Mental Challenges
 | Category | Description |
 | :--- | :--- |
-| **Cardiovascular / Blood Pressure** | Tracking twice-daily readings for two weeks on a new AMA-certified cuff for Kaiser; 4-day average around 125–130, with a post-hike reading of 142/81. |
-| **Somatic Anxiety & Oral Irritation** | Mild morning chest/head sensations ("general anxiety, not knowing if it's really that or not") and a recurring minor virus/irritation on the tongue (considering oregano oil). |
-| **Weight & Winter Exercise** | Weighing 234.2 lb and planning to fast/return toward ~217 lb and join a gym in January since the unheated community pool is too cold for winter swimming. |
-| **Skin Care** | Applied antifungal cream to upper thighs in the morning. |
-
----
+| **Community Care / Frankie** | Concern for recovery friend Frankie following another hospitalization. |
+| **Grief Support** | Offering condolences to a loved one over the loss of her brother. |
 
 ## 📻 Miscellaneous Media & References Encountered
 
 ### Film, Video & TV Shows
-- ***Colony*** *(Film)*: Reflected on its hive-mind zombie premise, feedback loops, and "Subject One" twist watched the previous night.
-- **YouTube Essays & Simulations**: *The Great Simplification* (Nate Hagens on the carbon pulse); a T-Rex tiny-arms paleontology video; a 5,000-year four-ideology island simulation (Capitalism, Monarchy, Anarchy, Communism); a Fall of Rome to Hundred Years' War history video; Anthropic CEO *60 Minutes* interview; Medicare for All / AOC healthcare commentary; and stand-up comedy bits (Ross, In-N-Out, Trader Joe's, Spirit Airlines, Hermosa Beach).
-- **Streaming & Sci-Fi Previews**: Mentioned *IO* (Netflix) and Apple TV+ series *Savant* (Jessica Chastain), *Tehran*, *Silo*, and *For All Mankind*.
-- **Sports Broadcast**: Golden State Warriors vs. Memphis Grizzlies NBA game (Steph Curry's 1,083rd game, Draymond Green, and Memphis rookie Cedric Coward's 40+ point game).
+- **NBA Basketball: Golden State Warriors** (Evening TV broadcast; Draymond Green, Steph Curry).
+- **California Weather Watch (Michael Snyder)** (Dec 14 infrared satellite update).
+- **History Documentaries**: 1242 Mongol withdrawal (Ögedei Khan) & Dark Ages / Charlemagne / 1095 Clermont (YouTube).
+- **Apple TV Reference**: Mentioned *Pluribus*.
 
 ### Music & Audio
-- *Dalai Lama — The Four Noble Truths* (Appendix: "Compassion: The Basis for Human Happiness")
-- *Ajahn Pasanno — Booklet on Ajahn Chah's Teachings on Nature*
-- *Living Sober* (AA recovery handbook) and *Todd Perlmutter's book* (referenced during Peet's Coffee reading).
+- *No dedicated music albums or podcasts logged.*
 
-### News & Current Events *(Explicitly Referenced in Andy's Speech)*
-- **Global Politics & G20**: Discussed a broadcast segment on Trump hosting the G20 summit in Florida, a $920M Vietnam Trump Tower deal, and Putin's virtual appearance while Zelensky was excluded.
-- **CBP Officer Road-Rage Shooting**: Noted with Andrea that the off-duty Border Patrol officer's name (Christopher Michael Wu) had been released.
-- **US Healthcare Reform**: Discussed public option vs. Medicare for All, insurance denials, and physician reimbursement concerns with Andrea.
+### News & Current Events
+- *No separate news headlines discussed beyond weather watch.*
 
 *Report automatically generated on 2026-12-15 03:32:36*

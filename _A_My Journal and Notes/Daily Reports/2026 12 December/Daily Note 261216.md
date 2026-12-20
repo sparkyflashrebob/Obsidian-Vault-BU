@@ -1,8 +1,10 @@
 ---
 tags:
 - acorn-projects
+- airbnb
 - airbnb-planning
 - ajahn-abhinando
+- allowing-vs-forcing
 - amy-goodman
 - andrea-axtell
 - andy-mcguire
@@ -15,38 +17,57 @@ tags:
 - blood-pressure-monitoring
 - bob
 - brandin-podziemski
+- carrying-the-ball
 - childhood-conditioning
+- community-catch-up
 - conditioning
+- corte-madera
 - corte-madera-community-center
+- corte-madera-creek
 - daily-notes
 - daily-operations
 - democracy-now
 - dharma-talk-report
 - diana
+- dream-recall
+- dual-budget
+- dual-budget-finances
 - east-oakland
 - emergency-preparedness
 - encrypted-storage
 - financial
+- flood-thresholds
 - flood-watch
+- flood-watchdog
 - gemma-4
 - glp-1-navigation
+- gold-standard-talk-report
+- google-maps-timeline
 - idappaccayata
 - immigration-witness-training
+- insight-timer
 - insight-timer-meditation
 - joshua-tree
 - juan-gonzalez
+- kaiser
 - kaiser-healthcare
 - kaiser-navigation
 - karma
 - kash-patel
 - kindness-dharma-talk
+- kindness-report
 - krisp-daily-summary
 - larkspur
+- lockwood-elementary
 - logging
+- meditation-check-in
 - meditation-posture
+- memoir-chapter-1
 - memoir-chapter-1-drafting
 - memoir-chapter-one
 - memoir-writing
+- morning-briefing
+- ndaa-corca-ice-expansion
 - oakland-history
 - obsidian
 - ollama
@@ -57,6 +78,7 @@ tags:
 - privacy
 - richmond
 - richmond-california
+- richmond-history
 - robert-harris
 - sam
 - sen-dick-durbin
@@ -67,16 +89,21 @@ tags:
 - stephen-curry
 - steve-kerr
 - tai-chi
+- tai-chi-class
+- tai-chi-classmates
 - tai-chi-practice
 - tai-chi-wellness
 - tide-monitoring
 - timeline-infrastructure
+- timeline-mapping
 - timeline-mileage
 - tracy
 - two-person-diarization
 - underworld-awakening
 - vestibular-training
 - voice-journaling
+- warriors-pacers
+- warriors-vs-pacers
 - west-oakland
 - whisperx
 - will-minchum
@@ -111,27 +138,28 @@ tags:
 ---
 
 ## 📌 Executive & Core Topics Overview
+
 ### Core Topics
-- **Tai Chi & Balance Practice**: Attended afternoon Tai Chi class at Corte Madera Community Center, focusing on seated/standing warm-ups, "Carrying the Ball," "Wild Goose Spreads Its Wings," and a structured single-leg balance and toe/heel-strengthening routine.
-- **Memoir Chapter 1 Drafting & Childhood Conditioning**: Dictated extensive autobiographical material for Chapter 1 (*Chapter_01_Draft*), exploring conditioning and karma as survival strategies alongside vivid memories from Richmond (302 South 9th St., Nystrom & Coronado Elementary) and Oakland (Lockwood Elementary, Havenscourt Junior High, Acorn Projects, West Oakland).
-- **Local AI Workflow Optimization (Open WebUI & Ollama)**: Configured three specialized Open WebUI models (*Living Mindfully*, *Transcript Cleaner*, *Obsidian Tagger Daily Formatter*), refined slash prompts, updated Faster Whisper references to WhisperX, and produced a Gold Standard Dharma Talk report on Ajahn Abhinando's *Kindness* (2010).
-- **Financial, Privacy & Timeline Infrastructure**: Organized encrypted personal documents on Drive P, structured dual-accounting budget rules (separating Andy's SSI/Kaiser/Fidelity accounts from Andrea's checking and household contributions), and mapped 30+ Marin, Point Reyes, Mendocino, and San Francisco locations for `timeline_mileage_integrator.py`.
-- **Joshua Tree / Yucca Valley Trip Planning**: Evaluated multiple Airbnb properties with Andrea for the February 18–22 trip (near the Institute of Mentalphysics) and confirmed a 2.5-acre Yucca Valley home with a hot tub and stargazing.
+- **Morning Briefing, Dream Recall & Meditation Check-In**: Received the morning briefing (Corte Madera Creek 4.7' peak tide, PG&E due date, $3,027.00 Social Security deposit), recorded morning dream recall, and checked in during Insight Timer meditation on neck/leg tension and "allowing vs. forcing."
+- **Memoir Chapter 1 & Oakland/Richmond Childhood History**: Dictated foundational Chapter 1 prose on conditioning and karma alongside detailed childhood memories from Lockwood Elementary, West Oakland, the Acorn Projects, and Richmond (302 South 9th St., Barrett Ave.).
+- **Tai Chi Class & Community Catch-Up**: Attended Tai Chi at Corte Madera Community Center (balance, toe/heel strengthening, "Carrying the Ball") and caught up with classmates on Kaiser GLP-1/blood pressure hurdles, Marin traffic/evacuation, and Andrea's immigration witness training.
+- **Yucca Valley / Joshua Tree Airbnb Confirmation**: Reviewed winter travel logistics with Andrea, passed on an overpriced $1,700 listing, and celebrated booking a 2.5-acre Yucca Valley home with a hot tub.
+- **Open WebUI / Ollama Workflows & Ajahn Abhinando's *Kindness* Report**: Built three Open WebUI models to offload tasks from Hydrogen, updated documentation from Faster Whisper to WhisperX, and upgraded Ajahn Abhinando's *Kindness* report to Gold Standard.
+- **Flood Thresholds, Dual-Budget Finances & Timeline Mapping**: Updated flood watchdog berm thresholds, clarified dual-budget rules with Andrea (separate checking accounts and Kaiser medical payments), and mapped 30+ Bay Area/coastal locations for Google Maps Timeline integration.
 
 ### Entities & Terms
-- **People**: Andy McGuire, Andrea Axtell, Diana (sister), Shelly (sister), Robert Harris, Sam, Tracy & Bob, Ajahn Abhinando, Will Minchum, Stephen Curry, Steve Kerr, Brandin Podziemski, Amy Goodman, Juan Gonzalez, Kash Patel, Sen. Dick Durbin
-- **Places**: Corte Madera Community Center, Larkspur, Richmond (302 South 9th St., Barrett Ave.), East Oakland (Lockwood Elementary, Brookfield Village, Havenscourt Junior High), West Oakland, Acorn Projects, Yucca Valley, Joshua Tree, Point Arena (Tripswood Cottage), Antioch
-- **Practices & Concepts**: Tai Chi, Balance & Vestibular Training, Insight Timer Meditation, Conditioning & Karma, Two-Person Diarization, WhisperX, Open WebUI, Ollama, Gemma 4, Gold Standard Dharma Talk Report, Kaiser Blood Pressure Monitoring, GLP-1 Navigation
+- **People**: Andy McGuire, Andrea Axtell, Ajahn Abhinando, Tai Chi classmates
+- **Places**: Corte Madera Creek, Corte Madera Community Center, Lockwood Elementary, West Oakland, Acorn Projects, Richmond (302 South 9th St., Barrett Ave.), Yucca Valley, Joshua Tree
+- **Tools & Media**: Insight Timer, Open WebUI, Ollama, WhisperX, Google Maps Timeline, *Democracy Now!*, *Underworld: Awakening*, Warriors vs. Pacers
+- **Concepts & Terms**: Conditioning, karma, allowing vs. forcing, "Carrying the Ball" (Tai Chi), dual-budget finances, NDAA/CORCA ICE expansion, Gold Standard talk report
 
 ### Key Actions
-- Confirmed Yucca Valley Airbnb reservation for February 18–22 with host Christina.
-- Updated `corte_madera_flood_watchdog` thresholds and moved personal financial records into encrypted Drive P storage.
-- Added 30+ proximity locations and Google Maps Timeline instructions for daily mileage integration.
-- Drafted and expanded Chapter 1 of Andy's memoir (*Chapter_01_Draft*) with Richmond and Oakland childhood history.
-- Created three custom Open WebUI / Ollama models and upgraded Ajahn Abhinando's *Kindness* Dharma talk report to Gold Standard with WhisperX/YAML frontmatter.
+- Document vital financial/account access instructions for Andrea as an end-of-life preparedness task.
+- Track dual-budget accounting accurately (distinguishing Andrea's checking purchases from Andy's Kaiser medical payments).
+- Prepare for the booked 2.5-acre Yucca Valley / Joshua Tree winter trip.
 
 ### Keywords
-tai chi, balance training, memoir chapter one, childhood conditioning, oakland history, richmond california, open webui, ollama, whisperx, ajahn abhinando, kindness dharma talk, yucca valley, joshua tree, airbnb planning, kaiser healthcare, blood pressure monitoring, personal finance, timeline mileage, voice journaling, speaker diarization, underworld awakening, democracy now
+memoir-chapter-1, oakland-history, richmond-history, tai-chi, corte-madera, yucca-valley, joshua-tree, airbnb, flood-watchdog, dual-budget, kaiser, open-webui, ollama, whisperx, ajahn-abhinando, kindness-report, allowing-vs-forcing, democracy-now, warriors-pacers, timeline-mapping
 
 ---
 
@@ -402,103 +430,84 @@ tai chi, balance training, memoir chapter one, childhood conditioning, oakland h
 ---
 
 ## 💡 Key Points, Subjects and Themes
+
 ### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **07:00 AM - 08:30 AM | Morning Briefing & MMTCP**: Scheduled MMTCP BAM Group Meeting (7:00 AM) and received daily morning briefing covering Corte Madera Creek tides (4.7' peak), PG&E due date, and Social Security deposit ($3,027.00).
-- **09:09 AM - 10:25 AM | Dream Recall, Meditation & Voice Journal Feedback**: Recorded morning dream recall, Insight Timer meditation check-in on neck/leg tension and "allowing vs. forcing," and detailed feedback on single-speaker paragraph grouping and Andy/Andrea diarization.
-- **10:30 AM - 12:00 PM | Flood Thresholds, Encrypted Finances & Timeline Mapping**: Updated flood watchdog berm thresholds, organized encrypted Drive P financial reports and dual-budget rules with Andrea, and mapped 30+ Bay Area and coastal locations for Google Maps Timeline integration.
+- **07:00 AM - 08:30 AM | Morning Briefing & MMTCP**: Scheduled MMTCP BAM Group Meeting (7:00 AM) and reviewed Corte Madera Creek tides (4.7' peak), PG&E due date, and Social Security deposit ($3,027.00).
+- **09:09 AM - 10:25 AM | Dream Recall, Meditation & Voice Journal Feedback**: Recorded dream recall, Insight Timer meditation on neck/leg tension and "allowing vs. forcing," and feedback on single-speaker paragraph grouping and Andy/Andrea diarization.
+- **10:30 AM - 12:00 PM | Flood Thresholds, Finances & Timeline Mapping**: Updated flood watchdog berm thresholds, clarified dual-budget accounting with Andrea, and mapped 30+ Bay Area/coastal locations for Google Maps Timeline.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **12:53 PM - 02:04 PM | Memoir Chapter 1 & Richmond/Oakland History**: Dictated foundational Chapter 1 prose on conditioning and karma alongside detailed childhood memories from Lockwood Elementary, West Oakland, Acorn Projects, and Richmond (302 South 9th St., Barrett Ave.).
-- **02:10 PM - 03:45 PM | Tai Chi Class & Post-Class Community Catch-Up**: Attended Tai Chi at Corte Madera Community Center (balance, toe/heel strengthening, "Carrying the Ball") and caught up afterward with classmates on Kaiser GLP-1/blood pressure hurdles, Marin traffic/evacuation, and Andrea's immigration witness training.
-- **04:00 PM - 05:00 PM | Joshua Tree / Yucca Valley Airbnb Search**: Reviewed winter travel logistics and Airbnb options with Andrea, passing on an overpriced listing ($1,700) and requesting a 2.5-acre Yucca Valley home with a hot tub.
+- **12:53 PM - 02:04 PM | Memoir Chapter 1 & Oakland/Richmond History**: Dictated foundational Chapter 1 prose on conditioning and karma plus childhood memories from Lockwood Elementary, West Oakland, Acorn Projects, and Richmond (302 South 9th St., Barrett Ave.).
+- **02:10 PM - 03:45 PM | Tai Chi Class & Community Catch-Up**: Attended Tai Chi at Corte Madera Community Center ("Carrying the Ball", balance) and chatted afterward about Kaiser GLP-1/blood pressure hurdles, Marin evacuation, and Andrea's immigration witness training.
+- **04:00 PM - 05:00 PM | Joshua Tree / Yucca Valley Airbnb Search**: Passed on a $1,700 listing with Andrea and requested a 2.5-acre Yucca Valley home with a hot tub.
+
+### 🌙 Evening Session (5:01 PM - 11:00 PM)
+- **05:05 PM - 07:08 PM | News, *Underworld: Awakening*, Warriors & Bedtime Prep**: Watched *Democracy Now!* (NDAA/CORCA ICE expansion), House hearing clips, *Underworld: Awakening*, and Warriors vs. Pacers recaps, then added extra blankets.
+- **07:30 PM - 10:15 PM | Open WebUI / Ollama & *Kindness* Dharma Report**: Built three Open WebUI models, updated Faster Whisper docs to WhisperX, upgraded Ajahn Abhinando's *Kindness* report to Gold Standard, and celebrated Yucca Valley Airbnb confirmation with Andrea.
+- **10:15 PM - 11:59 PM | Quiet Evening Hours**: Concluded late-evening AI documentation work and settled into rest.
+
+## 👥 Group Gatherings & Multi-Participant Key Points
+
+### 1. Tai Chi Class & Post-Class Catch-Up (2:10 PM - 3:45 PM)
+- **Participants**: Andy McGuire, Tai Chi instructor and classmates at Corte Madera Community Center.
+- **Synopsis**: Practiced balance, toe/heel strengthening, and "Carrying the Ball," then stayed afterward for warm community conversation.
+- **Key Points**:
+  - Classmates shared frustrations with Kaiser GLP-1 and blood-pressure medication hurdles.
+  - Discussed Marin County traffic/evacuation realities and Andrea's immigration witness training.
+
+### 2. Yucca Valley Trip Planning with Andrea (4:00 PM - 10:00 PM)
+- **Participants**: Andy McGuire, Andrea Axtell.
+- **Synopsis**: Reviewed Airbnb options together, clarified household budget boundaries, and celebrated booking a 2.5-acre Yucca Valley desert retreat with a hot tub.
+
+## 📋 Detailed Subject Matter
+
+### 🌅 Morning Session (7:00 AM - 12:00 PM)
+- **07:00 AM - 08:30 AM | Morning Briefing & MMTCP**: Scheduled MMTCP BAM Group Meeting (7:00 AM) and reviewed Corte Madera Creek tide levels (4.7' peak), PG&E due date, and Social Security deposit ($3,027.00).
+- **09:09 AM - 10:25 AM | Dream Recall, Meditation & Voice Journal Feedback**: Recorded morning dream recall, checked in during Insight Timer meditation on neck/leg tension and "allowing vs. forcing," noted how monastics settle quietly in the room before chanting or speaking, and gave feedback on mixed Andy/Andrea diarization.
+- **10:30 AM - 12:00 PM | Flood Thresholds, Dual-Budget Finances & Timeline Mapping**: Updated flood watchdog berm thresholds, added a Google task to document vital financial/account access for Andrea, clarified that Andrea pays many home-cooking and personal items from her own checking while Andy's medical expenses show as Kaiser payments, and mapped 30+ Bay Area/coastal locations for Google Maps Timeline.
+
+### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
+- **12:53 PM - 02:04 PM | Memoir Chapter 1 & Oakland/Richmond History**: Dictated Chapter 1 prose on conditioning and karma alongside vivid childhood geography—Lockwood Elementary, West Oakland, the Acorn Projects, and Richmond (302 South 9th St., Barrett Ave.).
+- **02:10 PM - 03:45 PM | Tai Chi Class & Post-Class Community Catch-Up**: Attended Tai Chi at Corte Madera Community Center focusing on balance, toe/heel strength, and "Carrying the Ball," then caught up with classmates on Kaiser GLP-1/blood pressure hurdles, Marin traffic/evacuation, and Andrea's immigration witness training.
+- **04:00 PM - 05:00 PM | Joshua Tree / Yucca Valley Airbnb Search**: Reviewed winter desert lodging with Andrea, passing on a $1,700 listing and requesting a 2.5-acre Yucca Valley home with a hot tub.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
 - **05:05 PM - 07:08 PM | News, *Underworld: Awakening*, Warriors & Bedtime Prep**: Watched *Democracy Now!* (NDAA/CORCA ICE expansion), House hearing clips, *Underworld: Awakening*, and Warriors vs. Pacers box score recaps, then added extra blankets for cold feet.
-- **07:30 PM - 10:15 PM | Open WebUI / Ollama Workflows & *Kindness* Dharma Report**: Built three Open WebUI models to offload tasks from Hydrogen, replaced Faster Whisper docs with WhisperX, upgraded Ajahn Abhinando's *Kindness* report to Gold Standard, and celebrated Yucca Valley Airbnb confirmation with Andrea.
-- **10:15 PM - 11:59 PM | Quiet Evening Hours**: Concluded late-evening AI documentation work and settled into rest for the night.
-
-## 👥 Group Gatherings & Multi-Participant Key Points
-- **Tai Chi Class & Post-Class Conversation (Corte Madera Community Center, ~2:30 PM – 3:45 PM)**:
-  - **Participants**: Andy, Tai Chi instructor, and regular classmates.
-  - **Key Points**: Practiced slow weight-shifting, knee isolation, "Carrying the Ball," "Wild Goose Spreads Its Wings," and a comprehensive single-leg balance/toe-heel strengthening sequence. Afterward, Andy shared updates on his memoir writing, Kaiser's denial of GLP-1 medication and twice-daily AMA-certified blood pressure cuff requirements, his plan to join the YMCA in January for strength training, Marin evacuation bottlenecks on Sir Francis Drake Blvd., and Andrea's 3-hour immigration witness training.
-- **Joshua Tree Trip Planning & Household Conversations with Andrea (~4:00 PM – 5:00 PM & ~8:45 PM)**:
-  - **Participants**: Andy and Andrea.
-  - **Key Points**: Compared vehicle gas mileage for the February 18–22 trip, ruled out Yosemite due to winter snow, passed on Lawrence's overpriced listing, and booked a renovated 2-bedroom Yucca Valley home on 2.5 acres with a hot tub (confirmed later that evening by host Christina). Reminisced about their coastal stay at Tripswood Cottage in Point Arena, discussed cold feet and hip discomfort from side-sleeping, and traded notes on the Warriors game and family memories.
-
-## 📋 Detailed Subject Matter
-### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **07:00 AM - 08:30 AM | Morning Briefing, Calendar & Financial Alerts**: Calendar included the *MMTCP BAM Group Meeting* (7:00 AM – 8:00 AM), *Regular SSI Payment* ($3,027.00 deposit noted via Quicken Simplifi), and a PG&E bill verification reminder. Bank of America totaled $9,857.77 (+$2,736.44), Fidelity totaled $249,042.56, and the NYL Fixed Annuity stood at $102,928.85 (combined portfolio $361,829.18).
-- **09:09 AM - 10:15 AM | Dream Recall, Meditation Check-In & Somatic Awareness**: Recorded a dream involving multifaceted company reports and a car repeatedly stolen at an outdoor-parking restaurant, plus an Apollo 440 earworm. During Insight Timer meditation, noticed right knee discomfort and muscular tension above the shoulders; practiced returning gently to a comfortable anchor in the breath and body ("allowing" rather than "forcing") and supporting the neck with a firm, relaxed core.
-- **10:15 AM - 10:45 AM | Voice Journal & Diarization Refinements**: Provided detailed Wispr/spoken feedback on separating Andy and Andrea's dialogue (e.g., Spirit Rock retreat title *Opening to Insight and Love*, Mexico's president quote), grouping single-speaker reflections into full contextual paragraphs rather than mid-sentence timestamp splits, and filtering AI system instructions out of Personal Voice Journals.
-- **10:45 AM - 11:30 AM | Flood Watchdog, Encrypted Drive P & Dual-Budget Rules**: Verified Docker containers and updated `corte_madera_flood_watchdog` berm-protected thresholds. Moved personal financial documents to encrypted Drive P storage and defined clear budget rules: track Andy's Social Security, Kaiser medical payments, and Fidelity/Bank of America accounts separately, with an addendum for Andrea's independent checking purchases (such as Lundy's home cooking) and ~$150/month car insurance contribution. Set a Google Task to document vital account access for Andrea.
-- **11:30 AM - 12:00 PM | Google Maps Timeline & Known Places Mapping**: Exported `Timeline.json` from the Samsung Galaxy S24 and dictated 30+ proximity place definitions for `timeline_mileage_integrator.py`, including Tracy & Bob's house (2401 Pearlite Way, Antioch), Marin trailheads (Cataract, Bon Tempe, Lagunitas, Deer Park/Yolanda, Phoenix Lake, Crown Rd, Dawn Falls), local restaurants (DJ's, Farmhouse, Lundy's), Point Reyes/Bodega Bay beaches (Bear Valley, Lighthouse, North/South Beach, Abbotts Lagoon, Kehoe, McClures, Spud Point), Sonoma/Mendocino spots (Timber Cove, Anchor Bay, Point Arena, Fort Bragg, Abhayagiri, Chinmaya Mission West, Rockefeller Forest), and San Francisco family spots (Kiera's Ocean Ave., Hayk & Kiera's, Ocean Beach).
-
-### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **12:53 PM - 02:04 PM | Memoir Chapter 1 Drafting & Childhood History**: Initiated *Chapter_01_Draft*, opening with how the patterns we spend years unconditioning in sobriety are survival strategies shaped by conditioning and karma. Detailed elementary and junior high life in East Oakland (Lockwood Elementary, skipping 4th grade into a gifted 5th/6th-grade cohort, Havenscourt Junior High, playing kickball and football before Prop 13 closed school rec centers, watching *The Color Purple* at the Cine Dome, Moss Landing beach trip, clarinet in band) as well as early childhood in Richmond (302 South 9th St., Nystrom & Coronado Elementary, Shelly's pajama burn accident, merry-go-round nose/chin scar, witnessing a shooting near Barrett Ave., and being sent home early when Martin Luther King Jr. was assassinated). Also recounted childhood fights (Acorn Projects, West Oakland bike theft ambush, sister Diana's protective reputation on the Oakland bus).
-- **02:10 PM - 03:45 PM | Tai Chi Class & Post-Class Conversation**: Attended Tai Chi at Corte Madera Community Center. Practiced seated/standing warm-ups, knee-friendly stance adjustments, "Carrying the Ball," "Wild Goose Spreads Its Wings," and a balance routine (single-leg holds, toe-heel weight shifts, Achilles strengthening, and chin-up vestibular posture). Afterward, discussed Kaiser's GLP-1 denial and blood pressure cuff bureaucracy, planned YMCA strength training in January, discussed Marin emergency evacuation bottlenecks, and noted Andrea's recent 3-hour immigration witness training.
-- **04:00 PM - 05:00 PM | Joshua Tree / Yucca Valley Airbnb Selection**: Reviewed February 18–22 lodging options with Andrea for her class near the Institute of Mentalphysics. Declined Lawrence's listing ($1,700) as overpriced and sent a booking request to Christina for a 2.5-acre Yucca Valley home with a hot tub and stargazing.
-
-### 🌙 Evening Session (5:01 PM - 11:00 PM)
-- **05:05 PM - 07:08 PM | News, *Underworld: Awakening*, Warriors & Bedtime Prep**: Watched *Democracy Now!* coverage of the CORCA provision in the $1.15T NDAA expanding ICE surveillance and Sen. Dick Durbin's sponsorship, plus House hearing clips with FBI Director Kash Patel on Epstein FD-302 files and an MS NOW segment on an Air Force conscientious objector. Watched *Underworld: Awakening* (movie dialogue segregated in Media section), reviewed Warriors vs. Pacers box score details (Curry out with right elbow inflammation, Podziemski 26 pts, Oubre 33 pts), and added extra blankets to the bed to keep feet warm ahead of 34°F–36°F overnight lows.
-- **07:30 PM - 10:15 PM | Open WebUI / Ollama Setup & *Kindness* Gold Standard Report**: Worked extensively to offload routine summarization and tagging from Hydrogen to local Ollama/Open WebUI models (*Living Mindfully*, *Transcript Cleaner*, *Obsidian Tagger Daily Formatter*). Audited and updated Antigravity workspace documentation to replace legacy Faster Whisper references with WhisperX (`whisperx-env`), learned `num_ctx` and slash-command workflows, and upgraded Ajahn Abhinando's 2010 *Kindness* PDF/transcript into a Gold Standard Dharma Talk Report. Celebrated Christina's confirmation of the Yucca Valley Airbnb with Andrea (~8:48 PM) and shared laughs over cold feet, hip pain, and back-sleeping meditation habits.
-- **10:15 PM - 11:59 PM | Quiet Evening Hours**: Wrapped up final Open WebUI template questions (~9:53 PM) and observed quiet evening rest.
+- **07:30 PM - 10:15 PM | Open WebUI / Ollama Workflows & *Kindness* Dharma Report**: Built three Open WebUI models to offload tasks from Hydrogen, replaced Faster Whisper docs with WhisperX, upgraded Ajahn Abhinando's *Kindness* report to Gold Standard, and celebrated the Yucca Valley Airbnb confirmation with Andrea.
+- **10:15 PM - 11:59 PM | Quiet Evening Hours**: Wrapped up evening AI documentation and rested.
 
 ## 🗣️ Personal Monologues & Direct Thoughts
-- **Allowing vs. Forcing in Somatic Meditation**: Reflected after Insight Timer meditation on noticing tension slightly above the shoulders and right knee discomfort. Observed the difference between forcing the body into posture versus gently returning to a comfortable anchor in the breath and supporting the neck with a "firm, not stressed" core.
-- **Monastic Stillness Before Speaking**: Noted a recurring observation about forest monastics: before beginning a Dharma talk or pūjā chanting, they sit quietly and meditatively until the entire room settles before proceeding.
-- **How Memory Evolves Through Recall**: While preparing for Tai Chi after dictating childhood trauma memories, reflected that every time we recall a memory, we subtly reshape it by adding where we are in our lives today—seeking external verification (maps, old school names) to ground the narrative.
-- **Conditioning, Karma & Survival Strategies**: Articulated the core thesis for Chapter 1 of his memoir: the patterns we spend years unconditioning in recovery and practice are rarely moral failings—they are early survival strategies forged by family, neighborhood, race, class, and social expectations.
-- **Voice Journaling & AI Workflow Clarity**: Reflected on the boundary between genuine contemplative monologues and technical AI instructions, emphasizing the need for natural paragraph grouping in single-speaker transcripts rather than fragmented mid-thought timestamps.
+- **Monastic Stillness Before Speaking**: Observed that monastics always wait quietly and meditatively until everything in the room settles before beginning a Dharma talk or *pūjā* chanting.
+- **Allowing vs. Forcing**: Reflected during morning meditation on letting go of forcing around neck and leg tension.
 
 ## 🧘 Spiritual and Societal Insights
-- **Allowing vs. Forcing in Practice**:
-  - **Core Observation**: There is a palpable difference between forcing our body or mind into a rigid ideal of stillness and gently returning to a comfortable anchor in the breath and body.
-  - **Systemic / Psychological Context**: When we strain to hold up our posture or fight discomfort, we add muscular and mental tension (the Second Arrow) onto natural physical conditionality (*Idappaccayatā*).
-  - **Practical Application**: We can cultivate a "firm but relaxed" core that supports the neck and spine without bracing, letting attention rest in ease rather than struggle.
-- **Conditioning as Early Survival Strategy**:
-  - **Core Observation**: The habits and reactive patterns we spend decades untangling in sobriety and Dharma practice originally arose as survival strategies in childhood environments we could not control.
-  - **Systemic / Psychological Context**: Family instability, neighborhood conflict, and cultural conditioning shape our early nervous system responses long before we have the agency to make wise choices.
-  - **Practical Application**: Viewing our past through the lens of conditionality (*Idappaccayatā*) allows us to examine difficult memories honestly without self-judgment, holding our younger selves with steadiness and care.
-- **Calm Steadiness vs. Panic in Community Safety**:
-  - **Core Observation**: In emergencies or traffic bottlenecks, collective panic often creates more chaos than the underlying event itself.
-  - **Systemic / Psychological Context**: Reacting from fear narrows perception and escalates risk, whereas calm, pre-planned awareness (knowing safe routes and hills ahead of time) keeps the nervous system grounded.
-  - **Practical Application**: We can prepare practically—whether for tides, evacuations, or medical hurdles—while meeting each moment calmly without overreacting.
+- **Core Observation**: Just as monastics let the room settle before a single word is chanted, returning to our roots—whether in Oakland/Richmond memoir writing or on the Tai Chi floor—works best when we allow rather than force.
+- **Systemic / Psychological Context**: From Marin County evacuation bottlenecks to Kaiser healthcare hurdles and NDAA/ICE expansion on *Democracy Now!*, daily life sits at the intersection of personal resilience and civic awareness.
+- **Practical Application**: Clarifying dual-budget finances and preparing clear legacy documentation for Andrea removes hidden friction and supports mutual trust.
 
 ## 💬 Quoted Expressions & Catchy Phrases
-- **Andy on Monastic Presence Before Teaching** *(Morning reflection)*: *"One thing I noticed that the monks always do is, before they start a session, where they're going to speak, is that they are quiet, meditative, and when everything settles down in their room, then they will proceed, whether it's the Dharma talk or the puja chanting or what."*
-- **Andy on Somatic Posture & Intention** *(Morning Insight Timer report)*: *"I started out with going to a comfortable place in the breath and body, and not forcing it there, but allowing it to be there... talking about a firm core, not a stressed core, a firm but relaxed to support the neck."*
-- **Andy on Memoir & Conditioning** *(Afternoon Chapter 1 dictation)*: *"The patterns we spend years unconditioning ourselves from are usually survival strategies."*
-- **Andy on Memory & Present Perspective** *(Pre-Tai Chi reflection)*: *"Whenever you recall a memory, you actually change it—you add kind of where you're at with it now."*
-- **Andy on Calm Emergency Response** *(Post-Tai Chi conversation with classmates)*: *"You got to be careful because a lot of people panic and create more chaos with their panic than they do with the reality of it... you just have to be very calm about what you're doing and not overreact."*
+- **Andy McGuire (Morning Observation)**: *"One thing I noticed that the monks always do is, before they start a session where they're going to speak, is that they are quiet, meditative, and when everything settles down in their room, then they will proceed."* — Reflecting on monastic composure.
 
 ## 📚 Stories & Case Examples Shared
-- **Oakland School & Neighborhood Memories (Chapter 1)**: Recounted skipping 4th grade into a gifted 5th/6th-grade cohort at Lockwood Elementary; playing pre-Prop 13 before-school kickball and touch football; watching *The Color Purple* at the Cine Dome and visiting Moss Landing; stashing candy bought with food stamps in a bathroom ceiling tile; being sent home early when Martin Luther King Jr. was assassinated; and being protected on an Oakland bus in high school when kids realized he was Diana's brother.
-- **Richmond Early Childhood & Trauma Memories**: Shared memories of 302 South 9th Street and Nystrom/Coronado Elementary, including Shelly's pajama burn accident, spinning off a metal merry-go-round (leaving a permanent chin scar and sinus issues), and witnessing a shooting below his apartment near Barrett Avenue.
-- **West Oakland Bike Theft & Ambush**: Described tracking down his sister's stolen bike with his dad, fighting the rider, and being ambushed two weeks later in a vacant lot by 8–10 neighborhood kids with sticks and chains.
-- **Kaiser GLP-1 & Blood Pressure Bureaucracy**: Shared with Tai Chi classmates the frustrating back-and-forth with Kaiser pharmacists over GLP-1 denial, AMA-certified blood pressure cuff requirements, and twice-daily cold-weather readings.
-- **Point Arena Tripswood Cottage Reminiscence**: Reminisced with Andrea about their funky coastal cottage stay in Point Arena, laughing about the uneven beds, cozy sunroom, cute wall plaques, and hot tub.
+- **Oakland & Richmond Childhood Geography (12:53 PM)**: Traced early childhood memories across Lockwood Elementary, West Oakland, the Acorn Projects, and 302 South 9th St. / Barrett Ave. in Richmond for Chapter 1 of *The Mindful Householder*.
 
 ## 🧠 Physical & Mental Challenges
 | Category | Description |
 | :--- | :--- |
-| **Cold Feet & Hip Pain** | Experienced two consecutive nights of freezing feet (curling up to stay warm), causing bilateral hip pain that eased only by turning onto his back. |
-| **Neck, Shoulder & Knee Tension** | Noticed mild morning sore throat, low-grade headache, right knee pain before sitting, and muscular neck/shoulder tension during meditation. |
-| **Kaiser Healthcare Navigation** | Ongoing frustration with conflicting guidance between doctors and pharmacists regarding blood pressure readings and weight-management medication approval. |
-| **Eating & Movement Consistency** | Noted occasional evening bingeing awareness alongside a two-week streak of stability, and planned a January YMCA membership for strength training. |
+| **Neck & Leg Tension / Cold Feet** | Noticed neck and leg tension during morning meditation and added extra blankets for cold feet at night. |
+| **Healthcare / Kaiser** | Discussed Kaiser GLP-1 and blood-pressure hurdles with Tai Chi classmates. |
 
 ## 📻 Miscellaneous Media & References Encountered
+
 ### Film, Video & TV Shows
-- ***Underworld: Awakening* (2012)**: Watched in the evening (4th film in the Underworld series; Selene escaping cryo-containment at Antigen with hybrid daughter Subject Two, Lycan/Vampire coven conflict). All character/film dialogue strictly segregated here.
-- **Golden State Warriors vs. Indiana Pacers (NBA)**: Reviewed box score and injury updates (Stephen Curry day-to-day with right elbow inflammation per Steve Kerr; Brandin Podziemski 26 pts; Kelly Oubre 33 pts).
-- ***The Color Purple***: Referenced in memoir dictation as a childhood class field trip to the Cine Dome.
+- **Democracy Now!** (NDAA/CORCA ICE expansion) & **House Hearing Clips**.
+- **Underworld: Awakening** (Evening film).
+- **NBA Basketball: Warriors vs. Pacers** (Box score recaps).
 
 ### Music & Audio
-- **Apollo 440**: Mentioned a catchy Apollo 440 song stuck as a morning earworm.
+- *No dedicated music albums logged.*
 
 ### News & Current Events
-- ***Democracy Now!* (Amy Goodman & Juan Gonzalez)**: Discussed the CORCA (Combating Organized Retail Crimes Act) provision tucked into the $1.15T NDAA expanding ICE HSI surveillance powers and Sen. Dick Durbin's unexpected support.
-- **House Hearing / FBI Director Kash Patel**: Heard testimony questioning on Jeffrey Epstein FD-302 documents and uncharged third parties.
-- **MS NOW**: Noted report on a U.S. Air Force officer becoming the first known service member granted conscientious objector status over moral objections to the war in Iran.
-- **Sacramento / Northern California Weather**: Heard local forecast for dense morning fog (34°F) and upcoming Sunday–Monday rain/snow system.
+- **NDAA / CORCA ICE Expansion** and **Marin County traffic/evacuation** concerns.
 
 *Report automatically generated on 2026-12-17 03:33:32*

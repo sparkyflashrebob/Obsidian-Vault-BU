@@ -961,6 +961,21 @@ Tags: #appana #samadhi #jhana #concentration #pali-dictionary
 
 ## B
 
+### Bardo
+*(Tibetan: bar do — Tibetan Buddhism | Pāli Equivalent: Antarābhava [debated in Theravāda] / Moment-to-Moment Transition)*
+Tags: #bardo #tibetan-buddhism #pema-chodron #chogyam-trungpa #supplemental-teachings #pali-dictionary
+
+* **Primary Translation:** **In-Between State / Intermediate Gap (Between Death & Rebirth, or Moment to Moment)**
+* **Tradition / Language Origin:** **Tibetan (Tibetan Buddhism — Vajrayāna & *Lojong*)** — *Supplemental Teaching (distinct from core Theravāda Pāli Canon)*
+* **Pāli Equivalent:** *Antarābhava* ("intermediate existence" — affirmed by some early schools and discussed in *KV 8.2*, though orthodox Theravāda *Abhidhamma* teaches immediate rebirth-linking *paṭisandhi* without an intermediate state). Experientially, Pema Chödrön's "gap" parallels *anicca* (impermanence) and *bhava* transitions.
+* **Literal Root Meaning:** *Between (`bar`) + two (`do`); literally "island/gap between two states"*
+* **Category / Domain:** `Tibetan Buddhism Supplemental Teachings / Impermanence & Transition`
+* **Doctrinal Definition:** Traditionally the intermediate state after death and before rebirth; in Pema Chödrön's *When Things Fall Apart* and *The Wisdom of No Escape*, *bardo* also names any raw, groundless transition in daily life when old habits fall apart and new ones have not yet solidified.
+* **Vault Study Notes & Reports:** [[When Things Fall Apart - Pema Chödrön]] • [[The Wisdom of No Escape - Pema Chödrön]] • [[Training the Mind and Cultivating Loving-Kindness - Chögyam Trungpa]]
+* **Related Terms:** `Anicca`, `Bhava`, `Ālaya`, `Ye tang che`
+
+---
+
 ### Bhagavā
 *(Skt: Bhagavat)*
 Tags: #bhagava #buddha-epithets #itipiso #buddhanussati #pali-dictionary
@@ -1326,6 +1341,21 @@ Tags: #cittuppada #intention #resolution #sallekha-sutta #mn-8 #bodhicitta #pali
 ---
 
 ## D
+
+### Devaputra Māra
+*(Sanskrit — Mahāyāna / Four Māras Taxonomy [Tib: lha'i bu'i bdud] | Pāli Equivalent: Devaputta-māra [Commentarial Four Māras])*
+Tags: #devaputra-mara #mara #pema-chodron #supplemental-teachings #pali-dictionary
+
+* **Primary Translation:** **Māra of Pleasure-Seeking / Lure of Comfort & Spiritual Distraction**
+* **Tradition / Language Origin:** **Sanskrit (Mahāyāna / Tibetan Buddhism)** — *Supplemental Teaching (note: also appears in Pāli commentaries as `Devaputta-māra` alongside `Khandha-māra`, `Kilesa-māra`, and `Maccu-māra`)*
+* **Pāli Equivalent:** **Devaputta-māra** (the deity-son Māra / seduction of sensual and refined comfort; cf. *MN 26*, *SN 4*).
+* **Literal Root Meaning:** *Son of a god (`devaputra`) + Tempter/Death (`māra`)*
+* **Category / Domain:** `Four Māras / Working with Hindrances`
+* **Doctrinal Definition:** In Pema Chödrön's *When Things Fall Apart* and *Comfortable with Uncertainty*, *Devaputra Māra* is the subtle impulse to flee discomfort into cozy distraction, entertainment, or blissful spiritual bypassing instead of staying present with raw experience.
+* **Vault Study Notes & Reports:** [[When Things Fall Apart - Pema Chödrön]] • [[Comfortable with Uncertainty - Pema Chödrön]]
+* **Related Terms:** `Māra`, `Kilesa`, `Kāmacchanda`
+
+---
 
 ### Dharmapāla
 *(Sanskrit — Vajrayāna / Mahāyāna [Tib: chos skyong] | Pāli Equivalent: No direct equivalent; cf. Hiri-Ottappa & Sati)*
@@ -2415,6 +2445,21 @@ Tags: #luang-por #thai-monastic-title #pali-dictionary
 
 ## M
 
+### Mahāmudrā
+*(Sanskrit — Kagyü Tibetan Buddhism [Tib: phyag rgya chen po] | Pāli Equivalent: No direct equivalent; cf. Suññatā-vimokkha & Citta-vimutti)*
+Tags: #mahamudra #kagyu-lineage #tibetan-buddhism #pema-chodron #chogyam-trungpa #supplemental-teachings #pali-dictionary
+
+* **Primary Translation:** **The Great Seal / Inherent Clarity & Emptiness of Mind**
+* **Tradition / Language Origin:** **Sanskrit (Tibetan Kagyü Lineage — Vajrayāna / Mahāyāna)** — *Supplemental Teaching (distinct from core Theravāda Pāli Canon)*
+* **Pāli Equivalent:** *No direct canonical equivalent.* Nearest functional resonance is **Suññatā-vimokkha** (liberation through emptiness) and **Citta-vimutti** (mind's release from clinging), without Kagyü tantric *mahāmudrā* transmission.
+* **Literal Root Meaning:** *Great (`mahā`) + seal, gesture, symbol (`mudrā`)*
+* **Category / Domain:** `Tibetan Buddhism Supplemental Teachings / Kagyü Meditation`
+* **Doctrinal Definition:** The central meditative transmission of the Kagyü lineage (Tilopa → Naropa → Marpa → Milarepa → Gampopa), pointing to mind's natural unity of vivid clarity and openness (*śūnyatā*), free from fabrication.
+* **Vault Study Notes & Reports:** [[Training the Mind and Cultivating Loving-Kindness - Chögyam Trungpa]] • [[When Things Fall Apart - Pema Chödrön]] • [[The Wisdom of No Escape - Pema Chödrön]]
+* **Related Terms:** `Rigpa & Sem`, `Śūnyatā`, `Lojong`
+
+---
+
 ### Macchariya
 *(Skt: Mātsarya)*
 Tags: #macchariya #mental-defilements-kilesa---ethics #pali-dictionary
@@ -3368,6 +3413,36 @@ Tags: #puja #chanting #devotion #offering #pali-dictionary
 * **Related Pāli Terms:** `Añjali`, `Saddhā`, `Dāna`, `Paṭipatti`, `Tiratana`
 
 ## R
+
+### Re-dok
+*(Tibetan: re dogs [rewa + dokpa] — Tibetan Buddhism | Pāli Equivalent: Taṇhā & Paṭigha / Eight Worldly Dhammas)*
+Tags: #re-dok #hope-and-fear #tibetan-buddhism #pema-chodron #chogyam-trungpa #supplemental-teachings #pali-dictionary
+
+* **Primary Translation:** **Hope and Fear (The Dualistic Pendulum of Ego-Clinging)**
+* **Tradition / Language Origin:** **Tibetan (Tibetan Buddhism — *Lojong* & Kagyü)** — *Supplemental Teaching (distinct from core Theravāda Pāli Canon)*
+* **Pāli Equivalent:** **Lobha / Taṇhā** (craving/clinging to gain and pleasure) paired with **Dosa / Paṭigha** (aversion/fear of loss and pain), as analyzed in the Eight Worldly Conditions (*lokadhamma*, *AN 8.6*).
+* **Literal Root Meaning:** *Hope (`re ba`) + fear, apprehension (`dogs pa`)*
+* **Category / Domain:** `Tibetan Buddhism Supplemental Teachings / Psychology of Ego`
+* **Doctrinal Definition:** In Pema Chödrön's *When Things Fall Apart* and Chögyam Trungpa's *Training the Mind*, *re-dok* names the endless oscillation between hoping things will stay pleasant and fearing they will fall apart—fueling *saṃsāric* restlessness until we relax into groundlessness.
+* **Vault Study Notes & Reports:** [[When Things Fall Apart - Pema Chödrön]] • [[Training the Mind and Cultivating Loving-Kindness - Chögyam Trungpa]]
+* **Related Terms:** `Taṇhā`, `Dosa`, `Upekkhā`, `Bardo`
+
+---
+
+### Rigpa & Sem
+*(Tibetan: rig pa & sems — Dzogchen / Tibetan Buddhism | Pāli Equivalent: Vijjā / Pabhassara Citta vs. Sankhata Citta / Papañca)*
+Tags: #rigpa #sem #tibetan-buddhism #pema-chodron #supplemental-teachings #pali-dictionary
+
+* **Primary Translation:** **Unfabricated Intrinsic Awareness (*Rigpa*) vs. Discursive Small Mind (*Sem*)**
+* **Tradition / Language Origin:** **Tibetan (Dzogchen / Kagyü Tibetan Buddhism)** — *Supplemental Teaching (distinct from core Theravāda Pāli Canon)*
+* **Pāli Equivalent:** *Rigpa* (cognate with Sanskrit *vidyā* / Pāli *vijjā*, clear knowing) resonates with *vijjā* and *pabhassara citta* (*AN 1.49*), while *sem* parallels conditioned thought-proliferation (*vitakka* / *papañca*). Note that Theravāda does not posit *rigpa* as an unconditioned primordial ground in the Dzogchen sense.
+* **Literal Root Meaning:** *Awareness, knowledge (`rig pa`) vs. ordinary conceptual mind (`sems`)*
+* **Category / Domain:** `Tibetan Buddhism Supplemental Teachings / Nature of Mind`
+* **Doctrinal Definition:** In Pema Chödrön's *When Things Fall Apart*, *sem* is the busy, reactive, discursive mind that argues with reality, whereas *rigpa* (spelled *rikpa* in Shambhala texts) is bright, open, uncontrived awareness already present beneath thought.
+* **Vault Study Notes & Reports:** [[When Things Fall Apart - Pema Chödrön]]
+* **Related Terms:** `Mahāmudrā`, `Pabhassara Citta`, `Vijjā`, `Papañca`
+
+---
 
 ### Rāga
 *(Skt: Rāga)*
@@ -5150,6 +5225,21 @@ Tags: #vimamsa #investigation #iddhipada #wisdom #pali-dictionary
 * **Related Pāli Terms:** `Iddhipāda`, `Dhammavicaya`, `Paññā`, `Yoniso manasikāra`
 
 ## Y
+
+### Ye Tang Che
+*(Tibetan: yid thang chad — Tibetan Buddhism | Pāli Equivalent: Nibbidā)*
+Tags: #ye-tang-che #renunciation #nibbidā #tibetan-buddhism #pema-chodron #supplemental-teachings #pali-dictionary
+
+* **Primary Translation:** **Totally Fed Up / Complete Exhaustion with Saṃsāra (True Renunciation)**
+* **Tradition / Language Origin:** **Tibetan (Tibetan Buddhism — Kagyü / *Lojong*)** — *Supplemental Teaching (distinct from core Theravāda Pāli Canon)*
+* **Pāli Equivalent:** **Nibbidā** (disenchantment / sober turning away from conditioned *saṃsāra*, *SN 22.59*, *MN 13*), arising naturally from seeing impermanence and *dukkha* rather than grim self-denial.
+* **Literal Root Meaning:** *Mind (`yid`) + exhausted, weary (`thang chad`)*
+* **Category / Domain:** `Tibetan Buddhism Supplemental Teachings / Renunciation`
+* **Doctrinal Definition:** In Pema Chödrön's *When Things Fall Apart*, *ye tang che* is the honest moment we grow completely tired of our own repetitive strategies for comfort and control—marking the authentic doorway to renunciation (*nekkhamma*) and *bodhichitta*.
+* **Vault Study Notes & Reports:** [[When Things Fall Apart - Pema Chödrön]]
+* **Related Terms:** `Nibbidā`, `Nekkhamma`, `Re-dok`
+
+---
 
 ### Yathābhūta
 *(Skt: Yathābhūta)*

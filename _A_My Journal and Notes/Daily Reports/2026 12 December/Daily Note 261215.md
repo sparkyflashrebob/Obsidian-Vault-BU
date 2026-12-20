@@ -1,36 +1,70 @@
 ---
 tags:
 - 1password
+- 1password-legacy-planning
 - abhayagiri-chanting-book
 - aloneness-to-oneness
+- andrea-axtell
+- andy-mcguire
 - bee-nlm-report
 - bee-reports
+- bitlocker
+- blood-pressure-support
 - blood-pressure-tea
 - california-weather-watch
+- corsair-rm850x
+- cryptomator
+- cryptomator-1-19-7
 - cryptomator-encryption
+- current-events
 - daily-notes
 - daily-operations
 - davinci-resolve
 - dukkha
 - end-of-life-planning
+- erin-treat
+- family
 - flood-watch
+- google-drive
 - gpu-installation
 - great-simplification
 - ground-of-awareness
+- gwen
+- hazel
 - hugging-face
+- i-m-dead
+- ice-free-ordinance
+- insta360
+- jonathan-relucio
+- joshua-tree
 - joshua-tree-planning
+- kate-johnson
+- kiera
 - kiera-family-photos
 - krisp-daily-summary
+- legacy-planning
 - logging
+- marin-county
 - marin-ice-ordinance
 - morning-meditation
+- nate-hagens
+- neighborhood-walk
+- now-what
+- nvidia-rtx-3060-ti
+- nvidia-super-resolution
 - obsidian
+- pamela-weiss
 - rtx-3060-ti
 - sparky-dsm
+- spirit-rock
 - spirit-rock-teachers
 - tide-monitoring
+- todd-perlmutter
+- vmix
 - vmix-to-obs
+- whisperx
 - whisperx-diarization
+- whisperx-pipeline
 - workflow
 - workflow-logging
 ---
@@ -61,12 +95,31 @@ tags:
 ---
 
 ## 📌 Executive & Core Topics Overview
-- **Core Topics**: Morning contemplation (*Aloneness to Oneness*, ground of awareness, *dukkha* and conditioning, *The Great Simplification*), PC optimization and security (Cryptomator vault migration, 1Password, BitLocker, Sparky DSM), RTX 3060 Ti GPU installation and multi-monitor troubleshooting, WhisperX / Hugging Face / DaVinci Resolve pipeline setup, and domestic life with Andrea (neighborhood walk, end-of-life account access planning, Joshua Tree trip planning).
-- **Entities & Terms**: Andy McGuire, Andrea Axtell, Kiera, Ryan, Todd Perlmutter (*Aloneness to Oneness*), Joseph Goldstein, Nate Hagens (*The Great Simplification*), Spirit Rock Meditation Center, Kate Johnson, Pamela Weiss, Erin Treat, Jonathan Relucio, Abhayagiri Chanting Book, Cryptomator, 1Password, BitLocker, Sparky DSM, RTX 3060 Ti, Corsair RM850X, vMix, OBS Studio, DaVinci Resolve, WhisperX, Hugging Face, Toyota Connected Services, Michael Snyder (*California Weather Watch*), Claudia Sheinbaum, Elizabeth Warren.
-- **Key Actions**: Migrated personal sensitive files into an encrypted Cryptomator vault synced via Google Drive and verified Android mobile access; cleared old caches and deleted unencrypted personal folders; physically installed the NVIDIA RTX 3060 Ti GPU and Corsair 8-pin PCIe power cable; configured Hugging Face token and tested WhisperX transcription; ordered/followed up on Harting order #3278; discussed Joshua Tree winter trip logistics and blood pressure support tea with Andrea.
-- **Keywords**: morning-meditation, ground-of-awareness, aloneness-to-oneness, dukkha, the-great-simplification, cryptomator-encryption, 1password, rtx-3060-ti, gpu-installation, whisperx-diarization, hugging-face, davinci-resolve, vmix-to-obs, sparky-dsm, end-of-life-planning, spirit-rock-teachers, joshua-tree-planning, blood-pressure-tea, california-weather-watch, marin-ice-ordinance
+
+### Core Topics
+- **Morning Meditation, *Aloneness to Oneness* & "Ground of Awareness"**: Reflected on an Insight Timer quote about love and striving, sat with the mind as the ground of awareness while thoughts passed like leaves, and read Todd Perlmutter's *Aloneness to Oneness* alongside reflections on *dukkha*, retreating, and Nate Hagens's *The Great Simplification*.
+- **RTX 3060 Ti GPU Installation & WhisperX Pipeline**: Verified the 850W Corsair RM850X PSU and 8-pin PCIe cabling, installed the new NVIDIA RTX 3060 Ti, resolved a dark second Samsung monitor, configured a Hugging Face access token in 1Password, and tested GPU-accelerated WhisperX transcription for Dharma talks and diarized daily notes.
+- **Cryptomator Vault Encryption & 1Password Legacy Planning**: Verified BitLocker recovery keys in 1Password, installed Cryptomator 1.19.7 to encrypt the Personal folder onto drive `H:`, synced it to Google Drive and Android, deleted the unencrypted legacy folder, and discussed with Andrea creating an accessible end-of-life account guide in 1Password alongside her *I'm Dead, Now What?* workbook.
+- **Neighborhood Walk, Current Events & Family**: Walked the neighborhood with Andrea chatting with neighbors Gwen and Hazel, discussed Marin County's ICE-free ordinance and a road-rage case, admired Kiera's family retreat photos, and looked up Spirit Rock's *Opening to Insight and Love* teachers.
+- **Blood Pressure Support & Winter Joshua Tree Planning**: Received hibiscus/hawthorn/cinnamon blood-pressure support tea from Andrea and planned winter lodging in Joshua Tree.
+
+### Entities & Terms
+- **People**: Andy McGuire, Andrea Axtell, Todd Perlmutter, Nate Hagens, Kiera, Gwen, Hazel, Kate Johnson, Pamela Weiss, Erin Treat, Jonathan Relucio
+- **Tools & Hardware**: NVIDIA RTX 3060 Ti, Corsair RM850X (850W), Cryptomator 1.19.7, 1Password, BitLocker, WhisperX, Hugging Face, DaVinci Resolve, vMix, Insta360, Google Drive
+- **Places & Organizations**: Spirit Rock (*Opening to Insight and Love*), Marin County, Joshua Tree, Sparky DSM
+- **Concepts & Terms**: *Aloneness to Oneness*, *dukkha*, ground of awareness, *I'm Dead, Now What?*, *The Great Simplification*, NVIDIA Super Resolution
+
+### Key Actions
+- Maintain encrypted Personal vault in Cryptomator 1.19.7 synced to Google Drive and Android.
+- Create an accessible end-of-life financial/account instruction guide in 1Password with Andrea.
+- Continue testing GPU-accelerated WhisperX (with Hugging Face diarization token) on single-speaker Dharma talks and daily audio.
+- Finalize winter Joshua Tree lodging options.
+
+### Keywords
+rtx-3060-ti, whisperx, cryptomator, 1password, bitlocker, legacy-planning, spirit-rock, aloneness-to-oneness, ground-of-awareness, dukkha, nate-hagens, kiera, joshua-tree, blood-pressure-tea, davinci-resolve, marin-county, ice-free-ordinance, neighborhood-walk, sparky-dsm, hugging-face
 
 ---
+
 
 ## 🚗 Google Maps Timeline — Mileage & Locations
 > *Source: Android On-Device Timeline (`Timeline.json`)*
@@ -83,6 +136,7 @@ tags:
 | Arrival – Departure | Location | Type | Map |
 | :--- | :--- | :--- | :---: |
 | 4:18 PM – 12/16 02:12 PM | Home (Larkspur, CA) | Home | [Map](https://maps.google.com/?q=37.940771,-122.53477) |
+
 ---
 ## 📅 Google Calendar Events Today
 - **Benjamin died 2022** (1:00 PM)
@@ -328,65 +382,54 @@ tags:
 ---
 
 ## 💡 Key Points, Subjects and Themes
+
 ### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **08:10 AM - 09:45 AM | Morning Cushion Reflection, Meditation & Reading**: Reflected on an Insight Timer quote about love and striving, sat with the mind as the ground of awareness while thoughts passed like leaves, and read Todd Perlmutter's *Aloneness to Oneness* alongside reflections on *dukkha*, retreating, and Nate Hagens's *The Great Simplification*.
-- **10:05 AM - 11:30 AM | Sparky DSM, PC Cleanup & vMix/RTX 3060 Pre-Checks**: Troubleshot offline Sparky DSM network drives in Windows Explorer, cleared old caches and PowerToys/PortMaster leftovers, evaluated vMix crashes with the Insta360 camera, and verified the 850W PSU and 8-pin PCIe cable ahead of the RTX 3060 delivery.
-- **11:30 AM - 12:00 PM | BitLocker, 1Password & Cryptomator Vault Migration**: Verified BitLocker recovery keys in 1Password, staged sensitive documents (passport, driver's license, tax records), and installed Cryptomator 1.19.7 to encrypt the entire Personal folder onto drive H:.
+- **08:10 AM - 09:45 AM | Morning Cushion Reflection, Meditation & Reading**: Reflected on an Insight Timer quote about love and striving, rested in the mind as the ground of awareness, and read Todd Perlmutter's *Aloneness to Oneness* alongside *dukkha* and Nate Hagens's *The Great Simplification*.
+- **10:05 AM - 11:30 AM | Sparky DSM, PC Cleanup & RTX 3060 Pre-Checks**: Troubleshot offline Sparky DSM drives, cleared PowerToys/PortMaster leftovers, evaluated vMix/Insta360 crashes, and verified the 850W PSU and 8-pin PCIe cable ahead of the GPU delivery.
+- **11:30 AM - 12:00 PM | BitLocker, 1Password & Cryptomator Migration**: Verified BitLocker recovery keys in 1Password, staged sensitive documents, and installed Cryptomator 1.19.7 to encrypt the Personal folder onto drive `H:`.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **12:00 PM - 02:30 PM | Google Drive Sync, Android Cryptomator & WhisperX Comparison**: Configured Google Drive sync for the encrypted Cryptomator vault, unlocked it on Android, deleted the legacy unencrypted Personal folder, and discussed WhisperX vs. Wispr Flow / Canto 2 capabilities.
-- **02:30 PM - 03:35 PM | PC Power-Down Prep, Charger Search & Cleaning**: Checked multi-monitor connections before powering down the PC, searched for a missing battery charger while decluttering cables, and prepared for the GPU package arrival.
-- **03:35 PM - 04:25 PM | Andrea's Return, Neighborhood Walk & Current Events**: Greeted Andrea on her return home, chatted with neighbor Gwen and Hazel on a walk, discussed a road rage shooting case, Marin County's ICE-free ordinance, Toyota app mileage/Find My Car, and watched California weather forecasts.
-- **04:30 PM - 05:00 PM | News Commentary, Dinner & Legacy Planning**: Watched political and Senate Banking Committee clips with Andrea, shared laughs over dinner, and discussed creating an accessible end-of-life financial/account instruction guide in 1Password alongside Andrea's *I'm Dead, Now What?* workbook.
+- **12:00 PM - 02:30 PM | Google Drive Sync, Android Cryptomator & WhisperX**: Synced the Cryptomator vault via Google Drive, unlocked it on Android, deleted the legacy unencrypted Personal folder, and compared WhisperX vs. Wispr Flow.
+- **02:30 PM - 03:35 PM | PC Power-Down Prep, Charger Search & Decluttering**: Checked multi-monitor connections before powering down, hunted for a missing battery charger, and prepped the desk for GPU installation.
+- **03:35 PM - 04:25 PM | Andrea's Return, Neighborhood Walk & Current Events**: Greeted Andrea, walked and chatted with neighbors Gwen and Hazel, discussed a road-rage shooting case, Marin County's ICE-free ordinance, Toyota Find My Car, and California weather forecasts.
+- **04:30 PM - 05:00 PM | News Commentary, Dinner & Legacy Planning**: Watched Senate Banking Committee and political clips with Andrea, shared dinner laughs, and discussed building an end-of-life financial/account guide in 1Password alongside *I'm Dead, Now What?*.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
-- **05:00 PM - 06:30 PM | Kiera's Photos, Spirit Rock Teachers & RTX 3060 Ti Installation**: Admired Kiera's family retreat photos, looked up Spirit Rock's *Opening to Insight and Love* teachers (Kate Johnson, Pamela Weiss, Erin Treat, Jonathan Relucio), received the GPU package, and installed the RTX 3060 Ti with Corsair RM850X cabling.
-- **06:30 PM - 07:30 PM | Monitor Troubleshooting, Blood Pressure Tea & Joshua Tree Planning**: Troubleshot a dark second Samsung monitor after GPU installation, received hibiscus/hawthorn/cinnamon blood pressure support tea from Andrea, and discussed winter Joshua Tree lodging and flood-plain restaurants.
-- **07:30 PM - 09:01 PM | NVIDIA Super Resolution, DaVinci Resolve & WhisperX Pipeline**: Explored NVIDIA Super Resolution and DaVinci Resolve preferences, configured a Hugging Face access token in 1Password, and tested the new GPU-accelerated WhisperX transcription workflow for single-speaker Dharma talks and diarized daily notes.
-
----
+- **05:00 PM - 06:30 PM | Kiera's Photos, Spirit Rock Teachers & RTX 3060 Ti Install**: Admired Kiera's family retreat photos, looked up Spirit Rock's *Opening to Insight and Love* teachers, and installed the RTX 3060 Ti with Corsair RM850X cabling.
+- **06:30 PM - 07:30 PM | Monitor Fix, Blood Pressure Tea & Joshua Tree**: Resolved a dark second Samsung monitor after GPU install, drank hibiscus/hawthorn/cinnamon tea made by Andrea, and discussed winter Joshua Tree lodging.
+- **07:30 PM - 09:01 PM | NVIDIA Super Resolution, DaVinci Resolve & WhisperX**: Explored NVIDIA Super Resolution and DaVinci Resolve preferences, stored the Hugging Face token in 1Password, and tested GPU-accelerated WhisperX transcription.
 
 ## 👥 Group Gatherings & Multi-Participant Key Points
-#### Afternoon Walk & Neighborhood Chat with Andrea & Gwen (03:36 PM - 04:25 PM)
-* **Meeting Synopsis**: Andrea arrived home after shaving seven minutes off her commute via East Francisco and Larkspur Landing. Together with Andy, she walked the neighborhood, briefly greeted neighbor Gwen (who was visiting with Hazel), and caught up on local news, health, and memories of hiking Lassen Peak.
-* **Key Points by Participant**:
-  * **Andrea**: Shared her commute route strategy, noted Marin Board of Supervisors' vote on an ICE-free county property ordinance, mentioned a Medicare/congressional update, and recalled Andy completing 95% of the Lassen Peak climb despite underlying heart issues.
-  * **Andy**: Reflected on traffic bottlenecks along Magnolia and Sir Francis Drake, discussed the nuance of self-defense vs. road rage in a recent viral incident, noted Toyota Connected Services mileage discrepancies, and reminisced about watching the Bay Area Bombers roller derby at the Coliseum.
-  * **Gwen**: Introduced herself while visiting with Hazel and thanked Andrea and Andy for the card.
 
-#### Evening Dinner, Legacy Planning & Joshua Tree Discussion with Andrea (04:50 PM - 07:05 PM)
-* **Meeting Synopsis**: Over dinner and evening wind-down, Andy and Andrea covered practical end-of-life financial preparedness, Kiera's family retreat photos, Andrea's upcoming Spirit Rock airport pickups and nervous-system training, blood pressure tea, and a winter trip to Joshua Tree.
-* **Key Points by Participant**:
-  * **Andrea**: Shared her *I'm Dead, Now What?* workbook for burial and estate wishes, noted her Thursday Spirit Rock pickup of four teachers, expressed wanting to focus on healing her shoulder and personal practice rather than taking extra time off work, gifted Andy blood pressure support tea (hibiscus, hawthorn, cinnamon), and confirmed she signed up for the Joshua Tree class.
-  * **Andy**: Proposed documenting 1Password and Google Drive Cryptomator instructions so Andrea could easily access accounts if anything happened to him, looked up the Spirit Rock retreat teachers (*Opening to Insight and Love*), and offered to handle lodging research for Joshua Tree while noting which valley streets flood during desert rains.
-
----
+### 1. Afternoon Walk, Dinner & Legacy Planning with Andrea (3:35 PM - 7:30 PM)
+- **Participants**: Andy McGuire, Andrea Axtell, neighbors Gwen and Hazel.
+- **Synopsis**: Andy and Andrea walked the neighborhood, caught up with Gwen and Hazel, shared dinner over current events, and talked practically about end-of-life organization and winter travel to Joshua Tree.
+- **Key Points**:
+  - Discussed creating a clear, accessible 1Password legacy guide so Andrea can easily reach all vital financial and account records alongside her *I'm Dead, Now What?* workbook.
+  - Andrea prepared hibiscus, hawthorn, and cinnamon tea to support Andy's blood pressure.
+  - Looked at Kiera's family retreat photos together and began narrowing down winter Joshua Tree lodging.
 
 ## 📋 Detailed Subject Matter
+
 ### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **08:10 AM - 08:40 AM | Morning Cushion Reflection on Love, Striving & Self-Nurturance**: Sitting on the living room meditation cushion after responding to Andrea's texts, Andy reflected on an Insight Timer quote (*"When we love, we always strive to become better than we are"*). He noticed the gap between having intentions (such as losing weight) and waiting for external "medicine," while recognizing that self-nurturance and caring for oneself—even in small steps—is also an expression of love.
-- **08:40 AM - 09:38 AM | Meditation & Reading *Aloneness to Oneness***: Andy practiced resting as the "ground of awareness" while sensory objects and thoughts arose like leaves, noticing bodily discomfort as part of present-moment karma. Afterward, he read Todd Perlmutter's *Aloneness to Oneness: 22 Life Lessons to Change the Way We See the World*, highlighting the idea that spiritual life is "undoing everything" rather than adding more. He connected this to his concentration retreat memories (watching a baby bird practice jumping and flying, and noticing how preoccupation kept him from truly taking in ocean waves at the beach), Joseph Goldstein's "squeaky wheel" metaphor for *dukkha*, and Nate Hagens's *The Great Simplification* critique of fossil-fuel overconsumption vs. solar/natural energy.
-- **10:05 AM - 11:30 AM | Sparky DSM Drives, PC Cleanup & vMix/RTX 3060 Pre-Checks**: Resolved Windows Explorer showing Sparky DSM network locations offline by waking the W: drive. Audited installed software and caches (thumbnails, DirectX shader cache, PowerToys), keeping Sound Forge 17 and Docker Desktop while planning a shift from vMix to OBS Studio after vMix crashed with a protected-memory error on the Insta360 camera. Reviewed the Corsair 850W PSU and 8-pin PCIe power readiness before the RTX 3060 arrival.
-- **11:30 AM - 12:00 PM | BitLocker, 1Password & Cryptomator 1.19.7 Setup**: Verified BitLocker recovery keys in 1Password and explored encrypting sensitive personal records (passport, driver's license, tax files). Rather than keeping an unencrypted staging folder on the Desktop, Andy installed Cryptomator 1.19.7, created an encrypted Personal Vault mounted on drive H:, and began migrating his Personal folder into it.
+- **08:10 AM - 09:45 AM | Morning Cushion Reflection, Meditation & Reading**: Reflected on an Insight Timer quote about love and striving, contemplated the mind as the ground of awareness while thoughts pass like leaves, recalled a concentration retreat doing the *Budo* mantra and waves at the beach (noticing how preconceived conditioning makes things feel "not quite right"), and read Todd Perlmutter's *Aloneness to Oneness* alongside Nate Hagens's *The Great Simplification*.
+- **10:05 AM - 11:30 AM | Sparky DSM, PC Cleanup & RTX 3060 Pre-Checks**: Troubleshot offline Sparky DSM drives in Windows Explorer, cleared old caches and PowerToys/PortMaster leftovers, evaluated vMix crashes with the Insta360 camera, and verified the Corsair RM850X 850W PSU and 8-pin PCIe power cable.
+- **11:30 AM - 12:00 PM | BitLocker, 1Password & Cryptomator Migration**: Verified BitLocker recovery keys in 1Password, staged sensitive records (passport, driver's license, tax files), and installed Cryptomator 1.19.7 to encrypt the Personal folder onto drive `H:`.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **12:00 PM - 02:30 PM | Google Drive Sync, Android Vault & WhisperX Discussion**: Paused and reconfigured Google Drive sync so only encrypted Cryptomator vault files sync to the cloud, verified `vault.cryptomator` synced to the Android Cryptomator app, and safely deleted the legacy unencrypted Personal folder from D: and Google Drive. Also compared WhisperX, Wispr Flow, and Canto 2 for local transcription and meeting capture.
-- **02:30 PM - 03:35 PM | Display Check, PC Shutdown & Desk Decluttering**: Confirmed three monitors were currently connected before powering down the PC for the GPU install, spent time searching for a missing battery charger while clearing cables and boxes, and updated FL Studio.
-- **03:35 PM - 04:25 PM | Andrea's Return, Neighborhood Walk & Weather/Local News**: Andrea arrived home after avoiding train and school traffic. On their walk, they spoke briefly with neighbor Gwen and Hazel, discussed the road rage shooting video and Marin County's ICE-free county property ordinance, noted Andy's Toyota Connected Services renewal for Find My Car and oil-change mileage tracking, and recalled hiking 95% of Lassen Peak. Back inside, they watched Michael Snyder's *California Weather Watch* (forecasting a Gulf of Alaska trough and potential Christmas/king-tide rain) and massive El Niño surf reports.
-- **04:30 PM - 05:00 PM | Political Clips, Dinner & End-of-Life Preparedness**: Watched clips of Mexican President Claudia Sheinbaum's remarks (quoting Benito Juárez and López Obrador) and Senator Elizabeth Warren questioning Comptroller Gould on World Liberty Trust. Over dinner, Andy and Andrea discussed creating a clear, accessible 1Password/Google Drive guide so Andrea can manage accounts if Andy passes away, complementing Andrea's *I'm Dead, Now What?* workbook.
+- **12:00 PM - 02:30 PM | Google Drive Sync, Android Cryptomator & WhisperX**: Configured Google Drive sync for the encrypted Cryptomator vault, unlocked it on Android, deleted the legacy unencrypted folder, and compared WhisperX vs. Wispr Flow.
+- **02:30 PM - 03:35 PM | PC Power-Down Prep & Decluttering**: Checked multi-monitor cabling before shutting down, searched for a missing battery charger while decluttering cables, and prepared for the GPU delivery.
+- **03:35 PM - 04:25 PM | Andrea's Return, Walk with Gwen & Hazel, & Current Events**: Greeted Andrea, chatted with neighbors Gwen and Hazel on a walk, discussed a road-rage shooting case, Marin County's ICE-free ordinance, Toyota app mileage/Find My Car, and California weather forecasts.
+- **04:30 PM - 05:00 PM | News Commentary, Dinner & Legacy Planning**: Watched political and Senate Banking Committee clips with Andrea, shared dinner laughs, and discussed creating an accessible end-of-life financial/account instruction guide in 1Password alongside Andrea's *I'm Dead, Now What?* workbook.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
-- **05:00 PM - 06:15 PM | Kiera's Family Photos, Spirit Rock Teachers & RTX 3060 Ti Delivery**: Admired adorable photos Kiera sent from the family retreat. Looked up the teachers for Spirit Rock's *Opening to Insight and Love* retreat (Kate Johnson, Pamela Weiss, Erin Treat, Jonathan Relucio) ahead of Andrea's Thursday airport pickups. Received the GPU delivery and installed the RTX 3060 Ti into the PCIe slot with the Corsair RM850X 8-pin power cable.
-- **06:15 PM - 07:30 PM | Monitor Troubleshooting, Blood Pressure Tea & Joshua Tree Trip**: Booted the PC with the new RTX 3060 Ti; one Samsung monitor remained dark until NVIDIA drivers/software were addressed. Andrea brought Andy hibiscus, hawthorn, and cinnamon blood pressure support tea. They discussed Andrea's enrollment in the winter Joshua Tree class, choosing private vs. shared lodging, and avoiding flood-prone valley streets in Joshua Tree.
-- **07:30 PM - 09:01 PM | DaVinci Resolve, Hugging Face & WhisperX Pipeline Launch**: Investigated NVIDIA Super Resolution and DaVinci Resolve preferences, stored a Hugging Face token in 1Password to unlock gated diarization models, and began testing GPU-accelerated WhisperX on single-speaker Dharma talks (noting the *Abhayagiri Chanting Book* is now two volumes) and diarized daily notes before wrapping up recordings at 9:01 PM.
-
----
+- **05:00 PM - 06:30 PM | Kiera's Photos, Spirit Rock Teachers & RTX 3060 Ti Install**: Admired Kiera's family retreat photos, looked up Spirit Rock's *Opening to Insight and Love* teachers (Kate Johnson, Pamela Weiss, Erin Treat, Jonathan Relucio), received the GPU package, and installed the RTX 3060 Ti.
+- **06:30 PM - 07:30 PM | Monitor Fix, Blood Pressure Tea & Joshua Tree**: Fixed a dark second Samsung monitor after GPU installation, enjoyed hibiscus/hawthorn/cinnamon tea from Andrea, and discussed winter Joshua Tree lodging and flood-plain restaurants.
+- **07:30 PM - 09:01 PM | NVIDIA Super Resolution, DaVinci Resolve & WhisperX**: Explored NVIDIA Super Resolution and DaVinci Resolve preferences, saved a Hugging Face access token in 1Password, and tested GPU-accelerated WhisperX transcription for single-speaker Dharma talks and diarized daily notes.
 
 ## 🗣️ Personal Monologues & Direct Thoughts
-#### Morning Cushion & Reading Reflections (08:10 AM - 09:38 AM)
-* **Contemplative Voice Journal**: Andy explored the difference between passive intention and active self-nurturance, noting that even small acts of care reflect love. During sitting meditation, he observed sensory objects and thoughts as leaves passing across the ground of awareness, accepting bodily aches as present karma while wondering how realized teachers related to physical exercise and diet. Reading *Aloneness to Oneness* sparked insights on "the great undoing," noticing how mental preoccupation can pull us away from simple presence with ocean waves or a baby bird learning to fly, and reflecting on ecological responsibility and solar energy inspired by Nate Hagens.
-
----
+- **At the Beach with the Waves**: Reflected during morning practice on loving the ocean waves—noticing the difference between simply being there with the waves versus times when we aren't even thinking about them, and how preconceived conditioning ("how it should be") creates friction.
+- **Mind as the Ground of Awareness**: Held the image of the mind as the still ground of awareness beneath passing thoughts like leaves.
 
 ## 📓 Personal Voice Journal Entries
 Today's contemplative voice reflections have been transcribed, curated, and indexed into the permanent **Personal Voice Journal Archive**:
@@ -397,66 +440,35 @@ Today's contemplative voice reflections have been transcribed, curated, and inde
 
 ---
 
-
 ## 🧘 Spiritual and Societal Insights
-- **Resting as the Ground of Awareness**
-  - **Core Observation:** Thoughts, sensations, and bodily discomforts arise and pass like leaves across a quiet ground of awareness.
-  - **Systemic / Psychological Context:** When we identify with conditioned expectations of how things "should" be—the squeaky wheel of *dukkha*—we keep banging our heads against the wall. Recognizing conditioning in real time softens that friction without needing to force anything.
-  - **Practical Application:** Taking a moment on the cushion or at the beach to notice when we are preoccupied allows us to gently return to what is right in front of us.
-- **Love, Self-Nurturance & Quiet Preparedness**
-  - **Core Observation:** Caring for ourselves and preparing practical details for the people we love are grounded expressions of *mettā* in everyday life.
-  - **Systemic / Psychological Context:** Honest conversations about aging, mortality, and account access—held with humor and warmth—relieve hidden anxiety for both partners.
-  - **Practical Application:** Setting up clear, accessible instructions in 1Password and Google Drive alongside Andrea's *I'm Dead, Now What?* workbook turns end-of-life logistics into an act of mutual care.
-
----
+- **Core Observation**: Conditioning often whispers that a moment "doesn't feel quite right" simply because it doesn't match a preconceived expectation—not because anything is actually wrong.
+- **Systemic / Psychological Context**: Putting our house in order—encrypting sensitive records in Cryptomator, organizing 1Password for Andrea's peace of mind—is an unglamorous but deeply caring expression of *mettā* in household life.
+- **Practical Application**: Pairing steady technical care with simple somatic habits (like a neighborhood walk and Andrea's herbal tea) keeps a busy hardware-upgrade day grounded.
 
 ## 💬 Quoted Expressions & Catchy Phrases
-### Quotes
-- **[08:30 AM] Andy** *(Morning voice journal on the meditation cushion)*: *"So am I the ground? And it just came back to the mind, to what was, where I was, and just sat with everything."*
-- **[08:50 AM] Andy** *(Reading Todd Perlmutter's Aloneness to Oneness)*: *"The key to becoming spiritual isn't that we do anything. It's the opposite. We have to undo everything."*
-- **[08:55 AM] Andy** *(Reflecting on distraction at the beach)*: *"I wasn't present for the waves. It was like I was just there, but I wasn't taking it in because I was preoccupied within myself."*
-- **[04:55 PM] Andrea** *(During the evening conversation about mortality and preparedness)*: *"I plan on keeping you for at least 20 more years, if not more."*
-- **[04:58 PM] Andy** *(Commenting on the title and theme of Spirit Rock's Opening to Insight and Love retreat)*: *"So I think it is Opening to Insight and Love. That's what I'm talking about... I think it's the best retreat ever on insight and love."*
-
-### Catchy Phrases & Key Sayings
-- **"Ground of awareness and the leaves"** — Andy's metaphor for resting in open presence while sensory impressions pass by.
-- **"The great undoing"** — Shorthand for letting go of conditioned expectations rather than adding more spiritual tasks.
-
-### Notable Names Mentioned
-- **Todd Perlmutter** — *Context:* Author of *Aloneness to Oneness: 22 Life Lessons to Change the Way We See the World*.
-- **Nate Hagens** — *Context:* Host/creator of *The Great Simplification*, discussed during Andy's morning ecological reflection.
-- **Kate Johnson, Pamela Weiss, Erin Treat, Jonathan Relucio** — *Context:* Dharma teachers leading Spirit Rock's *Opening to Insight and Love* retreat.
-- **Claudia Sheinbaum** — *Context:* President of Mexico, whose speech quoting Benito Juárez and López Obrador was watched and discussed.
-- **Elizabeth Warren** — *Context:* U.S. Senator questioning Comptroller Gould on World Liberty Trust during a Senate hearing clip.
-
----
+- **Andy McGuire (Morning Cushion Reflection)**: *"I was thinking of the mind being the ground of awareness and the leaves."* — Framing morning meditation.
+- **Andy McGuire (Morning Cushion Reflection)**: *"So things don't feel quite right because I have some preconceived conditions—some conditioning of the way it should be otherwise."* — Observing how expectation colors present-moment experience.
 
 ## 📚 Stories & Case Examples Shared
-- **The Baby Bird on the Concentration Retreat**: While walking a back path during a spring concentration retreat practicing the *Buddho* mantra, Andy watched a baby bird repeatedly hop off a branch, fly a foot or two, and turn right back to land—a simple image of joyful presence that contrasted with times he stood at the beach too preoccupied to notice the waves.
-- **95% Up Lassen Peak**: While walking the neighborhood, Andy and Andrea recalled climbing nearly all the way to the top of Lassen Peak before Andy's legs swelled and he had to stop—later realizing it had been an early warning sign of underlying heart trouble.
-
----
+- **Waves at the Beach (Morning Reflection)**: Contrasted sitting on the beach absorbed in the waves with moments of effortless presence without overthinking them.
+- **RTX 3060 Ti Upgrade & Monitor Fix (Evening)**: Walked through verifying the 850W PSU cables, installing the new GPU, troubleshooting the dark second Samsung monitor, and unlocking GPU-accelerated WhisperX.
 
 ## 🧠 Physical & Mental Challenges
 | Category | Description |
 | :--- | :--- |
-| **Physical / Sensory** | Morning negative sinus pressure, general stiffness and soreness at 9:38 AM, overheating while cleaning and cabling under the desk, and managing blood pressure (supported by Andrea's hibiscus, hawthorn, and cinnamon tea). |
-| **Mental / Emotional** | Working through minor brain fog/forgetfulness (searching for the battery charger), frustration with vMix/Insta360 memory crashes, and pacing energy between physical PC installation and evening software setup. |
-
----
+| **Cardiovascular / Blood Pressure** | Supported blood pressure with hibiscus, hawthorn, and cinnamon tea prepared by Andrea. |
+| **Technical Setup** | Resolved a dark second Samsung monitor and vMix/Insta360 crashes during the RTX 3060 Ti upgrade. |
 
 ## 📻 Miscellaneous Media & References Encountered
-### Music & Audio
-- **Insight Timer** — Daily quote on love and striving; meditation timer.
-- **Abhayagiri Chanting Book** — Noted as now comprising two volumes in the PDF library.
 
 ### Film, Video & TV Shows
-- **Michael Snyder (*California Weather Watch*, Dec 15)** — Infrared satellite briefing on a Gulf of Alaska trough and potential Christmas/king-tide rainfall, plus El Niño 45–55 ft swell reports.
-- **Political & Hearing Clips** — President Claudia Sheinbaum's remarks (quoting Benito Juárez: *"Among individuals as among nations, respect for the rights of others is peace"*); Senate Banking Committee exchange between Sen. Elizabeth Warren and Comptroller Gould regarding World Liberty Trust; Rep. Virginia Foxx's farewell speech; CNN clip with Kaitlan Collins and Donald Trump.
+- **Senate Banking Committee & Political Clips** (Watched with Andrea in the late afternoon).
+- **California Weather Forecasts** (Afternoon weather update).
+
+### Music & Audio
+- *No dedicated music albums logged.*
 
 ### News & Current Events
-- **Marin County ICE-Free Ordinance** — Board of Supervisors voting on restricting ICE activity on county property (discussed by Andy and Andrea on their walk).
-- **Road Rage Shooting Case** — Discussed dashcam footage and legal/ethical questions around getting out of a vehicle with a firearm.
-- **USGS / NOAA / NASA Outage & Volcano Eruption** — Brief mention of a 500-foot volcanic eruption occurring during a data/camera disruption.
+- **Marin County ICE-Free Ordinance** and a **road-rage shooting case** discussed during the afternoon walk.
 
 *Report automatically generated on 2026-12-16 03:11:07*

@@ -8,7 +8,10 @@ tags:
 - ai-job-displacement
 - ai-singularity
 - andrea
+- andrea-axtell
 - andy
+- andy-mcguire
+- anthropic
 - anthropic-claude
 - antigravity
 - asia-acres
@@ -25,6 +28,7 @@ tags:
 - caught-in-a-story
 - charles-bassey
 - chuck-schumer
+- civic-engagement
 - college-of-marin
 - crisp-mcp
 - daily-notes
@@ -40,6 +44,7 @@ tags:
 - elon-musk
 - escom-club
 - ezra-levin
+- family
 - family-reconciliation
 - faster-whisper
 - flood-watch
@@ -52,8 +57,10 @@ tags:
 - historical-reflections
 - ho-oponopono
 - home-assistant
+- home-infrastructure
 - hooponopono
 - household-life
+- indivisible
 - indivisible-2027
 - indivisible-2027-guide
 - indivisible-guide
@@ -72,17 +79,23 @@ tags:
 - khama
 - khama-pali
 - khamapana
+- krisp-automation
 - krisp-daily-summary
 - leah-greenberg
 - linearity
 - living-mindfully
+- living-mindfully-escom-club
+- local-creative-software
 - logging
 - marin-mindful-recovery
 - meross-ms605
 - mindful-householder
+- mount-tam
 - mount-tamalpais
+- network-drives
 - nichiren-buddhism
 - nikola-jokic
+- nuggets
 - obsidian
 - pali
 - peggy-flanagan
@@ -91,11 +104,17 @@ tags:
 - politics
 - randy-villegas
 - rastafarian-dreadlocks
+- recovery-journey
 - recovery-lineage
 - recovery-memoir
+- recursive-ai
+- retirement
+- retirement-planning
 - ro-khanna
 - roku
 - roku-automation
+- roku-vision-quest-photos
+- roth-ira
 - ryan
 - saxony-anhalt
 - sino-japanese-war
@@ -117,14 +136,17 @@ tags:
 - theravada-buddhism
 - tide-monitoring
 - transformative-change
+- untying-the-chords
 - varsha
 - vision-quest
 - voice-journal-filtering
 - war-powers-resolution
+- warriors
 - warriors-basketball
 - warriors-nuggets
 - waymo
 - western-digital
+- western-digital-dsm
 - whole-foods
 - will
 - will-lawrence
@@ -162,27 +184,29 @@ tags:
 ## 📌 Executive & Core Topics Overview
 
 ### Core Topics
-- **Living Mindfully ESCom Club & Forgiveness Practice (*Kala* / *Khamā*)**: Facilitating the Thursday afternoon session at the College of Marin with Andrea, sharing the Hawaiian *Ho'oponopono* / *kala* ("unbinding") reading *"Untying the Chords"*, exploring the Pāli term *khamā* (patience/forbearance) and *khamāpana* (asking forgiveness), and applying forgiveness personally toward Julia and Ryan ahead of the holidays.
-- **Book Writing & Recovery Memoir Architecture**: Consolidating book concepts (*The Ground of the Householder Path* vs. *The Mindful Householder: The Way of the Pothole*), refining the introduction on divorce, surrender, alcohol, and early spiritual seeking (Catholic Latin mass, Nichiren Buddhism in San Francisco/East Bay, Spirit Rock Theravada practice), and incorporating Living Mindfully ESCom, Marin Mindful Recovery, Bayside Recovery Center, and Asia Acres materials.
-- **Audio Pipeline, Diarization & Home Automation Troubleshooting**: Diagnosing offline Sparky DSM and Western Digital network drives, fixing Voice & Speaker Studio demux errors, correcting speaker diarization misattributions in December Personal Voice Journals, automating Plaud cloud cleanups and Crisp MCP/API ingestion, and calibrating bedroom presence sensors and automated Christmas lights.
-- **2027 Indivisible Guide Launch & Political/Historical Discourse**: Attending the national Indivisible webinar reviewing 2026 midterm gains (260 House Democrats, 22 state trifectas), threats from tech oligarchs and Wall Street, and the 4-play strategy toward 2029; discussing far-right AfD politics in Saxony-Anhalt, Germany, and 20th-century Sino-Japanese/WWII history with Andrea.
-- **AI Acceleration, Job Displacement & Creative Software Disruption**: Discussing recursive AI self-improvement ("AI teaching AI"), Anthropic Claude capabilities, autonomous delivery bots, projected 20–30% unemployment timelines (mid-2027), and AI-built free alternatives to Adobe and Autodesk suites (*Artcraft*, *NoteCraft*, *PDFCraft*, *Solid*).
-- **Evening Warriors vs. Nuggets Game & Household Life**: Watching the Golden State Warriors defeat the Denver Nuggets with Andrea (Steph Curry's return, Podziemski's 9-for-9 shooting, Yaxel's emergence, Jim Barnett nostalgia), comparing Cafe Trieste vs. Whole Foods French Roast coffee prices, and reviewing Roku Vision Quest/Spirit Walk photo displays.
+- **Living Mindfully ESCom Club & Forgiveness (*Kala* / *Khamā*)**: Facilitated the December 10 Living Mindfully session at the ESCom Club Room overlooking Mount Tam, sharing the poem *"Untying the Chords: The Living Spirit of Ho'oponopono"* and guiding reflection on forgiveness as unbinding oneself from the burning stone of grievance rather than excusing harm.
+- **Book Architecture & Introduction (*The Mindful Householder*)**: Consolidated book drafts, clarified the distinction between the autobiography/Dhamma memoir and *The Way of the Pothole*, refined the introduction (early recovery, 12-step surrender, Catholic/Nichiren/Spirit Rock journey), and sent drafts to reviewers John and Adele.
+- **AI Acceleration & Local Creative Software**: Discussed recursive AI ("AI teaching AI"), Anthropic Claude capabilities, delivery bots, and mid-2027 white-collar/tech displacement with Andrea, while testing open-source/AI-built Adobe and Autodesk alternatives (*Artcraft*, *PDFCraft*, *NoteCraft*, *Solid*).
+- **2027 Indivisible Guide Launch & Civic Engagement**: Attended the evening Indivisible webinar with Andrea covering 2026 midterm takeaways, Congressional and state-level organizing strategies, open primaries, and protecting democratic norms.
+- **Home Infrastructure, Retirement & Family**: Troubleshot offline Sparky DSM/Western Digital network drives, Voice & Speaker Studio demux errors, Home Assistant HTTPS certificates, Krisp automation, IRA/Roth tax estimates, local creek/tide flood forecasts, and watched the Warriors vs. Nuggets game with Andrea.
 
 ### Entities & Terms
-- **People**: Andy, Andrea, Julia, Ryan, Adele, John, Will, Jack (Kornfield), Jim Barnett, Steph Curry, Draymond Green, Nikola Jokic, Jamal Murray, Brandin Podziemski, Yaxel, Gui Santos, DeMar DeRozan, Charles Bassey, Caitlin/Kayla Derny, Leah Greenberg, Ezra Levin, Varsha, Chuck Schumer, Randy Villegas, Will Lawrence, Peggy Flanagan, Abdul El-Sayed, Justin J. Pearson, Ro Khanna, Zohran Mamdani, Elon Musk, Donald Trump, Stephen Miller.
-- **Concepts & Terms**: *Kala* (Hawaiian unbinding), *Ho'oponopono*, *Khamā* (Pāli patience/forbearance), *Khamāpana* (asking forgiveness), *Kamati*, Theravada Buddhism, Nichiren Buddhism, 12-Step Third Step (Higher Power), "cleaning up your side of the street", "caught in a story", AI Singularity, Indivisible 2027 Guide, Democratic Trifectas, War Powers Resolution, Saxony-Anhalt / AfD / Magdeburg.
-- **Places, Tools & Organizations**: College of Marin (ESCom Club), Mount Tamalpais, Spirit Rock Meditation Center, Marin Mindful Recovery, Bayside Recovery Center, Asia Acres, Target, Whole Foods, Cafe Trieste, Woodlands Market, Sparky DSM, Western Digital, Antigravity, Wispr Flow, Plaud, Elasound, Linearity, Crisp MCP, Home Assistant, Roku, Waymo, Anthropic Claude, Starlink.
+- **People**: Andy McGuire, Andrea Axtell, Ryan, Julia, John, Adele, Jim Barnett, Steph Curry, Nikola Jokić, Jamal Murray, Ro Khanna, Zohran Mamdani, Jack
+- **Organizations & Places**: Living Mindfully ESCom Club, Marin Mindful Recovery, Bayside Recovery Center, Mount Tam, Spirit Rock, Indivisible, Home Assistant, Western Digital DSM, Anthropic, Warriors, Nuggets, Cafe Trieste, Whole Foods
+- **Concepts & Terms**: *Kala* (Hawaiian unbinding), *Ho'oponopono*, *Khamā* (Pāli forgiveness), *The Mindful Householder*, *Untying the Chords*, recursive AI, Roth IRA, Roku Vision Quest photos
 
 ### Key Actions
-- **Audio & Vault Workflow**: Investigated missing Linearity/Elasound transcriptions, diarization mislabeling in December Personal Voice Journals, and offline DSM/WD network drives; scheduled monthly Plaud cloud cleanup and generated a new Crisp API key.
-- **Book & Community Outreach**: Refined the book introduction (changing "surrender bottom" to "and surrender"), shared the introduction link with John and Adele, and sent the *kala* forgiveness reading to Julia (and considered sending to Ryan).
-- **Calendar & Home Automation**: Cancelled ESCom club meetings for December 24 and 31 (holidays/Spirit Walk travel), calibrated the bedroom absence/presence light sensor, set Christmas lights automation (3:30 PM – 11:00 PM), and configured Roku photo screensavers.
+- Troubleshoot Sparky DSM / Western Digital offline network drives and Voice & Speaker Studio demux errors.
+- Audit December Personal Voice Journal classification and speaker diarization misattributions.
+- Consolidate *The Mindful Householder* introduction and share review drafts with John and Adele.
+- Configure Krisp meeting automation and Home Assistant HTTPS certificates; store API keys securely.
+- Check local creek/tide flood forecasts and schedule Monday car servicing.
 
 ### Keywords
-living mindfully, escom club, forgiveness, kala, hooponopono, khama, pali, mindful householder, recovery memoir, spirit rock, theravada buddhism, nichiren buddhism, diarization, faster-whisper, home assistant, indivisible guide, democratic trifectas, tech oligarchs, ai singularity, job displacement, adobe alternatives, golden state warriors, denver nuggets, jim barnett, germany afd, sino-japanese war, cafe trieste, vision quest, spirit walk
+living-mindfully, escom-club, forgiveness, kala, hooponopono, the-mindful-householder, book-writing, recovery-journey, nichiren-buddhism, spirit-rock, recursive-ai, job-displacement, indivisible-guide, home-assistant, krisp-automation, network-drives, warriors-nuggets, cafe-trieste, vision-quest, flood-watch, tide-monitoring, retirement-planning
 
 ---
+
 
 ## 🚗 Google Maps Timeline — Mileage & Locations
 > *Source: Android On-Device Timeline (`Timeline.json`)*
@@ -199,10 +223,8 @@ living mindfully, escom club, forgiveness, kala, hooponopono, khama, pali, mindf
 ### 📍 Locations Visited
 | Arrival – Departure | Location | Type | Map |
 | :--- | :--- | :--- | :---: |
-| 1:25 PM – 3:04 PM | Sir Francis Drake Boulevard, Kentfield | Inferred Work | [Map](https://maps.google.com/?q=37.9557822,-122.5496479) |
+| 1:25 PM – 3:04 PM | College of Marin | Inferred Work | [Map](https://maps.google.com/?q=37.9557822,-122.5496479) |
 
-> ⚠️ **Unidentified Location(s) — What is this place?** *(Click Map to check, then tell Antigravity to name it)*
-> - **1:25 PM – 3:04 PM**: `Sir Francis Drake Boulevard, Kentfield` ([Map](https://maps.google.com/?q=37.9557822,-122.5496479)) • `placeId: ChIJe3ZTGbKQhYARDpYAF4ecgmo`
 ---
 ## 📅 Google Calendar Events Today
 - *Google Calendar fetch error: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})*
@@ -322,132 +344,101 @@ living mindfully, escom club, forgiveness, kala, hooponopono, khama, pali, mindf
 ## 💡 Key Points, Subjects and Themes
 
 ### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **08:15 AM - 09:40 AM**: Troubleshooting offline Sparky DSM/Western Digital network drives, Voice & Speaker Studio demux errors, and discussing recursive AI, delivery bots, and mid-2027 job displacement with Andrea.
-- **08:58 AM - 10:21 AM**: Reviewing Daily Note speaker diarization issues, missing Elasound/Linearity transcripts, and misclassified December Personal Voice Journal entries via Wispr Flow.
-- **11:12 AM - 11:59 AM**: Requesting December 5–6 batch updates, adding Living Mindfully ESCom and Marin Mindful Recovery references to the book project, and testing free AI-built creative software alternatives.
+- **08:15 AM - 09:40 AM | Network Drives, Demux Errors & Recursive AI**: Troubleshot offline Sparky DSM/Western Digital drives and Voice & Speaker Studio errors, and discussed recursive AI ("AI teaching AI") and delivery bots with Andrea.
+- **08:58 AM - 10:21 AM | Diarization & Personal Voice Journal Audit**: Reviewed speaker diarization misattributions and misclassified December Personal Voice Journal entries via Wispr Flow.
+- **11:12 AM - 11:59 AM | December Catch-Up & Book References**: Requested December 5–6 batch updates, added Living Mindfully ESCom and Marin Mindful Recovery references to the book, and tested AI-built software alternatives.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **12:14 PM - 01:15 PM**: Refining book introduction comments, checking local tide and creek flood forecasts, discussing survivability vs. profit in AI, retirement IRA/tax estimates, and Monday car servicing.
-- **02:08 PM - 02:54 PM**: Facilitating the Living Mindfully ESCom Club meeting on forgiveness (*Untying the Chords* / *kala* / Pāli *khamā*), holiday schedule cancellations, and personal reflection on Julia and Ryan.
-- **02:57 PM - 03:27 PM**: Post-meeting walk discussing Andrea's poetry/storytelling club and therapeutic touch volunteering, driving home, and calibrating bedroom presence sensors and Christmas light automation.
-- **03:27 PM - 04:25 PM**: Setting up Crisp meeting automation, consolidating *The Mindful Householder* book architecture, revising the introduction (early recovery, Catholic/Nichiren/Spirit Rock journey), and sharing drafts with John and Adele.
-- **04:25 PM - 04:46 PM**: Kitchen humor with Andrea, discussing 700W microwave lasagna, Saxony-Anhalt AfD protests in Germany, German/Japanese language study, and 20th-century Sino-Japanese/WWII history.
+- **12:14 PM - 01:15 PM | Flood Forecasts, AI Survivability & Retirement**: Refined book intro notes, checked local tide/creek flood forecasts, and discussed AI survivability and Roth/IRA tax estimates.
+- **02:08 PM - 02:54 PM | Living Mindfully ESCom Club — Forgiveness (*Kala*)**: Facilitated the ESCom Club meeting on forgiveness (*Untying the Chords* / *kala* / *khamā*) with silent meditation and group reflection.
+- **02:57 PM - 03:27 PM | Post-Meeting Walk & Home Automation**: Walked with Andrea discussing her poetry/storytelling club and therapeutic touch volunteering, then calibrated bedroom presence sensors and Christmas lights.
+- **03:27 PM - 04:25 PM | Krisp Automation & *The Mindful Householder* Intro**: Set up Krisp meeting automation, clarified book architecture, revised the introduction, and shared drafts with John and Adele.
+- **04:25 PM - 04:46 PM | Kitchen Humor, Language Study & World History**: Shared kitchen banter with Andrea, discussed Saxony-Anhalt AfD protests in Germany, and reflected on German/Japanese study and WWII history.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
-- **05:02 PM - 05:40 PM**: Attending the 2027 Indivisible Guide Launch webinar (2026 midterm results, tech oligarch threats, Congressional/State offense, open primaries, and solidarity).
-- **06:48 PM - 07:34 PM**: Configuring Home Assistant HTTPS certificates, storing Crisp API keys, and demonstrating AI-generated Adobe/Autodesk replacement apps (*Artcraft*, *PDFCraft*, *NoteCraft*, *Solid*).
-- **07:34 PM - 09:28 PM**: Watching the Warriors vs. Nuggets game with Andrea, reminiscing about Jim Barnett, comparing Cafe Trieste vs. Whole Foods French Roast coffee, and texting Julia.
-- **09:29 PM - 09:43 PM**: Reviewing evening news headlines (Ro Khanna, Mamdani, War Powers Resolution, AI $11B job-loss estimate, 2°C climate threshold, Starlink deorbits) and Roku Vision Quest photo displays.
-
----
+- **05:02 PM - 05:40 PM | 2027 Indivisible Guide Launch Webinar**: Attended the Indivisible strategy webinar covering 2026 midterm results, tech oligarch threats, state/federal offense, and open primaries.
+- **06:48 PM - 07:34 PM | Home Assistant HTTPS & AI Creative Apps**: Configured Home Assistant HTTPS certificates, stored Krisp API keys, and demoed *Artcraft*, *PDFCraft*, *NoteCraft*, and *Solid*.
+- **07:34 PM - 09:28 PM | Warriors vs. Nuggets & Coffee Talk**: Watched the Warriors defeat the Nuggets with Andrea, reminisced about Jim Barnett, compared Cafe Trieste vs. Whole Foods French Roast, and texted Julia.
+- **09:29 PM - 09:43 PM | Evening News & Roku Vision Quest Photos**: Reviewed evening news headlines (Ro Khanna, Mamdani, War Powers, AI job-loss estimates, 2°C climate threshold) and watched Roku display Vision Quest photos.
 
 ## 👥 Group Gatherings & Multi-Participant Key Points
 
-### 🧘 Living Mindfully ESCom Club (College of Marin) — 2:08 PM – 2:54 PM
-- **Participants**: Andy (facilitator) and Andrea (in-room); no online Zoom attendees joined.
-- **Core Reading & Theme**: Andy read *"Untying the Chords: The Living Spirit of Ho'oponopono"*, adapted from the Hawaiian tradition of *kala* (to loosen, unbind, set free), framing forgiveness not as excusing harm but as releasing the internal burden and "cleaning the internal projector of memory."
-- **Doctrinal & Linguistic Exploration**: Explored the Pāli root for forgiveness—*khamā* (patience, forbearance, enduring without resentment, from *khamati*) and *khamāpana* (asking forgiveness / making amends)—and noted how Buddhist retreats traditionally close with a forgiveness practice.
-- **Personal & Relational Application**: Andy and Andrea discussed applying *kala* to long-standing family tension with Julia and Ryan before Christmas, and debated the word "resist" (on Andy's car) as resisting greed, hatred, and ignorance while returning to non-judgmental mindfulness.
-- **Scheduling**: Cancelled the December 24 and December 31 sessions due to the holidays and upcoming Spirit Walk travel; confirmed next week's December 17 meeting (noting the family Christmas potluck that evening).
+### 1. Living Mindfully ESCom Club Meeting (2:08 PM - 2:54 PM)
+- **Participants**: Andy McGuire (Facilitator), Andrea Axtell, and ESCom Club gallery members.
+- **Synopsis**: Andy opened the December 10 gathering in the ESCom Club Room overlooking Mount Tam, noting that older adults often carry long-standing family rifts, unspoken regrets, or decades-old grievances. Following silent meditation, he shared *"Untying the Chords: The Living Spirit of Ho'oponopono"*, framing forgiveness (*kala*) as loosening and unbinding oneself rather than condoning harm.
+- **Key Points**:
+  - Holding onto resentment is like holding poison for someone else while expecting them to feel it; releasing the "burning stone of grievance" restores our own well-being.
+  - Practiced silent sitting without rigid instruction, inviting participants to notice what holding vs. setting down resentment feels like in the body.
+  - Mentioned sharing the same passage earlier with the Council group and reflected on personal family edges involving Julia and Ryan.
 
-### 🗳️ 2027 Indivisible Guide Launch Webinar — 5:02 PM – 5:40 PM
-- **Speakers**: Taylor, Caitlin/Kayla Derny (Political Director), Leah Greenberg, Ezra Levin, and Varsha (National Organizing Lead), with local group leaders Mel and Gail.
-- **2026 Midterm Results**: Reported winning 34 of 40 targeted general election races and 10 of 11 endorsed primary/general fighters (including Randy Villegas in CA, Will Lawrence in MI-7, Peggy Flanagan in MN, Abdul El-Sayed in MI), securing 260 House Democrats and 22 Democratic state trifectas.
-- **Strategic Threats & 4-Play Plan**: Identified Trump/Stephen Miller, tech oligarchs controlling AI/cloud/satellite infrastructure, and Wall Street's pivot toward Democrats as primary threats. Outlined four plays toward transformative change in 2029: Congressional Offense (oversight on Epstein files, ICE, crypto corruption), State Offense (using 22 trifectas), Strengthening the Party via Primaries (including open seats like Chuck Schumer's), and Winning Big in 2028 alongside grassroots solidarity.
-
----
+### 2. Evening Conversations with Andrea (5:02 PM - 9:43 PM)
+- **Participants**: Andy McGuire, Andrea Axtell.
+- **Synopsis**: Attended the 2027 Indivisible Guide Launch webinar together, demoed open-source/AI-built creative tools, watched the Warriors vs. Nuggets game, and admired Roku displaying old Vision Quest hiking photos.
+- **Key Points**:
+  - Discussed the emotional weight of rapid AI automation—Andrea voiced fear that machine logic lacks care and compassion, while Andy reflected on sending AI implementation videos to Ryan.
+  - Celebrated Steph Curry's return and a 7-point Warriors sequence, while reminiscing about seeing Nikola Jokić's rookie year and longtime broadcaster Jim Barnett.
+  - Shared a warm moment seeing a photo of Andy hiking up a forested hill during Vision Quest appear on the Roku screen.
 
 ## 📋 Detailed Subject Matter
 
 ### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **08:15 AM - 09:40 AM | Network Storage, Audio Pipeline & AI Acceleration Discussion**: Andy troubleshot Sparky DSM and Western Digital network drives appearing offline, Voice & Speaker Studio demux errors, and missing Elasound/Linearity transfers. He then explained to Andrea three disturbing AI videos he had watched—covering recursive "AI teaching AI" (2.0 to 3.0), Anthropic Claude performing 33 autonomous tasks, delivery robots in tests shooting simulated burglars 28 out of 30 times, projected 20–30% unemployment by mid-2027, and a developer building free open alternatives to Adobe's entire software suite.
-- **08:58 AM - 10:21 AM | Wispr Flow Diarization & Personal Voice Journal Audit**: Through Wispr Flow dictations in Antigravity, Andy flagged that only Plaud audio processed while Linearity and Elasound did not, noted his December Personal Voice Journal was misidentifying him as a female speaker, and asked why basic computer questions (e.g., Dec 1, 11:55 AM–12:08 PM) were being logged as personal voice reflections instead of separating logistical commands from genuine journaling.
-- **11:12 AM - 11:59 AM | Book References & Monthly Cleanup Scheduling**: Andy requested updating the December 5–6 batches, setting up an automated monthly Plaud cloud cleanup on the last day of each month (plus September/October backfills), and including all Living Mindfully ESCom clubs, Marin Mindful Recovery, Bayside Recovery Center, and Asia Acres notes as source material for his book project.
+- **08:15 AM - 09:40 AM | Network Drives, Demux Errors & Recursive AI**: Troubleshot offline Sparky DSM and Western Digital network drives alongside Voice & Speaker Studio demux errors. Explained to Andrea how recursive AI ("AI teaching AI" from AI 2.0 to AI 3.0) and Anthropic Claude's 33 computer-control capabilities could rapidly displace entry-level tech, radiology, Amazon warehouse, and delivery-bot jobs, prompting reflection on how unprepared society is for machine-driven efficiency without human care.
+- **08:58 AM - 10:21 AM | Diarization & Personal Voice Journal Audit**: Audited December Daily Notes and Personal Voice Journal entries via Wispr Flow, catching misattributed female speaker labels and routine AI troubleshooting questions from December 1 that had been misclassified as personal voice reflections.
+- **11:12 AM - 11:59 AM | December Catch-Up & Book References**: Requested December 5–6 batch updates, directed the inclusion of Living Mindfully ESCom Club, Marin Mindful Recovery, Bayside Recovery Center, and Asia Acres notes into the book reference corpus, and tested free AI-built alternatives to subscription software.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **12:14 PM - 01:15 PM | Tide Forecasts, Societal Priorities & Household Finances**: Andy checked local tide and creek forecasts (6.94 ft plus 1 ft coastal surge, Delta at 10) for flood awareness, reflected with Andrea on how society prioritizes profit and control over human survivability (using the 2022 Golden State Warriors championship as a metaphor for unlikely hope), discussed IRA vs. Roth tax deductions and a preliminary ~$1,000 tax refund estimate, and noted his car's upcoming Monday warranty/oil service at under 10,000 miles.
-- **02:08 PM - 02:54 PM | Living Mindfully ESCom Club Meeting (Forgiveness & *Khamā*)**: Facilitating at the College of Marin with Andrea, Andy led silent meditation and shared *"Untying the Chords"* (*Ho'oponopono* / *kala*). They explored the Pāli term *khamā* (forbearance), discussed Jack Kornfield's teaching that holding resentment is like holding poison, contemplated sending the reading to Julia and Ryan before Christmas, and cancelled the Dec 24 and Dec 31 meetings.
-- **02:57 PM - 03:27 PM | Post-Meeting Walk & Home Sensor Calibration**: Walking out of the college, Andy and Andrea discussed her starting a poetry/storytelling club for elders (building on her 1990s storytelling and Council experience) and balancing her healing/therapeutic touch practice without overcommitting. Returning home, Andy calibrated the bedroom absence/presence light sensor and verified Christmas lights automation (3:30 PM – 11:00 PM).
-- **03:27 PM - 04:25 PM | Crisp Automation & *Mindful Householder* Book Revision**: Andy worked on automating Crisp meeting imports and consolidated his book titles (*The Ground of the Householder Path* vs. *The Mindful Householder: The Way of the Pothole*), removing "bottom" from the subtitle in favor of "and surrender." He revised the introduction—detailing his divorce, lack of emotional tools, using whiskey for relief, losing possessions, discovering 12-Step Step 3, briefly attending a Latin Catholic service and Nichiren Buddhism in San Francisco/East Bay, and finding Theravada Buddhism at Spirit Rock—and sent the draft link to John and Adele.
-- **04:25 PM - 04:46 PM | Kitchen Banter, German Politics & WWII History**: After joking with Andrea about "meanest greenest" beans and reheating lasagna in a 700W microwave, Andy shared his distress over a far-right AfD premier election in Saxony-Anhalt, Germany, and praised mass street protests in Magdeburg and younger Germans' political awareness. The conversation shifted to Andy's Instagram German/Japanese language learning and a historical discussion with Andrea about the Sino-Japanese wars, *Ip Man*, Manchuria, US isolationism/steel sales, and the Yalta Conference.
+- **12:14 PM - 01:15 PM | Flood Forecasts, AI Survivability & Retirement**: Reviewed book introduction edits, checked local tide and creek flood forecasts, discussed survivability versus profit in AI development, reviewed retirement IRA/Roth tax deduction mechanics, and noted Monday car servicing.
+- **02:08 PM - 02:54 PM | Living Mindfully ESCom Club — Forgiveness (*Kala* / *Khamā*)**: Facilitated the December 10 Living Mindfully session at the ESCom Club Room with Andrea. Read *"Untying the Chords: The Living Spirit of Ho'oponopono"* (adapted from the Hawaiian tradition of *kala*, meaning to loosen, unbind, or set free), led a timed meditation, and facilitated discussion on setting down the "burning stone of grievance" and noticing the somatic contrast between clinging to old resentment and releasing it.
+- **02:57 PM - 03:27 PM | Post-Meeting Walk & Home Automation**: Walked with Andrea after the club meeting, encouraging her involvement in poetry/storytelling and therapeutic touch volunteering, then drove home and calibrated bedroom presence sensors and Christmas light automation.
+- **03:27 PM - 04:25 PM | Krisp Automation & *The Mindful Householder* Architecture**: Configured Krisp meeting automation via NPX/scheduling, separated the main autobiography/Dhamma memoir from *The Mindful Householder: The Way of the Pothole*, revised the introduction (replacing "bottom" with "surrender", detailing growing up without a stable father figure, early 12-step recovery, visiting a Latin Catholic service, an East Bay baptism, Nichiren Buddhism, and transitioning to Spirit Rock), and sent drafts to John and Adele for feedback.
+- **04:25 PM - 04:46 PM | Kitchen Humor, Language Study & World History**: Shared lighthearted kitchen banter with Andrea over microwave lasagna and salad, discussed protests in Saxony-Anhalt, Germany against the AfD, and talked about studying Japanese and German alongside 20th-century history.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
-- **05:02 PM - 05:40 PM | 2027 Indivisible Guide Launch Webinar**: Andy and Andrea listened to Indivisible's national strategy call celebrating 2026 midterm victories, warning against tech oligarch infrastructure control and Wall Street's pivot, and detailing the 4-play roadmap (Congressional Offense, State Offense across 22 trifectas, Primary Challenges/Open Seats, and 2028 Mobilization) alongside local solidarity against mass deportation.
-- **06:48 PM - 07:34 PM | Home Assistant HTTPS, Crisp API & AI Creative Suite Demo**: Andy added an HTTPS certificate to Home Assistant, stored a new Crisp API key, and walked Andrea through a suite of AI-built creative tools (*Artcraft*, *NoteCraft*, *PDFCraft*, *Photo*, *Solid* 3D CAD, sound editor, vector graphics) capable of replacing subscription software like Adobe and Autodesk.
-- **07:34 PM - 09:28 PM | Warriors vs. Nuggets Game, Coffee Pricing & Family Text**: Andy and Andrea watched the Golden State Warriors beat the Denver Nuggets (with Draymond Green and De'Anthony Melton out injured), cheering Steph Curry's return, Brandin Podziemski's 9-for-9 shooting, Gui Santos's threes, and Yaxel's hustle, while fondly recalling former announcer Jim Barnett scouting Nikola Jokic and Monta Ellis. During breaks, they compared Whole Foods French Roast ($10.99/24 oz) against Cafe Trieste ($30.99/2 lb), and Andy texted the forgiveness reading to Julia.
-- **09:29 PM - 09:43 PM | Evening News Digest & Roku Vision Quest Photos**: Andy read aloud headlines covering Ro Khanna and Zohran Mamdani, the House passing a 4th War Powers Resolution, Mamdani's DoorDash settlement, 18 Democrats opposing Trump impeachment, China's human rights record, $11B/year in AI entry-level job losses, US ending TPS for Lebanese nationals, global temperatures crossing 2°C, and Starlink deorbiting 1,000 satellites over the ocean. They ended the evening admiring Roku screensaver photos of Andrea hiking uphill with two poles at Vision Quest / Spirit Walk.
-
----
+- **05:02 PM - 05:40 PM | 2027 Indivisible Guide Launch Webinar**: Tuned into the Indivisible strategy call with Andrea, reviewing 2026 midterm and primary wins (including Michigan's 7th District), countering tech oligarchs and authoritarian threats, advancing state-level offense and open primaries, and building broader coalition solidarity.
+- **06:48 PM - 07:34 PM | Home Assistant HTTPS & AI Creative Apps**: Configured Home Assistant HTTPS certificates, stored Krisp API keys, and demonstrated AI-generated software replacements (*Artcraft*, *PDFCraft*, *NoteCraft*, *Solid*) inspired by developers building their own alternatives to Adobe subscriptions.
+- **07:34 PM - 09:28 PM | Warriors vs. Nuggets, Coffee & Family Texting**: Watched the Golden State Warriors defeat the Denver Nuggets with Andrea (cheering Steph Curry's return and a 7-point play), reminisced about Jim Barnett and seeing Jokić's rookie year, compared Cafe Trieste dark French roast bulk bags with Whole Foods coffee, and texted Julia.
+- **09:29 PM - 09:43 PM | Evening News & Roku Vision Quest Photos**: Reviewed evening news items (Ro Khanna, Zohran Mamdani amendment, impeachment vote dynamics, AI job-loss estimates, 2°C climate threshold) and enjoyed seeing Vision Quest hiking photos cycle on the Roku display.
 
 ## 🗣️ Personal Monologues & Direct Thoughts
-
-- **Distinguishing Logistical Commands from Genuine Journaling** (`03:40:15 AM` Elasound / ~11:18 AM PST): Andy articulated a clear boundary for his AI transcription pipeline, asking that generic computer and file-organization instructions not be treated as spiritual reflections or journal entries, while personal feelings, book-writing context, and reflections on self and society be preserved as true voice journals.
-- **Surrender, Strip-Down & Natural Meditation** (`04:03:03 PM` – `04:11:15 PM`): Reflecting on his early recovery and post-divorce life, Andy noted that having no father-figure mentorship and living alone with no possessions, no TV, and no distractions made meditation feel completely natural—leading him from a Latin Catholic St. Francis service and a brief stint with Nichiren chanting to Theravada practice at Spirit Rock.
-- **The Purpose of Resistance vs. Non-Judgmental Mindfulness** (`02:48:43 PM` – `02:50:47 PM`): Andy examined his ambivalence about having a "RESIST" sticker on his car, concluding that while mindfulness ultimately rests in non-judgmental awareness without added tension, resisting greed, hatred, fear, and ignorance in the beginning is a healthy call to compassion and sanity.
-- **Survivability Over Profit** (`05:15:15 AM` – `05:19:31 AM` Elasound / ~12:53 PM PST): Andy voiced deep concern that humanity is moving faster than its wisdom, driven by the same historical impulse to conquer oil and resources—now applied to AI—and observed that AI itself is only frightening because of the greed, hatred, and delusion of those who control it.
-
----
+- **On Writing *The Mindful Householder***: Reflected that the book is not merely an autobiography, but an integration of recovery and Buddhism—tracing how living simply with no possessions or distractions made meditation feel natural, and how early encounters with Catholicism and Nichiren practice eventually led to Spirit Rock.
+- **On "What's Working You"**: Borrowed Jack's phrase *"what's working you"* during the ESCom check-in, noticing how writing the memoir surfaces old conditioning and invites mindful curiosity rather than tension.
+- **On AI & Ryan**: Shared watching videos on Anthropic Claude's capabilities and sending them to Ryan to spark practical ideas for how she can implement these tools in her own work.
 
 ## 🧘 Spiritual and Societal Insights
-
-- **Forgiveness as Unbinding (*Kala* & *Khamā*)**: When we hold onto an old resentment, we are the ones carrying the burning stone while the other person goes about their life unaware. The Hawaiian practice of *kala* and the Pāli quality of *khamā* remind us that forgiveness is not about excusing harm; it is about loosening the knots in our own body and cleaning our side of the street so we can move freely.
-- **Acknowledging Pain Without Adding a Story**: In noticing physical discomfort like a stiff neck, there is a subtle difference between simply acknowledging what is present and layering on extra mental commentary. When we meet sensations with quiet awareness rather than fighting or embellishing them, we stop adding unnecessary tension to the moment.
-- **Holding Realistic Hope Amid Uncertainty**: Looking at the state of the world—from political polarization to rapid technological change—it is easy to swing between denial and despair. Yet we can hold a grounded, realistic hope: seeing clearly how systems operate out of fear and control, while still showing up with kindness at the grocery store, in community circles, and in our own daily choices.
-- **Simplicity as a Doorway to Presence**: When life strips away our distractions and possessions, we often discover that stillness was waiting right beneath the noise. What feels like having nothing can unexpectedly become the clearest ground for sitting down, breathing, and beginning again.
-
----
+- **Core Observation**: Holding onto old grievances functions like carrying a burning stone—we hope the other person feels the heat, yet we are the only ones getting burned.
+- **Systemic / Psychological Context**: Both in personal relationships and in our collective anxiety over rapid AI automation, the mind naturally contracts when it perceives a lack of care or control. Andrea's honest naming of fear—that machine logic lacks compassion—reminds us how vital human tenderness and ethical grounding remain.
+- **Practical Application**: Practicing *kala* (unbinding) lets us gently ask what we are ready to loosen today—not to excuse past harm, but to restore clarity and space in our own nervous system.
 
 ## 💬 Quoted Expressions & Catchy Phrases
-
-- **[02:09:33 PM] Andy** *(reading "Untying the Chords" at ESCom Club)*: *"I unbind you, and in doing so, I unbind myself. I set down the burning stone of grievance."*
-- **[02:39:45 PM] Andy** *(ESCom Club discussion on forgiveness)*: *"When you hold poison for somebody else, they're not getting the poison... It's about letting go and dropping the rock for us."*
-- **[02:49:30 PM] Andy** *(ESCom Club discussion on the word "resist")*: *"To me, resist is a call to a better world, compassion and sanity. So it's resisting the ignorant aspects of traits of things."*
-- **[04:11:15 PM] Andy** *(dictating book introduction on early recovery)*: *"Because when you have no possessions, no distractions, no TV, and you live alone, there's really not much to do. Meditation seemed natural."*
-- **[05:18:49 AM / ~12:56 PM] Andy** *(reflecting with Andrea on societal hope)*: *"I was using the Golden State Warriors winning the national championship as a metaphor for society and humanity. You know, it doesn't look good, but I'm hoping at hope."*
-- **[05:19:31 AM / ~12:57 PM] Andy** *(discussing AI with Andrea)*: *"The AI thing I was telling you about is scary, but it's only scary because how we implement it is why it's scary. Otherwise, it's a beautiful thing."*
-- **[08:46:34 PM] Andrea** *(reacting to Starlink deorbiting 1,000 satellites over the ocean)*: *"All that garbage... they just throw it in the garbage. That's our toilet."*
-
----
+- **Andy McGuire (02:23 PM, ESCom Club)**: *"I set down the burning stone of grievance. If I have caused harm in thought, word, or deed, knowingly or unknowingly, I ask that the knot be untangled."* — Reading *"Untying the Chords"* during the Living Mindfully session.
+- **Andy McGuire (02:45 PM, ESCom Club)**: *"When you hold poison for somebody else, they're not getting the poison."* — Reflecting with the group on why forgiveness frees the one who releases it.
+- **Andrea Axtell (08:51 AM, Conversation with Andy)**: *"What brings up fear [is] that there's no element of care... no element of compassion, there's none of that in it at all. It's very logical and machine-like."* — Sharing her visceral concern about rapid AI automation.
+- **Andy McGuire (03:45 PM, Book Revision)**: *"It's not just autobiography, it's leading towards—it's got recovery and Buddhism in it."* — Describing the arc of *The Mindful Householder*.
 
 ## 📚 Stories & Case Examples Shared
-
-- **Early Spiritual Seeking: Latin Mass & Nichiren Baptism** (`04:11:15 PM` – `04:12:48 PM`): Andy recounted searching for a Higher Power in 12-Step Step 3—first sitting in on the end of a Latin Catholic service where the St. Francis prayer was recited, and later being approached outside a San Francisco nightclub by two young women who brought him to a late-night East Bay Nichiren Buddhism service where he was "baptized." Although his mother graciously let him set up a shrine and chant in his room, he eventually stepped away after seeing hypocrisy, which paved the way for his connection to Theravada Buddhism at Spirit Rock.
-- **Jim Barnett Scouting Jokic & Monta Ellis** (`08:29:47 PM` – `08:31:09 PM`): While watching Nikola Jokic dominate, Andy and Andrea recalled legendary Warriors broadcaster Jim Barnett recognizing Jokic's extraordinary skill during a blowout in Jokic's rookie year—just as Barnett had spotted high schooler Monta Ellis at his first Hawaii training camp and predicted he might be the best player on the floor.
-- **Developer Replacing Adobe's Subscription Suite** (`12:55:54 AM` / ~08:33 AM PST & `07:23:15 PM`): Andy shared the story of a programmer frustrated by rising Adobe subscription fees who built free alternatives to Adobe's entire product line (*PDFCraft*, *Photo*, *Solid* 3D CAD, *Artcraft*, *NoteCraft*), demonstrating how AI-assisted tools are upending legacy software monopolies.
-
----
+- **The Journey Through Spiritual Traditions (3:45 PM)**: While revising the book introduction, Andy recounted his early spiritual searching—attending the tail end of a Latin Catholic Mass where the St. Francis prayer was chanted, being "baptized" at a late-night East Bay church service, and practicing Nichiren Buddhism with his mother graciously giving him space before he stepped away after noticing hypocrisy, eventually finding his home at Spirit Rock.
+- **Vision Quest Photo on Roku (9:41 PM)**: While winding down for the evening, the Roku screen unexpectedly displayed a photo of Andy hiking up a forested hill during Vision Quest with Andrea walking behind him, sparking warm recognition.
 
 ## 🧠 Physical & Mental Challenges
-
 | Category | Description |
 | :--- | :--- |
-| **Neck Pain & Physical Tension** | Andy noted neck pain in the morning and during the ESCom Club discussion, practicing mindful acknowledgment rather than adding mental resistance. |
-| **Eyeglasses & Reading Focus** | Andy experienced difficulty focusing through his reading glasses, needing to lower them on his nose to align the optical center for reading. |
-| **AI & Societal Anxiety** | Andy felt genuine fear and overwhelm after watching videos on recursive AI ("AI teaching AI"), autonomous weaponized delivery bots, and projected 20–30% unemployment, alongside distress over far-right political gains in Germany. |
-| **Workflow & Diarization Frustration** | Andy felt frustrated catching missing Linearity/Elasound transcripts, offline DSM/WD network drives, and diarization errors mislabeling him as female or logging tech commands as personal voice journals. |
-| **Relational Tension & Forgiveness** | Andy navigated a "justifiable resentment" toward Julia and Ryan, working through hesitation to extend the *kala* forgiveness reading ahead of Christmas. |
-
----
+| **Visual / Reading Glasses** | Noted difficulty aligning progressive/reading glasses during the ESCom Club meeting while reading the forgiveness poem. |
+| **Emotional / Relational Edge** | Gently holding family dynamics with Julia and Ryan while writing candidly about childhood conditioning and early recovery in the book introduction. |
+| **Societal / Existential Concern** | Navigating understandable unease around rapid AI job displacement and political polarization discussed during the morning conversation and evening Indivisible webinar. |
 
 ## 📻 Miscellaneous Media & References Encountered
 
-- **Film / TV Shows**:
-  - *Underworld* (first film watched the previous evening, referenced in morning Wispr dictation).
-  - *Ip Man* (referenced by Andy and Andrea when discussing Bruce Lee's teacher and Japanese-occupied China).
-  - Chinese historical war drama set during the First Sino-Japanese War (watched by Andrea).
-  - Golden State Warriors vs. Denver Nuggets NBA broadcast (watched live in the evening).
-  - *2027 Indivisible Guide Launch* (Zoom webinar attended 5:02 PM – 5:40 PM).
-- **Music / Audio**:
-  - Kraftwerk (referenced by Andrea regarding early German electronic/techno culture and college beatniks).
-  - Mutabaruka (referenced by Andy regarding his explanation of the spiritual significance of Rastafarian dreadlocks).
-  - Spotify, YouTube Music, SoundCloud, and Winamp (discussed in the context of AI-recreated media players and musician payouts).
-- **News & Current Events (from Andy's & Andrea's speech)**:
-  - Election of a far-right AfD state premier in Saxony-Anhalt, Germany, and anti-fascist rallies in Magdeburg.
-  - Ro Khanna and Zohran Mamdani amendment news, Mamdani's landmark DoorDash/Deliveritas settlement, and Nancy Pelosi/Ro Khanna vote on congressional stock trading ban.
-  - U.S. House passing the 4th War Powers Resolution; 18 Democrats voting against impeaching Donald Trump.
-  - Report that lost entry-level jobs from AI could cost the U.S. economy $11 billion per year; CIA reportedly sharing AI secrets with U.S. firms.
-  - U.S. ending Temporary Protected Status (TPS) for eligible Lebanese nationals.
-  - Climate milestone: global temperatures exceeding 2°C for the first time on record.
-  - Starlink deorbiting 1,000 satellites and burning them up over the ocean for safety upgrades.
+### Film, Video & TV Shows
+- **NBA Basketball: Golden State Warriors vs. Denver Nuggets** (Evening TV broadcast; Steph Curry return, Nikola Jokić, Jamal Murray, Brandin Podziemski).
+- **2027 Indivisible Guide Launch Webinar** (Evening livestreamed organizing call).
+- **YouTube AI Videos**: Demonstrations of Anthropic Claude's 33 capabilities, recursive AI ("AI teaching AI"), and DIY Adobe PDF replacement apps.
+
+### Music & Audio
+- *No dedicated music albums or podcasts logged in spoken transcripts.*
+
+### News & Current Events
+- **U.S. Politics & Congress**: Discussed Ro Khanna's support for an amendment regarding Zohran Mamdani, Pelosi/Khanna stock-trading vote, and 18 Democrats voting against an impeachment resolution.
+- **Germany / Europe**: Discussed protests in Saxony-Anhalt against the AfD party.
+- **Tech & Climate**: Noted AI job-loss estimates ($11B cited in evening news), 2°C climate threshold reporting, and Starlink satellite deorbits.
 
 *Report automatically generated on 2026-12-11 04:39:15*

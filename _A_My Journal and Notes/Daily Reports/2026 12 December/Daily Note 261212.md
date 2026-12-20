@@ -1,9 +1,13 @@
 ---
 tags:
+- 709-5th-ave
 - aaron
 - abhayagiri
+- abhayagiri-archive
 - abhayagiri-buddhist-monastery
+- abhayagiri-monastery
 - ai-ethics
+- andrea-axtell
 - andrea-mcguire
 - andy-mcguire
 - arlo
@@ -13,17 +17,24 @@ tags:
 - big-bob
 - big-pat
 - blue-cross
+- bo-reunion
 - brent
+- civic-center
 - civic-engagement
+- civic-ethics
+- civil-rights
 - cloud-sangha
 - cosmo-jarvis
 - council-circle
+- crosswalk-safety
 - daily-notes
 - daily-operations
 - daily-reflection
 - denise
+- dharma-talks
 - donald-trump
 - duncan
+- early-sobriety
 - economic
 - economic-justice
 - elisa
@@ -31,6 +42,7 @@ tags:
 - escom-club
 - family-bridges
 - family-relationships
+- flashrebob-obsidian-vault
 - freddie-mcgregor
 - friendship
 - gary-vann
@@ -38,6 +50,7 @@ tags:
 - google-home
 - grief
 - grief-and-loss
+- ice-lookout-protocols
 - ilham
 - immigration-ethics
 - indivisible-marin
@@ -53,14 +66,20 @@ tags:
 - legal-observer-training
 - living-mindfully
 - living-wage
+- living-wage-goals
+- local-ai
+- local-ai-upgrade-rtx-3060
 - logging
 - marin-rapid-response-network
 - marin-services-for-men
 - marisa-tomei
 - mark-shalloe
 - michael
+- mrrn
+- nafta
 - naomi-whitehead
 - napa-valley-college
+- neighborhood-care
 - new-year-s-council
 - obsidian
 - obsidian-organization
@@ -70,6 +89,8 @@ tags:
 - rapid-response
 - recovery-fellowship
 - redwoods
+- relational-navigation
+- reunion-with-bo
 - right-striving
 - rtx-3060
 - rtx-3060-local-ai
@@ -85,8 +106,11 @@ tags:
 - spider-man
 - technological-shifts
 - tim-bohan
+- tim-bohan-s-passing
 - tom-holland
+- tuya-google-home-automation
 - vault-curation
+- vault-organization
 - vision-quest
 - warriors
 - wispr-flow
@@ -119,26 +143,28 @@ tags:
 ## 📌 Executive & Core Topics Overview
 
 ### Core Topics
-- **Personal Voice Journal & Vault Curation**: Refining the Obsidian vault, Google Drive folders, and Personal Voice Journal pipeline so reflections focus on spiritual practice, society, human relationships, and meaningful life activities rather than computer/library housekeeping, while adding *Right Striving* to the Buddhist teachings canvas and consolidating Abhayagiri book reports.
-- **Civic Engagement, Rapid Response & Immigration Ethics**: Supporting Andrea's attendance at the Marin Rapid Response Network (MRRN) / Indivisible Marin Legal Observer Training Workshop in San Rafael, reviewing observer safety and know-your-rights protocols, and reflecting on the difference between lawful enforcement and state cruelty.
-- **Friendship, Grief & Interpersonal Boundaries**: Learning of former acquaintance Tim Bohan's death from prostate cancer via a returned Christmas card, navigating annoyance at Brent's corrective text response, and working to build a bridge with family (texting Arlo) without holding resentment.
-- **Early Sobriety Connections & New Year's Council**: Reconnecting at breakfast with Bo, an old friend from early recovery meetings (7 AM Orlando / Marin Services for Men), and sharing plans for the annual New Year's Council gathering in the Redwoods.
-- **Economic & Technological Shifts**: Reflecting on NAFTA, offshoring of manufacturing and services, AI's dual impact (empowering people with disabilities while threatening livelihoods and the environment), and the need for shared human goals like food, housing, healthcare, and a living wage.
+- **MRRN Legal Observer Training & Civic Ethics**: Picked up Andrea, noted a red-light crosswalk violation (`8MTJ636`), dropped Andrea off at 709 5th Ave in San Rafael for Legal Observer Training, and reviewed ICE lookout protocols, Signal documentation workflows, and civil rights ethics.
+- **Personal Voice Journal Standards & Vault Organization**: Dictated explicit Wispr Flow guidance to keep Personal Voice Journals focused on spiritual practice, society, relationships, and meaningful human activities (filtering out computer housekeeping), added *Right Striving* to the Buddhist canvas, and planned local transcription for 87 Dharma talks.
+- **Tim Bohan's Passing & Relational Navigation**: Learned that Tim Bohan died of prostate cancer on September 18, processed frustration over Brent's corrective reply to a group text, and reached out to Arlo to ease family tension alongside warm memories of Duncan at Napa Valley College.
+- **Reunion with Bo & Neighborhood Care**: Ate breakfast with Andrea, unexpectedly reconnected with early-sobriety friend Bo, discussed a dream about Duncan, and weighed personal safety against compassion while observing a man at a bus stop.
+- **Local AI Upgrade (RTX 3060) & Abhayagiri Archive**: Downloaded remaining Abhayagiri books, consolidated Google Drive/Obsidian archives, adjusted Tuya/Google Home sunset lighting rules, and discussed upgrading to an RTX 3060 for local AI.
 
 ### Entities & Terms
-- **People**: Andy McGuire, Andrea McGuire, Tim Bohan, Brent, Duncan, Arlo, Ira, Julia, Michael, Ilham, Bo, Elisa, Denise, Mark Shalloe, Big Pat, Big Bob, Aaron, Gary Vann, Ernie, Bernie Sanders, Donald Trump, Naomi Whitehead, Freddie McGregor, Cosmo Jarvis, Tom Holland, Marisa Tomei, Sadie Sink.
-- **Organizations & Places**: Marin Rapid Response Network (MRRN), Indivisible Marin, Abhayagiri Buddhist Monastery, Insight Retreat Center, Cloud Sangha, Living Mindfully, Escom Club, Napa Valley College, Marin Services for Men, Snader, Kaiser, Blue Cross, Justin-Siena, San Rafael (709 5th / Civic Center), Redwoods.
-- **Concepts & Tools**: *Right Striving*, Obsidian Vault, Personal Voice Journal, Wispr Flow, Gemini, RTX 3060 (local AI), Tuya / Google Home smart lights, Signal, Legal Observer Training.
+- **People**: Andy McGuire, Andrea Axtell, Tim Bohan, Brent, Bo, Duncan, Arlo, Naomi Whitehead, Bernie Sanders
+- **Places & Organizations**: MRRN (Marin Rapid Response Network), 709 5th Ave (San Rafael), Civic Center, Napa Valley College, Abhayagiri Monastery, Flashrebob Obsidian Vault
+- **Concepts & Terms**: *Right Striving* (*Sammā-Vāyāma*), Personal Voice Journal, Legal Observer Training, ICE lookout protocols, Signal, Tuya/Google Home automation, RTX 3060, NAFTA, living-wage goals
 
 ### Key Actions
-- **Vault & Drive Reorganization**: Directed consolidation of Obsidian and Google Drive folders, moved Thich Nhat Hanh and Jack/Andy files, renamed *Vision Quest* to *Vision Quest and Spirit Walk*, flagged 87 missing Dharma talk audio files for local transcription, and requested timestamp/tag fixes for the December Personal Voice Journal.
-- **MRRN Document Digitization & Alert Signup**: Scanned Andrea's Legal Observer Training handouts (self-care tip sheet, mobile hardening guide, know-your-rights card) for digital phone access and worked through joining Indivisible Marin / MRRN alert channels.
-- **Community & Family Outreach**: Sent a condolence/update about Tim Bohan, texted Arlo to build a family bridge, volunteered to help with lasagna, salad, and garlic bread for Friday's dinner (checking with Denise and Mark), and updated smart-home light automations.
+- Filter computer housekeeping out of Personal Voice Journals and index legacy/historic journals.
+- Add *Right Striving* to the Buddhist canvas and organize book reports under the My Teacher folder.
+- Transcribe 87 queued Dharma talks locally and pursue an RTX 3060 upgrade for local AI workloads.
+- Adjust Tuya/Google Home sunset lighting rules and verify Daily Note report visibility in Obsidian.
 
 ### Keywords
-abhayagiri, ai-ethics, bernie-sanders, civic-engagement, council-circle, daily-reflection, duncan, economic-justice, family-bridges, google-home, grief, indivisible-marin, legal-observer, living-mindfully, living-wage, marin-rapid-response-network, obsidian-vault, personal-voice-journal, prostate-cancer, rapid-response, recovery-fellowship, right-striving, san-rafael, smart-home, sobriety, spider-man, tim-bohan, vision-quest, warriors, wispr-flow
+legal-observer-training, mrrn, civil-rights, personal-voice-journal, right-striving, dharma-talks, abhayagiri, tim-bohan, grief, early-sobriety, bo-reunion, family-bridges, duncan, arlo, rtx-3060, local-ai, smart-home, warriors, spider-man, crosswalk-safety, living-wage, san-rafael
 
 ---
+
 
 ## 🚗 Google Maps Timeline — Mileage & Locations
 > *Source: Android On-Device Timeline (`Timeline.json`)*
@@ -166,6 +192,7 @@ abhayagiri, ai-ethics, bernie-sanders, civic-engagement, council-circle, daily-r
 > ⚠️ **Unidentified Location(s) — What is this place?** *(Click Map to check, then tell Antigravity to name it)*
 > - **10:36 AM – 10:48 AM**: `Tamalpais Avenue, San Rafael` ([Map](https://maps.google.com/?q=37.9728027,-122.5227862)) • `placeId: ChIJ91gn1_aZhYARA2amAkeR47w`
 > - **2:01 PM – 2:11 PM**: `Fifth Avenue, San Rafael` ([Map](https://maps.google.com/?q=37.9731168,-122.5231106)) • `placeId: ChIJUa5g1faZhYARuFyD061iFvI`
+
 ---
 ## 📅 Google Calendar Events Today
 - *Google Calendar fetch error: ('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})*
@@ -273,7 +300,7 @@ abhayagiri, ai-ethics, bernie-sanders, civic-engagement, council-circle, daily-r
 - **03:50 AM - 04:26 AM | Google Drive Cleanup & Tim Bohan's Passing**: Consolidated Drive/Obsidian archives, planned local audio transcription for 87 Dharma talks, and learned Tim Bohan died of prostate cancer on September 18.
 - **04:38 AM - 05:24 AM | Smart Home Troubleshooting & Texting Etiquette**: Adjusted Tuya/Google Home sunset lighting rules and processed frustration over Brent's corrective reply to the Tim Bohan text.
 - **05:33 AM - 05:57 AM | Health, Economic History & Family Bridges**: Discussed fiber/digestion, NAFTA/AI job displacement and living-wage goals, Napa Valley College memories with Duncan, and texting Arlo to ease family tension.
-- **06:03 AM - 08:49 AM | *Spider-Man*, Warriors Rally & Evening Wind-Down**: Watched *Spider-Man* (noting *X-Men* / *Avengers: Doomsday* links), followed the Warriors' fourth-quarter win over Cleveland, and made popcorn.
+- **06:03 AM - 08:49 AM | *Spider-Man*, Warriors Rally & Evening Wind-Down**: Watched *Spider-Man*, followed the Warriors' fourth-quarter win over Cleveland, and made popcorn.
 - **11:15 AM - 12:00 PM | Wispr Dictation & Report Check-In**: Verified report visibility in the Obsidian Vault folder and continued dictating organization and *Right Striving* updates.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
@@ -283,95 +310,72 @@ abhayagiri, ai-ethics, bernie-sanders, civic-engagement, council-circle, daily-r
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
 - **09:36 PM - 10:12 PM | Abhayagiri Books, Music & Local AI Plans**: Downloaded remaining Abhayagiri books, shared playful music trivia in the car, noted Civic Center ICE observations, and discussed upgrading to an RTX 3060 for local AI.
 - **10:13 PM - 11:00 PM | Breakfast Out, Bo Reunion & Neighborhood Care**: Ate breakfast with Andrea, reconnected with early-sobriety friend Bo, discussed a dream about Duncan, and weighed safety vs. compassion for a man at a bus stop.
-- **11:04 PM - 11:34 PM | San Rafael Arrival & News Reflections**: Dropped Andrea at 709 5th for Legal Observer Training, read news on Naomi Whitehead, Trump's juvenile sentencing order, and Bernie Sanders' Social Security proposal.
-
----
+- **11:04 PM - 11:34 PM | San Rafael Arrival & News Reflections**: Dropped Andrea at 709 5th Ave for Legal Observer Training and read news on Naomi Whitehead, Trump's juvenile sentencing order, and Bernie Sanders' Social Security proposal.
 
 ## 👥 Group Gatherings & Multi-Participant Key Points
 
-- **Debrief with Andrea on MRRN Legal Observer Training (`02:58 AM - 03:29 AM`)**: Andy and Andrea discussed what she learned at the San Rafael workshop—specifically how Civic Center lookout crews maintain total silence, avoid provoking agents, never ask an abducted person's name, ask who to call on their behalf, and remind them of their right to remain silent. Andy scanned her handouts (*Rapid response observer self-care and grounding tip sheet*, *Ice watch, know your rights and risks*, *Shake Technologies Mobile Hardening Guide*) to share as a digital reference.
-- **Breakfast with Andrea & Reunion with Bo (`10:13 PM - 11:00 PM`)**: While having blueberry pancakes, eggs, and sausage, Andy and Andrea planned to volunteer lasagna, salad, and garlic bread for Friday's dinner (checking with Denise and Mark). Andy ran into **Bo**, whom he knew from early sobriety (7 AM Orlando / Marin Services for Men / Elisa), and shared that he is now retired and still gathers with 10–25 people in the Redwoods every New Year's for Council.
-
----
+### 1. Outings, Legal Observer Drop-Off & Reunion with Bo
+- **Participants**: Andy McGuire, Andrea Axtell, Bo (early-sobriety friend).
+- **Synopsis**: Andy and Andrea shared meals, discussed local civic response and ICE observations around Civic Center, dropped Andrea off at 709 5th Ave in San Rafael for MRRN Legal Observer Training, and ran into Bo from Andy's early sobriety years.
+- **Key Points**:
+  - Reviewed MRRN Legal Observer protocols, Signal documentation security, and the importance of a civil society that upholds people's rights.
+  - Reconnecting with Bo brought warmth and continuity from early recovery, alongside reflective conversation about a dream involving stepson Duncan.
+  - Observed a man at a bus stop together and thoughtfully balanced neighborhood safety with human compassion.
 
 ## 📋 Detailed Subject Matter
 
 ### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **12:05 AM - 01:28 AM | Vault Organization, *Right Striving* & Journal Filtering**: Andy directed AI/Obsidian workflows to place teacher book reports under their respective "My Teacher" folders, keep *Living Mindfully* archives separate while maintaining active *Escom Club* and *Living Mindfully Book* folders, and add *Right Striving* to the Buddhist teachings master mind map and canvas. He flagged a four-hour timestamp offset on December 1 journal entries, noted that the Hawaii/Kauai Forest Retreat (Dec 2025–Mar 2026) showed a zero footprint, and asked that library/computer-housekeeping dictations be excluded from Personal Voice Journals so entries center on spiritual practice, society, human relationships, and meaningful activities. He also reflected on AI's ability to empower people with disabilities (such as smart glasses for the blind) alongside its environmental and human costs.
-- **02:30 AM - 03:29 AM | Crosswalk Incident & MRRN Legal Observer Debrief**: While heading to pick up Andrea, Andy witnessed a burgundy Mercury Sable (`8MTJ636`) run a red light through a crosswalk while he had the green light. Afterward, he and Andrea debriefed her Marin Rapid Response Network / Legal Observer Training in San Rafael, covering ICE lookout protocols (silence, not asking detainees' names, collecting emergency contact numbers, advising silence), scanning her training sheets, enabling Signal notifications, and distinguishing lawful immigration enforcement from cruelty and unconstitutional masked detentions.
-- **03:50 AM - 04:26 AM | Google Drive Consolidation & Tim Bohan's Death**: Andy approved cleaning up empty/duplicate Google Drive folders, moving Thich Nhat Hanh and Jack/Andy files, renaming *Vision Quest* to *Vision Quest and Spirit Walk*, trimming old WordPress backups of Marin Mindful Recovery, and identifying 87 Dharma talk audio files to transcribe locally once he gets an RTX 3060 GPU. He texted Michael about breakfast with Ilham next Saturday and discovered via a returned Christmas card from Tim Bohan's sister that Tim died of prostate cancer on September 18 (their last email contact having been August 30, 2014).
-- **04:38 AM - 05:24 AM | Smart Home Lighting & Communication Etiquette**: Andy troubleshooted a Tuya office light missing from Google Home, bedroom/bathroom speaker mic responses, and living room sub-switch (`L R`) setup errors, opting for lights to turn on one hour before sunset while keeping sunrise and 9:30 PM bedroom auto-sleep intact (noting Andrea wakes at 5 AM for work). He expressed annoyance that Brent replied to his text about Tim Bohan's passing with *"First of all, with this kind of information you call,"* recalling a similar time Duncan scolded him for texting on his birthday.
-- **05:33 AM - 05:57 AM | Digestion, Economic Displacement & Family Bridges**: Andy noted eating apples at night helped his fiber and bowel movements, recalled picking up his mom from Kaiser and Blue Cross (19th & Broadway), and discussed how NAFTA offshored manufacturing and services before AI began displacing jobs—arguing that humanity needs shared goals (food, housing, healthcare, no war) and a living wage rather than profit-driven displacement. Looking at a photo of Napa Valley College teachers Gary Vann and Ernie, he reflected on helping Duncan enter telecom/electronics and Snader, and shared that he texted Arlo (who is on X/Instagram and attends Justin-Siena) to build a bridge without holding resentment.
-- **06:03 AM - 08:49 AM | *Spider-Man*, Warriors Game & Popcorn**: Andy and Andrea watched *Spider-Man* (noting Tom Holland, Marisa Tomei's Aunt May, Sadie Sink / Jean Grey, and *Avengers: Doomsday* tie-ins), checked the Golden State Warriors' fourth-quarter comeback win over the Cleveland Cavaliers (Podziemski, Curry, Melton; Mitchell with 38), and made popcorn (realizing he used a 1/3-cup scoop instead of 1/2 cup).
-- **11:15 AM - 12:00 PM | Wispr Dictation & Vault Check**: Via Wispr Flow, Andy checked report visibility in the Obsidian Vault folder and continued dictating instructions on *Right Striving* and December journal timestamps.
+- **12:05 AM - 01:28 AM | Vault Organization & Voice Journal Standards**: Reorganized Obsidian folders (combining 2013 Q&A transcripts and placing book reports under *My Teacher*), requested adding *Right Striving* to the Buddhist canvas, questioned why unrelated technical text appeared under `RECOV-02`, and clarified that Personal Voice Journals should capture spiritual practice, society, relationships, and meaningful life activities.
+- **02:30 AM - 03:29 AM | Crosswalk Incident & MRRN Legal Observer Debrief**: Recorded a red-light crosswalk violation (`8MTJ636`), picked up Andrea, and discussed ICE lookout protocols, Signal/documentation tools, and civil rights ethics ("have a civil society that gives people their rights").
+- **03:50 AM - 04:26 AM | Google Drive Cleanup & Tim Bohan's Passing**: Consolidated Google Drive and Obsidian archives, planned local audio transcription for 87 Dharma talks, and learned that Tim Bohan passed away from prostate cancer on September 18.
+- **04:38 AM - 05:24 AM | Smart Home Troubleshooting & Texting Etiquette**: Adjusted Tuya/Google Home sunset lighting rules and worked through irritation over Brent's corrective reply to the text about Tim Bohan.
+- **05:33 AM - 05:57 AM | Health, Economic History & Family Bridges**: Discussed digestive fiber, NAFTA and AI job displacement alongside living-wage goals, recalled Napa Valley College with Duncan, and texted Arlo to ease family tension.
+- **06:03 AM - 08:49 AM | *Spider-Man*, Warriors Rally & Popcorn**: Watched *Spider-Man* (noting *X-Men* and *Avengers: Doomsday* connections), cheered the Warriors' fourth-quarter comeback win over Cleveland, and made popcorn.
+- **11:15 AM - 12:00 PM | Wispr Dictation & Report Check-In**: Verified report visibility in the Obsidian Vault folder and continued dictating *Right Striving* and organization updates.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **12:08 PM - 12:22 PM | Wispr Voice Journal Focus & Legacy Indexing**: Via Wispr Flow, Andy reiterated that his Personal Voice Journals should capture insights into society, spiritual practice, being human, relationships, and meaningful activities rather than computer organization, and asked how to index and combine historic/legacy voice journal folders.
-- **12:23 PM - 05:00 PM | Quiet Afternoon Hours**: No spoken audio was recorded during the remainder of the afternoon session.
+- **12:08 PM - 12:22 PM | Wispr Voice Journal Focus Guidance**: Dictated explicit instructions to focus Personal Voice Journals on spiritual, societal, relational, and meaningful life reflections, and to index legacy/historic journals (including Hawaii/Kauai Forest Retreat records).
+- **12:23 PM - 05:00 PM | Quiet Afternoon Hours**: Quiet afternoon with no continuous spoken audio recorded.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
-- **09:36 PM - 10:12 PM | Abhayagiri Books, Music Trivia & Local AI Hardware**: Andy finished downloading remaining Abhayagiri books, shared warm banter with Andrea before leaving for San Rafael, and talked through double-meaning songs, Sir Mix-a-Lot's *"Buttermilk Biscuits,"* Heavy D, *Reggae for Kids*, and French hip-hop. While dealing with a headache and constipation, he discussed ICE staging at the Civic Center county jail (4–7 black SUVs, 7–12 agents), terminology (*illegal* vs. *undocumented*), and upgrading his PC with an RTX 3060 GPU to run AI locally and avoid cloud caps.
-- **10:13 PM - 11:00 PM | Breakfast Out, Bo Reunion & Neighborhood Care**: At breakfast (blueberry pancakes, eggs, sausage), Andy and Andrea planned to provide lasagna, salad, and garlic bread for Friday's dinner, and Andy recounted a dream about breakfast with Duncan, Ira, and Julia where he kept repeating *"It's about nobody getting killed."* He reconnected with **Bo** from early sobriety (7 AM Orlando / Marin Services for Men / Elisa), sharing his retirement and annual New Year's Redwoods Council, and discussed Andrea's concern for a homeless man with a black eye at a bus stop—urging her to prioritize personal safety while noting Marin's shelter options (Mary Joe Road cabins, Big Pat's recovery).
-- **11:04 PM - 11:34 PM | San Rafael Drop-Off & News Reflections**: Arriving at 709 5th in San Rafael (near the chapel where Andy heard his first Latin Catholic service), Andy sat in the car while Andrea attended her training, reading news about 116-year-old Naomi Whitehead, an off-duty federal officer shooting a driver in San Francisco, Donald Trump's executive order seeking 30-years-to-life for juveniles, and Bernie Sanders' proposal to raise Social Security by $2,400/year for seniors via taxes on wealthier Americans.
-
----
+- **09:36 PM - 10:12 PM | Abhayagiri Books, Car Trivia & Local AI Plans**: Downloaded remaining Abhayagiri books, shared playful music trivia in the car with Andrea, noted Civic Center ICE observations, and discussed upgrading to an NVIDIA RTX 3060 GPU for faster local AI and transcription.
+- **10:13 PM - 11:00 PM | Breakfast Out, Bo Reunion & Neighborhood Care**: Ate breakfast with Andrea, reconnected with early-sobriety friend Bo, discussed a dream about Duncan, and weighed safety versus compassion for a man at a bus stop.
+- **11:04 PM - 11:34 PM | San Rafael Arrival & News Reflections**: Dropped Andrea at 709 5th Ave for Legal Observer Training and read news covering supercentenarian Naomi Whitehead, Trump's juvenile sentencing order, and Bernie Sanders' Social Security proposal.
 
 ## 🗣️ Personal Monologues & Direct Thoughts
-
-- **Redefining What Belongs in the Voice Journal (`12:52 AM` / `12:08 PM`)**: Andy articulated clearly what his journaling practice is actually for—not documenting file-folder maintenance, but capturing his lived reflections on society, spiritual practice, human connection, and what brings meaning to life.
-- **AI as Empowerment vs. Cost (`12:23 AM`)**: Reflecting on his own use of AI to organize thoughts and start writing, Andy appreciated how technology can help people overcome limitations (such as smart glasses aiding blind people), while holding an honest distaste for its environmental toll and broader human disruption.
-- **Communication Expectations & Let-Go (`05:21 AM - 05:24 AM`)**: Processing Brent's scolding over texting about Tim Bohan's death, Andy recognized how easily expectations around "the right way" to communicate create unnecessary friction, noting he reaches out by text precisely because he doesn't want to intrude on people's lives.
-- **Human Goals Over Profit (`05:39 AM - 05:44 AM`)**: Tracing the arc from NAFTA offshoring to AI job displacement, Andy voiced a grounded conviction that work gives people dignity and purpose, and that society needs shared human goals—feeding, housing, and caring for everyone without war—alongside a living wage.
-- **Andrea Away at Training vs. Work (`03:13 AM`)**: Sitting with Andrea's absence while she attended the Legal Observer Training, Andy noticed how different it felt from her being at work—almost like being on retreat himself, yet distinct.
-
----
+- **Defining Personal Voice Journal Intent**: Stated clearly that Personal Voice Journals are meant for insights into society, spiritual practice, being human, relationships, and meaningful activities—not routine computer troubleshooting.
+- **Mindfulness & Creativity**: Reflected on a note asking whether mindfulness stifles creativity, noting the distinction between rigid control and open awareness.
 
 ## 🧘 Spiritual and Societal Insights
-
-- **Holding Meaning Over Mechanics**: When we build systems to capture our lives, it is easy for the organizing itself to crowd out what actually matters. Notice how refreshing it is to pause and remind ourselves that our notes exist to hold our humanity—our relationships, our spiritual inquiry, and how we meet the world—rather than our filing cabinets.
-- **Right Striving & Living Presence**: Including *Right Striving* alongside our broader understanding of Dhamma reminds us that practice is not passive; it is the gentle, steady cultivation of what is wholesome and the release of what harms.
-- **Dignity, Rights & Compassion Without Cruelty**: In reflecting on immigration enforcement and civic life, we can see a clear distinction between having laws and treating human beings with cruelty. A civil society honors basic human rights and dignity, even when navigating complex legal boundaries.
-- **Care Balanced with Discernment**: When our hearts are moved by someone suffering on the street—like the man at the bus stop—we can honor that warmth of care while also remembering to stay grounded, discerning, and safe.
-
----
+- **Core Observation**: Grief, civic responsibility, and everyday recovery friendships all ask us to stay present without hardening our hearts—whether hearing of Tim Bohan's passing, navigating a tense text from Brent, or seeing an old friend like Bo.
+- **Systemic / Psychological Context**: Economic shifts from NAFTA to AI automation, alongside local ICE enforcement and civil rights monitoring, highlight how deeply personal well-being is intertwined with a civil society that honors human dignity.
+- **Practical Application**: Clarifying our tools—both digital (filtering noise out of voice journals) and ethical (extending an olive branch to Arlo)—frees energy for what actually matters.
 
 ## 💬 Quoted Expressions & Catchy Phrases
-
-- **Andy (`12:52:18 AM`)**: *"That's really where I would like to focus almost all of my notes on my insights into society, to spiritual practice, to being a human being, to relationships, and any activities I do that bring meaning to me."* — Explaining to his AI workflow why library-organization chatter should be filtered out of his Personal Voice Journals.
-- **Andy (`03:01:39 AM`)**: *"We just gotta stop this shit. Have a civil society that gives people their rights."* — Reflecting with Andrea after her Legal Observer Training on ICE actions and constitutional protections.
-- **Andy (`03:08:02 AM`)**: *"It's the way it's being done. It's the whole problem. It's the cruelty to it... Everybody has rights. You have rights as a human being to be treated with respect."* — Distinguishing immigration law enforcement from dehumanizing tactics.
-- **Andy (`03:13:58 AM`)**: *"It's like almost like me being on retreat, but it's not the same."* — Describing to Andrea what it felt like at home while she was away at her San Rafael training.
-- **Andy (`05:41:51 AM`)**: *"Feed everybody, house everybody, give everybody medical. Common goals. No more war."* — Summarizing what humanity's priorities should be in an era of offshoring and AI job displacement.
-- **Andy (`10:29:18 PM`)**: *"It's about nobody getting killed. Very clear, very simple."* — Recounting the phrase he kept repeating in a dream about breakfast with Duncan, Ira, and Julia.
-
----
+- **Andy McGuire (12:52 PM, Voice Journal Guidance)**: *"That's really where I would like to focus almost all of my notes: on my insights into society, to spiritual practice, to being a human being, to relationships, and any activities I do that bring meaning to me."* — Defining the scope of his Personal Voice Journal.
+- **Andy McGuire (Legal Observer Debrief)**: *"Have a civil society that gives people their rights."* — Reflecting on civil rights and MRRN legal observer work.
 
 ## 📚 Stories & Case Examples Shared
-
-- **Tim Bohan's Returned Christmas Card (`04:32 AM - 04:34 AM`)**: Andy and Andrea sent their annual Christmas card to Tim Bohan (whom Andy hadn't emailed since August 30, 2014), only for Tim's sister to reply that Tim had passed away from prostate cancer on September 18.
-- **Blasting Mariachi Music at 2:00 AM (`03:09 AM - 03:10 AM`)**: Andy and Andrea recounted how Mara (with Indivisible) discovered ICE agents staging and trying to sleep in a parking lot at 2:00 AM, drove up, and blasted Mariachi music—contrasting peaceful disruption with historical armed standoffs by the Black Panthers and AIM.
-- **Napa Valley College & Helping Duncan (`05:46 AM - 05:47 AM`)**: Looking at a photo of Napa Valley College teachers Gary Vann and Ernie, Andy recalled how he encouraged Duncan to attend Napa Valley College for telecom/electronics (after the biomed program closed) and how Duncan got his first job at Snader through Anna and worked for Andy.
-- **Reconnecting with Bo from Early Sobriety (`10:39 AM - 10:41 PM`)**: At breakfast, a man named Bo recognized Andy from early sobriety days (7 AM Orlando meeting / Marin Services for Men / Elisa), prompting a warm catch-up about Andy's retirement and annual New Year's Council in the Redwoods.
-- **The Dream About Duncan, Ira & Julia (`10:26 PM - 10:29 PM`)**: Andy shared a vivid dream of going to breakfast with Duncan and the boys where Duncan told him *"just listen"* and walked away, Ira got a pancake and called Julia, and Andy kept repeating out loud, *"It's about nobody getting killed."*
-
----
+- **Reunion with Bo**: Running into Bo, a friend from Andy's early sobriety, while out with Andrea—bringing back shared history and gratitude for long-term recovery.
+- **Crosswalk Near-Miss (`8MTJ636`)**: Documenting a red-light crosswalk violation in real time while out driving to pick up Andrea.
 
 ## 🧠 Physical & Mental Challenges
-
 | Category | Description |
 | :--- | :--- |
-| **Digestive & Physical Discomfort** | Experienced constipation and a headache during the evening drive (`10:04 PM`), though eating apples at night provided helpful fiber and relief earlier in the day (`05:33 AM`, `11:34 PM`). |
-| **Visual Fluctuation** | Briefly noticed wonky short/long vision after showering (`03:14 AM`), which cleared up within a few minutes. |
-| **Interpersonal Friction & Expectations** | Felt irritated by Brent's corrective text response regarding Tim Bohan's death (`05:08 AM - 05:24 AM`) and navigated lingering family tension while reaching out to Arlo (`05:48 AM - 05:49 AM`). |
-| **Civic & Moral Distress** | Felt heaviness watching and discussing ICE abductions, masked enforcement, and juvenile sentencing orders (`03:00 AM - 03:08 AM`, `11:30 PM`). |
-
----
+| **Digestive Health** | Discussed fiber and digestion during morning health reflections. |
+| **Grief & Relational Friction** | Processed the news of Tim Bohan's death from prostate cancer and irritation at Brent's corrective text reply. |
+| **Traffic / Pedestrian Safety** | Witnessed a red-light crosswalk violation (`8MTJ636`) while driving. |
 
 ## 📻 Miscellaneous Media & References Encountered
 
-- **Film & TV Shows**: *Spider-Man* (watched/rented; Tom Holland, Marisa Tomei, Sadie Sink / Jean Grey, *X-Men* & *Avengers: Doomsday* tie-ins), *Ready Player One* (referenced regarding virtual reality and societal escapism), *Shōgun* (referencing Cosmo Jarvis), *Voltron* (movie preview), *Barney Miller* & *Welcome Back, Kotter* (John Travolta), *Lords of War* (briefly mentioned), *Raygun* (animated detective series).
-- **Music & Audio**: William DeVaughn (*"Be Thankful for What You Got"* — sung aloud), Sir Mix-a-Lot (*"Buttermilk Biscuits"* / *"Baby Got Back"*), Heavy D, *Reggae for Kids*, Freddie McGregor, French hip-hop (from parkour movies), *"Early Morning, Late Afternoon, or at Midnight"*.
-- **Sports**: Golden State Warriors vs. Cleveland Cavaliers (Warriors fourth-quarter comeback win; Podziemski, Curry, Melton; Mitchell with 38, Mobley), De La Salle vs. St. John Bosco (Open Division high school football championship), Raiders, 49ers (10-1), Notre Dame (bowl bye).
-- **News & Current Events**: Naomi Whitehead named world's oldest person (116, Pennsylvania), off-duty federal officer fatal shooting of a driver in San Francisco, Donald Trump signing the Epstein bill and an executive order on 30-years-to-life for juveniles, Bernie Sanders proposing a $2,400/year Social Security increase for seniors funded by taxes on wealthier Americans.
+### Film, Video & TV Shows
+- **Spider-Man** (Mentioned *X-Men* and *Avengers: Doomsday* connections).
+- **NBA Basketball: Golden State Warriors vs. Cleveland Cavaliers** (Fourth-quarter Warriors comeback win).
+
+### Music & Audio
+- Playful music trivia in the car with Andrea.
+
+### News & Current Events
+- **Naomi Whitehead**, **Trump's juvenile sentencing order**, and **Bernie Sanders' Social Security proposal**.
 
 *Report automatically generated on 2026-12-13 03:30:10*
