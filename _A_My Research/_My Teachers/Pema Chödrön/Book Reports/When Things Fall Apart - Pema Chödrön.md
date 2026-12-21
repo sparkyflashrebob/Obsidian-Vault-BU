@@ -108,19 +108,19 @@ Pema Chödrön recounts her 1995 sabbatical at Gampo Abbey, where reading throug
 
 ### Chapter 1: Intimacy with Fear
 - **Core Message**: *Fear is a natural reaction to moving closer to the truth.*
-- **Details**: Whether we approach Buddhism through insight meditation (mindfulness), Zen (emptiness), or Vajrayāna (working with energy), wholehearted practice eventually brings us to the edge of the unknown. Like sea anemones closing when touched, all beings contract at the prospect of loneliness, death, or groundlessness. We cannot be fully in the present moment and run our storylines at the same time. Courage is not the absence of fear, but intimacy with it—staying on the spot without acting out, repressing, or blaming, allowing our dramas to collapse so the world can get through.
+- **Details**: Whether we approach Buddhism through insight meditation (mindfulness), Zen (emptiness), or Vajrayāna (working with energy), <u>wholehearted practice eventually brings us to the edge of the unknown</u>. Like sea anemones closing when touched, all beings contract at the prospect of loneliness, death, or groundlessness. We cannot be fully in the present moment and run our storylines at the same time. <u>Courage is not the absence of fear, but intimacy with it—staying on the spot without acting out, repressing, or blaming, allowing our dramas to collapse so the world can get through.</u>
 
 ### Chapter 2: When Things Fall Apart
 - **Core Message**: *When things fall apart and we are on the verge of we know not what, the test is to stay on that brink and not concretize.*
-- **Details**: Pema describes her early years directing Gampo Abbey as "being boiled alive," where her polished self-image as the "ultimate golden girl" shattered. She connects this to the First Noble Truth: suffering arises when we believe impermanent things can give us lasting security. Things come together and fall apart endlessly; healing comes from leaving room for not knowing and staying with shakiness—a rumbling stomach, a broken heart—rather than hardening into resentment or going to war.
+- **Details**: Pema describes her early years directing Gampo Abbey as "being boiled alive," where her polished self-image as the "ultimate golden girl" shattered. She connects this to the First Noble Truth: <u>suffering arises when we believe impermanent things can give us lasting security.</u> Things come together and fall apart endlessly; <u>healing comes from leaving room for not knowing and staying with shakiness</u>—a rumbling stomach, a broken heart—rather than hardening into resentment or going to war.
 
 ### Chapter 3: This Very Moment Is the Perfect Teacher
 - **Core Message**: *Discomfort, disappointment, and embarrassment are messengers showing us with terrifying clarity exactly where we are holding back.*
-- **Details**: Addictions and rampant materialism stem from our refusal to feel the raw edge when we cannot manipulate a situation to look good. Reaching our limit is a sign of health, not punishment. Rather than freezing in terror, we can let the sheer energy of anger, fear, or disappointment pierce us to the heart without indulging or repressing it—this is the experiential discovery of egolessness. Daily formal meditation trains us to acknowledge thoughts without judgment and *"bring our mind back home"* (Sogyal Rinpoche) amidst everyday chaos.
-
+- **Details**: <u>Addictions and rampant materialism stem from our refusal to feel the raw edge</u> when we cannot manipulate a situation to look good. Reaching our limit is a sign of health, not punishment. Rather than freezing in terror, we can let the sheer energy of anger, fear, or disappointment pierce us to the heart without indulging or repressing it—this is the <u>experiential discovery of egolessness.</u> D<u>aily formal meditation trains us to acknowledge thoughts without judgment and *"bring our mind back home"* (Sogyal Rinpoche) amidst everyday chaos.
+</u>
 ### Chapter 4: Relax As It Is
 - **Core Message**: *Śamatha-vipaśyanā meditation trains us to lighten up, loosen our grip, and rest with the mind just as it is.*
-- **Details**: Traces Trungpa Rinpoche's evolution in teaching meditation in the West: from simply relaxing the mind, to placing light, fluid attention (~25%) on the ordinary out-breath (a rehearsal for letting go/dying in the gap of the in-breath), to gently labeling thoughts *"thinking"* as a direct training in *maitri* (unconditional friendliness). Details the **six points of good posture**:
+- **Details**: Traces Trungpa Rinpoche's evolution in teaching meditation in the West: <u>from simply relaxing the mind, to placing light, fluid attention (~25%) on the ordinary out-breath (a rehearsal for letting go/dying in the gap of the in-breath), to gently labeling thoughts *"thinking"* as a direct training in *maitri* (unconditional friendliness). </u>Details the **six points of good posture**:
   1. **Seat**: Flat, not tilting in any direction.
   2. **Legs**: Crossed comfortably (or feet flat on floor in a chair, knees slightly apart).
   3. **Torso**: Upright, strong back, open front.
@@ -129,19 +129,19 @@ Pema Chödrön recounts her 1995 sabbatical at Gampo Abbey, where reading throug
   6. **Mouth**: Slightly open, jaw relaxed, tip of tongue on the roof of the mouth.
 
 ### Chapter 5: It’s Never Too Late
-- **Core Message**: *Maitri is not a self-improvement project to become a "better person"; it is giving up control and exposing self-deception with unconditional kindness.*
-- **Details**: Contrasts **sem** (discursive, chattering "small mind" like barking dogs in Nepal) with **rikpa** (bright, unfabricated wisdom mind that shines in the gaps). Shares the teaching on the **three kinds of awakening**: (1) waking from ordinary sleep, (2) waking at death from the dream of life, and (3) waking into full enlightenment from the dream of delusion. Turning to face our personal demons—and meeting heat, cold, rain, and wind face to face without demanding a cure—illuminates a dark age.
+- **Core Message**: <u>*Maitri is not a self-improvement project to become a "better person"; it is giving up control and exposing self-deception with unconditional kindness.*</u>
+- **Details**: Contrasts **sem** (discursive, chattering "small mind" like barking dogs in Nepal) with **rikpa** (bright, unfabricated wisdom mind that shines in the gaps). Shares the teaching on the **three kinds of awakening**: (1) waking from ordinary sleep, (2) waking at death from the dream of life, and (3) waking into full enlightenment from the dream of delusion. <u>Turning to face our personal demons—and meeting heat, cold, rain, and wind face to face without demanding a cure—illuminates a dark age.</u>
 
 ### Chapter 6: Not Causing Harm
 - **Core Message**: *Mindfulness is the ground; refraining is the path.*
-- **Details**: Nonaggression (*ahiṃsā*) begins with not harming ourselves through willful ignorance. Refraining is not moralistic repression; it is pausing instead of compulsively filling every gap of boredom or edginess ("entertainment mentality"). By noticing our tiny jittery movements when uncomfortable and waiting, we touch fundamental restlessness and spaciousness. The fruition of not causing harm manifests as three qualities of well-being:
+- **Details**: <u>Nonaggression (*ahiṃsā*) begins with not harming ourselves through willful ignorance. </u>Refraining is not moralistic repression; it is pausing instead of compulsively filling every gap of boredom or edginess ("entertainment mentality"). By noticing our tiny jittery movements when uncomfortable and waiting, we touch fundamental restlessness and spaciousness. The fruition of not causing harm manifests as three qualities of well-being:
   - **Well-being of Body**: Like a mountain (still, uncompulsive, unshaken by weather or abuse).
   - **Well-being of Speech**: Like a lute without strings (settled, straightforward, no nervous chatter).
   - **Well-being of Mind**: Like a mountain lake without ripples (clear enough to see all the "junk" at the bottom with friendliness).
 
 ### Chapter 7: Hopelessness and Death
 - **Core Message**: *Giving up hope that insecurity and pain can be exterminated is the first step on the path.*
-- **Details**: Introduces the Tibetan term **ye tang che** ("totally exhausted / completely fed up") as true renunciation—giving up the hope of a cosmic "babysitter" (**theism** as an addiction to external rescue vs. **nontheism** as relaxing with ambiguity). Explores **re-dok** (combining *rewa* = hope and *dokpa* = fear), two sides of one coin rooted in a sense of poverty. Grounded in Trungpa Rinpoche's teaching on *"Death in Everyday Life"*—every out-breath, ending, and disappointment is a reminder of impermanence. Returning to the "bare bones" without designer Band-Aids frees us from escapism.
+- **Details**: Introduces the Tibetan term **ye tang che** (<u>"totally exhausted / completely fed up"</u>) as true renunciation—<u>giving up the hope of a cosmic "babysitter" </u>(<u>**theism** as an addiction to external rescue vs. **nontheism** as relaxing with ambiguity</u>). Explores **re-dok** (combining *rewa* = hope and *dokpa* = fear), two sides of one coin rooted in a sense of poverty. Grounded in Trungpa Rinpoche's teaching on *"Death in Everyday Life"*—every out-breath, ending, and disappointment is a reminder of impermanence. Returning to the "bare bones" without designer Band-Aids frees us from escapism.
 
 ### Chapter 8: Eight Worldly Dharmas
 - **Core Message**: *Becoming hooked by four pairs of opposites keeps us spinning in saṃsāra; getting to know them with childlike curiosity turns them into wisdom.*

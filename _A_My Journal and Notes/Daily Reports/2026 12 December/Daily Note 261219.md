@@ -1,100 +1,90 @@
 ---
 tags:
 - abhayagiri-monastery
-- adam-schiff
 - andrea-axtell
 - andy-mcguire
-- antigravity-ai
 - baby-gago
+- bananas-at-large
 - bee-nlm-report
 - bee-reports
-- book-reports
+- bernie
 - breakfast-with-the-crew
-- chris
-- chris-and-melissa-s-house
-- christmas-potluck
-- community
-- cosmic-babysitter
+- byron
+- chris-and-melissa
+- christmas-king-tides
+- commuting
+- costco
 - daily-notes
 - daily-operations
-- discord
 - dukkha
-- ego-personality
-- flood-map
-- flood-tide-drainage
 - flood-watch
-- gillian
-- google-earth
 - grandfatherhood
-- havenscourt
-- havenscourt-junior-high
-- john
+- ilham
+- jon-axtell
+- justice
 - kaiser-navigation
-- katie
+- kate-and-raul
 - krisp-daily-summary
 - legal-observer
-- legal-observer-training
 - logging
 - lojong
 - meditation-mirror
-- melissa
+- melissa-artwork
+- michael-stroh
+- michaela
 - middle-way
+- nibbida
 - obsidian
 - obsidian-comments
 - pema-chodron
-- recovery-fellowship
-- silo
-- slack
-- st-isabella-s
-- st-isabellas
-- there-go-i
+- sherry
+- solar-battery
 - tide-monitoring
 - training-the-mind
+- ukiah-christmas-potluck
 - wispr-flow
 - workflow
 - workflow-logging
 ---
 # Daily Report - Saturday, December 19, 2026
 📅 **Date**: Saturday, December 19, 2026 (2026-12-19)
-👥 **Attendees**: Andy
-🎙️ **Primary Data Source**: **Linearity High-Fidelity Audio Recorder (Local Whisper AI)**
+👥 **Attendees**: (Andy), Andrea (Wife), Andy
+🎙️ **Primary Data Source**: **Linearity High-Fidelity Audio Recorder (PRIMARY) & Plaud NotePin (SECONDARY)**
 📊 **Linearity Sessions Processed (PRIMARY)**: **2**
-📊 **Plaud Sessions Processed (SECONDARY)**: **0**
+📊 **Plaud Sessions Processed (SECONDARY)**: **8**
 📊 **Elasound Sessions Processed (SECONDARY BACKUP)**: **0**
-🔄 **Report Revision Date**: **2026-12-20 02:55:58 PDT**
+🔄 **Report Revision Date**: **2026-12-20 22:10:20 PDT**
 ### ⚙️ Pipeline Status & Data Ingestion Log
 - ⚡ **Plaud Direct Ingest**: ✅ **Active** (0 Cloud Minutes Spent, 0 Phone Taps Needed)
 - 🎙️ **Linearity Hi-Fi Parallel Stream**: ✅ **Active** (2 High-Fidelity Sessions Processed)
 - 🎙️ **Local Whisper AI Transcripts**: ✅ **Active**
 - 📧 **Gmail & Financial Ingest**: ✅ **Active**
 - 📅 **Google Calendar**: ✅ **Active**
-- 🗣️ **Speaker Verification**: ✅ Solo dictation / Andy primary speaker (No unrecognized frequent speakers)
+- 🗣️ **Speaker Verification**: ✅ All frequent speakers identified (Andy, (Andy), Andrea)
 - 🎙️ **Speaker Confirmation Snippets** *(Click to play 6–10s audio clip for each speaker)*:
-- - **Andrea** (6446 turns): [🔊 Play Snippet (05:01:58 AM)](file:///g:/Documents/_Antigravity%20Sandbox/Workflow%20Automations/voice_profiles/_review_clips/2026-12-19/andrea.wav) — *"This is also a very key feature that my teachers in the Theravada Buddhism at Abhayagiri f "*
-- - **Andy** (27 turns): [🔊 Play Snippet (06:13:02 PM)](file:///g:/Documents/_Antigravity%20Sandbox/Workflow%20Automations/voice_profiles/_review_clips/2026-12-19/andy.wav) — *"This hearing's title conveys that Republican colleagues seemingly believe that changing th "*
-- ⚠️ **0 Plaud Primary Sessions Found**: Report generated using secondary Bee backup.
+- - **Andy** (7229 turns): [🔊 Play Snippet (04:47:37 AM)](file:///g:/Documents/_Antigravity%20Sandbox/Workflow%20Automations/voice_profiles/_review_clips/2026-12-19/andy.wav) — *"Okay, it's 8.21 today and we have a very big day today "*
 ---
 
 ## 📌 Executive & Core Topics Overview
-
 ### Core Topics
-- **Pema Chödrön, *Lojong* & "Meditation as a Mirror"**: Dictated morning reflections via Wispr Flow honoring Pema Chödrön as a core teacher—discussing *Training the Mind* (*Lojong*), her phrase *"cosmic babysitter"*, the Middle Way, and how meditation lets the mind mirror back what is happening so we can untie the knots.
-- **Breakfast with the Crew (Recovery Fellowship & Community)**: Attended the 10:00 AM *Breakfast with the Crew*, sharing daily reflections on impatience with newcomers ("for the grace of God, there go I"), ego/personality, St. Isabella's Thursday night meetings, Antigravity AI web pages, the Google Earth neighborhood flood/drain map, and Havenscourt junior high cinnamon-roll memories.
-- **Christmas Potluck at Chris and Melissa's**: Attended the noon holiday potluck, sharing warm stories about candied yams, Andrea's Legal Observer training pin/sweatshirt, *Silo* sci-fi nanobots, neighborhood wildlife, and looking forward to the day Baby Gago grows up into a person they'll have conversations with.
-- **Book Report Comment Workflow in Obsidian**: Asked how to preserve personal comments on Dharma book reports in Obsidian without overwriting the report itself.
+- Morning Dhamma & Book Report Reflections (Pema Chödrön, *Lojong*, *Nibbida*, Abhayagiri & the Middle Way)
+- 10:00 AM *Breakfast with the Crew* (Bernie, Sherry, Michael Stroh, Ilham & Recovery Fellowship)
+- Round-Trip Car Ride to Ukiah with Jon Axtell (Musician & Music Teacher at Bananas-At-Large)
+- Ukiah Family Christmas Potluck (2:00 PM – 6:00 PM) at Chris & Melissa's (Kate, Raul, Michaela, Justice & Byron)
+- Evening Return Drive & Local News
 
 ### Entities & Terms
-- **People**: Andy McGuire, Andrea Axtell, Pema Chödrön, Chris, Melissa, John, Katie, Baby Gago, Gillian, Adam Schiff
-- **Places & Organizations**: St. Isabella's (Thursday night meeting), Havenscourt Junior High, Abhayagiri Monastery, Chris and Melissa's house
-- **Tools & Media**: Antigravity AI, Google Earth (drain/elevation map), Obsidian, Wispr Flow, *Training the Mind* (*Lojong*), *Silo*, Slack, Discord
-- **Concepts & Terms**: *Lojong*, "cosmic babysitter", Middle Way, *dukkha*, ego/personality, "for the grace of God, there go I", Legal Observer training, flood/tide drainage
+- Andy McGuire, Andrea Axtell, Jon Axtell, Bernie, Sherry, Michael Stroh, Ilham, Chris, Melissa, Kate, Raul, Justice (10), Byron (2), Michaela, Baby Gago, Pema Chödrön, Chögyam Trungpa Rinpoche, Ajahn Chah, Luang Por Liem
+- Bananas-At-Large, Creekside Bakery (1719 Grant Ave), Ukiah (404 Clara Ave), Abhayagiri Monastery, St. Isabella's, Costco, Larson's Christmas Tree Lot, *Training the Mind* (*Lojong*), *Silo*, Google Earth Flood/Drain Map, Obsidian, Wispr Flow
 
 ### Key Actions
-- Keep personal comments on Dharma book reports non-destructive in Obsidian without overwriting core reports.
-- Incorporate Pema Chödrön (*Lojong* / *Training the Mind*) and Middle Way themes into ongoing teachings and book notes.
+- Dictated morning Dhamma reflections on Pema Chödrön, *Lojong*, *dukkha*, *nibbida*, and meditation as a mirror, and incorporated non-destructive comments into Obsidian book reports.
+- Attended the 10:00 AM *Breakfast with the Crew*, conversing with Bernie and Sherry on politics, Michael Stroh on Andy's book, and Ilham, plus sharing news about Baby Gago.
+- Picked up Andrea's brother Jon Axtell and drove north to Ukiah (discussing Christmas Eve king-tide flood risks, Christmas trees, and solar batteries).
+- Celebrated the 2:00 PM – 6:00 PM Christmas Potluck at Chris and Melissa's in Ukiah with Andrea's mother's side of the family (Melissa's artwork, Chris on the battery, Michaela on commuting, Raul on Costco, and joking with Kate & Raul's kids Justice and Byron).
 
 ### Keywords
-pema-chodron, lojong, training-the-mind, cosmic-babysitter, middle-way, meditation-mirror, dukkha, breakfast-with-the-crew, recovery-fellowship, st-isabellas, christmas-potluck, baby-gago, legal-observer, flood-map, google-earth, antigravity-ai, havenscourt, silo, book-reports, obsidian-comments
+pema-chodron, lojong, training-the-mind, abhayagiri-monastery, middle-way, nibbida, dukkha, meditation-mirror, breakfast-with-the-crew, bernie, sherry, michael-stroh, ilham, jon-axtell, bananas-at-large, ukiah-christmas-potluck, chris-and-melissa, kate-and-raul, justice, byron, michaela, costco, solar-battery, commuting, melissa-artwork, baby-gago, christmas-king-tides, legal-observer
 
 ---
 
@@ -278,75 +268,114 @@ pema-chodron, lojong, training-the-mind, cosmic-babysitter, middle-way, meditati
 ---
 
 ## 💡 Key Points, Subjects and Themes
-
 ### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **08:18 AM - 09:30 AM | Pema Chödrön, *Lojong* & Book Report Workflow**: Dictated reflections on Pema Chödrön (*Training the Mind*, "cosmic babysitter"), Abhayagiri's Middle Way, meditation as a mirror that unties knots, and preserving non-destructive Obsidian book-report comments.
-- **10:00 AM - 11:45 AM | Breakfast with the Crew**: Shared recovery reflections on impatience with newcomers ("for the grace of God, there go I"), ego, St. Isabella's Thursday night meetings, Antigravity AI websites, Google Earth neighborhood drain mapping, and Havenscourt cinnamon-roll memories.
+- **8:21 AM - 9:45 AM | Pema Chödrön, *Lojong*, Abhayagiri & Book Report Workflow**: Dictated morning reflections on Pema Chödrön's *Training the Mind* (*Lojong*), poverty mentality, *dukkha*, *nibbida*, Abhayagiri's Middle Way, and meditation as a mirror to untie knots while refining Obsidian book-report comments.
+- **10:00 AM - 11:50 AM | *Breakfast with the Crew***: Attended the large multi-person breakfast at Creekside Bakery (1719 Grant Ave), talking politics with Bernie and Sherry, discussing Andy's book with Michael Stroh and his wife Ilham, and sharing recovery reflections and news about Baby Gago.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **12:00 PM - 04:00 PM | Christmas Potluck at Chris and Melissa's**: Celebrated the holidays with friends, discussing Andrea's Legal Observer training, candied yams, *Silo* sci-fi nanobots, neighborhood wildlife, and Baby Gago growing up.
+- **12:00 PM - 1:30 PM | Drive North to Ukiah with Jon Axtell**: Picked up Andrea's brother Jon Axtell (musician and music teacher at Bananas-At-Large) and drove to Ukiah, discussing Christmas Eve's 7.1' king-tide flood risk, real vs. fake Christmas trees, and solar-powered rechargeable batteries.
+- **2:00 PM - 5:00 PM | Ukiah Christmas Potluck at Chris & Melissa's**: Celebrated with Andrea's mother's side of the family (Chris, Melissa, Kate, Raul, Michaela, and Kate & Raul's kids Justice and Byron), covering Melissa's artwork, the battery with Chris, commuting with Michaela, Costco with Raul, and playful banter with the kids.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
-- **05:01 PM - 11:00 PM | Quiet Evening Hours**: Rested and wound down quietly after a full day of fellowship and holiday gathering.
+- **5:01 PM - 6:00 PM | Ukiah Potluck Conclusion**: Wrapped up the family Christmas potluck at Chris and Melissa's (404 Clara Ave, Ukiah).
+- **6:00 PM - 8:00 PM | Return Drive with Jon Axtell & Evening News**: Drove back south from Ukiah with Andrea and Jon Axtell, then caught up on evening local TV news at home.
 
 ## 👥 Group Gatherings & Multi-Participant Key Points
+#### *Breakfast with the Crew* — Creekside Bakery, 1719 Grant Ave (10:00 AM – 11:50 AM PST)
+* **Meeting Synopsis**: Large multi-person morning breakfast and fellowship gathering prior to departing for Ukiah.
+* **Key Points by Participant**:
+  * **Andy**: Talked with Michael Stroh about the book he is writing, chatted with Bernie and Sherry on politics, shared news about newborn grandson **Gago**, and offered reflections on impatience with newcomers (*"for the grace of God, there go I"*), ego/personality, St. Isabella's Thursday night meetings, and the Google Earth neighborhood flood/drain map.
+  * **Bernie & Sherry**: Engaged in lively political discussions with Andy and the table.
+  * **Michael Stroh & Ilham**: Discussed Andy's upcoming book project (Michael) and connected warmly with the group (Ilham).
 
-### 1. Breakfast with the Crew (10:00 AM - 11:45 AM)
-- **Participants**: Andy McGuire and recovery breakfast crew.
-- **Synopsis**: Shared coffee, laughs, and recovery reflections before heading into holiday errands.
-- **Key Points**:
-  - Reflected on the day's Daily Reflections reading about impatience with newcomers and the "for the grace of God, there go I" attitude.
-  - Shared updates on writing *The Mindful Householder* (offering an advance copy), building web pages with Antigravity AI, and mapping street drains/elevations in Google Earth to solve neighborhood flooding.
-  - Traded lighthearted stories about Pillsbury cinnamon-roll hacks, junior high at Havenscourt, and smart glasses helping people with disabilities.
+#### Round-Trip Car Ride to Ukiah — Andy, Andrea & Jon Axtell (~12:00 PM – 1:30 PM & ~6:00 PM – 7:30 PM PST)
+* **Meeting Synopsis**: Drive up to Ukiah and back with Andrea's brother **Jon Axtell**, a musician and music teacher at **Bananas-At-Large**.
+* **Key Points by Participant**:
+  * **Andy, Andrea & Jon Axtell**: Discussed the Christmas Eve 7.1' king-tide flood forecast, debated the environmental impact of real vs. fake Christmas trees (referencing Larson's Christmas tree lot), and talked about solar-powered rechargeable batteries for camping/off-grid use.
 
-### 2. Christmas Potluck at Chris and Melissa's (12:00 PM - 4:00 PM)
-- **Participants**: Andy McGuire, Andrea Axtell, Chris, Melissa, and holiday guests.
-- **Synopsis**: Enjoyed a warm holiday potluck with wide-ranging conversation—from candied yams and neighborhood wildlife to Andrea's Legal Observer training and Baby Gago's future.
+#### Ukiah Christmas Potluck — Chris & Melissa's House, 404 Clara Ave (2:00 PM – 6:00 PM PST)
+* **Meeting Synopsis**: Large multi-person holiday potluck with Andrea's mother's side of the family, including hosts Chris and Melissa, Melissa's daughter Kate and Raul with their two children Justice (10) and Byron (2), and Michaela.
+* **Key Points by Participant**:
+  * **Melissa & Chris**: Melissa shared about her artwork; Chris and Andy talked about the solar/rechargeable battery setup.
+  * **Kate & Raul (with Justice & Byron)**: Raul spoke with Andy about his job at **Costco**; Andy joked with 10-year-old **Justice** (playful *"smell my hand / feet"* banter) while 2-year-old **Byron** climbed over everything as children's TV shows/movies played in the background.
+  * **Michaela**: Talked with Andy about commuting.
+  * **Andrea & Andy**: Shared hostess gifts, Andrea's Legal Observer training pin/sweatshirt, *Silo* sci-fi nanobots, and looking forward to the day Baby Gago grows up into someone they can have conversations with.
 
 ## 📋 Detailed Subject Matter
-
 ### 🌅 Morning Session (7:00 AM - 12:00 PM)
-- **08:18 AM - 09:30 AM | Pema Chödrön, *Lojong* & Book Report Workflow**: Dictated Wispr Flow notes honoring Pema Chödrön as a core teacher—discussing *Training the Mind* (*Lojong*), her phrase *"cosmic babysitter"*, the illusion that getting everything organized will make us "happy, joyous, and free," Abhayagiri's emphasis on the Middle Way, and how meditation lets the mind mirror back what's going on so we can untie the knots. Also asked how to keep personal comments on Obsidian book reports separate and non-destructive.
-- **10:00 AM - 11:45 AM | Breakfast with the Crew**: Gathered with recovery friends for the 10:00 AM breakfast, discussing daily reflections on impatience with newcomers, ego/personality, St. Isabella's Thursday night meetings (missing Gillian), Andy's book introduction and Chapter 1, Antigravity AI websites, Google Earth drain/tide mapping that helped get neighborhood street drains cleared, and junior high memories of icing cinnamon rolls with a big paintbrush at Havenscourt.
+- **8:21 AM - 9:45 AM | Morning Dhamma Reflections & Obsidian Book Reports**: Dictated reflections on Pema Chödrön's *Training the Mind* (*Lojong*), noting her concepts of *"poverty mentality"* and *"cosmic babysitter"*, Theravada parallels (*dukkha*, *nibbida*, and Ajahn Chah / Luang Por Liem at Abhayagiri), the Middle Way, and how meditation acts as a mirror where we untie our inner knots; also worked on preserving non-destructive light-blue callout comments in Obsidian book reports and planned a Whole Foods stop for Tejava and dessert.
+- **10:00 AM - 11:50 AM | *Breakfast with the Crew* (1719 Grant Ave)**: Gathered with the morning crew at Creekside Bakery—discussing politics extensively with **Bernie** and **Sherry**, talking about Andy's book project with **Michael Stroh** and **Ilham**, sharing the joy of newborn grandson **Gago**, and reflecting on recovery fellowship humility (*"for the grace of God, there go I"*), St. Isabella's Thursday night meetings, and Google Earth drain/elevation mapping.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
-- **12:00 PM - 04:00 PM | Christmas Potluck at Chris and Melissa's**: Attended the holiday potluck at Chris and Melissa's, talking about Andrea's recent Legal Observer training (pin and sweatshirt), candied yams, *Silo* and nanobots, neighborhood wildlife (five babies eating on a front porch), and looking ahead to the day Baby Gago grows up into a person they'll have conversations with.
+- **12:00 PM - 1:30 PM | Car Ride North to Ukiah with Jon Axtell**: Picked up Andrea's brother **Jon Axtell** (musician and music teacher at **Bananas-At-Large**) and drove north to Ukiah; discussed Christmas Eve's 7.1' king-tide danger zone, real vs. fake Christmas trees, and solar-powered rechargeable batteries.
+- **2:00 PM - 5:00 PM | Ukiah Christmas Potluck at Chris & Melissa's**: Celebrated with Andrea's mother's side of the family (404 Clara Ave, Ukiah)—catching up with **Melissa** on her artwork, talking with **Chris** about the battery, talking with **Michaela** about commuting, chatting with **Raul** about his job at **Costco**, joking with **Kate and Raul's** 10-year-old son **Justice** (smelling his hand/feet) while 2-year-old **Byron** climbed all over everything with children's TV/movies playing, and discussing Andrea's Legal Observer pin and *Silo*.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
-- **05:01 PM - 11:00 PM | Quiet Evening Hours**: Quiet evening rest following the daytime breakfast and Christmas potluck.
+- **5:01 PM - 6:00 PM | Ukiah Family Potluck Wrap-Up**: Concluded the afternoon-into-evening holiday potluck at Chris and Melissa's with the extended family.
+- **6:00 PM - 8:00 PM | Return Drive with Jon Axtell & Evening News**: Shared the return drive south from Ukiah with Andrea and Jon Axtell, followed by watching evening local TV news at home (coverage of the Olivia Quinn road-rage shooting / attorney John Burris and national presidential race commentary).
 
 ## 🗣️ Personal Monologues & Direct Thoughts
-- **Meditation as a Mirror**: Reflected that when we meditate and stay present with mindfulness, the mind mirrors back what is going on inside us—and that is where we actually untie the knots, forming the bulk of our practice.
-- **Pema Chödrön & *Lojong***: Acknowledged how deeply Pema Chödrön's teachings on *Lojong* and not waiting for an imaginary "cosmic babysitter" or perfect organization have shaped his path.
+- **On Pema Chödrön, *Lojong* & Theravada Grounding (8:35 AM – 9:05 AM PST)**: Reflecting on reading *Training the Mind* alongside Pema Chödrön's four books, Andy noted how impactful she has been as a teacher while grounding himself in Theravada: *"I stick to the Theravada side, but I really like the applications that she brings in... It's just that I find the whole idea of the bodhisattva perspective to be stage two when I'm trying to get my shit together and trying to just learn how to let go and to be present with my life first."*
+- **Meditation as a Mirror to Untie Knots (8:37 AM PST)**: *"Another way of seeing is that when we meditate, we are present, and with mindfulness, then the mind mirrors back what's going on with us, and so this is actually where we untie the knots and is the bulk part of our practice."*
+- **Letting Go of the "Everything Organized" Illusion (8:36 AM PST)**: *"Not about labeling it in terms of hope, but in that this whole idea that we can get things together, and when we get things together, then everything is going to be all organized and hunky-dory, and we'll be happy, joyous, and free."*
+
+## 📓 Personal Voice Journal Entries
+Today's contemplative voice reflections have been transcribed, curated, and indexed into the permanent **Personal Voice Journal Archive**:
+- **Monthly Compendium**: [[Personal Voice Journal 2026-12 December#📅 Saturday, December 19, 2026 (2026-12-19)|Personal Voice Journal 2026-12 December]]
+- **Master Subject Index**: [[Personal Voice Journal Master Subject Index|Personal Voice Journal Master Subject Index]]
+- **Preserved Spoken Reflections (4)**:
+  - **[[Personal Voice Journal 2026-12 December#REFL-02|REFL-02]]**: *Personal Voice Reflection* (8:48 AM)
+  - **[[Personal Voice Journal 2026-12 December#REFL-03|REFL-03]]**: *Personal Voice Reflection* (1:06 PM)
+  - **[[Personal Voice Journal 2026-12 December#REFL-04|REFL-04]]**: *Personal Voice Reflection* (7:45 PM)
+  - **[[Personal Voice Journal 2026-12 December#REFL-05|REFL-05]]**: *Personal Voice Reflection* (8:12 PM)
+
+---
 
 ## 🧘 Spiritual and Societal Insights
-- **Core Observation**: We often imagine that once we get every external detail organized, we will finally be "happy, joyous, and free"—yet real freedom comes in the Middle Way, right where the mind mirrors back our knots and we untie them with kindness.
-- **Systemic / Psychological Context**: From patience with newcomers in recovery meetings to mapping neighborhood storm drains in Google Earth and witnessing Baby Gago's earliest months, spiritual practice becomes real when it serves ordinary community life.
-- **Practical Application**: Being kind and loving in daily interactions—whether at a morning diner table or a neighborhood Christmas potluck—is the simplest and deepest expression of *Lojong*.
+- **Staying With Life Rather Than Trying to Fix It First**
+  - **Core Observation:** Practice does not wait until our lives are neatly organized; mindfulness mirrors what is already present so inner knots can gradually untie.
+  - **Systemic / Psychological Context:** Pema Chödrön's critique of *"poverty mentality"* and the subtle hope that everything will finally become *"hunky-dory"* parallels the Theravada recognition of *dukkha* and *nibbida* (turning away from chasing worldly perfection toward grounded presence).
+  - **Practical Application:** Moving seamlessly from morning cushion reflections into lively, imperfect family and community gatherings—staying kind, present, and humorous with kids and relatives alike.
 
 ## 💬 Quoted Expressions & Catchy Phrases
-- **Andy McGuire (Morning Reflection)**: *"When we meditate, we are present, and with mindfulness then the mind mirrors back what's going on with us—and so this is actually where we untie the knots, and is the bulk part of our practice."* — Describing the heart of meditation practice.
-- **Andy McGuire (Morning Reflection)**: *"I'm realizing now how impactful she has been as a teacher for me."* — Honoring Pema Chödrön's influence.
-- **Potluck Conversation (Afternoon)**: *"He's going to be a grown-up person. We're going to be having conversations with him."* — Looking ahead warmly to Baby Gago growing up.
+### Quotes
+- **[8:37 AM PST] Andy** *(morning reflection on meditation)*: *"When we meditate, we are present, and with mindfulness, then the mind mirrors back what's going on with us, and so this is actually where we untie the knots and is the bulk part of our practice."*
+- **[8:36 AM PST] Andy** *(on letting go of perfectionism)*: *"This whole idea that we can get things together, and when we get things together, then everything is going to be all organized and hunky-dory, and we'll be happy, joyous, and free."*
+- **[9:02 AM PST] Andy** *(comparing Tibetan Lojong and Theravada)*: *"I stick to the Theravada side, but I really like the applications that she brings in... learning how to let go and to be present with my life first."*
+
+### Catchy Phrases & Key Sayings
+- *"Cosmic babysitter"* (Pema Chödrön phrase recalled by Andy)
+- *"Poverty mentality"* (challenging the feeling of never having enough)
+- *"For the grace of God, there go I"* (recovery fellowship reflection on patience with newcomers)
+- *"Untie the knots"* (mindfulness mirroring the mind)
+
+### Notable Names Mentioned
+* **Jon Axtell** — *Context:* Andrea's brother; musician and music teacher at **Bananas-At-Large**, who rode up and back to Ukiah with Andy and Andrea.
+* **Bernie & Sherry** — *Context:* Morning *Breakfast with the Crew* participants with whom Andy discussed politics.
+* **Michael Stroh & Ilham** — *Context:* Morning breakfast participants; Michael spoke with Andy about the book Andy is writing.
+* **Chris & Melissa** — *Context:* Ukiah potluck hosts (404 Clara Ave); Melissa shared about her artwork and Chris discussed batteries with Andy.
+* **Kate, Raul, Justice & Byron** — *Context:* Melissa's daughter Kate and Raul, parents of **Justice** (10) and **Byron** (2) at the Ukiah potluck; Raul spoke with Andy about his job at Costco.
+* **Michaela** — *Context:* Ukiah potluck family member who talked with Andy about commuting.
+* **Pema Chödrön & Chögyam Trungpa Rinpoche** — *Context:* Teachers referenced in Andy's morning *Training the Mind* (*Lojong*) study.
 
 ## 📚 Stories & Case Examples Shared
-- **Havenscourt Junior High Cinnamon Rolls (Breakfast)**: Recalled working/volunteering in junior high at Havenscourt and using a big paintbrush to ice cinnamon rolls.
-- **Google Earth Drain Map (Breakfast)**: Shared how dropping pins on every street vent, elevation, and pump in Google Earth helped track why the street wasn't draining after high tide—until the drains were finally cleared.
+- **Joking with Justice & Byron in Ukiah**: During the afternoon family potluck, Andy had playful banter with Kate and Raul's 10-year-old son **Justice** (joking around about smelling his hand/feet) while 2-year-old **Byron** climbed all over everything with children's TV shows and movies playing.
+- **Sharing Baby Gago's Arrival at Morning Breakfast**: Andy proudly shared about his new grandson **Gago** with the morning crew, and later at the Ukiah potluck reflected on looking forward to the day Gago grows up into someone they can have conversations with.
 
 ## 🧠 Physical & Mental Challenges
 | Category | Description |
 | :--- | :--- |
-| **Near Vision / Reading Glasses** | Noted near-reading difficulty while ordering from the breakfast menu, and curiosity about upcoming electronic auto-adjusting glasses/contacts. |
+| **Physical / Sensory** | Full-day social and travel schedule (10:00 AM breakfast, round-trip drive to Ukiah, and 2:00 PM – 6:00 PM family potluck with active young children). |
+| **Mental / Emotional** | Navigating lively political discussions, multi-person social energy, and holding a grounded, non-reactive presence amidst busy holiday gatherings. |
 
 ## 📻 Miscellaneous Media & References Encountered
-
-### Film, Video & TV Shows
-- **Silo** (Discussed sci-fi/nanobot premise during the potluck).
-
 ### Music & Audio
-- *No dedicated music albums logged.*
-
+- *No specific music tracks cataloged today.*
+### Film, Video & TV Shows
+- **Children's TV Shows & Movies**: Playing in the background throughout the Ukiah family potluck for Justice and Byron.
+- ***Silo***: Sci-fi series referenced in conversation (nanobots).
+- **Michael Palin**: Travel/comedy show referenced during the drive/afternoon.
 ### News & Current Events
-- Brief breakfast mention of bridge-closure protests and Adam Schiff.
+- **Evening Local TV News (~6:10 PM – 6:21 PM PST)**: Coverage of the Olivia Quinn road-rage shooting case (civil rights attorney John Burris) and national political commentary on the presidential race.
 
-*Report automatically generated on 2026-12-20 02:56:10*
+*Report automatically generated on 2026-12-20 22:10:38*

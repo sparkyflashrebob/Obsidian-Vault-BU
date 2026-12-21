@@ -1,0 +1,885 @@
+# Plaud Daily Transcript - Friday, December 18, 2026
+- **Date**: 2026-12-18
+- **Total Audio Sessions Processed**: 3
+- **Generated**: 2026-12-21 03:28:28
+
+---
+
+## 🎙️ Session 1: 2026-12-18 08:31:53 (5h0m)
+- **Source File**: `2026-12-18 08_31_53.mp3`
+- **Audio ID**: `f_01a28d209b3f7adbaeeb069ffbe89cf7`
+
+- **[8:31:53 AM] Speaker**: Me thinks you're an idiot.
+- **[8:32:00 AM] Speaker**: Me thinks you're Oh, shit. I broke it now. I did. I'm breaking it. I'm going to always have to use the Oh, man.
+- **[8:32:16 AM] Speaker**: Damn it. Okay. Yes.
+- **[8:32:24 AM] Speaker**: Methinks you're going to be uncouth. No, you're the uncouth one.
+- **[8:32:36 AM] Speaker**: Yeah, I like to test you. How's his brain functioning? I think it's fine. Your brain is very sharp. What? Whose brain?
+- **[8:33:04 AM] Speaker**: I'm using my self-reliant.
+- **[8:33:26 AM] Speaker**: Oh, I always start out all my recordings with one thing. So today is December 18th, 2026. It is 824 a.m. Pacific time. Where? Where?
+- **[8:33:53 AM] Speaker**: Down there. 835, my clock says 833. Then 833 it is. Okay. I trust that more than anything else. Yeah. Do you know where the clocks for that come from? Probably they're atomic clocks. They're more than atomic clocks. They have refined the clocks so that they drift no more than like a billionth of a second over a century. Wow. That's They use a quasar, and more than atomic, they use a quasar like in outer space somewhere.
+- **[8:34:31 AM] Speaker**: I know, it's incredible. Yeah, I think it's something like that. I should verify that. Where do the clocks, they keep on refining it and making it better.
+- **[8:35:27 AM] Speaker**: Where and how, what clocks are used for phone time synchronization, and how do they derive it?
+- **[8:36:00 AM] Speaker**: Okay, so I was a little wrong, but I know that, here we go. Smartphones ultimately derive their time from ground-based and satellite-based atomic clocks because a phone's internal quartz crystal drifts slightly every day due to temperature changes and aging. It relies on multi-layered hierarchy to continuously correct itself. Where does time originate? The master clock. At the very top of the chain are national time laboratories such as the U.S.
+- **[8:36:35 AM] Speaker**: Naval Observatory and the National Institutes of Standards and Technology, along with hundreds of other atomic clocks worldwide that collectively establish coordinated universal time. how they derive time. Unlike mechanical pendulums and quartz crystals, atomic clocks measure the natural unchanging microwave resonant frequency of atoms. Specifically, the international standard defines one second as exactly 9,192,631,770 cycles of radiation corresponding to the transition between two energy states of cesium-133 atom.
+- **[8:37:22 AM] Speaker**: But it gets even worse. So, ground-to-space relay. Master clock time is transmitted from ground stations as Schriever Space Force Base. Oh, my gosh. In Colorado, the orbiting GNSS satellites, like GPS, Galileo, Golanass, that's the name of a satellite, and Beedle. which that's right carry their own still on board atomic clocks typically cesium or rubidium to keep them saccharinized how reaches your phone when automatic date and time is enabled your phone uses three primary pathways so that you have to add your clock it has you have to add enable it three pathways It used internet time servers, cell towers, and direct satellite.
+- **[8:38:22 AM] Speaker**: how your phone keeps time between syncs. Each period checks, for example, Android's default NTP. That's network time protocol. Sync intervals is every 18 hours. Your phone relies on built-in quartz oscillator. So it's continuously, so every 18 hours it self-corrects.
+- **[8:38:51 AM] Speaker**: It is so awesome, though. I mean, that's a good thing. Yeah. You know why it's so important? no. It's really important for accuracy in science. And it's accuracy for banking. For banking? No, no.
+- **[8:39:15 AM] Speaker**: It's really important for walking to the store. How long between my poops?
+- **[8:39:27 AM] Speaker**: For banking, I get that. For like electronic transfers and things like that. For banking, it's very important because guess what? I told you the trick to how well the banking system works, right? Yeah. They make money on delaying things and so they want it down to the second. you know, and out of the microsecond. And also, it can, there's also, we also detect fraud and things like that by, there's a lot of stuff in the banking system.
+- **[8:39:59 AM] Speaker**: Yeah. Uh-oh. Hold on. Somebody's calling me. Carissa.
+- **[8:40:08 AM] Speaker**: Hello?
+- **[8:40:12 AM] Speaker**: Hey.
+- **[8:40:35 AM] Speaker**: You know where she lives? Okay.
+- **[8:40:54 AM] Speaker**: Okay.
+- **[8:41:00 AM] Speaker**: Right. Yeah, I was going to say you can give her a mental health check call. A well check. Yeah, a well check. Whose number? You mean Diana? Yes.
+- **[8:41:21 AM] Speaker**: Christina? She's incapable. Yeah, Christine is incapable of being responsible for anything. So you'd have to talk to Diana and let me give Hold on. I have your number. Let me see if I can I'll text it to you. Yeah. But I talked to her just last week and we asked if we had heard from Gretchen and nothing for a while okay Oh Okay, I'm so sorry you're going through this.
+- **[8:42:27 AM] Speaker**: I'm sorry.
+- **[8:42:31 AM] Speaker**: Yeah, but I am sorry. I hate when people are suffering. Obviously she's suffering, and you're suffering too. Okay, well, I'll send you All I have is Diana's. I mean, really, I don't have anything else, really. She's a little there.
+- **[8:42:53 AM] Speaker**: well, I'm going to pick up whenever, you know, so you, okay, let me know what happens, okay? I tell her I love her, okay, if you get a chance, you know, we love her. Okay, all right. I will. All right, see ya.
+- **[8:43:17 AM] Speaker**: Show me the message on Facebook, too. Who? Diana. No, I can't. No, I got it.
+- **[8:43:28 AM] Speaker**: In fact, I'm going to That's when you call somebody. When it's life or death. Not when somebody's just died. Okay, that's not the end of the world. You're not going to change anything. Brent tried to send me a funny joke. couple days ago it was funny but here we'll see who about what oh yeah Maybe she's having a fight with her brother or boyfriend or something.
+- **[8:44:38 AM] Speaker**: Diana. Hey. Hey. Yeah, right. Happy holidays. Holidays mean something different for us. Anyway, happy holidays. I I know you always try to, you've been really good, great with that, so I've not changed, though.
+- **[8:45:11 AM] Speaker**: well, I hope you're doing well. Okay, I saw some little things, the interaction between you and Gretchen. You are mean to your daughter.
+- **[8:45:32 AM] Speaker**: no, I'm not talking about Who's that? I'm talking Yeah, hold on. Don't listen to two other conversations. I was talking about your joke about sending her in the store to get some Why I was not talking I don't really want to go there about people having conflicts with other people, okay? I don't want to do that, yeah. So
+- **[8:46:00 AM] Speaker**: That's right. Think carefully. That's really good. Anyway, I love doing that and I love that mentality. So, but I do have some urgent message need from you. Do you have any phone number for Gretchen at all?
+- **[8:46:21 AM] Speaker**: Okay, no worries. I said I'd just talk to you a couple weeks ago, and you have no clue. So that's it. I just needed to ask because apparently she's in crisis again. Yeah, that's all right. It's part of it. I don't want to go into it, but Carissa reached out to me, so I said I'd give her I'm going to text her and say, hey, we don't really have any numbers for Gretchen at all, okay?
+- **[8:46:53 AM] Speaker**: No, they She said she's in Decatur now or something like that, and they actually have been talking to her. She was supposed to be picking up Carissa's brother, and she didn't, and then she sent a text message I think Carissa has more information than anybody else. She's just reaching out because she knows that I do care about Gretchen despite anything that's gone on. So I wanted to
+- **[8:47:25 AM] Speaker**: Yeah, right. We're in the same boat. I understand. So she's writing her own ticket at this point unless she, you know, reaches out and changes her tune in any kind of way. And that's with everybody, you know what I mean? If you've got your problems, then they're your problems. But if you want my help and you want to reach out to me, I love my family. I really do.
+- **[8:47:46 AM] Speaker**: I just can't do much for them, you know. So what I'm going to do, I'll just let her know, okay? I'm not getting involved, okay? I told, yeah, yeah, they can do a wellness check on her and have the officials get in there if she's threatening to hurt herself or do whatever. So I'll let her, I'm not, don't worry about me. Yeah.
+- **[8:48:17 AM] Speaker**: Yeah.
+- **[8:48:22 AM] Speaker**: Okay.
+- **[8:48:33 AM] Speaker**: We can't do that with anybody, Diana, so that doesn't surprise me.
+- **[8:48:42 AM] Speaker**: We can't do anything to change it. You know, they have to, something has to click inside folks for them to wake up or to think to change. And things will change. So I just count on, I count on that for sure. The cater. Yeah. I think it's in Georgia. So it's the next state over somewhere in there.
+- **[8:49:19 AM] Speaker**: Well, it's far from me. It's not too far from you. Walking down to the corner is far from me, so
+- **[8:49:36 AM] Speaker**: Yeah, I need somebody to walk with me because I get afraid.
+- **[8:49:45 AM] Speaker**: Well, yeah, I've got my little scooter and I have Andrea pull me around now. Yeah. Who?
+- **[8:50:09 AM] Speaker**: Oh, Carissa? Oh, yeah. Okay. I will. I'm going to give it to her right now. So that's one of the other things. I ask permission before I do it. Okay.
+- **[8:50:29 AM] Speaker**: no problem. Yeah, no problem. I'm going to send her your number. So if you get a call from her, you know. All right, you take care. I love you. Bye. Are you afraid to go to the corner? I'm afraid to get into any kind of dragging thing. She likes soap opera stuff, so I try to back out as quickly as I can.
+- **[8:51:03 AM] Speaker**: Yeah, it's like That was very interesting for me to identify that really Okay. Okay.
+- **[8:51:44 AM] Speaker**: Oh.
+- **[8:52:49 AM] Speaker**: I spoke with Diana. She really doesn't have any new information, but I told her I'd give her the numbers so you guys can talk. She was all good with that.
+- **[8:53:05 AM] Speaker**: Hang in there.
+- **[8:53:47 AM] Speaker**: So I was talking to Carissa about my niece, Gretchen, who says that she doesn't want to live anymore. I'm doing a mental health check.
+- **[8:55:05 AM] Speaker**: My clip on my Yes Cool A2 recorder is breaking. Is there something I can replace it with?
+- **[8:56:12 AM] Speaker**: Thank you.
+- **[8:57:37 AM] Speaker**: Great. I mean, even a touch of
+- **[8:57:44 AM] Speaker**: It's like 65 degrees or something, but it helps, doesn't it? Yeah. What are you going to do, sweetie?
+- **[8:58:25 AM] Speaker**: no, you don't have to. I'll go. I can go in there and do it. I've done it before. I can do it. but I want you to enjoy being out there.
+- **[9:06:48 AM] Speaker**: Thank you.
+- **[9:19:13 AM] Speaker**: Okay, so this was a short one. Mainly dealing with minor or just issues with my neck that I was working with. Which is really good. I'm There's some good feelings in me that I am sort of connecting with. But at the same time, it's helping me to deal with like these ever-present things in my body. It seemed ever-present right now, particularly the neck. But working with it, alleviating some of the tensions and things like that, and how I sit and my posture.
+- **[9:20:00 AM] Speaker**: So I'm finding that putting my hands and my knees on this V-shaped cushion I have is helpful in getting a certain balancing point. I do kind of feel slightly leaning forward with my neck. When I lean back I really get that feel out of balance and it starts to hurt my pelvic bone so leaning forward is a good thing and there's a more of a balance there but I still have tensions in my neck that I'm working with and that's a continuous thing so just being conscious with that in the body and also being the same way conscious with what's going on with my my mind so uh Gretchen in trauma today I was thinking of the trauma she's gone through in her life and so feeling for her and um yeah so that's where my my meditation is at today short but sweet and you know
+- **[9:21:16 AM] Speaker**: tuning in, checking in and I'm getting off the cushion now but that doesn't mean it ends.
+- **[9:22:55 AM] Speaker**: Thank you.
+- **[9:23:55 AM] Speaker**: Oh shit.
+- **[9:24:33 AM] Speaker**: Law that bans addicted
+- **[9:25:05 AM] Speaker**: and has the breakdown tonight. Jenny. Chris and Laura, a federal judge heard oral arguments this morning in the case between California and Meta, Google, and TikTok. While Assembly Bill 1709 received bipartisan support in the legislature and great praise from Governor Newsom, the companies argue it violates the First Amendment. It's California versus
+- **[9:25:29 AM] Speaker**: Instagram, Google, and TikTok are suing California over a new law. That these harmful, addictive features are not appropriate for the developing brain. Period. End of story. Democratic Assemblymember Josh Lowenthal is the author of Assembly Bill 1709, which received bipartisan support in the legislature. It provides addictive social media features like personalized content feeds, infinite scrolling, autoplay, and notifications for those under
+- **[9:26:02 AM] Speaker**: right now children are in an awful place intellectually academically emotionally ab-1709 would require major platforms to implement those changes and would establish an oversight entity that would at least pause the law before it takes effect January 1st. What that bipartisan support demonstrates is that society's views are changing rapidly. I think those legislators are reflective of their citizens, their constituents in general.
+- **[9:26:46 AM] Speaker**: held legally liable for content posted by users. The complaint by Meta alleges AB 1709 is the latest attempt by the state to be the editor, curator, and controller of online speech, and argues the law prohibits its ability to let billions of users share ideas and content. If this law survives a court challenge, then what you'll see first and foremost is more aggressive legislative efforts in the California legislature.
+- **[9:27:16 AM] Speaker**: And I also think that you will see the same or similar laws start being enacted in other states as well. And legislative analyst Chris McKeeley says while there likely will not be an immediate ruling, there will be urgency because the law is set to take effect in just a few weeks. We did not hear back Thank you.
+- **[9:30:39 AM] Speaker**: Thank you.
+- **[9:37:29 AM] Speaker**: Two o'clock movie? I'm trying. I want to get to take this now.
+- **[9:38:34 AM] Speaker**: What?
+- **[9:39:17 AM] Speaker**: is going on man Wonder what's going on.
+- **[9:42:05 AM] Speaker**: This whole thing is all screwy here. Oh, senior, minus. So when I go to Cinema West, it's not letting me pick the, oh, it does seats afterwards. I have to go, something with Fandago is not working. So I'm trying to select the same seats with Cinema West.
+- **[9:42:31 AM] Speaker**: And I'm doing it right now. I don't want Apple Pay.
+- **[9:43:54 AM] Speaker**: Okay, well I got Great.
+- **[9:45:47 AM] Speaker**: Fandango is messing up. I thought I'm buying tickets at two different locations. I just refunded with Cinema West. Now I'm going back to Fandango to see what's going on. These guys.
+- **[9:52:29 AM] Speaker**: Hmm.
+- **[9:53:13 AM] Speaker**: I'm not sure how to reach you in any way other than this. I purchased tickets to a movie today, Dune Part 3, and was charged a convenience fee even though I am a member, fan club member.
+- **[9:55:03 AM] Speaker**: I wonder if the theater has any record and you're purchasing it. I've got it now. So, it was, there's a weird, it must be a network issue, so I canceled one, got the other, everything's cool, but now it's, they charged me, even though I was signed in, And have a fan club where I don't have to pay a convenience fee. Because I figured we were going to go to enough movies that pays for the club and everything.
+- **[9:55:42 AM] Speaker**: I've never been able to redeem anything with any of these. It's really They're crappy. They're really crappy. So Yeah. So anyway, I'm all good now. Except for the They Yeah. Yeah, so We're good. I got the movie. And we're in Fairfax? Yeah. Maybe we could have dinner there? Okay.
+- **[9:56:17 AM] Speaker**: I want to go to Torello. And I'll buy dinner for us. Okay. Sweet. Torello Cafe. Yeah, the Italian place. Okay. It's around. Yeah. Yeah.
+- **[9:56:35 AM] Speaker**: I purchased two tickets for Dune 3 today and was charged a convenience fee even though I have a Fatango account and it looks like I was signed in. You were having network issues and my payments did not go through. Then finally, somehow it did. And now, but this happened. So what can I do to get reimbursed for the convenience fee? Because I believe that that is one of the things as being a fan club member that one of the perks.
+- **[9:57:21 AM] Speaker**: Please advise.
+- **[10:00:53 AM] Speaker**: So, interesting thing. There's a Steve shared a picture. They have Ira, you know, Ira from New York? Yeah. He's here, and Denise in there. It's a picture from Elisa's House. House. So, Denise is going over, but if Mark is or not. Yeah, I was going to I noticed that the other day. I said, well, maybe things are softening. Maybe he just wasn't home. Stuart wasn't home.
+- **[10:01:33 AM] Speaker**: Maybe he was working, so he decided not to go. It's very interesting how the relationship is there.
+- **[10:02:18 AM] Speaker**: Maybe Elisa would be able to mediate between them. I can't imagine her not holding councils there. Because she loves to play hostess. Because she loves cooking for people. So I think it would be really kind of disappointing for her to not be able to have groups there. Yeah, I mean Hopefully it will work out. Yeah. Yeah.
+- **[10:03:03 AM] Speaker**: Sure.
+- **[10:05:43 AM] Speaker**: Thank you.
+- **[10:07:35 AM] Speaker**: What happened here? You know. There wasn't enough white things. White things? What white things do I Oh, okay. That's right. Think for your guests. Yeah. Okay, enjoy. Do you want to get the Do you like a host gift? On Christmas Eve, when we go over there, you got them that building a bridge puzzle that's so intense. I do have it. Yeah. You can give that to them then, if you want.
+- **[10:08:17 AM] Speaker**: When we see them on December, Christmas Eve? Yeah. Oh, nice. Yeah, that was my intention. I can wrap it up. This is not a Christmas gift. It's another gift. Oh, I can wrap it up. Oh, thank you. I might do that. You're funny. Okay. What are you saying? Yeah.
+- **[10:09:23 AM] Speaker**: Probably will be.
+- **[10:20:47 AM] Speaker**: Oh.
+- **[10:23:25 AM] Speaker**: Can you run the timeline mileage integrator again? I just updated it. I see that when I export it doesn't rename or overwrite the existing file.
+- **[10:23:48 AM] Speaker**: I deleted the other one manually.
+- **[10:27:24 AM] Speaker**: I have made some more updates to the listings there for the titles and the authors.
+- **[10:27:39 AM] Speaker**: Please note and codify my changes.
+- **[10:27:49 AM] Speaker**: So if you do some future automatic updates, these are already integrated.
+- **[10:27:57 AM] Speaker**: Also, if you see the author as Jeffrey DeGraff, change those to Tanisarabiku.com.
+- **[10:28:30 AM] Speaker**: throughout all of the listings in the entire document index document Thank you.
+- **[10:40:09 AM] Speaker**: Thank you.
+- **[10:47:53 AM] Speaker**: Come on, let's go.
+- **[10:49:34 AM] Speaker**: in some cases I have crossed out lines title author book title file name please delete these documents with that You did.
+- **[10:50:11 AM] Speaker**: Oh, nice.
+- **[10:50:15 AM] Speaker**: Okay, you bought gifts anyway. So Oh, right. Technically Wait a minute. Do it this way. Turn to me. Host gifts.
+- **[10:50:37 AM] Speaker**: Yeah, well, he's a host. Go and
+- **[10:50:45 AM] Speaker**: He's the hostess with the mostess. I hope he's okay.
+- **[10:50:58 AM] Speaker**: And one thing about Gretchen is she's probably missing her mom. Her mom's birthday is coming up.
+- **[10:51:12 AM] Speaker**: Yeah, it's her, yeah. But, you know, well, that's what I'm trying to say is that for me, I tried to do a couple things and so I made some behaviors and I wasn't successful at first, but I, at one point, I did, can you go through those that we just recently changed and if possible change the file name also?
+- **[10:53:58 AM] Speaker**: In the section on mindfulness where it says 32 books, the formatting for the spreadsheet is odd, not correct.
+- **[10:54:38 AM] Speaker**: Actually, after that whole section, most of them are not displaying. Oh, oops.
+- **[10:55:03 AM] Speaker**: I would check the whole document because it looks also like the psychology section also isn't right.
+- **[10:56:19 AM] Speaker**: Now the document shows mostly blank except just some small yaml matter on the top.
+- **[10:57:15 AM] Speaker**: It's all good now.
+- **[11:04:43 AM] Speaker**: I am looking at the daily note and there is a voice and speaker studio thing that's listed And at the very bottom, it says Speaker Confirmation Snippets. Click to play 6 to 10. When I click on the first one, it says 1,367 turns. Andrea, that's me, Andy. I knew you were this one person.
+- **[11:06:00 AM] Speaker**: the quote that is shown is most likely for me, but that's not the clip that was selected for me to play.
+- **[11:06:14 AM] Speaker**: The second clip that I opened up for Andy's 653 turns, when I play that snippet, it's really of no audio at all that I can tell at all, and the quote that's included there does sound like me. So we're all screwed up on the difference between Andy and Andrea right now.
+- **[11:07:14 AM] Speaker**: when I play the clip open session 1209 a.m. four turns in studio it opens up but what am I supposed to be looking at because where it takes me just says ambience it doesn't what I'm looking for with that specific clip it mentions 12.09 a.m., but I'm not sure what that is referring to and if that timing is even right.
+- **[11:08:30 AM] Speaker**: When I click on the link to open session, 9.37 p.m., one turns, there is only one clip there. It says Andrea, but there is no real audio there, just some noise.
+- **[11:09:21 AM] Speaker**: i have not seen anything from whisper x where there is like speaker one speaker two etc it'd be nice to be able to listen to those and see uh if i could identify who those speakers are and then we could save those in our permanent diarization Also at 2.30 p.m. I went into a Tai Chi session and we should be able to identify the Tai Chi teacher's instructions.
+- **[11:10:02 AM] Speaker**: I forget his name.
+- **[11:15:15 AM] Speaker**: I like all these things. Go ahead with all three. And I'd like to see what we get out of it.
+- **[11:18:09 AM] Speaker**: Speaker 00 is me, Andy.
+- **[11:18:29 AM] Speaker**: Speaker 01 is also me, Andy.
+- **[11:18:55 AM] Speaker**: Speaker 02 is also me, Andy.
+- **[11:19:52 AM] Speaker**: For the Tai Chi class, that is in fact the Tai Chi teacher.
+- **[11:20:06 AM] Speaker**: If we could find his name in the documentation, that would be great, instead of just calling him the Tai Chi teacher.
+- **[11:20:29 AM] Speaker**: So given the speakers that I identified above as me, it didn't identify any that were Andrea at all?
+- **[11:23:23 AM] Speaker**: For number one, please execute as you suggest.
+- **[11:24:24 AM] Speaker**: Yes, but we still did not resolve where Andrea is identified properly.
+- **[11:24:36 AM] Speaker**: How do we separate the segments into two hour breaks? Do I have to do that? I did that before and it was very tedious for me.
+- **[11:25:13 AM] Speaker**: Oh, man.
+- **[11:29:22 AM] Speaker**: On the 26-12-17 note, there was a location visited that was asked that I identify it. That is the location for the College of Marin Living Mindfully Escob Club where I parked.
+- **[11:30:15 AM] Speaker**: You should have many GPS locations that are near here. I would say in a quarter mile area that are for that location. I also went there for the Eskom Club holiday party. and for the mini day long with Will Meacham a couple weeks back.
+- **[11:34:24 AM] Speaker**: Thank you.
+- **[11:36:33 AM] Speaker**: It's so funny with you hearing me talking to the AI. So I'm doing that and I'm hearing your comments in there too. So I'm like It's just funny. It's another dynamic. I have it trying to
+- **[11:37:03 AM] Speaker**: I have a new advanced thing that I'm tweaking here. So that's what's going on.
+- **[11:37:19 AM] Speaker**: Should get much better very shortly.
+- **[11:37:36 AM] Speaker**: See, I've got multiple of these ready now.
+- **[11:37:49 AM] Speaker**: I'm glad I came in here now at this time of the day. Don't hurt yourself.
+- **[11:39:47 AM] Speaker**: Sorry for disturbing your TV show.
+- **[11:42:35 AM] Speaker**: Okay.
+- **[11:42:43 AM] Speaker**: I feel the momentum shifting. Do you? For the holidays. It's like That's funny. There's stuff to do. Yep.
+- **[11:43:04 AM] Speaker**: Okay.
+- **[11:43:21 AM] Speaker**: What?
+- **[11:43:27 AM] Speaker**: why they came up.
+- **[11:45:42 AM] Speaker**: Thank you.
+- **[11:46:42 AM] Speaker**: Hmm.
+- **[11:48:31 AM] Speaker**: Thank you.
+- **[11:52:11 AM] Speaker**: Hmm.
+- **[11:52:50 AM] Speaker**: Thank you for the feedback.
+- **[11:53:01 AM] Speaker**: Actually my writing is a collaboration with me, myself, and some of the AI tools available.
+- **[11:53:27 AM] Speaker**: I've got a few days coming up fairly busy, but for most of next week prior to Christmas, other than Christmas Eve, I'm available if you have some time to talk.
+- **[11:54:18 AM] Speaker**: Alan, that sounds great. Yeah, Tuesday mornings are really good for me. I only have a couple days where I'm busy, usually Wednesday afternoons and then Thursdays afternoons. But there's a kibosh on that through the holidays on Thursdays.
+- **[12:00:28 PM] Speaker**: Thank you.
+- **[12:03:08 PM] Speaker**: Thank you.
+- **[12:12:11 PM] Speaker**: Thank you.
+- **[12:22:25 PM] Speaker**: Mm hmm.
+- **[12:26:24 PM] Speaker**: Thank you.
+- **[12:27:29 PM] Speaker**: Thank you.
+- **[12:28:18 PM] Speaker**: Thank you.
+- **[12:30:22 PM] Speaker**: Thank you, Leo.
+- **[12:32:44 PM] Speaker**: Thank you.
+- **[12:33:46 PM] Speaker**: He's giggling up a storm here. That can't be real! Who? Oh, okay.
+- **[12:34:00 PM] Speaker**: Huh?
+- **[12:34:14 PM] Speaker**: To what? No. Go ahead.
+- **[12:34:55 PM] Speaker**: Yeah. Okay. And that made you laugh?
+- **[12:35:04 PM] Speaker**: Oh, okay.
+- **[12:35:17 PM] Speaker**: Oh, you don't mind that they're AI? I think it's fascinating. It's just another thing in the mix to consider. But you can't trust everything as being real anymore.
+- **[12:35:37 PM] Speaker**: Yep, and that's okay because guess what? We're going to go see a movie. It's not real, but it's entertainment.
+- **[12:35:55 PM] Speaker**: Sweet we'll go get him at his place Yeah, where are we gonna get him am I gonna get to drive onto the property and see his place real quick I Okay, that's great though, seeing him and being with him. What a treat. See, that's one of the benefits. For sure.
+- **[12:36:37 PM] Speaker**: Okay.
+- **[12:36:46 PM] Speaker**: Something just beeped on my watch.
+- **[12:36:52 PM] Speaker**: Okay, well, it doesn't really matter. It's a cool. So we're going to go to have breakfast and leave by noon. Go get him. Yeah. We're going to have a full day. Great.
+- **[12:37:38 PM] Speaker**: Look. He does this all day. Mimi, stop looking. Push, poopy head, push. Ha, Jesus. Ew, so stinky. That's why. Do you know why he's called poopy head? Oh my gosh.
+- **[12:38:26 PM] Speaker**: Huh?
+- **[12:38:30 PM] Speaker**: Oh gosh.
+- **[12:38:37 PM] Speaker**: This one reminds me of you and me. Where like Mimi the girl cat is getting all cranky and she's picking a fight with the boy. He gives her coffee and he gave her ice cream. Oh boy.
+- **[12:39:38 PM] Speaker**: Thank you.
+- **[12:40:25 PM] Speaker**: I am trying to click the listen button and nothing happens.
+- **[12:41:52 PM] Speaker**: Yes? I'm going to make a quick phone call. They'll be talking in the living room. Okay. I am here just listening to some clips. Nothing important.
+- **[12:44:02 PM] Speaker**: Thank you.
+- **[12:44:34 PM] Speaker**: Thank you.
+- **[12:46:09 PM] Speaker**: Okay.
+- **[12:47:41 PM] Speaker**: Thank you.
+- **[12:48:18 PM] Speaker**: Yeah.
+- **[12:48:39 PM] Speaker**: Thank you.
+- **[12:49:33 PM] Speaker**: And the clips that I cannot identify, I have just left those where you choose a speaker. I'm going to hit the refresh clusters to see if that updates. the ones I've identified.
+- **[12:50:27 PM] Speaker**: Uh oh.
+- **[12:50:34 PM] Speaker**: It also looked like it wiped out what I had in there before.
+- **[12:51:01 PM] Speaker**: meaning it wiped out what I had pre-selected before save all.
+- **[12:52:27 PM] Speaker**: Thank you.
+- **[12:53:07 PM] Speaker**: And then if anything comes up, like if you don't want to do it, I can do it. I can do it all by myself.
+- **[12:53:31 PM] Speaker**: Audio error, demuxer error. As I'm saving the clips, I keep getting a error code for demuxing error, something like that. It's really quick, so I'm not catching exactly what it's all saying.
+- **[12:54:04 PM] Speaker**: Okay, all right.
+- **[12:55:52 PM] Speaker**: I have saved where I can right now and there are many that I have not chosen yet because I can't distinguish one voice or not.
+- **[12:56:12 PM] Speaker**: Or the audio is poor.
+- **[12:57:47 PM] Speaker**: What do we do with those? I cannot choose because the voices are intermingled.
+- **[12:59:09 PM] Speaker**: Hopefully, as we clean this up with WhisperX, we will be able to eliminate a lot of this.
+- **[1:05:10 PM] Speaker**: When using open web UI slash Ollama for books reports, which of the models, well, not necessarily the models, we have the model, the open Ollama 32K, but which slash command would be ideal for doing reports on books, or is that something that anti-gravity and hydrogen should do?
+- **[1:06:23 PM] Speaker**: If I wanted to do a gold standard report on a book, and I notice that there are different chapters also involved, so can I get a report from each of the chapters too?
+- **[1:06:47 PM] Speaker**: As far as the gold standard report?
+- **[1:06:55 PM] Speaker**: Will it still extract the stories and quotes?
+- **[1:07:20 PM] Speaker**: OK. Please look at this book and integrate into the library and the index and the teachings while doing a gold standard report, including quotes, stories, our standard way of doing gold standard reports.
+- **[1:08:01 PM] Speaker**: This book has an autobiography or a short biography of this teacher and who her teachers were that we should incorporate into our people.
+- **[1:10:14 PM] Speaker**: Thank you.
+- **[1:10:52 PM] Speaker**: Thank you.
+- **[1:15:18 PM] Speaker**: Wow.
+- **[1:16:31 PM] Speaker**: Wow.
+- **[1:18:07 PM] Speaker**: Thank you.
+- **[1:19:09 PM] Speaker**: Wow.
+- **[1:20:17 PM] Speaker**: Wow.
+- **[1:21:20 PM] Speaker**: Yeah.
+- **[1:22:07 PM] Speaker**: Thank you.
+- **[1:24:27 PM] Speaker**: Thank you.
+- **[1:25:25 PM] Speaker**: Thank you.
+- **[1:26:47 PM] Speaker**: I don't like that. What? I can't do it. It's December 2 and I have to leave Sunday. Oh yeah, that happened to me today too. It's uncomfortable. Yeah, well, release pressure, whatever you did.
+- **[1:27:40 PM] Speaker**: Yeah.
+- **[1:28:12 PM] Speaker**: I want to give it away to somebody that I'm not seeing right now. I'm going to keep leaving it right out here.
+- **[1:28:48 PM] Speaker**: Where are you going?
+- **[1:29:03 PM] Speaker**: You know, it's a little wet here. It doesn't look good here. It doesn't look safe.
+- **[1:29:23 PM] Speaker**: Somebody's got sprinklers, too. That's the one.
+- **[1:29:55 PM] Speaker**: I liked my other car, but that was really good.
+- **[1:30:58 PM] Speaker**: We'll be right back.
+- **[1:31:28 PM] Speaker**: I saw that one too. Starting tomorrow, I think, right? Is today the 19th? Yeah, the 20th. Basically all week starting on Sunday. Is it supposed to rain on Sunday? Yeah.
+
+---
+
+## 🎙️ Session 2: 2026-12-18 13:31:53 (5h0m)
+- **Source File**: `2026-12-18 13_31_53.mp3`
+- **Audio ID**: `f_01a28d209bc479b985ac8f940e79c450`
+
+- **[1:31:53 PM] Speaker**: yeah we just need to move our cars just in case or just be careful i don't think we'll need to worry about one one day of storm if it gets to be multiple But she was in the blank spot there for a second. But I was looking for her. Car's coming. Too fast or I'm caught in the middle here. Oh shit. Sorry.
+- **[1:32:48 PM] Speaker**: Really get caught like that. Your hands are cold. Your trunk. Your torso. Your core.
+- **[1:33:18 PM] Speaker**: I'm missing and fighting my friends. Nope. It's a crime. I've barely ever seen life stop.
+- **[1:33:45 PM] Speaker**: We can work it out.
+- **[1:33:56 PM] Speaker**: We can work it out. Life is very short. And there's no time for fussing and fighting my friends.
+- **[1:34:16 PM] Speaker**: But it's a crime. So I will ask you once again.
+- **[1:34:53 PM] Speaker**: Yeah, that's okay. It's just that it's kind of weird for me. Yeah, it makes him at room. Yeah. See, he's going.
+- **[1:35:12 PM] Speaker**: That's good. He did the right thing.
+- **[1:35:29 PM] Speaker**: did you get the seat primo c3 and c4 oh nice so i think we're right behind behind the handicapped section and the next row and it's a smaller theater too so we should be freeing primo I like how it's a room. When I was younger, mom used to bring us some plays here in the big theater. There you go. Find our theater up along Drake.
+- **[1:36:35 PM] Speaker**: Gotcha.
+- **[1:36:39 PM] Speaker**: The Welcome Center. It's pretty nice. Let me see my one. Oh, that's not what I meant. Oh, look at this. Oh, look at the kids. What are you doing? We don't know what you're doing. You're wearing Santa hats. Up with Santa, up with Santa.
+- **[1:37:22 PM] Speaker**: Yeah, so this is our new local thing. We'll see how it works out for us. Yeah. Our new community. Just one thing about the Eskom Club is that there's really no questioning whether you've been involved with the college before at all. Right. It's really weird. Yeah, it's just up in a Elder learners. When you're like middle-aged and elder learners. And I guess there's some younger people in it too.
+- **[1:37:56 PM] Speaker**: There's no limit to who it is. It's emeritus students. Yeah. So there's no age limit really on that. Yeah. Like I noticed there are a bunch of young people in the chest though. Yeah. Based on the photos. They're kind of middle and young. Yeah, they're all over the place. Yeah.
+- **[1:39:21 PM] Speaker**: I sent you a PDF text from a really neat lady. I saw a, I saw, how did I see her? Something of hers came up about kindness. Oh, by Gary Sheridan. So I went and I said, oh, let me just go look at her book that it came from. and uh she's a neat lady and uh she ended up she was ordained by upendita it was a very famous burmese teacher and then she ended up going to be going to a maravati into the nun community So she was up with Ajahn Samedo and then she went somewhere else and did like some like reclusive work.
+- **[1:40:27 PM] Speaker**: Like a hermitage or something? Yeah, but she's a neat lady. And she writes about some really, you know, politics and various other things. Very neat. I thought you might be interested in the writing. I'm interested in it.
+- **[1:41:47 PM] Speaker**: Good timing. Yeah, it's usually pretty good here at this corner. I like this. It's a little congested in here, but I like going through the community. I can't see behind me. I've been hearing all about a store. I was wondering where it was. Ludwig's. What's that? A tobacco store? Yeah. Cigarettes, loose tobacco, cigars. Yeah. I think I went in there with you. Yeah. They're kind of neat to be in.
+- **[1:42:24 PM] Speaker**: Smells really good in there. Yeah. Well, before they burn it. Yeah. Smells good before sage. Smells good. It smells even good after, but cigars actually smell pretty good, I like. Yeah.
+- **[1:42:44 PM] Speaker**: But not the Not cigarettes.
+- **[1:43:16 PM] Speaker**: There you go. Dingo file.
+- **[1:43:46 PM] Speaker**: You missed your opening good. I couldn't do over your hair. Dude lady. I couldn't see what she was. She looked very short, so it would have been an old lady. But I tried to give her the benefit of the doubt. I think there's short young ladies, too. Not many. Well, Kira's kind of short. Yeah.
+- **[1:44:15 PM] Speaker**: Whoa. I had to get, that guy was coming out.
+- **[1:44:26 PM] Speaker**: You're in there? Okay.
+- **[1:44:53 PM] Speaker**: Haven't heard this in a long time. What?
+- **[1:45:19 PM] Speaker**: What's that? Do you know that song? No, the taxi just passed us. Oh, what was it? North Bay Taxi? Yeah. I think you just picked up the spirit rock. Oh, that's right. This is the late one.
+- **[1:46:02 PM] Speaker**: I wonder what it's like in the teacher's pod they have over back there. I've never looked back behind there. That's where the teacher village? Yeah, the teacher's village at Spirock.
+- **[1:46:19 PM] Speaker**: Yeah, the last time we were there together. It's been a while. I think we were volunteering at Kevin's group or something. Kevin's class? Yeah.
+- **[1:46:38 PM] Speaker**: in the back there's a there's kind of a front area you know that there's more admin so there's an avid that is kind of like the garage it's like a garage it's got a second floor there's people in there but I think those are the That's one group of them. But the new one, I think the newer one is in the Teacher Village area. It's a new lodging for the Teacher Village.
+- **[1:47:14 PM] Speaker**: Yeah, I think that's where the delivers the director or whatever. Whatever they call the general manager of Spirit Rock. Yeah.
+- **[1:47:35 PM] Speaker**: I didn't know if they were going forward or backwards. Or blocking traffic.
+- **[1:47:49 PM] Speaker**: Java Heights. I've been there. I like their coffee. Except one of the earlier movies we've ever been to.
+- **[1:48:08 PM] Speaker**: I'm surprised it's not sold out, but. Oh, we can park in there. I know. I love it. I am. Nobody's going to let me in.
+- **[1:49:29 PM] Speaker**: It's not too cold today because the storm is coming in. It's a cold summer. It's going to be cold all day.
+- **[1:50:24 PM] Speaker**: Hello I have a facsimile of a ticket I had it open and it was there and then it went away That's okay, I guess what I did you're gonna like what I did I took a did that yes we would like a large popcorn over here And then I think I have either Cinema West or Fandango rewards. Let me see here.
+- **[1:51:52 PM] Speaker**: That's up to you. That's it. Thank you.
+- **[1:52:22 PM] Speaker**: Thank you.
+- **[1:53:16 PM] Speaker**: I got butter flavor on here. Right here.
+- **[1:53:43 PM] Speaker**: Not bad.
+- **[1:54:15 PM] Speaker**: Brooklyn.
+- **[1:55:03 PM] Speaker**: There's levels to mistakes here.
+- **[1:55:34 PM] Speaker**: Doctor Strange, that's good.
+- **[1:55:39 PM] Speaker**: And I hope Captain Marvel.
+- **[1:56:01 PM] Speaker**: See? Fantastic.
+- **[1:56:38 PM] Speaker**: Two hours which can last up to two days.
+- **[1:56:49 PM] Speaker**: Don't take it allergic to NERTTEC ODT. Allergic reactions can occur even days of the week. Get help for any of your trouble breathing, rashes, swelling of face, mouth, tongue, or throat. Or hate. Get help for high blood pressure, kidney, throat, pain, color changes in the fingers and throat. Call me by the number. Ask your doctor about NERTTEC ODT. Fuck, I'm just an adult. So this is where all the holiday magic begins.
+- **[1:57:20 PM] Speaker**: No such thing. Hey. Welcome to the Academy of Parallel Love. Nurse. Teen brother. Loves football. I love it. I really like it. Game day is still a good time to be here. Oh, sorry. Now we have mom. Oh, she. I'm going to show you 100% cash in your sweater. It's only $5. So good. So good. So good. She's the type to come through. Facemask. And a miracle.
+- **[1:57:57 PM] Speaker**: Is this treehouse? Or the jungle? Or is this the only place we've seen this aside?
+- **[1:58:26 PM] Speaker**: Wow, that was painless. My old insurance felt like taking on Akuma in Street Fighter. What do you mean I don't qualify? Fight, huh? My crates knock you off balance. Customer service members slap you in the face, then they kick you in your down. With the General, there are no cheap shots. Just the break you need. But no? No with the General.
+- **[1:59:06 PM] Speaker**: That was new. Let me go ahead and cancel your stake of the month order. And then I'll make a veggie meal. Stake of the month order. And last but not least, I'm going to take my kale marriage for dinner. I don't blame my dad, because I know what it's worth. But my aunt-in-law doesn't care. I get how Flare can fool you out of your mind. And it can be taken every two months.
+- **[1:59:41 PM] Speaker**: No topicals required. Why let flares take over?
+- **[2:00:05 PM] Speaker**: So many chickens. There's an advertisement about it. It says, don't take it if you're allergic to it. Before starting Atlas, tell your doctor if you have a parasitic infection. Get out of there for a minute. I'm enjoying this.
+- **[2:00:39 PM] Speaker**: I can't do those services anymore. It's dry. The equilibrium is so bad. You know what my sign is?
+- **[2:01:02 PM] Speaker**: they cannot live without. Great houses across the known world. For generations, a radical use of ice has fallen down.
+- **[2:01:34 PM] Speaker**: This is what happens when you do your own stunts. M&M's and Marvel, it's more fun together. Really busy week, Abe, okay? Thank you.
+- **[2:02:05 PM] Speaker**: I'm running out of battery. They start clocking by really fast.
+- **[2:03:10 PM] Speaker**: Thank you.
+- **[2:03:44 PM] Speaker**: I just wish it felt more like the holidays. Mommy, I'm coming. It's okay. Now they'll know where we are.
+- **[2:04:18 PM] Speaker**: What is all this?
+- **[2:04:38 PM] Speaker**: Hmm.
+- **[2:05:07 PM] Speaker**: it's Right now, I'm reworking my business plan for my meeting with the bank tomorrow.
+- **[2:05:52 PM] Speaker**: Right now, I'm reworking my business plan for my meeting with the bank tomorrow.
+- **[2:06:04 PM] Speaker**: Right now, I'm reworking my business plan for my meeting with the bank tomorrow. Right now, I'm reworking my Thank you.
+- **[2:06:55 PM] Speaker**: Why do you want to help Stevie Hydrant from opener to encore? See the dance and I can't afford to miss. My hands are in the waist and I'm caught in this. Next thing you know, it's not just like this. Why do you want to help Stevie Hydrant from opener to encore? Deliverers, it's tea time. Time to deliver meals with a great taste of gold tea. Tea, fried chicken, salad, pizza, egg rolls.
+- **[2:07:23 PM] Speaker**: Am I hungry? Maybe I am.
+- **[2:07:42 PM] Speaker**: But this isn't about me. This is about treating America to a cheese so good, it's good.
+- **[2:08:39 PM] Speaker**: Who is Godzilla? And is he even alive? This is my planet. Become him. I mean, let me go.
+- **[2:09:20 PM] Speaker**: If this is what I fear it is, nothing will survive. This is a warning. Whatever did this to Kong is part of something much bigger.
+- **[2:10:29 PM] Speaker**: Good morning, Sam.
+- **[2:11:19 PM] Speaker**: My love for you Thank you.
+- **[2:12:23 PM] Speaker**: Come on, fellas. Close it up. Hey, Dirk. Give me good news, Dirk. Sector patrol put a price on your head. In a galaxy full of people.
+- **[2:13:17 PM] Speaker**: to keep me safe.
+- **[2:14:00 PM] Speaker**: The creation of this picture, innovation, and technology have changed the way audiences experience our biggest stories, expanding our vision to infinity.
+- **[2:14:24 PM] Speaker**: I see your screen is as big as mine!
+- **[2:14:55 PM] Speaker**: We're in the endgame now. Again. This doesn't even make sense. You have to watch them all in order. Oh. May the Schwartz be with you.
+- **[2:15:09 PM] Speaker**: The Marlowe's ruling LSE. LSE. LSE.
+- **[2:16:15 PM] Speaker**: What did Father feel deep in his heart? He was being strong.
+- **[2:16:47 PM] Speaker**: I'm doing questionable things, Mother. The more I fight, the more our enemies fight back. It seems the only way to end violence is to do things that are Oh my god.
+- **[2:18:52 PM] Speaker**: What are you doing there? Do you want to chow chow?
+- **[2:19:24 PM] Speaker**: Brazil, let's go.
+- **[2:20:12 PM] Speaker**: Don't shoot me!
+- **[2:20:41 PM] Speaker**: Oh, no, Johnny!
+- **[2:21:28 PM] Speaker**: Thank you.
+- **[2:22:34 PM] Speaker**: Come on, guys.
+- **[2:23:25 PM] Speaker**: Ah, this is hot.
+- **[2:24:28 PM] Speaker**: Get out of my way, guys! What? What? You'll just die!
+- **[2:25:27 PM] Speaker**: Arrgh!
+- **[2:27:15 PM] Speaker**: Of course. Then what did?
+- **[2:27:42 PM] Speaker**: Oh, come on, Ornadae.
+- **[2:27:57 PM] Speaker**: Oh, come on.
+- **[2:28:55 PM] Speaker**: Oh, my God.
+- **[2:29:46 PM] Speaker**: Wrong kind of water. No one remained intact from Wadi's war. Disillusion, pain, and sorrow. Muad'Dib broke billions of hearts.
+- **[2:30:35 PM] Speaker**: As an emperor who can foresee the future, Wadid has proven himself invincible, commanding his armies from the imperial planet Arrakis. He keeps watch, isolated, sowing paranoid terror among his subjects.
+- **[2:31:04 PM] Speaker**: I am on the front line. I'm terrified of the man I once admired.
+- **[2:31:13 PM] Speaker**: And I fear for my life. Any sign of heresy is punished with tremendous brutality.
+- **[2:31:26 PM] Speaker**: Aliyah.
+- **[2:31:32 PM] Speaker**: Known to the believers as Saint Aaliyah of the Knife. Also gifted with the best. Like my husband.
+- **[2:31:55 PM] Speaker**: And if you hush, I'll teach you a lesson.
+- **[2:32:08 PM] Speaker**: As the veterans returned home, they found the paradise promised by Wadi, whose name was to be found. From the stairs, they found crowds of pilgrims come from everywhere to hear Aliyah preach. How are we going to witness a god like hers?
+- **[2:32:48 PM] Speaker**: Feeling betrayed, the veterans begin.
+- **[2:33:30 PM] Speaker**: Their leader is known by the war name of Sand Spider. The more successful the gorillas got, the more Sand Spider's fame reached the stars. As I would soon learn, Sand Spider and I are bound by our hatred and love for Muad'Dib.
+- **[2:34:42 PM] Speaker**: What do you have for me? Rumors of a new conspiracy against the emperor have been confirmed. That's not news. I'm proud of you. My teacher is never proud of anyone. Who are you?
+- **[2:35:13 PM] Speaker**: I told you deception would fail against her. She's up for the task.
+- **[2:35:32 PM] Speaker**: The first answer.
+- **[2:35:37 PM] Speaker**: Cytas the name. Your Highness. What's this about? A matter long overdue. Regime change. Idiot. You've just signed our death warrant. Calm yourself. My husband has prevented hundreds of assassination attempts, openly discussing such things as catamount to suicide. You have never been safer. I presume you've not met a space and golden advocate before, Your Highness. The Navigator's presence conceals us from any oracular visions. He creates a blind spot in the future.
+- **[2:36:15 PM] Speaker**: With him by our side, our plans are made invisible to your husband, my, and I. Keep hiding under my shadow, and you will be safe.
+- **[2:36:39 PM] Speaker**: The end of civilization.
+- **[2:36:48 PM] Speaker**: It appeared in our future recently. Your husband might soon go too far. Do you expect me to kill Paul? Of course not. Martyrdom would only make him stronger. We've found a way to neutralize the Emperor and not kill him. Listen to me, listen to me. This is a great example of my life. I need to know what I'm getting involved with.
+- **[2:37:18 PM] Speaker**: We plan to strike at the core of Imperial power. Spice? Many have tried. Not Spice itself. It's Monopoly.
+- **[2:37:33 PM] Speaker**: All we need is one strong specimen, and we'll recreate new spice fields. Somewhere else. You intend to capture a sandworm? It can be done. By Fremen. Worm catchers were massacred years ago to prevent that from happening. I've found someone. No Fremen would ever agree.
+- **[2:38:10 PM] Speaker**: I've read all the reports. You're a magnificent spy in R'lyan. I've learned so many useful things. About you. About Johnny. About how he denied you for her. It took many years to gain her trust. It wasn't easy. I would love to gain yours, R'lyan. Stop it! How dare you! My husband will figure you out. This is too bold. I will distract him with a gift. You will help us land on Arrakis and facilitate a meeting with the Emperor.
+- **[2:38:54 PM] Speaker**: Only you have enough power to make it happen. We'll take care of the rest. I haven't spoken to him in years. You'll find a way. Bring us to Arrakis. Help us capture a Sand One. And we will end this madness.
+- **[2:39:32 PM] Speaker**: avoiding dangers by anticipating them, their powers fueled by spice. The official narrative portrays them as neutral. They do not take sides, or even leave a human.
+- **[2:40:05 PM] Speaker**: We are ahead of Muad'Dib. The Emperor couldn't kill a Navigator without losing his alliance with the Spacey Guild. Arrakis would be cut off. Guild Navigators control space travel.
+- **[2:40:52 PM] Speaker**: This might be my last report. If you are listening to this Watch that guy!
+- **[2:41:50 PM] Speaker**: so I've heard a lot about that spider. I wasn't expecting a woman. Why were I trapped?
+- **[2:43:48 PM] Speaker**: She'll be all right.
+- **[2:43:53 PM] Speaker**: She'll be all right.
+- **[2:44:18 PM] Speaker**: Ruj alfagad weksid mabil. Ruvaychika yaqbi. Ruvaychika rangiz vezat. Hinatu niflasektas vaiz, umbazi yuzik. Zihik desayeg. Nijalani, nushna. Umbezigen emayi, zanmigakset huho unich. I don't believe it.
+- **[2:46:07 PM] Speaker**: He knows. Don't worry. He's blind by now. Get that meeting as soon as you can. Yes, Reverend Mother. Whatever happens, you must survive. By any means.
+- **[2:46:26 PM] Speaker**: All right.
+- **[2:46:39 PM] Speaker**: His holiness is waiting for you.
+- **[2:47:13 PM] Speaker**: Your Highness, it has been such a long time.
+- **[2:47:51 PM] Speaker**: And when it has gone past, I will turn the inner eye to see its path. Where the fear has gone, there will be nothing. Only I will remain.
+- **[2:48:08 PM] Speaker**: Wadid is wise. He's nomadic. Which one leads to Wadid? Nobody knows. It's like all the time in my life. I don't even know what I'm doing.
+- **[2:48:51 PM] Speaker**: Thank you.
+- **[2:49:35 PM] Speaker**: Amen.
+- **[2:50:12 PM] Speaker**: Stop.
+- **[2:50:16 PM] Speaker**: To your left. Stop.
+- **[2:50:41 PM] Speaker**: It's been years. Ten years. You're still afraid of me. I am. And so many futures. I crucify you. I stayed far away. As you ordered me to. And now you brought assassins. Negotiators.
+- **[2:51:20 PM] Speaker**: Ah, 01.
+- **[2:52:08 PM] Speaker**: My guests, members of the Bene Gesserit and the Spacing Guild are here to meet with His Majesty. I'm here to receive your grievances. The Emperor will decide at his convenience if he agrees to an audience or not. Alia, these are not the terms that we No member of the Bene Gesserit shall speak. As any member of the Imperial family, I am allowed to speak. Not family to me.
+- **[2:52:40 PM] Speaker**: The Navigator delivers his message. Now. I'm here, your majesty.
+- **[2:53:04 PM] Speaker**: I came out of deep space to abase myself.
+- **[2:53:17 PM] Speaker**: before my Emperor. What is it that you want? Peace. You're here for spice, not peace. I was dispatched by the Great Houses to negotiate peace terms favorable to us all as proof of goodwill. I offer my Emperor a small gift. A gola for our Emperor.
+- **[2:54:23 PM] Speaker**: Nicola's name is Hate. Our proposal will be delivered to you by Hate himself. My Emperor.
+- **[2:54:42 PM] Speaker**: Everybody out!
+- **[2:55:05 PM] Speaker**: Look at me, Gola!
+- **[2:55:13 PM] Speaker**: I knew a man named Duncan Idaho. You know who I'm referring to. I have no memories of my previous life. All that remains are patterns set by the genes.
+- **[2:55:47 PM] Speaker**: You understand that you're a gift. It was explained to me. It is not. You mean to kill me? No. I am here. I am here to deliver a peace proposal.
+- **[2:56:15 PM] Speaker**: Peace is a good thing.
+- **[2:56:22 PM] Speaker**: Why should I refuse? Because it's meant to destroy you.
+- **[2:56:30 PM] Speaker**: What is the proposal?
+- **[2:56:34 PM] Speaker**: I am the proposal.
+- **[2:56:53 PM] Speaker**: I know it was the greatest fighter in all the galaxy. Get out! Get out! Get out!
+- **[2:57:26 PM] Speaker**: I won't fight you, your majesty.
+- **[2:58:02 PM] Speaker**: Abomination!
+- **[2:58:22 PM] Speaker**: He's exactly like Duncan. But he's not poor. It's a golem.
+- **[2:58:30 PM] Speaker**: I had dreams about this monster it sent to destroy us. But this man It's not a man! Measure yourself! There's something bigger at stake here than you and me, sister. Don't you see it? That Golo sent you to distract us. He's already messing with your mind.
+- **[2:58:49 PM] Speaker**: What's at stake here? We must isolate them. Confront them one by one. Kill those who are useless to us.
+- **[2:59:13 PM] Speaker**: Be ready for violence. He accepted your gift. We have very little time.
+- **[3:00:10 PM] Speaker**: Your task now is to survive the next hours. Our order must prevail. Good luck over there. I've been proud of you, Irina. Stop it. Go now. You're under house arrest, Tracer. Go fuck yourself. Oh, thank you. Can I have an invitation?
+- **[3:01:01 PM] Speaker**: You've got steel suits in here? Every room is equipped with emergency gear. Nice place. It's a golden cage.
+- **[3:01:15 PM] Speaker**: We should hurry. You killed my personal maid, remember?
+- **[3:01:23 PM] Speaker**: Where is it? Here it is. One size fits all.
+- **[3:01:40 PM] Speaker**: You were leaving.
+- **[3:01:46 PM] Speaker**: Burn it and stay with me, Ryan. It smells like framing to me. Follow me.
+- **[3:02:30 PM] Speaker**: There will be an assassination attempt. The usual. What else? The grail is very close. Johnny's involved. That's all I know. They kept me in the dark.
+- **[3:03:43 PM] Speaker**: Your powers have no effect on me. We are seemingly executed, and that will solve that problem, won't it? You will kill me. Good. We agree on something. That will not change the outcome. You will fall for him.
+- **[3:04:17 PM] Speaker**: Your Highness! We're so sorry, we were not expecting you. Your escort No escort. I want to be left alone. Your Highness Where are we going?
+- **[3:04:38 PM] Speaker**: We don't have doses. You want me to do it?
+- **[3:05:20 PM] Speaker**: What is the girl that poundeth here? No, she chucks the snakes. Tell me! What were you thinking, my dear? He's here for you. No!
+- **[3:06:01 PM] Speaker**: Now!
+- **[3:06:29 PM] Speaker**: I want to show you something, little boy. My own private clock-off.
+- **[3:06:44 PM] Speaker**: The crosses are on automatic races to follow the sun's path. Most die after three hours. Carbonized after four days. The earth's ground is covered with ashes, too. If you mess with my brother, you will end up bad. Now, I want you to tell me everything. What is your purpose among us?
+- **[3:07:32 PM] Speaker**: Uh-huh.
+- **[3:08:06 PM] Speaker**: I think I'm afraid. It's more dangerous than I was anticipating. Johnny might be involved.
+- **[3:08:34 PM] Speaker**: Josie Jordan. Found us? What you asked for?
+- **[3:09:12 PM] Speaker**: Good. Be ready by the morning. That's way too fast for the rush. Who's that laughing? We can't be ready by the morning. Or if Sphere don't shadow, we have to wait until noon. That would be too late. He told you it's not possible. Why too late? Our couple will be blown by now. I told you, time is Good morning. How are you? I'm so far. We need deep sand.
+- **[3:09:41 PM] Speaker**: I assure my employees that matters are in order. If I may keep their word. See you in the morning. I'll buy you a table. Last thing. I've heard rumors of Muad'Dib's offspring. Anything to worry about? There's a legend.
+- **[3:10:23 PM] Speaker**: I love you.
+- **[3:11:24 PM] Speaker**: You want to know what I know? That is why you don't kill me. Legola, you're not safe.
+- **[3:11:40 PM] Speaker**: He's not really Duncan. Duncan Idaho is alive, deep inside Legola. I thought it would ease your pain to be a friend one last time. What do you know about me? You've conquered the galaxy. Destroyed thousands of worlds and killed 61 billion people. What are your thoughts on that? I think you're way beyond redemption.
+- **[3:12:20 PM] Speaker**: You have no fear, do you? I fear dishonor. You sound like an Atreides. I was told I was one.
+- **[3:12:42 PM] Speaker**: I'll show you something.
+- **[3:12:59 PM] Speaker**: My father's remains. That's all that's left, the Atreides.
+- **[3:13:07 PM] Speaker**: Aren't you Atreides yourself, Your Majesty? No, I'm Harkonnen. Really? Half Harkonnen. Both my sister and I are Harkonnen blood. about her.
+- **[3:13:24 PM] Speaker**: Would you like to know how Duncan Idaho died? You sacrificed your own life saving my mother and I. That's how loyal you are. My father trusted you more than anyone. You're a rock.
+- **[3:13:45 PM] Speaker**: Do you remember anything about my father?
+- **[3:13:52 PM] Speaker**: I'm sorry, I don't. I've never seen you before. And any possible futures. How can I trust you?
+- **[3:14:18 PM] Speaker**: I remember the bull's head. I remember the bull's head on the wall.
+- **[3:14:30 PM] Speaker**: Duncan, I'd like you to meet my son, Paul.
+- **[3:14:58 PM] Speaker**: Are you ready to start your training, young master?
+- **[3:15:19 PM] Speaker**: Yeah.
+- **[3:15:54 PM] Speaker**: I'm a very nice man.
+- **[3:16:27 PM] Speaker**: This is against the law. I know. These men are a burden. The blind must be given back to the desert. I know it's the law, but I can't. They are my combat brothers. This is my secret, my shame. Zoom, zoom, chime. Oh.
+- **[3:17:17 PM] Speaker**: I remember now.
+- **[3:18:17 PM] Speaker**: I found the mouse trap. We are ready. There will be an assassination attempt against me in the next few hours.
+- **[3:18:35 PM] Speaker**: I'm not afraid to die. But I must not die. Yet. Every bone in my body tells me to be wary of you. I have no choice but to trust your age.
+- **[3:18:54 PM] Speaker**: After you died, my mother and I were taken in by the front man.
+- **[3:19:05 PM] Speaker**: It was there that I met a beautiful girl named Johnny.
+- **[3:19:13 PM] Speaker**: We fell madly in love.
+- **[3:19:19 PM] Speaker**: I was told you like this to learn. And I told you to. Just in time. You don't like blue? No, no. But the world tore us apart.
+- **[3:19:44 PM] Speaker**: A marital power to protect the Fremen from destruction.
+- **[3:19:52 PM] Speaker**: Johnny, of course, felt betrayed. He went back to the desert.
+- **[3:20:12 PM] Speaker**: Traitor! You promised me that you would never take power in your name. You promised me that the Fremen would be free. You convinced me that this was your home, that I was your home. And you left with her.
+- **[3:20:46 PM] Speaker**: Slowly, I regained Johnny's trust. It was not easy. There was no future I could see that would fix things. Or I could give Arrakis back to the Fremen. I couldn't see a future that wouldn't end up destroying them. If we have a girl, how will we name her? She would need to be strong.
+- **[3:21:20 PM] Speaker**: Her name should be Kanima. I love it. What if it's a boy? I would name him Leto. So he would have the wisdom of his grandfather. We decided to keep the birth of the children a secret to protect them. Children. She gave birth to twins.
+- **[3:21:55 PM] Speaker**: Until one night, back on Caledon. I had a terrible vision. This is the path. You
+- **[3:22:31 PM] Speaker**: A bad dream? No, I know the difference. This was a warning.
+- **[3:22:41 PM] Speaker**: It was from that moment on I decided to stop seeing my family. I was afraid that if I ever saw Johnny again, she might die. Isn't that a little radical? I was there.
+- **[3:23:05 PM] Speaker**: You don't know what it's like to see what's ahead. You don't understand the burden. Johnny never understood either. She still believes I abandoned my children.
+- **[3:23:35 PM] Speaker**: I had become the oppressor she had sworn to fight.
+- **[3:23:44 PM] Speaker**: She told our children their father was a fallen Fremen warrior. She returned to guerrilla warfare and became Sand Spider.
+- **[3:24:25 PM] Speaker**: My father's way was not for me. I had no choice but to embrace my destiny.
+- **[3:24:56 PM] Speaker**: I protect my family from afar. I do the best I can. What's going to happen when I'm gone?
+- **[3:25:07 PM] Speaker**: I can't trust my sister. She's too volatile. My wife wants me dead. I need someone that I can trust with my family's life.
+- **[3:25:28 PM] Speaker**: I need Duncan Idaho.
+- **[3:25:32 PM] Speaker**: I am not Duncan.
+- **[3:25:41 PM] Speaker**: But I swear to you that I will protect your family with my life. I won't let you die, Paul Atreides.
+- **[3:26:20 PM] Speaker**: It is a name I haven't heard in a very long time.
+- **[3:26:51 PM] Speaker**: Let's see who should I eat?
+- **[3:27:22 PM] Speaker**: Richie. Good boy.
+- **[3:27:51 PM] Speaker**: He has sensitive information about Sand Spider. He wants me to meet with him at his home during the evening prayer.
+- **[3:28:02 PM] Speaker**: This could be it. Why don't you just bomb his house? This is the navigator's doing. He's hiding something somewhere in the future or something I can't see yet. I need to know what he knows. You're not afraid of walking into a trap? I'm afraid for our children.
+- **[3:29:18 PM] Speaker**: I'm sorry.
+- **[3:29:53 PM] Speaker**: Hey. Gunny.
+- **[3:30:59 PM] Speaker**: Uh-uh-uh, not for you. You don't need her. You're Duncan, Idaho, the greatest place in all the galaxy. I'd like the comfort of my bed to keep an eye on you, Gola. No false means.
+- **[3:31:34 PM] Speaker**: Belaha rudit elisnit. Ru elisnit. Ruti elisnit. Yuta shal giftit elisnit. Ru elisnit. Dalgifti elisnit. Di malajuti! Thank you.
+- **[3:32:42 PM] Speaker**: That thing straightens the scorpion's nest. Veterans, base three. It's not safe. There are eight more people down there.
+- **[3:33:14 PM] Speaker**: Yeah, that'd be neat.
+- **[3:33:47 PM] Speaker**: Stand by. It's on your left.
+- **[3:34:14 PM] Speaker**: Stay on the other side. Careful.
+- **[3:34:53 PM] Speaker**: Ready? All are praying. It won't last long. I've dealt with the remaining guards and I've left my shuttle for you waiting outside.
+- **[3:36:09 PM] Speaker**: Thank you.
+- **[3:36:38 PM] Speaker**: I'm sorry.
+- **[3:37:23 PM] Speaker**: Alia, I'm completely blind. I see nothing that could help me.
+- **[3:38:15 PM] Speaker**: Someone's coming.
+- **[3:38:23 PM] Speaker**: Get ready.
+- **[3:39:14 PM] Speaker**: She fell. Terrible. What did she do? Something strange.
+- **[3:39:46 PM] Speaker**: Counter screen. Enemy knows we're here. Command to take off.
+- **[3:39:53 PM] Speaker**: Copy. Hey, Matty. Too late to talk. Bill, aren't he?
+- **[3:40:19 PM] Speaker**: She's here. What do you mean, she's here? She wants to meet with you, my dear. Would you like to see her?
+- **[3:40:45 PM] Speaker**: House is empty. I see no one. Don't go into that room. Now go get her.
+- **[3:41:14 PM] Speaker**: Now! The spaceport is under attack! The spaceport is under attack. Get out now!
+- **[3:42:01 PM] Speaker**: Too close. Paul, get out of there now!
+- **[3:42:31 PM] Speaker**: Oh, Grouchy. Freeman, don't sweat that much. Who are you? You can't see the future anymore, can you? How does it feel to be human like everyone else, Paul Atreides? Frankly, it's a relief.
+- **[3:43:01 PM] Speaker**: Face dancer! Navigator. My emperor. Face dancer!
+- **[3:44:27 PM] Speaker**: Okay.
+- **[3:45:16 PM] Speaker**: Ash. Malia, come in. Give me a minute.
+- **[3:45:42 PM] Speaker**: I have no idea. There you are. Let's go. I had him.
+- **[3:45:54 PM] Speaker**: We need to get out of here.
+- **[3:46:21 PM] Speaker**: You feel it?
+- **[3:47:53 PM] Speaker**: Come here. Breathe.
+- **[3:48:01 PM] Speaker**: Breathe.
+- **[3:49:07 PM] Speaker**: There's a new path. I see the path.
+- **[3:49:48 PM] Speaker**: You need a medic. That was a land diversion, Alina.
+- **[3:50:19 PM] Speaker**: I hear the capture of Sandworm. Yes, one thing.
+- **[3:50:33 PM] Speaker**: They died on TV! My lord, let me do this. Don't worry. I can see enough. I need you to head to the air base. Scramble the fleet. I need massive firepower. All army partners should meet me at the runway.
+- **[3:50:56 PM] Speaker**: That was an order, my friend. Paul? Do you really think you can fly? We have to destroy the ship. Wait for my signal. When you see the flare, I'm gonna fire with everything you have. Aliyah, I've seen the path. Trust me. I trust you. We saw something.
+- **[3:51:34 PM] Speaker**: Oh, my God.
+- **[3:52:07 PM] Speaker**: Doctor! Doctor? Doctor?
+- **[3:52:48 PM] Speaker**: Why so much fuss over a sandworm? Worms create spice. And? And if spice were to be created on another planet? Our emperor would lose his power. Clever gober.
+- **[3:53:41 PM] Speaker**: Elodie!
+- **[3:54:36 PM] Speaker**: Bye-bye.
+- **[3:57:08 PM] Speaker**: Thank you.
+- **[3:57:48 PM] Speaker**: Hey, my buddy.
+- **[3:58:19 PM] Speaker**: Get out of here!
+- **[3:58:53 PM] Speaker**: Good job.
+- **[3:59:27 PM] Speaker**: DJ! DJ!
+- **[4:00:00 PM] Speaker**: Honey?
+- **[4:00:04 PM] Speaker**: Honey? Honey? Honey? Honey? Honey? Honey? Honey? Honey?
+- **[4:00:39 PM] Speaker**: Ulrich? Yes? Hey! Katalasky!
+- **[4:02:16 PM] Speaker**: Proxima. Regis.
+- **[4:03:27 PM] Speaker**: Kavjila is on Bazi. Snarkily. To the Bazi! Oh, yes, yes.
+- **[4:04:03 PM] Speaker**: Yeah. Yeah.
+- **[4:05:05 PM] Speaker**: Just watch it! Aaliyah will be here soon! Get closer! Field's too thick! Can't find an angle!
+- **[4:06:14 PM] Speaker**: that complex.
+- **[4:06:49 PM] Speaker**: It's even worse. I can't get a shot from here! Oh, my God!
+- **[4:07:22 PM] Speaker**: Almost! Stay steady!
+- **[4:08:21 PM] Speaker**: I'm trying to get out of the valley! Don't let them!
+- **[4:09:06 PM] Speaker**: Come on.
+- **[4:10:22 PM] Speaker**: Thank you.
+- **[4:10:57 PM] Speaker**: Oh!
+- **[4:12:29 PM] Speaker**: Get up! I thought I would've been proud of you, but I need you alive!
+- **[4:12:56 PM] Speaker**: Thank you.
+- **[4:13:33 PM] Speaker**: So be nice, Tom. Be nice to you. So be nice, Tom. Be nice to you.
+- **[4:14:02 PM] Speaker**: We've got to get out of here! We've got to get out!
+- **[4:14:35 PM] Speaker**: Oh, God.
+- **[4:15:20 PM] Speaker**: I think he's out.
+- **[4:15:49 PM] Speaker**: Damn you! What have you done? Stop. Stop, please. I'm doing it for my children! Stop!
+- **[4:16:20 PM] Speaker**: I'm doing this for you. Don't get any closer to me.
+- **[4:16:30 PM] Speaker**: Don't trust these people. They'll stab you in the back. I've seen the path, Johnny. I've seen how the Fremen can find freedom. It's on their own. But you'll need spice. You'll need its power. Otherwise, it won't survive. I don't believe you, Paul.
+- **[4:16:55 PM] Speaker**: There's nothing I can say to make amends for the pain I've caused you. I gave Arrakis back to the Fremen. It's yours now. You won't see me again.
+- **[4:17:26 PM] Speaker**: What happened to your eyes? I wanted to see you one last time.
+- **[4:18:08 PM] Speaker**: He's dead!
+- **[4:18:50 PM] Speaker**: Where is he?
+- **[4:19:20 PM] Speaker**: I was afraid you had made it. I'm sorry.
+- **[4:19:50 PM] Speaker**: I'll make sure you come back. Not like that. I want to see my children.
+- **[4:20:40 PM] Speaker**: I dream she acquired me.
+- **[4:21:13 PM] Speaker**: Thank you.
+- **[4:22:16 PM] Speaker**: Shut up, you nightmare! I want to see what you're hiding. I need to see it all!
+- **[4:22:58 PM] Speaker**: You won't have much grief. The end. The end.
+- **[4:23:35 PM] Speaker**: The future is still shifting.
+- **[4:24:21 PM] Speaker**: Paul needs you.
+- **[4:24:46 PM] Speaker**: plans within plans that navigator had a real nose for predictions bring her back we can make a goal of all we ask is that you have to keep the tone and add power to us We'll have to move fast. Show me where this belongs. Don't! Stop! Don't do this, my lord. I wasn't expecting him. Are you?
+- **[4:25:29 PM] Speaker**: My future is always in Mary Pan. One can't be brought back from the dead, my lord. I'm not Duncan Idaho. My mate. Are you not enjoying life's play once again?
+- **[4:25:53 PM] Speaker**: What have you done? Let me make the call. She's gone, Paul. You're running out of time, Paul. Think of it. Johnny without memories for the past decades. Johnny as she was. When you first met her. When you first kissed.
+- **[4:26:42 PM] Speaker**: You've forgiven me for all I've done. I love you, Polydrades. I'll think of only us. I want to be in your arms, my love. I want to forget about the pain of the world. You wouldn't be Johnny. And I wouldn't be Paul Atreides.
+- **[4:29:11 PM] Speaker**: I'm going to free my children.
+- **[4:29:37 PM] Speaker**: Golgotha is ready for them, your holiness. Release them. All of them. They're free. What's the importance? Here I am.
+- **[4:30:12 PM] Speaker**: As we both eat ganache, the hindu magic, the hindu vayagra.
+- **[4:30:43 PM] Speaker**: Ah! Ah!
+- **[4:31:10 PM] Speaker**: You don't want to meet them. I must not. I'm the enemy. I must stay that way. I have the weight of war and slaughter on my shoulders. It's my burden, not theirs. Their mother's education will be strong enough to guide them.
+- **[4:31:42 PM] Speaker**: I want you to promise me something. If anything should happen to me, you'll protect them. I will, Paul Atreides. I will protect them. Thank you.
+- **[4:32:07 PM] Speaker**: All right, it just belongs to them now.
+- **[4:33:07 PM] Speaker**: So beautiful when the sun is low.
+- **[4:33:40 PM] Speaker**: Mm hmm.
+- **[4:34:30 PM] Speaker**: This marks the end of Mordeep's cult. And with it, the end of the reign of Paul Mordeep Atreides.
+- **[4:34:53 PM] Speaker**: The news of his death brought both heartache and relief, as many truly loved him.
+- **[4:35:06 PM] Speaker**: Hope he died soon.
+- **[4:35:15 PM] Speaker**: By embracing the fate of the blind as a friend and wed, Muad'Dib died a man. Not a god.
+- **[4:35:27 PM] Speaker**: For some, one, he will always be alive. I like sea. Desire sea.
+- **[4:35:52 PM] Speaker**: And now the face of my dead queen, dear. Look out, Barashka. Save Barashar Vanchus.
+- **[4:36:06 PM] Speaker**: What are you doing here? Let him go. He's an animal.
+- **[4:36:18 PM] Speaker**: I'll be there.
+- **[4:38:02 PM] Speaker**: Thank you.
+- **[4:39:24 PM] Speaker**: Thank you.
+- **[4:40:39 PM] Speaker**: They did a really good job closing it out. Now we've got to pick up the sword of the twins. Children of Dune, I know that. Well, this is supposed to be part of Children of Dune, isn't it? Yeah. Well, when we get to Lincoln. Yeah.
+- **[4:41:06 PM] Speaker**: But somebody else is going to pick it up if they ever do. But I thought this was a good conclusion to call a train. And Condi. So we're going to park in the
+- **[4:41:23 PM] Speaker**: Okay, well, we didn't see him die either, right? But he went to the He could have gone to his own refuge and Well, he wasn't blind, was he? I think he was damaged.
+- **[4:41:40 PM] Speaker**: From what I can see, it was just all black. It was all white. It wasn't
+- **[4:42:00 PM] Speaker**: No, he says this is Oh, really? Yeah. He's turned over to somebody else. Is there a way to get out this way? Do we go back the back way? Um, you have to go out and then go like that. Okay, so I still gotta make a left-hand turn. What's that way? I know that's where Zoe June Axtell stayed. Some back in there somewhere for a while.
+- **[4:42:35 PM] Speaker**: There's a gate over here Big gate that she said I think I can see it right there. You have to walk through it. Oh I haven't heard this in a long time. Oh, we're going. So that was what, about ten-and-a-half hours? Yeah. Two-ten, but
+- **[4:43:35 PM] Speaker**: I'm glad it wasn't much longer. Yeah. It's hard on the bladder. That's why I didn't stay for the credits. I would have loved to, but I was It's hurting there. It's hard on the body. Actually, you know, I don't need to reply in those damn chairs. I can I feel better when I don't.
+- **[4:44:09 PM] Speaker**: I would sit up more straight up in my chair and I might take that cushion back off. There we go, right there. Isn't that a parking spot right there? Yep. Yellow is so fine. It's after hours.
+- **[4:44:43 PM] Speaker**: You're going to scrape, though. You are going to scrape. I know you. You're a scrapper. You're a scrapper scraper. Well, I took it because it was a good spot. It did show a spot. It's not even painted right. And it's not for hours. Anyway, look at the families. Two families, two families.
+- **[4:45:40 PM] Speaker**: I think we've got to go around the other side of the block first. This is the other side of the block. if you can see the block here. I think I can see the pipe headwise. Oh, it's a baby. Yeah. I'm afraid we've been in there.
+- **[4:46:14 PM] Speaker**: She never runs. You can, you just gotta move faster. You can. Okay.
+- **[4:46:37 PM] Speaker**: Okay. Okay.
+- **[4:46:52 PM] Speaker**: Thank you. You want me to go over there? Go ahead. Okay. Okay.
+- **[4:47:41 PM] Speaker**: I'm sitting here. Okay, geez, that's weird.
+- **[4:47:56 PM] Speaker**: This chair is soft and hard. Okay, I can't. Hello, good evening. Hello, this is a special person right here, okay? Special person right here. Okay. And if you want to take a look at the happy hour menu. No, we're not happy. Okay. Thank you. You know what I meant by that.
+- **[4:48:34 PM] Speaker**: I'm thinking of something.
+- **[4:49:02 PM] Speaker**: I'm looking for something to drink first. Hold on. What's Blue Eyes? Okay.
+- **[4:49:22 PM] Speaker**: got a little headache You're going to get the
+- **[4:50:00 PM] Speaker**: Tomato coconut soup is what you're going to get, right? I know you love tomato coconut. No, they're going to do a pasta. You alright? Special. Happy hour. I don't think I can ever get a
+- **[4:50:33 PM] Speaker**: Meet a boss!
+- **[4:50:39 PM] Speaker**: They're so pesto, weirdo! It's in the creamy, isn't it? Yeah, it's in there. I'm going to get this fettuccine pesto.
+- **[4:51:07 PM] Speaker**: He came and went. He said he was still looking. Well, we can get our drink. What's giggling? Did you hear me giggling? What is that? I'm going to get a latte. Thank you.
+- **[4:51:42 PM] Speaker**: Except for that, I know what I just did. Brassel blocks. I'm removing the cards.
+- **[4:52:14 PM] Speaker**: Oh, my God.
+- **[4:52:23 PM] Speaker**: All right.
+- **[4:52:52 PM] Speaker**: Come on.
+- **[4:53:21 PM] Speaker**: You want to split a salad? I think I might be getting one if I'm not sure. Okay, okay. What are you getting?
+- **[4:53:49 PM] Speaker**: A little tea and pasta. Okay. And a latte. What? Four years. Wow. You're even-steven.
+- **[4:54:19 PM] Speaker**: Curry back? It's at this store. Were you there, Dad? Was everybody there? I just remember being there. That place had a fire, huh?
+- **[4:54:52 PM] Speaker**: Car shop here or something.
+- **[4:54:57 PM] Speaker**: Hello. Christmas party. Yeah. See you, honey. I think I'm gonna get the prime scampi I will look at the bambini menu You can eat it all if I don't get eaten.
+- **[4:55:52 PM] Speaker**: Hey!
+- **[4:56:22 PM] Speaker**: I don't think so. We want to figure out what comes with our meal. So she thinks she's getting a salad with hers. So go ahead and tell them. The fettuccine al pasto with shrimp.
+- **[4:56:45 PM] Speaker**: Okay, so we're gonna split a Roasted beets And then I'm gonna get the prawn scampi yeah I'll have it with all together yeah and then I want to get, you're going to get a latte? I'll get one also. How do you say it in Italian? Peppervore. I just distinctively say.
+- **[4:57:47 PM] Speaker**: Another one? Uh-oh.
+- **[4:58:17 PM] Speaker**: And it's hot. He was pulling it open. So, he was cutting I could
+- **[4:58:42 PM] Speaker**: No, I could pull it off. I mean, there's still barbs now. I could swallow it, too. There we go. All right.
+- **[4:59:08 PM] Speaker**: Thank you.
+- **[4:59:22 PM] Speaker**: My puppy cheeks. That's fantastic. We need to say it. What do we need for tomorrow?
+- **[4:59:53 PM] Speaker**: We've got to talk about what we're bringing. Talk to Katie.
+- **[5:00:12 PM] Speaker**: what we can bring. What about main food?
+- **[5:00:30 PM] Speaker**: Yeah, $100.00. Yes, $100.00 or $500.00. Yes, $100.00 or $500.00. Just don't look at the list. So we're not doing that. We're not doing the secret with John. I signed it. That's okay then. So the teaser is a It's a large teaser. Wait, what is this?
+- **[5:00:59 PM] Speaker**: promise she How much is in there? What? What do you think about the food?
+- **[5:01:55 PM] Speaker**: Of course, everything's about the food.
+- **[5:02:26 PM] Speaker**: Thank you.
+- **[5:02:38 PM] Speaker**: Kind of binged Trinity last night.
+- **[5:03:07 PM] Speaker**: By way, he ended up being a good person. But the guy working with him wasn't? No, he was He was a good person. But
+- **[5:03:37 PM] Speaker**: He didn't reveal it until it was like the brink of really bad stuff. And so what he was trying to do was keep it from the president who was actually in government. The government was really a bad guy. They were warmongers. He wanted the thing he was making which actually had take control of everything, is what he was making. It was a thing that could prevent them, it could control the missiles, it could shut off the cells, it could do everything.
+- **[5:04:16 PM] Speaker**: He could shut everything down.
+- **[5:04:28 PM] Speaker**: And he was trying to prevent it. He was a good kid. But we're really turned evil. We're really turned evil, though.
+- **[5:04:52 PM] Speaker**: the more evil in the government were his rich parents who had adopted him. They were the real evil ones. It was like the Rothschilds adopted him and groomed him because he was really smart. And she
+- **[5:05:29 PM] Speaker**: turned out to have a Russian father who spied. So she was really in trouble. But she ended up being the hero. Of course. So they really complicated the problem. Of course. It was a little convoluted. In fact, yeah. Sure?
+- **[5:06:13 PM] Speaker**: When I saw a few minutes ago
+- **[5:06:40 PM] Speaker**: This is really good by the way.
+- **[5:07:02 PM] Speaker**: What is it?
+- **[5:07:16 PM] Speaker**: that the Sci-Fi Channel made. It was a miniseries. Oh, okay. Very well done. Oh, sorry. Oh, no. Oh, yeah, they re
+- **[5:07:46 PM] Speaker**: See, I think that's what they were doing. He's in the desert.
+- **[5:07:59 PM] Speaker**: I really like, what's her name, Anna Taylor-Joy. She's really good. She's a great actor.
+- **[5:08:20 PM] Speaker**: Cal, the Cal women are 12 and 0. Are they ranked?
+- **[5:08:35 PM] Speaker**: They're 12 and 0 and yet Nebraska is favored. Crazy. I did the price and wrap thing. You know, all the hell out of it. You're getting good practice. So your car's coming in at 9, which you're playing 11? Yeah. Oh my gosh. You're not mad because it's a little large? Thank you.
+- **[5:09:45 PM] Speaker**: And that grizzly team looks really good. Wow, they make a lot of food. That's our weakness. We get hot and cold and we're not consistent.
+- **[5:10:09 PM] Speaker**: A good game would be Axel gets 20 or 25 and Steph gets 30 or 40. And Pod gets 20. Actually, I think the best would be everybody getting, like six people getting 15. But it doesn't have to. It's pretty often gone down.
+- **[5:10:36 PM] Speaker**: Hi, some of you could be able to do it better than me. Isn't that good? And given the last couple of months. Yeah. If you have thoughts that really go through. I'm getting no we're all on our way right I feel so bad for him. He's so sick and he's organizing stuff, but he's really responsible. And I love that he and Doug play, you know, together. Yeah, we just have to mention, too, parents.
+- **[5:11:41 PM] Speaker**: I wonder, though, why it changes the charts, like, specifically for us. Okay.
+- **[5:11:59 PM] Speaker**: Oh, no. We still are apt to take it easy. Oh, yeah. I know. I know. I know. I know. I know. I know. I know.
+- **[5:12:22 PM] Speaker**: I definitely have to download the lyrics. Yeah.
+- **[5:12:48 PM] Speaker**: I'm waiting for you to get off your phone so I can take a picture of you. But you don't get off your phone. Okay, I figured. Okay, look down. Where's your coffee cup?
+- **[5:13:17 PM] Speaker**: Yeah, that's what I was trying to get you.
+- **[5:13:43 PM] Speaker**: straight but you okay so there you go how do you like that one and then there's that one. That was when you're grabbing your coffee cup. So you smile in your face. Okay. And then look at this. You got it. So I get rid of the first one. And I'm always tired. All right, lovely people. Who's got fettuccine? Did you call me lovely?
+- **[5:14:28 PM] Speaker**: I said lovely people. Should I think otherwise? I like cheese. Thank you. All right, just let me know when to stop, and I'll be shy no more. That's good. Good? Any on your pasta? Yes, please. Whole thing. There you go. Thank you. Can I get you guys anything else? No. Enjoy. Thank you. We already did our prayers.
+- **[5:15:01 PM] Speaker**: Well, did you notice that he was ? Well, nobody did, because everyone, like, thank goodness Michael left, because everyone just keep talking. That's not your fault. You didn't do anything wrong. I was just reminding you. You've been promising Fred for Wow, look at you. That's it.
+- **[5:15:59 PM] Speaker**: You got the pesto. I know that you guys don't know.
+- **[5:16:28 PM] Speaker**: Yeah, I thought that was a really good movie.
+- **[5:16:36 PM] Speaker**: So funny, we only saw the mom. In the very beginning. That was it. I was hoping that she was going to do some magic Benedict Joseph stuff. 19 years later. Yeah, that's what I'm saying. That old lady was still in there. Yeah. What happened? Rebecca Ferguson is making sandals. And other kind of stuff too. Are you starting to tell me that they have another movie? Of what?
+- **[5:17:16 PM] Speaker**: No. This is the end for right now.
+- **[5:17:29 PM] Speaker**: I was really happy when we said we were going to escape the ship Those are pretty wild bite with the sandworms.
+- **[5:18:11 PM] Speaker**: They didn't try to take a worm out? They did or didn't?
+- **[5:18:37 PM] Speaker**: It was a pretty good idea. I love that song.
+- **[5:19:04 PM] Speaker**: I like pesto, that's why I would buy it. I like fettuccine too.
+- **[5:19:32 PM] Speaker**: Something like that. Really? I think there's more to it.
+- **[5:19:47 PM] Speaker**: You done all right? Yeah.
+- **[5:20:08 PM] Speaker**: I need to get a gig at the . Have you been here? No. So it was like a . And one of the old ladies is a friend of ours. She does her hair. And her husband has been . She's bought her a lot. So she's like re-branding. She wants to make it more of a country . Thank you.
+- **[5:21:01 PM] Speaker**: Jeremy's mom was there.
+- **[5:21:29 PM] Speaker**: Thank you. How did you know it was for me? The boy who brings the water. Everyone help yourself to this.
+- **[5:21:59 PM] Speaker**: They're so good. Thank you. , Sonia. You're welcome, my love. Enjoy.
+- **[5:22:17 PM] Speaker**: Thank you.
+- **[5:22:31 PM] Speaker**: Want a shrimp? I'm full. Sure? Okay, I'll stuff them in there then. Um
+- **[5:23:00 PM] Speaker**: What were you saying?
+- **[5:23:09 PM] Speaker**: I had breakfast with my friend Louise and her dog Oliver on the 7th of January. Oh, nice. You're nice.
+- **[5:23:39 PM] Speaker**: She's another friend. She's about the age. She's been around the age of my mom. Sharp, around the early 80s. How old is he? Oh, that's so cute. She made it for you? It's really nice. I need some bedtime guidance. That's what came up on my Let's see here. Now, who knows how much, but I know a lot, because that's what art is.
+- **[5:24:42 PM] Speaker**: What's the context? Burping. Was this in Europe when you got to Chicago? No, it was So when I wake my phone up, at the very bottom, I love it. I didn't know. Oh, random. He's like, I'm doing all the fun stuff. Right. What is wrong, Bonnie? Very random. No. I did guess that the water was going to It's halftime. We're down by five.
+- **[5:25:24 PM] Speaker**: No. It's the water. Oh.
+- **[5:25:35 PM] Speaker**: Your traditional doesn't have eggs? Every single recipe I've seen has eggs. And I don't put it in because Thank you.
+- **[5:26:14 PM] Speaker**: What brand do you use? Or do you make tacos? no. Old sourdough sandwich. Healthy. I can't believe that my mom is five years old. I can't even pop a box. You know, if I pop a box, I'm afraid. Well, it's funny. I remember making my own mayonnaise. Not because she was being a fool. But I think for you, if I can pop potatoes.
+- **[5:26:58 PM] Speaker**: Especially in the 90s. I need to stay off the social media. Now I have X.
+- **[5:27:31 PM] Speaker**: And now I have X on Instagram. Wonderful. Thank you so much. Yeah. She does. But
+- **[5:27:53 PM] Speaker**: A lot of people are still on that. Are you done with this? I am, Thank you. Do you want me to do it for you? I don't think so. I've got room.
+- **[5:28:12 PM] Speaker**: You want me to just pay this with a card and you give me the money back?
+- **[5:28:38 PM] Speaker**: No, but I was trying to save your cash for whatever you need. Okay, but you don't have anything for Spirit Walk. You did? Tell me.
+- **[5:29:02 PM] Speaker**: When did you tell me that? Well, I didn't document it. Thank you.
+- **[5:29:21 PM] Speaker**: Have you tried those yet? Oh my God. Thank you.
+- **[5:29:49 PM] Speaker**: And then six months later, we went out there with size and . And we put them in a machine to separate the meat and the fat. And we're so, if we're in town, we are so involved with it. She doesn't want to be texting us. She doesn't want her meat. She is a Euclidian. She is a human being. She doesn't practice it. Yeah. Well, isn't it?
+- **[5:30:34 PM] Speaker**: no. So where do you feel that we should get grown at? It's mostly up in . But it's in about three different places. You can see Sonoma. And it's so good. You're running out right now? Are you done with your dashboard permits on way?
+- **[5:31:15 PM] Speaker**: I'll get them in the mail. Do you want any of these? Or are they too hard on your teeth? No, I know. I'm full. I'm pork. I'm pork-a-dory-ed out, okay? I tried to pawn off on some of my prawns to you, but you wouldn't eat them.
+- **[5:31:53 PM] Speaker**: Oh yeah!
+- **[5:32:01 PM] Speaker**: Thank you so much. Happy holidays. Yeah, happy holidays. Thank you.
+- **[5:32:29 PM] Speaker**: For one host, you're giving two? How do you know? We're not keeping it. Since when have we ever done puzzles in our house? I'm not a puzzle guy.
+- **[5:33:00 PM] Speaker**: Okay. Sounds like we're ready to go. Behind the door there? I can make it home.
+- **[5:33:27 PM] Speaker**: Oh, that's where he's going.
+- **[5:33:54 PM] Speaker**: Wow, that's a lot of food for you. Take care, sir. More coming. Excuse us. Thank you.
+- **[5:34:36 PM] Speaker**: Get over here and do it.
+- **[5:34:43 PM] Speaker**: Huh? Yeah, because you don't run. So if a car comes, you just waddle. Keep waddling. I can't move. Hit me. I'll have to push you. and drag you.
+- **[5:35:14 PM] Speaker**: No, that's not the So you're saying if you're going to get squashed, leave you to your own devices. Is that really the advice?
+- **[5:35:26 PM] Speaker**: Oh my gosh. But what if it wasn't and I was meant to save you?
+- **[5:35:35 PM] Speaker**: No, I don't want to be saved! You're like the one of the Okay. Go, go, go, go. I won't get in the way of your heroic approach. Nope, that's alright. You don't want to be saved. You just want to be squashed. Got it. Go. Go!
+- **[5:36:17 PM] Speaker**: Go! What are you doing?
+- **[5:36:26 PM] Speaker**: What are you going to get?
+- **[5:36:57 PM] Speaker**: I'm going to let you in after I get in. Do you know our favorite story, the acrobat story? Yeah, that's different. We're not being acrobatic here. Mine held my own body and location. I gotcha. I gotcha, I understand. But the thing is At the same time Yeah! That kind of thing. That's what I was saying.
+- **[5:38:06 PM] Speaker**: I'm going to go all the way around the block here. I just want to see what it's like. I've been down here to this place, but I've never been around the block.
+- **[5:38:22 PM] Speaker**: Here's the park.
+- **[5:38:42 PM] Speaker**: Robert.
+- **[5:39:14 PM] Speaker**: That one up there.
+- **[5:39:47 PM] Speaker**: Cause I didn't really like to go down this track.
+- **[5:40:28 PM] Speaker**: That movie is so beautiful, and the Imperial City that they created on in Arrakis, that was incredible. Everything is really minimal. Oh, the first fight? The first fight, yeah. Breaking.
+- **[5:40:55 PM] Speaker**: That was pretty awesome, that machine that was firing at them? Yeah.
+- **[5:41:33 PM] Speaker**: Or they're going to do on here. Oh yeah. And also.
+- **[5:44:01 PM] Speaker**: I love trip hop. It's so cool. I like it too. I like it when there's some jazzy. Yep. It's so mixed. They bring the best part of hip hop, the beat.
+- **[5:44:25 PM] Speaker**: And they jazz it up. It's got bass. It's got cool lyrics. It's really, um, it's very complex. It's a mixture of everything. Far out. Far out, yep.
+- **[5:45:12 PM] Speaker**: Awesome guitar Is that a rose guitar? Keyboard I'm going to get some gas right now, okay? Are you going to Argo? No, our store is open again. It's 50 cents cheaper than everybody else.
+- **[5:46:38 PM] Speaker**: Christmas tree lights!
+- **[5:47:37 PM] Speaker**: Hey there lovely girl!
+- **[5:48:13 PM] Speaker**: Yeah, so the Bee Gees are not the only one to resort to it. I mean, certainly it's easier to sing that way. That's why I think they do it. It's easier because you're going into a range. It's easier to sing. Higher. Higher is easier, yeah.
+- **[5:48:42 PM] Speaker**: It's easier to stay in tune, I mean, I think. You know what I mean? Ha ha ha.
+- **[5:49:32 PM] Speaker**: And kiss your lips And take your heart and sing But once you're in my arms you'll see No one can kiss your lips the way I do I have no lungs to sing. What? I don't. It's hard. My throat too. Yeah, I was just playing there. Lonely girl. I'm an anti-falsetto. I'm anti-falsetto. Just for you. It actually hurts my voice. But my voice is a thing of my
+- **[5:50:47 PM] Speaker**: road that's prevented herding to do it. I can't do it loud. Garden garden center. The headlights, the headlights. I like it when they wrap the trees. They're so festive.
+- **[5:51:15 PM] Speaker**: This is a jazzy dude that banned Ben Neal's saxophones. Trip-hop saxophones. I haven't listened to any of his new stuff in a long time.
+- **[5:52:58 PM] Speaker**: coming in right now. He's really good. Is that your blue tree? No, there's a different one but that's very pretty. No, that's sad. I love trees. Except they don't hurt the tree at all. No, I don't think they do. They're a little heat. No.
+- **[5:53:56 PM] Speaker**: And there's a flock camera, which is all different colors. There's the flock, yeah. Thank you. Yeah, I know it is. That's the style. There's another one. It's in our lucky parking lot. Yeah.
+- **[5:54:31 PM] Speaker**: This is a mix. I'm not used to this mix. He doesn't do much of his trumpet really. You can see a little bit.
+- **[5:54:57 PM] Speaker**: This is very symphonic, isn't it?
+- **[5:55:25 PM] Speaker**: Two different ones, two different of them. This really loud high pitched one, and that one. Must be nice to overdub yourself.
+- **[5:56:51 PM] Speaker**: I have my phone to keep me down.
+- **[5:57:26 PM] Speaker**: oh here's another one another guy he's another trip-hop guy that plays Thank you.
+- **[5:58:31 PM] Speaker**: Uh oh.
+- **[6:00:02 PM] Speaker**: Thank you.
+- **[6:00:59 PM] Speaker**: They're out of regular gas, so I had to get premium.
+- **[6:01:11 PM] Speaker**: Oh, yeah, you can get better gas. I never recommended those to be washed around in their feet once.
+- **[6:02:12 PM] Speaker**: The zombies can really sound mournful. Yeah, they can.
+- **[6:02:21 PM] Speaker**: This is a really trippy song.
+- **[6:03:25 PM] Speaker**: Now it's gotten really trippy.
+- **[6:03:37 PM] Speaker**: Jazzy and trippy.
+- **[6:03:51 PM] Speaker**: What's going on? I'm going to listen to you. I am on my knees. I want some food.
+- **[6:04:21 PM] Speaker**: Well.
+- **[6:04:30 PM] Speaker**: You know what that clip of Sarah Ferguson, or whatever her name is, that may have been from the last movie, because he asked that question at a certain time.
+- **[6:05:50 PM] Speaker**: Thank you.
+- **[6:06:23 PM] Speaker**: Thank you.
+- **[6:07:11 PM] Speaker**: Big letter.
+- **[6:07:16 PM] Speaker**: What? Oh, it's our calendar.
+- **[6:07:24 PM] Speaker**: What? You wouldn't take my John and Mary, would you? They're just yours now.
+- **[6:07:44 PM] Speaker**: Thank you.
+- **[6:08:13 PM] Speaker**: Oh, what a look that I got.
+- **[6:08:19 PM] Speaker**: I'm only buying supplies these days. Oh, this is yours, Andrea.
+- **[6:08:28 PM] Speaker**: UPS tracking.
+- **[6:08:35 PM] Speaker**: My blood pressure T.
+- **[6:08:43 PM] Speaker**: Is it going to bring my blood pressure up?
+- **[6:09:58 PM] Speaker**: Where did you hear about this tea?
+- **[6:15:43 PM] Speaker**: Everybody assumes the best way to get rid of sensitive documents is feeding them through a shell. I could take those thousands of tiny shreds and piece them back together. In a CBS News exclusive, one of our reporters put this text to the test with some previously unreadable Epstein files. What happened is raising major questions about your privacy. Graham Case joins us now.
+- **[6:16:07 PM] Speaker**: Good morning. Yeah, so this is one page of little bits of paper that combined a copy of shreds of documents recovered by the FBI from the Epstein files. And there's 109 of these thousands of little tiny shreds. I became fascinated with it earlier this year. I spent weeks trying to use the latest AI models to recreate the documents to see what were inside and then I gave up and I tried, I hand cut it and tried to do it myself manually and failed even worse.
+- **[6:16:40 PM] Speaker**: You tried to do it manually looking at the little pieces?
+- **[6:16:47 PM] Speaker**: And then two days ago, I saw a 20-year-old student post a video online of him using the latest ChatGPT model to reconstruct four unrelated documents. And I gave him a call, and here's what happened. A picture of a dog, a social security card, all shredded. But does it really hide your personal information? As Teddy Simonian shows us here, AI can now put it all back together. I was like pretty much blown away that this was possible.
+- **[6:17:20 PM] Speaker**: The 20-year-old computer science major at Stanford used the latest chat GPT model, Astra 6.3. to reassemble four shredded documents. We posted a video of it online, and what are the reactions from people telling them? Clearly, it was a We asked him to try it out on the shredded documents the FBI seized from Epstein's private island in Wisconsin. The agency released 109 pages of photographs of these individual pieces.
+- **[6:17:50 PM] Speaker**: I asked him to every single individual shred. The second prompt was just to try to reconstruct as many documents as it could. This took around just under six hours. There were no bombshells in the 182 files Simone recovered, which included receipts, Amazon orders, and handwritten notes. AMOs have been improving significantly in the past few months, and it sort of looks a lot like exponential growth in terms of capabilities.
+- **[6:18:16 PM] Speaker**: I use a model that anyone can use in the US right now to completely do this task. Do you see AI as the death knell for home shredders? I think so. It's certainly unfortunate, but I am also glad because I don't think that shredders ever should have been considered that secure of a technology. So, Graham, in your article for CBSNews.com, you write about how your computer was overheating when you were doing it.
+- **[6:18:42 PM] Speaker**: Then this kid does it in just six hours. Yeah, you know, it was really amazing when I called him. I thought he was going to tell me about some of the coding tricks, some really complex stuff. And it was just these two simple steps, stuff that I had done with the latest models a few months ago. And I almost killed my computer. Did you go for that?
+- **[6:18:58 PM] Speaker**: And here he is. He's churning it out. Interesting. Yeah, it's right behind you.
+- **[6:19:13 PM] Speaker**: So they showed, I guess the FBI provided some shredded Epstein files, and the new AIs, the updated AIs, can actually put it all together. So they think that this is going to end the whole use of shredders now. Now, about you, but that's why I never worried about shredders. But the fact is, if somebody wants to go through the garbage and put all the shredding together, even when I just rip them up, if they want to do that, You know, more power to a That's right.
+- **[6:19:57 PM] Speaker**: It's like, okay, you're really hard up for it.
+- **[6:20:14 PM] Speaker**: Secretary, as the Chairman's pointed out, it is simply dishonest to equate a private decision of a private company to put an entity like Megaspeed on the no-sell list compared to putting something on the no-entities list, which is a government decision that applies to any other company in the country or in the world. Now, you said earlier that you treat them the same, that if had in fact transferred chips to Megaspeed or its affiliates after that, that you might recommend civil or criminal testing, right?
+- **[6:20:54 PM] Speaker**: To Megaspeed. The affiliates, it would be a yellow flag, and they darn better check them out. Yeah, you know what? Megaspeed, which is a red flag, of course, but without the affiliate name, the affiliates need to be checked. Well, exactly. Without the affiliate rule, which you have put on ice, you and the administration. And the point is, Mr. Secretary, let me finish here. The reality is that trade records show that Omega's subsidiary got over $800 million in chips between October 2025, after it was confirmed no-sell list, and February of this year.
+- **[6:21:27 PM] Speaker**: So, it's worse than this. Yeah. Because Yeah, so the news today is, since Trump and them basically stopped checking anybody's shit right he got rid of all of the no checks and balances at all all these companies in Taiwan it's a free-for-all they're all giving to buying chips and selling them to China for markups it's pure yeah so Oh yeah, those rich people, you know, women love those rich folks.
+- **[6:22:17 PM] Speaker**: It's all greed. If the affiliates roll in and ask, that would qualify them for being those rich guys and the girls they get the little boys too the sexual let me ask you this isn't it true that as of this summer an interagency committee had approved over 100 companies to be added to the entities list but you at commerce have still not added most of those companies to the list there are many companies added by the erc that commerce has he's lying This guy's just a snake.
+- **[6:22:52 PM] Speaker**: Ever since he said he had nothing to do with it, he has to change. Yeah. I don't believe him. Yeah. That's what I'm saying. You can't listen to anything they really say. First things first, Pacific Storms, and a shout-out to our sponsor here, Daryl Barney Electric. Thank you. You would go ahead and your sponsors everybody's looking for sponsors this is not a big storm that does not mean that we don't see some gusty winds and we see some heavy downpours this is a more typical system the other thing we look at here is that this storm or weather system low pressure whatever you want to call it is close to the coast it's dropping down from the north two things with that it doesn't have a The pineapple mango salt dye we've had for
+- **[6:23:49 PM] Speaker**: Okay, throw it away. And the lid was open the whole time, and it's not looking that good. The kind of moisture to work with. There's really no tap to the tropics, and it's got a lot of cold air because it's coming down from the north, not across the Pacific, as we see oftentimes with the atmosphere of rivers and all of that. So this whole system, again, very typical of a winter cold plant.
+- **[6:24:13 PM] Speaker**: This will move through. That comes through Sunday night into Monday. A little bit of energy on the backside keeps some snow showers going in the Sierra probably through about Monday afternoon. And now we're looking again across the Pacific. The subtropical debt down here, not connected to the northern grass, at least not in the short term. Now, we also have some moisture. These are moisture plumes, atmospheric rivers that we see in the atmosphere.
+- **[6:24:38 PM] Speaker**: Those are just areas where there's a lot of moisture. So this is before Christmas. energy driving down. Notice this system, if it develops around Christmas, is going to be well off the coast, but sending a little moisture towards the west. Where does that end up? For now, it looks like it's just toward North Monterey Bay on the southern edge of that, at least on Christmas Day. And then watch the energy and the jet stream roll through California sometime between December 25th and December 27th.
+- **[6:25:10 PM] Speaker**: Now we have what we call the long wave trough setting up in the Gulf of Alaska. That will start to come out system after system as we go through the next 10 days. Okay.
+- **[6:25:38 PM] Speaker**: What? This is Democracy Now! I'm Amy Goodman with Nermeen Shaikh. The Labor Department has finalized a rule to allow 401k retirement plans to include private equity and cryptocurrency investments. Blackstone CEO and Trump backer Stephen Schwarzman once told investors it was, quote, a dream of the private equity industry to draw upon 401k retirement accounts. Yep.
+- **[6:26:49 PM] Speaker**: Oh, listen to this. President, Senator from California. Mr. President, today I rise to honor the Golden State Valkyries, who won their first WNBA Finals title back in October by defeating the Atlanta Dream in a winner-take-all Game 7. The Valkyries won the WNBA title in their second season as a franchise, becoming the fastest expansion franchise since 1967 to win a championship across the WNBA, the NBA, the NFL, the NHL, and the NLB.
+- **[6:27:26 PM] Speaker**: I'm trying to listen to it. Their co-owner, Joe LaCobb, played a WNBA title to the Bay Area Warriors back in 2023, and it only took him two years. Under the coaching of Natalie Macassay, the 2014 WNBA Coach of the Year, the Valkyries finished with a 32-12 regular season record. The Valkyries sold out every single home game at the Chase Center in San Francisco, famously known as Ball Hall.
+- **[6:28:02 PM] Speaker**: They led the WNBA in attendance, demonstrating the passion and commitment of their fans, a diverse and inclusive group of all ages and backgrounds. I had a chance to see the Valhalla energy up close, as I rode in a victory parade for the team last month that brought out what felt like the entire Bay Area. The Valkyries drew on the energy of this fantastic fan base to convert regular season momentum into a march to the finals.
+- **[6:28:32 PM] Speaker**: In the winner-take-all Game 7 Finals MVP challenge, a proud native of the East Bay scored 30 points to clinch the title. The Valkyries were built on the depth of their sport. Tiffany Hayes came out of retirement for her 14th WNBA season. Veronica Burton was selected to the WNBA All-Defensive Second Team. Adding to the Valkyries' stout defense was Kia Stokes, who blocked a record 19 shots in the finals.
+- **[6:29:05 PM] Speaker**: And Janelle Salon, 2026 WNBA Sixth Player of the Year, always provided a spark off the bench. The Valkyries have brought immense pride to the Bay Area and throughout California. While riding in that championship parade, the joy and pride I witnessed in the streets of San Francisco was something I will never forget. And so I congratulate the Valkyries on their championship title and honor their contributions to women's professional sports and professional sports at large.
+- **[6:29:38 PM] Speaker**: And I ask for unanimous consent of the Senate to pass the resolution introduced by myself and Senator Padilla honoring the Valkyries. These frowning. Notwithstanding Rule 22, I ask unanimous consent the Senate proceed to the consideration of my request that the desk further that the resolution be agreed to, the preamble be agreed to, and the motions to be considered made and laid upon the table. Is there objection?
+- **[6:30:09 PM] Speaker**: Mr. President. Senator from Texas? Reserving the right to object, let me begin by congratulating the Golden State Valkyries on winning their very first WNBA championship. To win a championship in just the second season of a franchise's existence is a remarkable accomplishment. The players, the coaches, the staff, the fans, I would be delighted to join my colleagues from California in recognizing their achievements. The issue before us today has nothing to do with that tremendous accomplishment.
+- **[6:30:45 PM] Speaker**: It has to do with how we conduct business in the United States Senate. As the chairman of the Senate Commerce Committee, I'm responsible for upholding the committee's longstanding guidelines governing sports resolutions. Those guidelines are neither complicated nor partisan. Sports resolutions are to be grounded in verifiable facts, focused on athletic accomplishments, And free from political messaging and social commentary. We routinely make changes to sports resolutions from members of both parties.
+- **[6:31:15 PM] Speaker**: What was wrong with what he added? Commercial endorsements, correct factual and accurate reviews, or to spare the enrolling for unnecessary work. There's nothing unusual about the committee's requesting revisions to this particular resolution. The purpose is to recognize an athletic achievement on behalf of the United States Senate. not to editorialize about its broader social or political significance. This is a distinction that we have consistently maintained, regardless of the merits of the commentary itself.
+- **[6:31:49 PM] Speaker**: For example, I agree with Indiana Fever star
+
+---
+
+## 🎙️ Session 3: 2026-12-18 18:31:54 (1h28m)
+- **Source File**: `2026-12-18 18_31_54.mp3`
+- **Audio ID**: `f_01a28d209be47bdb9b3f9311caa66345`
+
+- **[6:31:54 PM] Speaker**: that women's sports should be reserved for biological women. But I would not ask my colleague from California to include language in this resolution proclaiming that the Valkyries Championship underscores the importance of preserving women's sports for women. And if a Republican colleague submitted a championship resolution containing such language, the committee would strike it. The same principle applies to language advancing DEI or any other political or social agenda.
+- **[6:32:26 PM] Speaker**: Okay, I figured now I hear what it is. Whatever. He's a dick. And has been for a long time. Yeah. Yep.
+- **[6:32:42 PM] Speaker**: So if you kind of have a Helen Sparks or a MAGA sweetheart, whether they want to be or not, they're considered like Yeah. They're our favorite They're white and they're girls, right? Cute girls, they're white, MAGA just loves them. Yep. So do they want that distinction or not?
+- **[6:33:16 PM] Speaker**: Some of the players that say, I'm not MAGA, or they say something, if she said anything at all.
+- **[6:35:20 PM] Speaker**: Thank you, Mr. Secretary, for being here. We've heard a lot of testimony today and back and forth. I want to just kind of get to the heart of this, make sure that I understand. What goes into the decision to place a company on the entity's list? So the end use review
+- **[6:37:41 PM] Speaker**: The cheapest RTX 5090 in a US store today costs more than $6,000. What that money really buys is 32 gigabytes of memory. NVIDIA's list price for the card is $1,999. Jeez. On the shelf, it's more than three times that. The chip didn't get better. Memory became the scarcest part of a PC, and the card with the most of it can now charge almost anything. This channel has spent weeks pushing QLEN 4 onto cheaper hardware.
+- **[6:38:13 PM] Speaker**: A $16 CPU, then an $80 graphics card from 2016. This one is crazier. DeepSeek just released a model with 552 billion parameters. The dials it learned in training, and more of them usually means a smarter model. It ships as a 249 gigabyte file. My 12 gigabyte RTX 3060 has always said out of memory to files like that. I'll answer three things. How the trick works, what this model is, and what PC you actually need.
+- **[6:38:46 PM] Speaker**: We'll walk through six real machines, from a Mac Mini to a desktop that costs more than a used car. I'm saving the 3060 for last. There's a yellow sticky note on the side panel of my PC, in my own handwriting. I wrote it the night I tried to load a model that was too big. It says, 12 gigabytes.
+- **[6:39:08 PM] Speaker**: I left it there because I kept forgetting and trying again. Here's what I think, and the rest of the video is the evidence. The memory Nvidia charges gold for is now memory your SSD can stand in for. The drive already inside your PC is doing a job that used to need a $6,000 card, and a 3060 like the one under that note just started this model. How does a card with 12GB hold a file 20 times its size?
+- **[6:39:35 PM] Speaker**: What is this thing? And why does it cost $0 when the card it's replacing costs $6,000? It's called Magnitude, a free, open-source program from a small startup that came through Y Combinator, the accelerator that funds young tech companies. Its README, the front page of its code repository, describes it as the inference engine for the hardware you already own. An inference engine is the program that actually runs a model, the way a media player runs a video file.
+- **[6:40:05 PM] Speaker**: You point it at a model, it looks at your machine, and it decides where every piece of that model should live. The last part is what's new. Magnitude splits a model across three places. Your graphics card, your system RAM, and your SSD. The tool most people here already use, llama.cpp, can push part of a model out of the graphics card into RAM, and then it stops. If the model doesn't fit in RAM, you're done.
+- **[6:40:32 PM] Speaker**: Magnitude keeps going. down to the drive. People noticed fast. Within days, the repository was climbing GitHub's trending list, which is the developer version of a bestseller list. When I saw that number, my first thought wasn't, cool, it was, our sticky note might be out of date. That jump is also why this channel exists. Every free tool like this gets turned into a straight answer on what percent of itself that's the whole trick and it has a name a mixture of experts inside the model the work isn't done by one giant brain every layer holds 384 small specialists the experts plus one generalist that's always on for each token a router picks six of those 384 and lets the rest sleep So, out of 552 billion parameters, only about 16 billion are awake for any given word.
+- **[6:41:38 PM] Speaker**: When it works, a huge model behaves like a small one at the moment of writing. Your card only has to hold the experts working right now. When it fails, the router keeps asking for experts sitting somewhere slow, and everything waits on the slowest part of your machine. The easiest way I've found to picture it is a restaurant kitchen. the cook is your graphics card the counter in front of the cook is its memory that's the card i have by the way the basement is your ssd with room for everything but a staircase in between on a normal night the cook only needs a handful of ingredients magnitude watches enough go in the fridge the rest most of the 249 gb stay in the basement and it does what a good kitchen porter does it guesses what the next order will need and starts carrying it upstairs before the cook asks that's why the old rule no vram no ai breaks the rule assumes the whole pantry has to be on the counter with experts only the next deep sink went further and built in a second kind of memory, designed from the start to live far away.
+- **[6:42:58 PM] Speaker**: It's called Engram, and the idea came out of a deep-seated research paper back in January. Think of the index at the back of an encyclopedia. Instead of working a fact out from scratch, the model looks up the matching row. In the compressed version people are downloading, that table alone is about 110 GB. The builds keep it on disk, so it uses neither your RAM nor your graphics card.
+- **[6:43:22 PM] Speaker**: Why does that suit a drive? With the experts Okay.
+- **[6:43:41 PM] Speaker**: I'll tell you when the math actually changes. Which leaves the question from the start. What did I do with my own 36? $6,000 for 32GB, against a drive that costs less than a pair of sneakers. Here's what I actually did. I kept the 32GB. The shopping list was two things. A 32GB DDR5 kit, which ran me about $440, and a 2TB NVMe drive for about $170 to hold the 249GB file.
+- **[6:44:09 PM] Speaker**: The kit hurt. It costs roughly as much as the graphics card it sits beside.
+- **[6:44:21 PM] Speaker**: and I stared at the checkout page longer than I'd like to admit. Then, I remembered where the same money goes on the other side. A 5090 at more than $6,000. A used 3090 at nearly $2,000. A Mac I didn't need. I bought none of them. All in, I spent a fraction of a single 5090, and my setup landed in the same row as that 3060 in Magnitude's table.
+- **[6:44:46 PM] Speaker**: That's the one that started a 552 billion parameter model.
+- **[6:45:07 PM] Speaker**: What's going on Bay Fam? It's your boy Bay Area Transparency and we're back at it once again. Today we're in the town also known as Oakland, California on the East Bay. The date is 9-23-21 and we went ahead and went to the public works building as you can see right here. No fence, no gate, no wall, no door. I can simply walk in just as that car is driving through.
+- **[6:45:29 PM] Speaker**: So I'll go ahead and walk in. They also have a visiting parking section which you will see in a second. And you can go in the office to handle the business. So I went ahead and walked over there. There's the digital parking. Went ahead and walked over there to the gate. We were taking some pictures of police cars and so on and so forth. And a cop came out.
+- **[6:45:48 PM] Speaker**: And he got real, what's the word I'm looking for? I guess I would say shaky. And like the fast switch where he looks like he wants to grab you and touch you because you're not listening to him and following his directions. You know. What?
+- **[6:46:06 PM] Speaker**: Did you say this was September 2021? Yes, from five years ago, this video.
+- **[6:46:14 PM] Speaker**: Yeah. What's going on, Bay Fam? It's your boy, Bay Area Transparency, and we're back at it once again. Today we're in the town, also known as Oakland, California. Why not? Not on private property.
+- **[6:46:46 PM] Speaker**: film on public property, things are not in the way of business happening, or law enforcement, or investigations.
+- **[6:48:04 PM] Speaker**: Nice to meet y'all. I'm originally from Alabama. I moved to Denver about nine years ago to experience real-time travel. I'll talk about that a little bit. Let me tell you, I like to just introduce myself up top, get to know each other a little bit, let you know how I got into comedy, okay? I got into the way that you're supposed to, all right? The hard way.
+- **[6:48:25 PM] Speaker**: Twelve years ago, I got two DUIs, all right? Now, y'all listen to me. If you want funny comedians, you got to have some that seem a checkpoint. And listen, I've turned it all around since then. I don't drink anymore. My life's changed. All the things that y'all want to hear have happened, okay? And I usually don't talk about it because I'm ashamed of it, but now that there's a little space between me DUIs, I'd like to circle back and say some shit.
+- **[6:48:49 PM] Speaker**: I'd like to defend myself because I got my DUIs back when we were still earning, okay? No, there was no Uber or Lyft, all right? If you're under the age of 28, you don't know what it's like to be stranded. You've never been at a house party and watched your DD black out. You've never seen that. You don't know how scary that is. Tyler promised us he was going to be sober.
+- **[6:49:11 PM] Speaker**: Tyler lied. Stuck at a stranger's house, you don't know how you're going to get home. You've never earned it, sleeping in a cold sunroom, using a rug as a blanket. It's terrifying. Y'all have been there. Laying on the floor, you're like, will sunlight ever come? All y'all, if you're under the age of 28, you don't know when you can go home when you want.
+- **[6:49:36 PM] Speaker**: That's a true thing.
+- **[6:51:03 PM] Speaker**: A while back, I ruined third-party VPNs. Kind of, anyway. I said that the marketing was mostly nonsense, that you weren't becoming invisible, and that all you were really doing was taking the trust that you had in your ISP and handing it over to a company that you know even less about. Some of you agreed, some of you told me I was wrong, and a whole bunch of you asked the same question.
+- **[6:51:25 PM] Speaker**: Fine, Dad. What am I supposed to do instead? Today, I revisit the topic, and this time, I'm going to tell you what you can do about it. I'm going to do the do-it-yourself route. It's great.
+- **[6:52:02 PM] Speaker**: Finally, the option nobody running an ad read is going to mention. Becoming your own VPN provider. Let's go. This is what I'm trying to learn. Encrypt the tunnel from your device or your router to a server that somebody else owns. Traffic comes out the other end with their IP address on it instead of yours. That means you have to have a server, your own server, though. That's the whole thing.
+- **[6:52:26 PM] Speaker**: Everything else in the bundle is there because vendors know that the tunnel by itself is a tough sell at $12 a month. So you get a password manager, some cloud storage, an malware scanner, an ad blocker, maybe some dark web monitoring. But nobody credible is calling any of those things best of three. They're there to make the subscription feel like it's worth the money. And the core trade hasn't changed.
+- **[6:52:50 PM] Speaker**: Your ISP used to be the one that could see your traffic destinations. Now, it's your VPN provider. You didn't remove the middleman. You hired a different one, and you're paying gold. So the question that matters is, can you trust the new guy? Every single one of these companies says no logs. It's on a home page in a font size normally reserved for car dealerships. There are really only two ways to check that claim.
+- **[6:53:16 PM] Speaker**: The first is an audit. The provider hires a security firm. The firm folks around, and a report comes out saying they didn't find any logging. That's better than nothing. Proton VPN has done this five years in a row. All that has been audited something like 18 times since 2017. But keep in mind what an audit is. A company being audited picks the auditor, pays the auditor, and decides what the auditor gets to look at.
+- **[6:53:42 PM] Speaker**: And the result is a snapshot. It tells you what the servers look like that week. It doesn't tell you what the Here we go.
+- **[6:54:08 PM] Speaker**: The beginning of the last list was the VPNs and quantity. There's nothing special or hard about standing up WireGuard or a VPN. A VPN is not complicated. It's a server, client, and encrypted tunnel between you. The server side of WireGuard is free. It's open source and it runs happily on the cheapest virtual server you can run. Don't rent them. So that's what I do. I've got a VPS with Alex on it, and it's my VPN.
+- **[6:54:42 PM] Speaker**: pie hole I have a pie hole okay I'm going to save this one to do later just to rewatch the same show again I went through the entire catalog to pull out the 20 most addictive series streaming on the platform right now the ones I hit play on first before touching anything else on my watch list okay starting off with a serious rush first up at number 20 we've got Hannah great show That was really good.
+- **[6:55:54 PM] Speaker**: This is an action thriller series based on the 2011 movie, and honestly, it expands on the story in a much better way. Esme Creed-Miles plays Hannah, a teenager raped in total isolation in the Polish forest by her father, played by Joel Kinnaman, who trained her to be a survivalist and fighter from day one. It's three seasons, 22 episodes total, and the pacing is relentless from the very first episode.
+- **[6:56:17 PM] Speaker**: If you liked Jason Bourne or Killing Eve, you're going to tear through this one fast. Next up at number 19 is Mr. and Mrs. Smith. Passed. We passed on this. Now I know what you're thinking. Another remake of the Brad Pitt and Angelina Jolie movie sounds completely unnecessary, right? Hear me out. Donald Glover and Maya Erskine play two lonely strangers who take jobs at a mysterious spy agency that pairs them up as a married couple in New York.
+- **[6:56:56 PM] Speaker**: and honestly their awkward chemistry is the best part of the whole show each episode plays like a mini movie with crazy guest stars popping up constantly eight episodes super sharp writing and way funnier than you expect at number 18 we've got box if you love a classic no-nonsense detective show where the main character actually does you like that i didn't like i never saw that me either i i Easy weekend binge, and you don't even have to watch all of Bosch first to jump right in.
+- **[6:57:24 PM] Speaker**: At number 16, I've got The Summer I Turned Pretty. Now, fair warning, this is pure teen romance drama, not a gritty What is he talking about? through in a couple of nights. At number 14, we've got Homecoming. Homecoming? that feels like a blockbuster movie every single week. This is your pick. Oh, I like this show. John Krasinski takes over the iconic role, starting off as a desk analyst who gets pulled straight into the field when he uncovers a dangerous pattern in financial transfers.
+- **[6:58:18 PM] Speaker**: Four seasons, 30 episodes total, and Wendell Pierce is phenomenal alongside him as James Greer. It doesn't reinvent the wheel, and it doesn't need to. Number 11 is Goliath. Nine perfect strangers. Breakfast, seven. Lunch, noon. Dinner, seven, seven, nine. He plays the relentless task force officer hunting him down, and their cat and mouse game is electric. It's from Raj and DK, the creators of The Family Man, and eight episodes go by in a blink.
+- **[6:58:51 PM] Speaker**: Number eight.
+- **[6:58:59 PM] Speaker**: So, this just happened, which makes it time for another homeowner defense briefing. The chairman of the FDIC just sat in front of the Senate and said your money in the bank is very safe. And then he attached a condition. If your account gets hacked, the $250,000 on your bank's front door does not cover it. That's the checking account, your mortgage, your property taxes, your insurance, and your groceries come out of it.
+- **[6:59:21 PM] Speaker**: So, I'm going to show you exactly which accounts he's talking about. One of them has a deadline of Saturday, December 19th. So, all of this happened on December 15th. The top bank regulators in the country were in front of the Senate Bank of America. The question you'd ask, should they be worried that the line's carrying you or any of you? As long as the individual don't give their credentials to their bank account to anyone else, if anything were to happen to the bank or to the data the bank has, the bank will still owe them that money to the customer.
+- **[6:59:56 PM] Speaker**: And so as long as their funds are insured and they don't give out their credentials, their money is very safe. that's travis hill he runs the fdic credentials are basically your username and your password so his promise is that your money is very safe as long as you haven't given those to anyone else and that includes a number of very popular apps now i wanted to know what fdic insurance does cover when an account gets hacked I went in and I read the FDIC's own consumer page.
+- **[7:00:25 PM] Speaker**: It says deposit insurance, quote, does not protect against losses due to theft or fraud. The $250,000 covered today the bank goes under. If somebody empties their account while the bank is doing fine, the FDIC is not who pays. So, who does? Later in that same hearing, Senator Ruben Gallego asked exactly that. Say an AI assistant you let into your account go rogue and lose $10,000 out of your savings.
+- **[7:00:51 PM] Speaker**: Vice Chairman Bowman, on the existing law, who bears that financial loss? Is it me, my bank, or the company that developed that VI agent? Actually, sir, that's a great question. I'm not sure who exactly would bear that loss, but the consumer authorized the agent to act on its behalf, so I'm sure that this will be a question of liability. Of course.
+- **[7:02:43 PM] Speaker**: They lost by three.
+- **[7:04:58 PM] Speaker**: Thank you.
+- **[7:08:32 PM] Speaker**: I'm a critical wife.
+- **[7:10:12 PM] Speaker**: Thank you.
+- **[7:13:39 PM] Speaker**: Okay.
+- **[7:14:56 PM] Speaker**: What time do we have breakfast? 10. And Melissa's at 12. But we're going to get there at 1, right? Huh? No. She's at 2 o'clock arrival. Melissa's at 12, and then you're saying 2 o'clock arrival. No. I'm confused. Forget the 12 o'clock. There's still 12 o'clock. 2 o'clock arrival in Ukiah. So we're picking your brother up at 12.30 to get there by 2. Right. We're going to get there early, you know.
+- **[7:15:33 PM] Speaker**: Yeah. And we're going to be there for two and a half, we're going to be there two hours for breakfast, okay? That's a nice leisurely breakfast. We'll take our time. Okay. We can go hang out at your brother's house, play some music. Yeah. If you ever get back to me, I hope he's all right. This is like a really grown up thing. It's in the cookbook. In the cookbook?
+- **[7:16:32 PM] Speaker**: Yeah. Oh, because I just texted you and Katie. Brian says she's bringing dessert and drinks. And one of the things that Tracy put on the list, a salad would be possible. Really? Yeah. Okay. Fried chicken rolls. Dessert and beverages. So everything else is taken care of? And Alex is bringing the green bean dish. Okay. Green bean casserole. I'm looking at potato, you know, the scallop potato recipe.
+- **[7:17:12 PM] Speaker**: If I could find it. Where can I get that one?
+- **[7:17:36 PM] Speaker**: So I'm confused now. Okay. The game, the Hoosiers went on to win. Both calls along the way, but Kurt Zegdeni finds a way to win just about every game, and particularly the close ones. He's 38-4 in three years. It's a quick kick down the field, and a lot of bounce by Cannon DeVries.
+- **[7:18:10 PM] Speaker**: here here here Well, the Heisman Trophies, they've just found their own in Salt Lake City, and will be in the playoff starting in the quarterfinals. A handoff to L.J. Martin, and he's dropped for a loss. Isaiah Jones, the outstanding linebacker, a loss of three. It's going to be very important for BYU throughout this game to stay on schedule. Oh Oh Yeah.
+- **[7:19:35 PM] Speaker**: Yeah.
+- **[7:20:07 PM] Speaker**: they're pintin Fuller Shirts is the punter, Richard Jr. from Katy, Texas. They're an excellent special teams unit, fourth in the country in net punting. Charlie Becker is the punt retarder. More often than not, he makes a better catch. He handled that one at the 40-yard line. A 40-yard punt break, starting field position for Indiana as the Hoosiers go on to the first. But by Josh Hoover in his first year at IU after four at TCU, 51% of the outstanding touchdown to interception ratio, 25 TDs, and only two interceptions.
+- **[7:21:14 PM] Speaker**: And a season blurred by a shoulder injury mid-year, but a model lineup for him.
+- **[7:21:28 PM] Speaker**: Here's the first down as he crossed fifth field.
+- **[7:21:57 PM] Speaker**: Got set airborne by Raiders of Mooney. They're strong safety. But it's an 8-yard gain and a Hoosier first down to the BYU 49. Last year, Josh Lieberhuis played against BYU and struggled in that ballgame for the big reason why. There really was no threat of the run from TCU where he played last season. Already, I'll put it on the start of the draft.
+- **[7:22:22 PM] Speaker**: The first one in Fort Worth in 2023 was his first career start.
+- **[7:22:40 PM] Speaker**: And he passed for a career-high 4.39 in a big one-prong win. Last year, a much different story. Not as good a TCU team around him. He completed just 43% of his passes in a one-sided walk. Turbo Richard. Turbo Richard in time for the 5. And a bounce in the 32-yard line. Let's start on the road for Indiana. And a big part, if you watch these defensive tackles for BYU, they're really stout in the middle.
+- **[7:23:14 PM] Speaker**: So Indiana's going to have to at times bounce into the outside. And Turbo Richard, he's their speed back. He has the most explosiveness in the open field. And his quarterback tried to build all extra yards as well.
+- **[7:23:30 PM] Speaker**: 15-yard game for Richard. First year in Indiana. Transfer for Boston College. He gets the carry again. Hey, Uluwabe. Linebacker. What the fuck, Richard? Stop the play for a one-yard game. He should have stayed at Cal, dude. A lot of this run game is between the guards. But when it does bounce, they need to have some support on the outside in the alley.
+- **[7:24:02 PM] Speaker**: Here comes a blitz, and the blitzer does not make the tackle. Turbo Richard gets to the 25-yard line. Uluwabe made the tackle. Tatuela, the free safety, missed the tackle. Unusual for him, a six-yard gain. Third down and three.
+- **[7:24:34 PM] Speaker**: Roar. Roar.
+- **[7:25:06 PM] Speaker**: Ooh.
+- **[7:25:42 PM] Speaker**: Do you restock our candles? Huh? I just put them in a different box. They're a little easier to carry. We've got plenty of them. Okay.
+- **[7:26:02 PM] Speaker**: Time for my apples and my cookie.
+- **[7:26:14 PM] Speaker**: knowledge.
+- **[7:26:19 PM] Speaker**: Homefront his daughter. Yeah, it's all right to drive over.
+- **[7:28:00 PM] Speaker**: Don't make me happy. I want you to cook. Uh, this, uh, Bats will yield 30 pounds. Move, Tweek. Are you fucking kidding me? Don't be like that shit over here. Take out a knife or something. Here we end with 50 keys by a plane, JT. Your guy gets held up in court after that is not my problem. Well, then you do appreciate that. Or at least that old gal did.
+- **[7:28:33 PM] Speaker**: Same plane, same pilot, same price. Fuck this half-assed plane. We have 20 hardcore motherfuckers who can drive this shit to Tucson. Well, my way's the safe way. You're cool, Danny. Look, you might shit, but we're doing it all this way. Everybody, let's go back and get this shit up. We're out of here in 30 minutes. Let's go.
+- **[7:29:00 PM] Speaker**: Let's roll, boys.
+- **[7:29:26 PM] Speaker**: Uh-oh. Uh-oh.
+- **[7:30:01 PM] Speaker**: Sure. I need one of these little balls, right?
+- **[7:30:35 PM] Speaker**: It's loose. Yeah.
+- **[7:31:02 PM] Speaker**: All units, I got two on the move. Got three muscle car hit. Okay, agent in pursuit. What the fuck?
+- **[7:31:29 PM] Speaker**: Come on, soul! You wanna play chicken, motherfucker? Let's do this! That's a car, Danny! That's a car!
+- **[7:31:58 PM] Speaker**: You rat, son of a bitch! Drop it, judge, drop it.
+- **[7:34:07 PM] Speaker**: Thank you.
+- **[7:35:29 PM] Speaker**: Sylvester Stallone does a lot of scripts.
+- **[7:35:35 PM] Speaker**: I know.
+- **[7:35:40 PM] Speaker**: And this movie is him.
+- **[7:36:03 PM] Speaker**: What?
+- **[7:36:13 PM] Speaker**: Hey. Scared? I'm scared. Crap.
+- **[7:36:39 PM] Speaker**: Ooh! Go beat him up!
+- **[7:37:27 PM] Speaker**: You'll be all right there. Something wrong? No, something in my school. You got it finished? Yeah, man. I'm working with you now for you, brother. Hey, brother, don't sweat it. It's probably nothing. Yeah, you're right.
+- **[7:38:06 PM] Speaker**: Who's that?
+- **[7:38:37 PM] Speaker**: Hey, what, huh?
+- **[7:38:44 PM] Speaker**: You want to say something? You want to say something to me? I was just looking at the phone.
+- **[7:39:07 PM] Speaker**: I wasn't sure of that. For Cassie Bodine. Last time we were to see her with Cassie, she threatened the principal. Their son was a special needs case. By the way, I'm Susan Hatch. Listen, we've got to go. You all right? So what happened? I warned him a few times like I was supposed to. The square monitor said she saw Maddie hit Teddy pretty hard. Like she knew what she was doing.
+- **[7:39:42 PM] Speaker**: She started it. She's a bully. 20 more minutes. Okay, got it. Two or three more.
+- **[7:40:16 PM] Speaker**: Thank you. Have another one tomorrow.
+- **[7:40:38 PM] Speaker**: Her file says that your wife died fairly recently. Last year?
+- **[7:41:07 PM] Speaker**: You owe my son a goddamn apology. I think it is. Jimmy, back in the truck, please. Some sneaky little bitch cheap shot my son. Somebody owes us a goddamn apology.
+- **[7:41:39 PM] Speaker**: Can you get in the truck, please, honey? Turn your back on me. Honey, baby, get in the truck. Get him, Jimmy. Get him. Get him. Get him. Get him. Get him. Get him. Get him. Get him. Get him. Get him.
+- **[7:42:10 PM] Speaker**: Are they in trouble there? No, no. I saw what happened. He was out of line. He was taken down that hard way. Is she all right? All right. We moved into the old Griffin place a while back.
+- **[7:42:44 PM] Speaker**: Just being friendly. Maybe I'm bored, maybe I'm curious, or whatever. It doesn't matter. It's my right to ask. Things got out of hand, Sheriff. They won't happen again.
+- **[7:42:56 PM] Speaker**: Daddy? There's a bunch of teachers watching us right now.
+- **[7:43:21 PM] Speaker**: What I said you are a motherfucking pussy You let it make fools out of all of us, in front of everybody. Now the whole fucking town's listening. Look, you lost my Got it after what, Jimmy? You lost what? I lost my balance. You got an extra balance. He spun you and dropped you on your ass. Morals don't curse. Dead troops just like me. What's the plan, Jimmy?
+- **[7:43:58 PM] Speaker**: Right now, nothing. We still got Keith on our tail. Fuck Keith.
+- **[7:44:05 PM] Speaker**: How'd he buy that new truck? That's what I want to know. How did he buy that new truck? Who? Who? Fucking who? Him, motherfucker, to pull you down. You forget him? My God, he put you down so hard. I gotta see my brother. Let's just keep this a family matter, Cass. Oh, yeah.
+- **[7:44:39 PM] Speaker**: Thank you.
+- **[7:45:12 PM] Speaker**: Afternoon!
+- **[7:45:35 PM] Speaker**: Little twinker birds, cooking up some shit. Why you turn that music off? Turn that fucking music off! Hey. How are you? I'm good, how are you? I'm going to get out of here. Are you coming? They ain't coming, get the fuck out of here! It's for you guys.
+- **[7:46:15 PM] Speaker**: My name is Gator Bodine. I didn't hurt you too badly, sir. I wanted you to get a little taste of what's going to happen to you if you continue cooking this illegal substance in my neck of the woods. Look, man, it didn't mean no disrespect. It's here. It's just for us, you know. Oh, I don't doubt it. Just fun. Just kids having fun, enjoying life. Celebrating.
+- **[7:46:47 PM] Speaker**: I got a five gallon can of gasoline out my throat. That's not going to go down your fucking throat if I ever catch you cooking and stinking up my town again. Now listen up. I don't wanna have to kill a bunch of little kids. You will stand up and run in any direction you please. Just not this one. That clear? Alright, now get the fuck outta here!
+- **[7:47:42 PM] Speaker**: Fuckin' kids suck.
+- **[7:47:48 PM] Speaker**: Got a knuckles bruiser. Sounds funnier, Dad. Yeah, well, cheer on it. Comes with many backfists.
+- **[7:48:15 PM] Speaker**: Stolen?
+- **[7:50:02 PM] Speaker**: Mm hmm.
+- **[7:54:02 PM] Speaker**: uh
+- **[7:55:02 PM] Speaker**: Thank you.
+- **[7:59:06 PM] Speaker**: Okay.
+
+---

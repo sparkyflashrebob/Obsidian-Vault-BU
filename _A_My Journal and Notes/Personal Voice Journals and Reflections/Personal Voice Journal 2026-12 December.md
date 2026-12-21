@@ -16,6 +16,7 @@ tags:
 - mindfulness
 - neck-pain
 - pali-chanting
+- personal-reflection
 - personal-voice-journal
 - psychology-today
 - quest-and-council
@@ -44,7 +45,7 @@ tags:
 - **Tags**: #mindfulness #creativity #meditation #dharma #book-writing #living-mindfully #family #quest-and-council
 - **Full Verbatim Journal Entry**:
 > - **[09:57:49 AM] Andy**: So today is the December 1st, and it is 9.58 AM, so we can sync up all of the recorders to the same time. And I'd like to learn the system to learn or my daily reports to add to my personal to extract my journal information. I mean I have the daily notes which is an overall view of the whole day and what's going on in the day.
-- **[09:59:47 AM] Andy**: And that should work. Eat a little bit earlier today. So I'm making eggs, making a lot of nice. All right, so end of that little blog thing here while I go for breakfast. So a lot of this talking I do before I get to my computer just walk around doing stuff as me free-storm, free-flow, conversing. So that should be part of the journal stuff, because that's what it is. And I'm just creative thinking, and that's so, that article, which I've run a comment on, was talking about, was just letting the mind go and you sure as creative in that way but mindfulness is very powerful in how it can free energy up for creativity too and that's something definitely I noticed so just multiple ways okay so lost weight over the course the last few weeks on the retreat. I didn't actually eat during the day yesterday and had just a small dinner. I had a package thing at Whole Foods to stir fry vegetables.
+> - **[09:59:47 AM] Andy**: And that should work. Eat a little bit earlier today. So I'm making eggs, making a lot of nice. All right, so end of that little blog thing here while I go for breakfast. So a lot of this talking I do before I get to my computer just walk around doing stuff as me free-storm, free-flow, conversing. So that should be part of the journal stuff, because that's what it is. And I'm just creative thinking, and that's so, that article, which I've run a comment on, was talking about, was just letting the mind go and you sure as creative in that way but mindfulness is very powerful in how it can free energy up for creativity too and that's something definitely I noticed so just multiple ways okay so lost weight over the course the last few weeks on the retreat. I didn't actually eat during the day yesterday and had just a small dinner. I had a package thing at Whole Foods to stir fry vegetables.
 - **[10:03:19 AM] Andy**: So we had the teriyaki stir fry vegetable and the salmon and that was it. Got munched at all. So it makes sense. I would lose some. The three recorders just so I don't miss anything and I get the transcriptions right. Fod may end up being good enough. That's something I can ask my AI friend about. The difference between the studies on mind wandering versus focused attention. I think there's another option there, you know. I was reading this article first thing in the morning. I saw a thing from at the Atlantic talking about what mindfulness misses from Jeannie Rothenberg-Grits. It's a book that's coming out in January. She wrote this piece on. And what, of course, my grab, my attention was what mindfulness misses. So it was very negative headline regarding mindfulness, even the subtitle, which is, where's it at?
 - **[10:08:37 AM] Andy**: Go ahead and let your mind wander. So what that headline doesn't mention is when to do that, when not. When you're meditating on a cushion formally, what are you doing? to purpose for what you're doing. Are you purpose to meditate or is your purpose to be creative? I think her argument, and I didn't want to go into pay well and pay for it. Her argument was that there's the people who are proponents of 24-7 mindfulness, which is actually something that's in the teachings that is recommended, being mindful, being aware 24-7.
 - **[10:09:34 AM] Andy**: It's very helpful. So the question is, is that does create mindfulness stifle creativity? I don't think it does. And in fact, when I go on meditation retreats and I settle down, as I settle down, you know the mind likes to proliferate and that is frequently when it's very creative. So that energy is very strong, but for meditation we have to recognize that for what it is and our attention usually when we're sitting down is for creating peacefulness, inner peacefulness and inter-peacefulness in developing wisdom.
@@ -1007,13 +1008,96 @@ tags:
 
 ---
 
-#### 11️⃣ [BOOK-11] Book Writing, Dharma & Teachings
-- **Time**: 9:23 PM | **Topic Code**: `BOOK-11`
-- **Tags**: #dharma #book-writing
+#### ~~11️⃣ [BOOK-11] Book Writing, Dharma & Teachings~~
+- ~~**Time**: 9:23 PM | **Topic Code**: `BOOK-11`~~
+- ~~**Tags**: #dharma #book-writing~~
+- ~~**Full Verbatim Journal Entry**:~~
+> ~~- **[9:23:04 PM] Andy**: Also I believe, that some of the slash commands include these parameters as far as the numctx I used the Create Dharma Talk report in Ollama Web UI to initiate this. So would you help me to create another prompt that would have me work with written PDF and booklets?~~
+- ~~**[9:25:44 PM] Andy**: I have slash commands and then I have prompts and I'm confused on when to use them and in what order.~~
+- ~~**[9:27:47 PM] Andy**: To add context to your feedback here is where the models are listed.~~
+
+---
+
+## 📅 Saturday, December 19, 2026 (2026-12-19)
+- **Date**: 2026-12-19
+- **Entries Recorded**: 5
+- **Last Updated**: 2026-12-20 22:10:50 PDT
+
+### 📌 Subject Index & Summary
+- **[BOOK-01] Book Writing, Dharma & Teachings** (8:34 AM) — #mindfulness #meditation #book-writing #living-mindfully
+- **[REFL-02] Personal Voice Reflection** (8:48 AM) — #personal-reflection
+- **[REFL-03] Personal Voice Reflection** (1:06 PM) — #personal-reflection
+- **[REFL-04] Personal Voice Reflection** (7:45 PM) — #somatic-awareness #sobriety
+- **[REFL-05] Personal Voice Reflection** (8:12 PM) — #karma
+
+### 🎙️ Verbatim Voice Journals & Reflections
+
+#### 1️⃣ [BOOK-01] Book Writing, Dharma & Teachings
+- **Time**: 8:34 AM | **Topic Code**: `BOOK-01`
+- **Tags**: #mindfulness #meditation #book-writing #living-mindfully
 - **Full Verbatim Journal Entry**:
-> - **[9:23:04 PM] Andy**: Also I believe, that some of the slash commands include these parameters as far as the numctx I used the Create Dharma Talk report in Ollama Web UI to initiate this. So would you help me to create another prompt that would have me work with written PDF and booklets?
-- **[9:25:44 PM] Andy**: I have slash commands and then I have prompts and I'm confused on when to use them and in what order.
-- **[9:27:47 PM] Andy**: To add context to your feedback here is where the models are listed.
+> - **[8:34:43 AM] Andy**: This is a very simplistic version of mindfulness practice. Here she labels it as compassion. This is also a very key feature that my teachers in the Theravada Buddhism at Abhayagiri frequently bring up. The middle way is a very deep path and something that should also be featured in my teachings This is a very key principle also that is taught by my teachers. Not about labeling it in terms of hope but in that this whole idea that we can get things together and when we get things together then everything is going to be all organized and hunky-dory and we'll be happy joyous and free.
+- **[8:37:57 AM] Andy**: This is a very important point about meditation. Another way of seeing is that when we meditate we are present and with mindfulness then the mind mirrors back what's going on with us. And so this is actually where we untie the knots and is the bulk part of our practice. this is another aspect of our practice and well it is the practice so we're not trying to get rid of life we're staying with the difficulties and this is another way another thing i would like to reference in my teachings When I add comments to these book reports can I keep those so that they're exposed without having to write them into the report itself? Meaning I don't want it to replace anything.
+
+---
+
+#### 2️⃣ [REFL-02] Personal Voice Reflection
+- **Time**: 8:48 AM | **Topic Code**: `REFL-02`
+- **Tags**: #personal-reflection
+- **Full Verbatim Journal Entry**:
+> - **[8:48:04 AM] Andy**: Oh you know what? This looks like the place that I used to call Pete's. It changes to a Oh it's got an outside too. I see what she's talking about. This poverty mentality is good for something to development and to understand. This lack of this hope and fear. Interesting I never equated a hope with it. It definitely is a manifestation of dukkha. interesting term I kind of like it other than saying I also love this way this is put here about what true renunciation is. In Theravada there's also a word for that. It is a means for us to turn towards spiritual practice and away from trying to keep it all together.
+
+---
+
+#### 3️⃣ [REFL-03] Personal Voice Reflection
+- **Time**: 1:06 PM | **Topic Code**: `REFL-03`
+- **Tags**: #personal-reflection
+- **Full Verbatim Journal Entry**:
+> - **[1:06:54 PM] Andy**: Sorry. That's why I was saying what I said about what Zoe was going through experiencing. You have to be a little tougher. You have to be a little resilient. And this is why
+
+---
+
+#### 4️⃣ [REFL-04] Personal Voice Reflection
+- **Time**: 7:45 PM | **Topic Code**: `REFL-04`
+- **Tags**: #somatic-awareness #sobriety
+- **Full Verbatim Journal Entry**:
+> - **[7:45:13 PM] Andy**: They're like drunken. Yeah it's like somebody was Was it this weekend they were going to be doing sobriety checkpoints at Central Marin?
+
+---
+
+#### 5️⃣ [REFL-05] Personal Voice Reflection
+- **Time**: 8:12 PM | **Topic Code**: `REFL-05`
+- **Tags**: #karma
+- **Full Verbatim Journal Entry**:
+> - **[8:12:59 PM] Andy**: Easily. You could go in there with batons against a knife. Four or five guys with a baton could have beat the heck out of him not kill him. You know I'm just saying you could subdue them. You have to be a little bit smart about it. That woman did not deserve to be killed. And he says self-defense from an umbrella? Come on. Apparently she was I mean her behavior was very obvious. Her behavior is wrong. She is Actually her karma in my belief Yeah the rail gauge happened but she chased the guy down multiple times. We saw that. She could have cut it off. You know Katie did that what that woman did but she threw coffee on the car and she had to go to jail. Yeah she had it was a road rage thing. Okay I'm just I'm unwinding here too. What a fun day. Very fun day.
+
+---
+
+## 📅 Sunday, December 20, 2026 (2026-12-20)
+- **Date**: 2026-12-20
+- **Entries Recorded**: 2
+- **Last Updated**: 2026-12-21 04:26:11 PDT
+
+### 📌 Subject Index & Summary
+- **[DHAMMA-01] Dharma & Contemplative Reflection** (5:34 PM) — #meditation #somatic-awareness #health
+- **[COUNCIL-02] Quest, Council & Spiritual Friendship** (7:36 PM) — #family #quest-and-council
+
+### 🎙️ Verbatim Voice Journals & Reflections
+
+#### 1️⃣ [DHAMMA-01] Dharma & Contemplative Reflection
+- **Time**: 5:34 PM | **Topic Code**: `DHAMMA-01`
+- **Tags**: #meditation #somatic-awareness #health
+- **Full Verbatim Journal Entry**:
+> - **[5:34:07 PM] Andy**: yeah as soon as I got up I had a itch and I went like this and I touched the eyeball no and then um better now yeah I want to give it a chance to I've been trying to blink my eyes a lot you know this one actually this one when I press on it I can sometimes it'll hurt so the answer to that is don't press on it but sometimes you want to know why is it doing that I was telling them Jesse and Yeah Jesse and Matt I was talking to them about my vision and how I've noticed we don't except when folks don't really talk about enough I don't think is how our environment actually affects the way we feel. more than we realize. Environment and then food I would say those are the top two. And then I think the mind is after those actually. It affects the mind but I do believe that based on my experience. I told him about me. coming out of a meditation retreat and putting on sunglasses and having blurry vision as a result of it you know my eyes had cleared up because I had been eating right sleeping right meditating you know doing everything right.
+- **[5:36:43 PM] Andy**: So this weekend I'll fight hard to not overeat. I did buy new popcorn and I bought rice but the rice is for perpetual. So is the popcorn. My sweet tooth has been really active lately. Yeah I've got to watch that though because like I said I'm a 238 so I can't just pound pound pound.
+
+---
+
+#### 2️⃣ [COUNCIL-02] Quest, Council & Spiritual Friendship
+- **Time**: 7:36 PM | **Topic Code**: `COUNCIL-02`
+- **Tags**: #family #quest-and-council
+- **Full Verbatim Journal Entry**:
+> - **[7:36:13 PM] Andy**: You aspire to be the protector of your bloodline unless you kill your own kind in pursuit of power. It ends now. I am David son of the great Elder Amelia. And I am the rightful heir to this coven. Amelia had no son. She had the foresight to know that McClellan would be challenged for the council. I'm here.
 
 ---
 
