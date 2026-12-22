@@ -67,7 +67,7 @@ tags:
 ---
 # Daily Report - Sunday, December 20, 2026
 📅 **Date**: Sunday, December 20, 2026 (2026-12-20)
-👥 **Attendees**: Andrea (Wife), Andy, Female, Group Conversation + [⚠️ Unrecognized Frequent Speaker (Review needed)](http://localhost:8765/?session=2026-12-20%2013_15_59&date=2026-12-20)
+👥 **Attendees**: Andy, Andrea (Wife — evening Linearity conversation), Whole Foods Employee (morning checkout)
 🎙️ **Primary Data Source**: **Linearity High-Fidelity Audio Recorder (PRIMARY) & Plaud NotePin (SECONDARY)**
 📊 **Linearity Sessions Processed (PRIMARY)**: **1**
 📊 **Plaud Sessions Processed (SECONDARY)**: **6**
@@ -79,29 +79,9 @@ tags:
 - 🎙️ **Local Whisper AI Transcripts**: ✅ **Active**
 - 📧 **Gmail & Financial Ingest**: ✅ **Active**
 - 📅 **Google Calendar**: ✅ **Active**
-- ⚠️ **Action Needed — Unrecognized Frequent Speaker**: Detected **969 turns** (8:15:58 AM – 9:43:08 PM).
-- 🖥️ **Studio Launcher**: [▶️ Launch Voice & Speaker Studio (Batch)](file:///C:/Users/SparkyDesktop/Desktop/Automation%20Batches/Voice%20&%20Speaker%20Studio.bat) • [📁 Open Automation Batches Folder](file:///C:/Users/SparkyDesktop/Desktop/Automation%20Batches)
-- 🎙️ **Open in Voice & Speaker Studio (Click to Review Audio in Web App)**:
-- [🎙️ Open Session 1:15 PM (527 turns) in Studio](http://localhost:8765/?session=2026-12-20%2013_15_59)
-- [🎙️ Open Session 6:15 PM (235 turns) in Studio](http://localhost:8765/?session=2026-12-20%2018_15_59)
-- [🎙️ Open Session 8:15 AM (207 turns) in Studio](http://localhost:8765/?session=2026-12-20%2008_15_58)
-- 🎙️ **Speaker Confirmation Snippets** *(Click to play 6–10s audio clip for each speaker)*:
-- - **Andrea** (54 turns): [🔊 Play Snippet (6587s)](file:///g:/Documents/_Antigravity%20Sandbox/Workflow%20Automations/voice_profiles/_review_clips/2026-12-20/andrea.wav) — *"Not because it'll magically fix their posture, not because it'll enhance their focus, and "*
-- - **Andy** (3059 turns): [🔊 Play Snippet (04:23:57 AM)](file:///g:/Documents/_Antigravity%20Sandbox/Workflow%20Automations/voice_profiles/_review_clips/2026-12-20/andy.wav) — *"since the new reinforcement of the uh the street outside let me go out it's supposed to en "*
-- - **Female** (6 turns): [🔊 Play Snippet (15872s)](file:///g:/Documents/_Antigravity%20Sandbox/Workflow%20Automations/voice_profiles/_review_clips/2026-12-20/female.wav) — *"They bring five to the end zone "*
-- - **Group Conversation** (123 turns): [🔊 Play Snippet (08:31:48 AM)](file:///g:/Documents/_Antigravity%20Sandbox/Workflow%20Automations/voice_profiles/_review_clips/2026-12-20/group_conversation.wav) — *"And little now three for three figured he would be a weapon today with Trevor Lawrence bei "*
-- - **Unrecognized (C1_SPEAKER_00)** (21 turns): [🔊 Play Snippet (3159s)](file:///g:/Documents/_Antigravity%20Sandbox/Workflow%20Automations/voice_profiles/_review_clips/2026-12-20/unrecognized_c1_speaker_00.wav) — *"So can I replace my home automation network and put it back on the laptop via tail scale "*
-- - **Unrecognized (C1_SPEAKER_01)** (94 turns): [🔊 Play Snippet (2367s)](file:///g:/Documents/_Antigravity%20Sandbox/Workflow%20Automations/voice_profiles/_review_clips/2026-12-20/unrecognized_c1_speaker_01.wav) — *"I thought I had removed Bing wallpaper so that we wouldn't have to keep all that memory, b "*
-- - **Unrecognized (C1_SPEAKER_03)** (252 turns): [🔊 Play Snippet (1208s)](file:///g:/Documents/_Antigravity%20Sandbox/Workflow%20Automations/voice_profiles/_review_clips/2026-12-20/unrecognized_c1_speaker_03.wav) — *"Sean Payton told us they did some analytic study and told them they gotta get the ball to "*
-- - **Unrecognized (C1_SPEAKER_04)** (287 turns): [🔊 Play Snippet (6447s)](file:///g:/Documents/_Antigravity%20Sandbox/Workflow%20Automations/voice_profiles/_review_clips/2026-12-20/unrecognized_c1_speaker_04.wav) — *"Apple TV Plus has quietly stocked its library with series that rarely dominate the front p "*
-- - **Unrecognized (C2_SPEAKER_00)** (81 turns): [🔊 Play Snippet (7451s)](file:///g:/Documents/_Antigravity%20Sandbox/Workflow%20Automations/voice_profiles/_review_clips/2026-12-20/unrecognized_c2_speaker_00.wav) — *"Since I've installed the GPU, my Windows 11 computer is behaving differently, especially i "*
-- - **Unrecognized (C2_SPEAKER_01)** (24 turns): [🔊 Play Snippet (10838s)](file:///g:/Documents/_Antigravity%20Sandbox/Workflow%20Automations/voice_profiles/_review_clips/2026-12-20/unrecognized_c2_speaker_01.wav) — *"you know that's been very kind of you but that's okay i'll be i'll do with these thanks "*
-- - **Unrecognized (C2_SPEAKER_03)** (242 turns): [🔊 Play Snippet (8346s)](file:///g:/Documents/_Antigravity%20Sandbox/Workflow%20Automations/voice_profiles/_review_clips/2026-12-20/unrecognized_c2_speaker_03.wav) — *"John Payton said that if we're in a timeout and I give Bo Dix two plays to pick from and o "*
-- - **Unrecognized (C2_SPEAKER_04)** (201 turns): [🔊 Play Snippet (8568s)](file:///g:/Documents/_Antigravity%20Sandbox/Workflow%20Automations/voice_profiles/_review_clips/2026-12-20/unrecognized_c2_speaker_04.wav) — *"Jermon McCoy in the all-out blitz shows off the ball skills "*
-- - **Unrecognized (C2_SPEAKER_05)** (54 turns): [🔊 Play Snippet (11153s)](file:///g:/Documents/_Antigravity%20Sandbox/Workflow%20Automations/voice_profiles/_review_clips/2026-12-20/unrecognized_c2_speaker_05.wav) — *"So, yeah, she looked at our Healthcare, our tax situation, and she did it into a plan t "*
-- - **Unrecognized (C3_SPEAKER_03)** (125 turns): [🔊 Play Snippet (16136s)](file:///g:/Documents/_Antigravity%20Sandbox/Workflow%20Automations/voice_profiles/_review_clips/2026-12-20/unrecognized_c3_speaker_03.wav) — *"talking to Chuck Schumer, or whether Donald Trump's talking to Mary Mom Donnie, or whoever "*
-- - **Unrecognized (C3_SPEAKER_04)** (62 turns): [🔊 Play Snippet (09:07:44 AM)](file:///g:/Documents/_Antigravity%20Sandbox/Workflow%20Automations/voice_profiles/_review_clips/2026-12-20/unrecognized_c3_speaker_04.wav) — *"of any movie, one that came out last week or 50 years ago, any album, any video game, any "*
-- - **Unrecognized (C5_SPEAKER_07)** (18 turns): [🔊 Play Snippet (02:01:18 PM)](file:///g:/Documents/_Antigravity%20Sandbox/Workflow%20Automations/voice_profiles/_review_clips/2026-12-20/unrecognized_c5_speaker_07.wav) — *"Holly agreed to lift this hold after a written clarification from Kathy, and Scott lifted "*
+- ✅ **Speaker Verification Complete (2026-12-21)**: All 16 speaker clusters verified and synced via `speaker_studio/transcript_sync.py`.
+  - **Andy** (**3,165 turns**): Original `Andy` (3,059 turns) + `C2_SPEAKER_00` (81 turns) + `C2_SPEAKER_01` (24 turns, speaking with Whole Foods employee) + 1 turn (*"Picked Off"*) from `C2_SPEAKER_04` (plus *"How come I can't tackle?"* already under `Andy`).
+  - **TV Ambience** (**1,538 turns**, excluded from transcripts): Reassigned `Andrea` (54 turns), `Female` (6 turns, TV sports announcer), `Group Conversation` (123 turns), and all remaining unrecognized clusters (`C1_SPEAKER_00`, `C1_SPEAKER_01`, `C1_SPEAKER_03`, `C1_SPEAKER_04`, `C2_SPEAKER_03`, `C2_SPEAKER_04` except 1 turn, `C2_SPEAKER_05`, `C3_SPEAKER_03`, `C3_SPEAKER_04`, `C5_SPEAKER_07`).
 ---
 
 ## 📌 Executive & Core Topics Overview
@@ -345,15 +325,15 @@ high-tide-flood-watch, inlet-monitoring, docker-memory-management, wsl2-optimiza
 - **[08:40 AM - 10:25 AM] System Optimization, Bing Removal & Mic Troubleshooting**: Addressed `VMMEMWSL` memory usage in Docker/WSL2, uninstalled Bing Wallpaper in favor of Windows Spotlight, and resolved overlapping Antigravity/Wispr Flow/Crisp dictation.
 - **[09:35 AM] MMTCP Co-Board Chair Correspondence**: Replied to Alan confirming receipt of the MMTCP Co-Board Chair calendar invitation.
 - **[10:27 AM - 11:41 AM] Diarization Debugging & Plaud Pipeline Review**: Audited the `261219` daily note speaker misattribution (Andy vs. Andrea) and identified missing Plaud recordings and Ukiah/morning meeting participants.
-- **[10:50 AM - 11:50 AM] Neighborhood Walk, Grocery Run & Eye Scratch**: Greeted neighbors (including Kelly), shopped for groceries and a family meal, caught a missed deli charge at checkout, and noticed an accidental morning eyeball scratch.
+- **[10:50 AM - 11:50 AM] Neighborhood Walk, Whole Foods Run & Eye Scratch**: Greeted neighbors (including Kelly), shopped for groceries and a family meal, caught a missed deli charge at checkout, and noticed an accidental morning eyeball scratch.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
 - **[12:00 PM - 01:45 PM] Broncos vs. Raiders Game & Legal/Tech Videos**: Watched the Broncos-Raiders Week 15 NFL game alongside background YouTube segments on Apple Silicon vs. NVIDIA and Legal AF's report on Trump crypto losses.
 - **[02:01 PM - 02:15 PM] Home VPN & Mini PC Planning**: Explored self-hosting a home VPN (Tailscale vs. Surfshark) and running Docker containers alongside Home Assistant OS.
-- **[03:30 PM - 04:20 PM] Shared Meal, Health Check-In & Flood Update with Andrea**: Shared dinner/salad with Andrea, offered gratitude, discussed flood-wall safety (~8 ft), eye recovery, weight (238 lb), oat milk digestion issues, and Andrea's Botox schedule.
-- **[04:20 PM - 05:00 PM] Politics, Medicare Bill & Banned Disco Songs**: Reviewed Medicare bill and congressional transition clips, then explored a video on banned disco songs and Trevor Horn's production discography with Andrea.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
+- **[05:25 PM - 06:00 PM] Shared Meal, Health Check-In & Flood Update with Andrea**: Shared dinner/salad with Andrea, offered gratitude, discussed flood-wall safety (~8 ft), eye recovery, weight (238 lb), oat milk digestion issues, and Andrea's Botox schedule.
+- **[06:00 PM - 06:40 PM] Politics, Medicare Bill & Banned Disco Songs**: Reviewed Medicare bill and congressional transition clips, then explored a video on banned disco songs and Trevor Horn's production discography with Andrea.
 - **[06:40 PM - 07:53 PM] Movie Night — *Underworld: Blood Wars***: Watched *Underworld: Blood Wars* with Andrea, sharing commentary on cast connections (*Game of Thrones*, *Divergent*/*Allegiant*, Scott Speedman) and the plot.
 - **[07:53 PM - 08:06 PM] Post-Movie Chat, California Storm & Order Refunds**: Checked in with Andrea on her eye/health, discussed *The Gentlemen*, reviewed a California storm forecast, and sent refund emails for unreceived Norway Outdoors orders (9:23–9:28 PM).
 - **[10:05 PM - 10:10 PM] Daily Note Update for Kate's Children**: Added names for Melissa's daughter Kate's children (Justice, 10, and Byron, 2) to `Daily Note 261219.md`.
@@ -362,18 +342,18 @@ high-tide-flood-watch, inlet-monitoring, docker-memory-management, wsl2-optimiza
 
 ## 👥 Group Gatherings & Multi-Participant Key Points
 #### Morning Neighborhood & Grocery Store Interactions (10:50 AM – 11:50 AM PST)
-* **Synopsis**: Brief, warm exchanges with neighbors during a rainy walk and with grocery store/deli staff while picking up holiday staples and a family meal.
+* **Synopsis**: Brief, warm exchanges with neighbors during a rainy walk and with Whole Foods staff while picking up holiday staples and a family meal.
 * **Key Points by Participant**:
   * **Andy**: Exchanged Christmas wishes with a neighbor peeking out at the rain, asked about bulk bags, ordered a family meal (meatballs, Brussels sprouts, coleslaw, potato salad), and pointed out a missed $15 item at checkout so the cashier could ring it up accurately.
   * **Neighbors & Store Staff**: Shared warm holiday wishes and assisted with deli packaging (taping container edges) and register reconciliation.
 
-#### Afternoon Meal, Flood & Health Check-In with Andrea (3:30 PM – 4:50 PM PST)
+#### Dinner, Flood & Health Check-In with Andrea (~5:25 PM – 6:00 PM PST)
 * **Synopsis**: Andy and Andrea shared a meal of salad, meatballs, and Brussels sprouts, offered gratitude, and caught up on the morning's flood watch, health, and household plans.
 * **Key Points by Participant**:
   * **Andy**: Explained the inlet and street coffin held back the high tide with ~4–5 inches to spare (new ~8 ft threshold); shared that neighbor Kelly (owner of Fillory) checked for flooding and thanked them for the holiday card. Discussed his scratched eyeball, oat milk digestive reaction, weight concern (238 lb on the home scale vs. 234.2 lb in Google Health), and plan to set 10:30 AM and 2:00 PM alarms for twice-daily blood pressure checks. Also noted buying a Cuisinart food processor for holiday potato prep and forgetting Kate, Justice, and Byron's names before looking them up.
   * **Andrea**: Shared that she felt a bit unwell at work and realized it had been four months since her last Botox injection (likely waiting until January), noted giving herself a break with sweets over the holidays, and offered Andy blood pressure tea and encouragement.
 
-#### Evening Movie & Music Conversation with Andrea (4:50 PM – 8:06 PM PST)
+#### Evening Movie & Music Conversation with Andrea (6:00 PM – 8:06 PM PST)
 * **Synopsis**: Relaxed evening watching a Trevor Horn / banned disco history video and *Underworld: Blood Wars*, followed by a warm check-in.
 * **Key Points by Participant**:
   * **Andy**: Listed Trevor Horn's production credits (Frankie Goes to Hollywood, Band Aid, Art of Noise, Yes, Grace Jones, Seal, Pet Shop Boys), looked up Scott Speedman's filmography, and recapped *The Gentlemen* for Andrea.
@@ -387,15 +367,15 @@ high-tide-flood-watch, inlet-monitoring, docker-memory-management, wsl2-optimiza
 - **08:40 AM - 10:25 AM | Windows 11, Docker/WSL2 & Dictation Troubleshooting**: Andy noticed `VMMEMWSL` consuming heavy memory and configured `.wslconfig` / Docker Desktop settings for automatic memory reclaiming and GPU sharing. He uninstalled the Bing Wallpaper app due to data-leak concerns and switched to Windows Spotlight. He also diagnosed double-text dictation caused by Antigravity's built-in voice typing overlapping with Wispr Flow and Crisp, testing shortcuts until isolating dictation cleanly.
 - **09:35 AM | MMTCP Co-Board Chair Correspondence**: Replied to Alan (`avanngardner@gmail.com`) confirming receipt of the calendar invite for the MMTCP Co-Board Chair role.
 - **10:27 AM - 11:41 AM | Speaker Diarization & Plaud Pipeline Debugging**: Reviewing `Daily Note 261219.md`, Andy flagged severe speaker misattribution (6,446 turns attributed to Andrea vs. 27 to Andy) and noted that four Plaud recordings had not yet been ingested. He dictated detailed speaker context for `2026-12-19`: the morning meeting with Bernie, Sherry, Michael Stroh, and Ilham, and the Ukiah family gathering with Katie, Raul (Costco), Michaela, Melissa, Chris, and two children, requesting a `"Group Conversation"` fallback label when individual voices cannot be cleanly separated.
-- **10:50 AM - 11:50 AM | Neighborhood Walk, Grocery Run & Eye Scratch**: Andy weighed in at 238 lb on the bathroom scale (noting a 4–5 lb jump), accidentally poked/scratched his eyeball upon waking, and headed out for groceries (blueberries, bulk items, cream of celery soup, shredded cheese, and a deli family meal with meatballs, Brussels sprouts, coleslaw, and potato salad). At checkout, he caught that a $15 item had not been rung up and ensured it was properly charged.
+- **10:50 AM - 11:50 AM | Neighborhood Walk, Whole Foods Run & Eye Scratch**: Andy weighed in at 238 lb on the bathroom scale (noting a 4–5 lb jump), accidentally poked/scratched his eyeball upon waking, and headed out for groceries (blueberries, bulk items, cream of celery soup, shredded cheese, and a deli family meal with meatballs, Brussels sprouts, coleslaw, and potato salad). At checkout, he caught that a $15 item had not been rung up and ensured it was properly charged.
 
 ### ☀️ Afternoon Session (12:01 PM - 5:00 PM)
 - **12:00 PM - 01:45 PM | Broncos vs. Raiders NFL Broadcast & Background Media**: Andy watched Week 15 NFL action (Denver Broncos vs. Las Vegas Raiders, ending with a late Broncos comeback and Riley Moss interception) while also listening to background YouTube segments on Apple's transition from PowerPC/Intel to Apple Silicon and NVIDIA's DGX Spark, as well as a Legal AF segment on Trump family crypto valuation drops and Truth Social debt.
 - **02:01 PM - 02:15 PM | Home VPN & Home Automation Planning**: Andy researched building a personal VPN (comparing Surfshark against self-hosted Tailscale), running Docker containers alongside Home Assistant OS, and potentially migrating his home automation setup from a laptop to a small-form-factor mini PC while keeping Ollama and Open WebUI running locally.
-- **03:30 PM - 04:50 PM | Shared Meal, Health Check-In & Flood Update with Andrea**: Andy and Andrea ate salad, meatballs, and Brussels sprouts together, offering gratitude. Andy explained that the morning's flood watch had zero street or parking-lot flooding and that neighbor Kelly (and her dog Fillory) stopped by to check and thanked them for their holiday card. They discussed Andy's scratched eye (improving with blinking), his digestive reaction to oat milk, his 238 lb weight check, his upcoming twice-daily blood pressure monitoring (setting 10:30 AM and 2:00 PM alarms), and Andrea's four-month gap since her last Botox injection.
-- **04:50 PM - 05:00 PM | News Clips & Banned Disco History**: Andy and Andrea watched a summary of the Senate-passed Medicare bill, congressional transition footage, and a countdown of controversial/banned disco songs (Boney M, Village People's *In the Navy*, Anita Ward's *Ring My Bell*, Labelle's *Lady Marmalade*, Frankie Goes to Hollywood's *Relax*), prompting Andy to explore producer Trevor Horn's extensive catalog.
 
 ### 🌙 Evening Session (5:01 PM - 11:00 PM)
+- **05:25 PM - 06:00 PM | Shared Meal, Health Check-In & Flood Update with Andrea**: Andy and Andrea ate salad, meatballs, and Brussels sprouts together, offering gratitude. Andy explained that the morning's flood watch had zero street or parking-lot flooding and that neighbor Kelly (and her dog Fillory) stopped by to check and thanked them for their holiday card. They discussed Andy's scratched eye (improving with blinking), his digestive reaction to oat milk, his 238 lb weight check, his upcoming twice-daily blood pressure monitoring (setting 10:30 AM and 2:00 PM alarms), and Andrea's four-month gap since her last Botox injection.
+- **06:00 PM - 06:40 PM | News Clips & Banned Disco History**: Andy and Andrea watched a summary of the Senate-passed Medicare bill, congressional transition footage, and a countdown of controversial/banned disco songs (Boney M, Village People's *In the Navy*, Anita Ward's *Ring My Bell*, Labelle's *Lady Marmalade*, Frankie Goes to Hollywood's *Relax*), prompting Andy to explore producer Trevor Horn's extensive catalog.
 - **06:40 PM - 07:53 PM | Movie Night — *Underworld: Blood Wars***: Andy and Andrea watched *Underworld: Blood Wars* together (captured on both Plaud and Linearity). During and after the film, they compared actors across *Game of Thrones* (James Faulkner, Charles Dance, Tobias Menzies), *Divergent*/*Allegiant* (Theo James), and *Grey's Anatomy* (Scott Speedman), and looked through older photos where Andrea remarked on Andy's weight loss and her decision to let her gray hair grow naturally.
 - **07:53 PM - 08:06 PM | Post-Movie Check-In & Storm Forecast**: Andy checked in on Andrea's eye and energy, summarized the crime series *The Gentlemen*, and watched a California weather forecast warning of cold temperatures and a Sunday storm.
 - **09:23 PM - 09:28 PM | Order Refund Correspondence**: Andy sent emails to `info@norwayfield.com` and Harting (`info@thenorwayoutdoors.com`) requesting a full refund for Order 3278 (paid via PayPal) after not receiving the product.
@@ -425,10 +405,10 @@ high-tide-flood-watch, inlet-monitoring, docker-memory-management, wsl2-optimiza
 
 ## 💬 Quoted Expressions & Catchy Phrases
 ### Quotes
-- **[08:06:48 AM] Andy** (speaking gently to his pet/household): *"Hey, if you wanna be cheered up, look at my pictures today of the crows."*
-- **[01:36:02 PM] Andrea** (offering gratitude before afternoon meal with Andy): *"Thank you, universal energy and love and spirit... Very grateful. Oh, thank you for this food my honey prepared."*
-- **[01:43:41 PM] Andy** (reflecting to Andrea on what he shared with Jesse and Matt): *"What folks don't really talk about enough, I don't think, is how our environment actually affects the way we feel more than we realize—environment and then food, I would say those are the top two, and then I think the mind is after those."*
-- **[01:58:59 PM] Andy** (to Andrea, on name recall): *"If I sit there and wait, you know, a little bit, then sometimes it clears up."*
+- **[~11:58 AM PST] Andy** (texting Andrea): *"Hey, if you wanna be cheered up, look at my pictures today of the crows."*
+- **[~05:27 PM PST] Andrea** (offering gratitude before dinner with Andy): *"Thank you, universal energy and love and spirit... Very grateful. Oh, thank you for this food my honey prepared."*
+- **[~05:35 PM PST] Andy** (reflecting to Andrea on what he shared with Jesse and Matt): *"What folks don't really talk about enough, I don't think, is how our environment actually affects the way we feel more than we realize—environment and then food, I would say those are the top two, and then I think the mind is after those."*
+- **[~05:50 PM PST] Andy** (to Andrea, on name recall): *"If I sit there and wait, you know, a little bit, then sometimes it clears up."* [Speaking about my eyesight.]
 
 ### Catchy Phrases & Key Sayings
 - *"Environment and then food... and then I think the mind is after those."* — Andy's summary of how physical conditions shape mental states.
@@ -445,7 +425,7 @@ high-tide-flood-watch, inlet-monitoring, docker-memory-management, wsl2-optimiza
 ## 📚 Stories & Case Examples Shared
 - **Retreat Vision Clarity Story**: Andy recounted to Jesse and Matt (and later Andrea) how, after coming out of a meditation retreat where he had been eating cleanly, sleeping well, and meditating, his eyesight had cleared so much that putting on his usual sunglasses actually made his vision blurry.
 - **Neighbor Kelly & Holiday Card Connection**: While surveying the dry parking lot after the 7.6 ft high-tide alert, Andy ran into neighbor Kelly (with her dog Fillory), who thanked him for the holiday card—prompting a warm laugh about staying connected like family.
-- **Checkout Receipt Integrity**: At the grocery store, Andy noticed a $15 deli/potato item hadn't been rung up properly and worked with the cashier to make sure every item was accounted for.
+- **Checkout Receipt Integrity**: At Whole Foods, Andy noticed a $15 deli/potato item hadn't been rung up properly and worked with the cashier to make sure every item was accounted for.
 
 ---
 

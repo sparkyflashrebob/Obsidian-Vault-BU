@@ -42,6 +42,7 @@ tags:
 > * Clinical & Somatic Foundations (Today's Reports):
 >   * [[The Architecture of Stress and Suffering]]
 >   * [[The Architecture of Trauma - Somatic Imprints, Karma, and Healing]]
+  * [[Report - The Media and the Chemical Imbalance Theory of Depression (Leo and Lacasse 2008)]] — Peer-reviewed critique of the chemical-imbalance narrative in media and psychiatry, correlation vs. causation, and informed consent
 > * Local Vault Seeds:
 >   * [[Shenpa and Recovery]] | [[What Owns You]] | [[Daily Reprieve... spiritual condition]] | [[Main Themes - Buddhism and Recovery]] | [[12 Steps]] | [[AA Preamble]]
 
@@ -750,6 +751,7 @@ When met with the sublime teachings of the **Four Noble Truths**, the operationa
 * **Fresh Companion Reports:**
   * [[The Architecture of Stress and Suffering]]
   * [[The Architecture of Trauma - Somatic Imprints, Karma, and Healing]]
+  * [[Report - The Media and the Chemical Imbalance Theory of Depression (Leo and Lacasse 2008)]] — Peer-reviewed critique of the chemical-imbalance narrative in media and psychiatry, correlation vs. causation, and informed consent
 * **Direct Recovery Vault Notes:**
   * [[Shenpa and Recovery]]
   * [[What Owns You]]

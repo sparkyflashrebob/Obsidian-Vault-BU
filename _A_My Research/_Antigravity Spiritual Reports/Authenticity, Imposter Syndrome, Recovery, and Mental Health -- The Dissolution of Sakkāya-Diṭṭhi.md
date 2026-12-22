@@ -501,6 +501,7 @@ For the book project on ***Sakkāya-Diṭṭhi***, four core commitments serve a
 * **[[Report - Personality View, Identity, Worldly Winds, and Protection]]** — Companion chapter on the eight worldly winds and identity view
 * **[[The Architecture of Stress and Suffering]]** — Detailed breakdown of the Two Arrows (*Sallatha Sutta*) and somatic contraction
 * **[[The Architecture of Trauma - Somatic Imprints, Karma, and Healing]]** — Somatic conditioning, trauma loops, and nervous system unburdening
+* **[[Report - The Media and the Chemical Imbalance Theory of Depression (Leo and Lacasse 2008)]]** — Peer-reviewed critique of the serotonin chemical-imbalance narrative in media & psychiatry, informed consent, and distinguishing biological correlation from causation
 * **[[Pali to English Dictionary]]** — Master doctrinal lexicon containing definitions for *Sakkāyadiṭṭhi*, *Māna*, *Hīna-māna*, *Māyā*, *Sāṭheyya*, and *Pabhassara Citta*
 * **[[Conviction]]** — Saddhā as the empirical working hypothesis and engine of practice
 * **[[The Five Spiritual Faculties]]** — Balancing energy, trust, and clear discernment

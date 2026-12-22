@@ -39,4 +39,4 @@ pdf_link: "[[Mental Health Core Principles.pdf]]"
 - **The Two Arrows (Sallatha Sutta)**: 
 - **Conditionality (Idappaccayatā) & Somatic Awareness**: 
 - **Talk & Blog Applications**: 
-- **Related Vault Notes**: 
+- **Related Vault Notes**: [[Report - The Media and the Chemical Imbalance Theory of Depression (Leo and Lacasse 2008)]] • [[_PDF References]]

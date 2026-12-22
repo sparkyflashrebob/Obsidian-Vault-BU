@@ -1101,3 +1101,79 @@ tags:
 
 ---
 
+## 📅 Monday, December 21, 2026 (2026-12-21)
+- **Date**: 2026-12-21
+- **Entries Recorded**: 7
+- **Last Updated**: 2026-12-22 03:46:06 PDT
+
+### 📌 Subject Index & Summary
+- **[BOOK-01] Book Writing, Dharma & Teachings** (8:18 AM) — #meditation #recovery #book-writing #family
+- **[COUNCIL-02] Quest, Council & Spiritual Friendship** (8:49 AM) — #mindfulness #meditation
+- **[DHAMMA-03] Dharma & Contemplative Reflection** (12:15 PM) — #mindfulness #book-writing #living-mindfully
+- **[BOOK-04] Book Writing, Dharma & Teachings** (12:26 PM) — #meditation #book-writing
+- **[BOOK-05] Book Writing, Dharma & Teachings** (2:55 PM) — #recovery #book-writing #family
+- **[FAMILY-06] Family, Relationships & Boundaries** (3:30 PM) — #book-writing #family
+- **[REFL-07] Personal Voice Reflection** (3:59 PM) — #metta
+
+### 🎙️ Verbatim Voice Journals & Reflections
+
+#### 1️⃣ [BOOK-01] Book Writing, Dharma & Teachings
+- **Time**: 8:18 AM | **Topic Code**: `BOOK-01`
+- **Tags**: #meditation #recovery #book-writing #family
+- **Full Verbatim Journal Entry**:
+> - **[8:18:52 AM] Andy**: Yeah it's not repeated as much as per se the foundational ones which are the Four Noble Truths dependent origination and each you know the three characteristics etc. but how foundational Pema Chodron was in my early recovery just as much as the Dalai Lama and that's even before I got to understanding the core principles of Buddhism. But they definitely resonated with me because as we're going through the books particularly when things fall apart I'll see I haven't reviewed the other couple books that I've got by her. sitting here about to meditate.
+- **[8:21:03 AM] Andy**: I'm going to meditate and I'm just going to send you the list okay? And then I'll also look to see if the milk has expired or not.
+
+---
+
+#### 2️⃣ [COUNCIL-02] Quest, Council & Spiritual Friendship
+- **Time**: 8:49 AM | **Topic Code**: `COUNCIL-02`
+- **Tags**: #mindfulness #meditation
+- **Full Verbatim Journal Entry**:
+> - **[8:49:39 AM] Andy**: So yeah the major feature of my meditation this morning definitely is still the neck but finding a lot of peace within that meaning my attitude and my approach my way of looking what I was experiencing the tightness that would get intense then soften and intense again is one of Just patience I guess would be the biggest word for it. Being patient with it. When you're meditating and you're more absorbed into what's going on, there's a certain feeling that feels like you're in the groove or you know that I guess that's what absorption is what they described as that was fleeting but I was there waiting I was you know a lot of what we talk about at the in meditation is you're at the gate So you're right there at the door standing in the door and being present with whatever experience is. And that is a key to meditation. And there's a lot of aspects of being mindful in there. Maybe the mindfulness isn't as strong as it needs to be or could be but that's part of the whole idea here the development of a daily practice. And that would probably help me a lot by doing this more often. So I offer that as my reflection for the day on my meditation. That I experienced this morning.
+
+---
+
+#### 3️⃣ [DHAMMA-03] Dharma & Contemplative Reflection
+- **Time**: 12:15 PM | **Topic Code**: `DHAMMA-03`
+- **Tags**: #mindfulness #book-writing #living-mindfully
+- **Full Verbatim Journal Entry**:
+> - **[12:15:54 PM] Andy**: I would like to write a letter to the College of Marin Living Mindfully S-Com Club members thanking them for their support for our new meeting on Thursdays at 2 p.m. Please note during the holidays that we will not be holding meetings on December 24th or 34th Christmas Eve and New Year's Eve. Our next meeting will be on January 7th 2027. I'd also like to find a very inspirational poem that would be appropriate for this group that would bring mindfulness into the holiday period maybe include our families our lack of families loneliness happiness joy and looking forward to a new year where love peace and happiness are priorities. And wishing everyone good well wishes during this time. If we can't find a quote or a poem that incorporates this then maybe rewriting what I have here and find something short to introduce would be nice also. I will be emailing this out to the group. It'd be nice to maybe rewrite what I said and place it into a poem.
+
+---
+
+#### 4️⃣ [BOOK-04] Book Writing, Dharma & Teachings
+- **Time**: 12:26 PM | **Topic Code**: `BOOK-04`
+- **Tags**: #meditation #book-writing
+- **Full Verbatim Journal Entry**:
+> - **[12:26:20 PM] Andy**: Can you create a Facebook post that would promote World Meditation Day today?
+- **[12:28:38 PM] Andy**: It should be in a darker room like it's nighttime. Make the photo like it's nighttime. There should be no light coming through the window or just moonlight.
+- **[12:30:57 PM] Andy**: Everything in the room should be darker except for the light coming off the candles
+
+---
+
+#### 5️⃣ [BOOK-05] Book Writing, Dharma & Teachings
+- **Time**: 2:55 PM | **Topic Code**: `BOOK-05`
+- **Tags**: #recovery #book-writing #family
+- **Full Verbatim Journal Entry**:
+> - **[2:55:41 PM] Andy**: There are going to be a lot of notes on my history that I've been filling in offline so they'll have to be picked up in the daily note for today tomorrow when this is all transcribed and can be incorporated. I'm filling in a lot of details on my history as you know. But I think that what we'll want to do is we maybe want to be a little bit more generalized in how we proceed with it. I mean I'm giving all kinds of details in here but maybe we just focus on you know think about how we're going to go forward with it. Obviously the difficulties that were encountered especially with regards to family life, But I'm going to document more of the social environment too and my history my family history. But we're going to want to be able to move through this in sections. So maybe focusing on society and trauma in the first chapter. maybe in the second chapter on recovery and then the third chapter moving towards recovery and Buddhism and then expanding from there.
+- **[2:58:15 PM] Andy**: Can you update the plan the proposal that we have for the synopsis for the overall flow of the book to incorporate these changes.
+
+---
+
+#### 6️⃣ [FAMILY-06] Family, Relationships & Boundaries
+- **Time**: 3:30 PM | **Topic Code**: `FAMILY-06`
+- **Tags**: #book-writing #family
+- **Full Verbatim Journal Entry**:
+> - **[3:30:29 PM] Andy**: too much salt and salt thinking salt salt light comes on no they're all gonna come on now I didn't need I've been doing a lot of history family history journaling today. So I got I was writing and I got tired. So I came out here and then I was talking about it too. No I doubt he had to cancel because wife's out again. Do you want to wait till we we're going to get the you know we're going to get the food processor today.
+
+---
+
+#### 7️⃣ [REFL-07] Personal Voice Reflection
+- **Time**: 3:59 PM | **Topic Code**: `REFL-07`
+- **Tags**: #metta
+- **Full Verbatim Journal Entry**:
+> - **[3:59:43 PM] Andy**: Then here's verbatim quotes. And then here we go. She has all of these different things like there's Maitri which is metta bochitta we know what that is sunya openness groundness but all these different ye tang chi totally exhausted fed up.
+
+---
+

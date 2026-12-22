@@ -45,12 +45,12 @@ Books available in both `Books PDF` and `Books EPUB` under the same author and t
 | :--- | ---: | ---: | ---: | :--- |
 | **Books EPUB** (`Category \ Author`) | 1,545 | 3,381.9 MB | 3.30 GB | Organized by Category & Author subfolders |
 | **Books PDF** (`Category \ Author`) | 1,331 | 4,076.2 MB | 3.98 GB | Organized by Category & Author subfolders |
-| **Articles and Reports (PDF)** | 12 | 11.3 MB | 0.01 GB | Standalone articles, papers, and short reports |
+| **Articles and Reports (PDF)** | 13 | 11.5 MB | 0.01 GB | Standalone articles, papers, and short reports |
 | **Book Other** | 438 | 517.8 MB | 0.51 GB | Unconverted Kindle/other formats (`.azw`, `.mobi`, `.azw3`, `.kfx-zip`) |
 | **Buddhism Ebooks** | 6 | 8.8 MB | 0.01 GB | Curated Buddhist eBook sub-collection (PDF & EPUB) |
 | **Recovered from WD My Cloud** | 282 | 487.3 MB | 0.48 GB | Recovered eBooks & PDFs from WD My Cloud archive |
 | **Research PDFs** | 1,526 | 2,770.5 MB | 2.71 GB | Obsidian Vault research PDFs organized by research topic (indexed in [[PDF Reference Library]]) |
-| **Grand Total** | **5,140** | **11,253.9 MB** | **10.99 GB** | **Complete Google Drive Library** |
+| **Grand Total** | **5,141** | **11,254.1 MB** | **10.99 GB** | **Complete Google Drive Library** |
 
 ---
 
@@ -6109,5 +6109,12 @@ Books available in both `Books PDF` and `Books EPUB` under the same author and t
 | Book Title | Format | Size | Link |
 | :--- | :---: | ---: | :---: |
 | Thinking 101_ How to Reason Better to Live Better | `PDF / EPUB` | 2.1 MB | [PDF](<file:///G:/Google%20Drive%20%28260611%29/Library%20%28Books%20and%20Articles%29/Books%20PDF/Misc/Woo-kyoung%20Ahn/Thinking%20101_%20How%20to%20Reason%20Better%20to%20Live%20Better.pdf>) • [EPUB](<file:///G:/Google%20Drive%20%28260611%29/Library%20%28Books%20and%20Articles%29/Books%20EPUB/Misc/Woo-kyoung%20Ahn/Thinking%20101_%20How%20to%20Reason%20Better%20to%20Live%20Better_nodrm.epub>) |
+
+---
+
+## Articles and Reports (PDF) — Added Research Articles
+| Article Title | Authors | Format | Size | Link |
+| :--- | :--- | :---: | ---: | :---: |
+| The Media and the Chemical Imbalance Theory of Depression (*Society*, 2008, 45:35–45) | Jonathan Leo & Jeffrey R. Lacasse | `PDF` | 217 KB | [Open PDF](<file:///G:/Google%20Drive%20%28260611%29/Library%20%28Books%20and%20Articles%29/Articles%20and%20Reports%20%28PDF%29/The%20Media%20and%20the%20Chemical%20Imbalance%20Theory%20of%20Depression%20-%20Jonathan%20Leo%20%26%20Jeffrey%20R.%20Lacasse%20%282008%29.pdf>) |
 
 ---

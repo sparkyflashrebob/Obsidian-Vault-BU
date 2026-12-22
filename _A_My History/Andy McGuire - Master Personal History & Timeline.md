@@ -78,7 +78,7 @@ tags:
 | Years | Institution | Location | Details / Credentials |
 | :--- | :--- | :--- | :--- |
 | **~1965–1966** | **Coronado Elementary School** | Richmond, CA | First school (Lower West Richmond); portables; White Sheet Ghost 1st place |
-| **~1965–1966** | **Nystrom Elementary School** | Richmond, CA | Attended briefly while at 302 S 9th St; fire-drill stairwell memory |
+| **~1965–1966** | **Nystrom Elementary School** | Richmond, CA | Attended for a couple of months between Coronado and Santa Fe while at 302 S 9th St; fire-drill stairwell memory |
 | **~1968** | **Santa Fe Elementary School** | Oakland, CA (53rd & Market) | Attended while living at 4517 MLK Jr. Way; let out early on MLK assassination |
 | **~1969–1971** | **Lockwood Elementary School** | East Oakland, CA | Skipped 4th grade into 5th/6th gifted classes; kickball & rec center |
 | **~1971–1972** *(1.5 yrs)* | **Havenscourt Junior High School** | East Oakland, CA | Attended for 1.5 years after Lockwood, prior to Roosevelt |
